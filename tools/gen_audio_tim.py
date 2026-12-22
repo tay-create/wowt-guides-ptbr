@@ -217,10 +217,16 @@ async def main():
             text = ' '.join(ph[2] for ph in step['ph']).strip()
         if not text:
             text = step.get('id','step')
+        # TTS-only pronunciation fixes (keep original text in tim/captions)
+        tts_text = text
+        tts_text = tts_text.replace('\u00e1gua', 'agua').replace('\u00c1gua', 'Agua')
+        tts_text = tts_text.replace('\u00e0gua', 'agua').replace('\u00c0gua', 'Agua')
+        tts_text = tts_text.replace('\u00e2gua', 'agua').replace('\u00c2gua', 'Agua')
+        tts_text = tts_text.replace('\u00e3gua', 'agua').replace('\u00c3gua', 'Agua')
 
         step_mp3 = os.path.join(tmpdir, f"step_{idx:02d}_{step['id']}.mp3")
         print(f"[{idx+1}/{len(tim)}] {step['id']} ...", flush=True)
-        words, dur = await generate_step_audio(text, voice, step_mp3)
+        words, dur = await generate_step_audio(tts_text, voice, step_mp3)
         if dur <= 0:
             dur = max(1.0, len(text) / 12.0)
 

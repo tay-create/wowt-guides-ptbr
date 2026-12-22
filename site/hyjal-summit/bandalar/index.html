@@ -572,11 +572,11 @@ body.mapmode .stage.dragging{cursor:grabbing}
   <div class="ft" id="foot"></div>
 <div class="recruit"><p></p></div></aside>
 </div>
-<footer class="sitefoot"><nav class="ll" aria-label="Site policies"><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/accessibility/">Accessibility</a><a href="mailto:howler@wowfguides.com">howler@wowfguides.com</a></nav><p>World of Warcraft® and Blizzard Entertainment® are trademarks or registered trademarks of Blizzard Entertainment, Inc. WoWT Guides is a fan site, not affiliated with or endorsed by Blizzard.</p><p>&copy; 2026 WoWT Guides</p><p class="mk">Made by Howler &lt;who&gt;</p></footer>
+<footer class="sitefoot"><nav class="ll" aria-label="Site policies"><a href="/about/">About</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/accessibility/">Accessibility</a></nav><p>World of Warcraft® and Blizzard Entertainment® are trademarks or registered trademarks of Blizzard Entertainment, Inc. WoWT Guides is a fan site, not affiliated with or endorsed by Blizzard.</p><p>&copy; 2026 WoWT Guides</p><p class="mk">Made by WoWT</p></footer>
 <dialog class="fbd" id="fbd" aria-labelledby="fbt" data-ep="/api/feedback"><form id="fbf" novalidate><h2 id="fbt">Enviar feedback</h2><p class="fbs" id="fbs"></p><label class="vh" for="fbm">Seu feedback</label><textarea id="fbm" name="message" maxlength="1000" rows="6" aria-describedby="fbe" placeholder="O que ficou confuso, errado ou faltando?"></textarea><input class="hp" type="text" name="website" id="fbh" tabindex="-1" autocomplete="off" aria-hidden="true"><div class="fbl"><span>Enviado para a equipe WoWT Guides. Por favor, não inclua informações pessoais.</span><span class="num" id="fbn">0 / 1,000</span></div><p class="fbe" id="fbe" role="status" aria-live="polite"></p><div class="row"><button class="go" id="fbgo" type="submit">Enviar</button><button class="ghost" id="fbx" type="button">Cancelar</button></div></form></dialog>
 
 
-<script src="/hyjal-summit/i18n.js?v=8769b95008"></script>
+<script src="/hyjal-summit/i18n.js?v=36fcdd93f0"></script>
 <script src="vendor/three.min.js"></script>
 <script>
 {
@@ -6382,7 +6382,7 @@ void main(){
     TOK[id]={el, stk:el.querySelector('.stk'), stkB:el.querySelector('.stk b'), n:-1};
   });
   const DKE=document.createElement('div'); DKE.className='dk'; ov.appendChild(DKE);   // dark(): over the tokens, under labels and numbers
-  const LBE=LB.map(l=>{ const s=document.createElement('span'); s.className='lab'; s.textContent=l.txt; if(l.col) s.style.color=l.col; s.style.opacity=0; ov.appendChild(s); return s; });
+  const LBE=LB.map(l=>{ const s=document.createElement('span'); s.className='lab'; s.textContent=(typeof labText==='function'?labText(l.txt):l.txt); if(l.col) s.style.color=l.col; s.style.opacity=0; ov.appendChild(s); return s; });
   const FLE=Array.from({length:28},()=>{ const s=document.createElement('span'); s.className='flt'; s.style.opacity=0; ov.appendChild(s); return s; });
   const ACTS={}; ACTORS.forEach(id=>ACTS[id]={_s:[0,0]});
 
@@ -6739,6 +6739,19 @@ void main(){
     if(wantPlay && typeof loadNarration==='function') { loadNarration(); }
     dirty();
   }
+  function labText(txt){
+    if(typeof capLang!=='function' || capLang()!=='pt') return txt;
+    const d=(typeof getI18n==='function') ? getI18n(GID,'pt') : null;
+    const m=d && d.labels;
+    return (m && Object.prototype.hasOwnProperty.call(m, txt)) ? m[txt] : txt;
+  }
+  function refreshLabels(){
+    try{
+      if(typeof LBE!=='undefined' && LBE && LBE.length && typeof LB!=='undefined'){
+        for(let i=0;i<LBE.length;i++){ const t=labText(LB[i].txt); if(LBE[i].textContent!==t){ LBE[i].textContent=t; LBE[i]._w=0; } }
+      }
+    }catch(e){}
+  }
   function applyCapLang(newLang){
     if(newLang===LANG_CAP) return;
     LANG_CAP = newLang;
@@ -6746,6 +6759,7 @@ void main(){
     renderChapters(); refreshChapEls(); renderScript(); lastCap='';
     if(typeof renderSummary==='function') renderSummary();
     if(typeof renderCards==='function') renderCards();
+    refreshLabels();
     try{ ['enext','snext'].forEach(id=>{ const b=$(id); if(b && !b.hidden && b.dataset && b.dataset.bossName){ b.textContent=(capLang()==='pt'?`Próximo chefe: ${b.dataset.bossName}`:`Next boss: ${b.dataset.bossName}`); } }); }catch(e){}
     syncLangButtonsSafe(); dirty();
   }
