@@ -35,8 +35,22 @@ def stamp_i18n(site_dir):
 
 def copy_site():
     if os.path.exists(DIST):
-        shutil.rmtree(DIST)
-    shutil.copytree(SITE, DIST)
+        try:
+            shutil.rmtree(DIST)
+        except PermissionError:
+            # best-effort: clear contents if dir is locked/held
+            for name in os.listdir(DIST):
+                p = os.path.join(DIST, name)
+                if os.path.isdir(p):
+                    shutil.rmtree(p, ignore_errors=True)
+                else:
+                    try:
+                        os.remove(p)
+                    except Exception:
+                        pass
+            if os.path.exists(DIST) and os.listdir(DIST):
+                raise
+    shutil.copytree(SITE, DIST, dirs_exist_ok=True)
     print('copied site -> dist')
 
 def manifest(dist_dir):

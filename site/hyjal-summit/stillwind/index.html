@@ -6350,7 +6350,7 @@ void main(){
       swap(b.dataset.g); });
     const on=nav.querySelector('[aria-pressed="true"],[aria-current="page"]'); if(on) requestAnimationFrame(()=>{ nav.scrollLeft=on.offsetLeft-nav.offsetLeft-40; });
     const nx=GUIDES[(GUIDES.findIndex(g=>g.id===GID)+1)%GUIDES.length];
-    if(nx.id!==GID){ ['enext','snext'].forEach(id=>{ $(id).hidden=false; $(id).dataset.bossName=nx.meta.name; $(id).textContent=(capLang()==='pt'?`Pr?ximo chefe: ${nx.meta.name}`:`Next boss: ${nx.meta.name}`); $(id).addEventListener('click',()=>swap(nx.id)); }); }
+    if(nx.id!==GID){ ['enext','snext'].forEach(id=>{ $(id).hidden=false; $(id).dataset.bossName=nx.meta.name; $(id).textContent=(capLang()==='pt'?`Próximo chefe: ${nx.meta.name}`:`Next boss: ${nx.meta.name}`); $(id).addEventListener('click',()=>swap(nx.id)); }); }
   }
   window.addEventListener('hashchange',()=>{ if(ROUTE){ const g=hashGid(); if(g&&g!==GID) goURL(ROUTE+g+'/'); else if(/^#map\b/.test(location.hash)&&!MAPMODE) goURL(ROUTE+'#map'); return; }
     const g=guideFromHash(); if(g!==GID||(/^#map\b/.test(location.hash)&&!MAPMODE)) location.reload(); });
