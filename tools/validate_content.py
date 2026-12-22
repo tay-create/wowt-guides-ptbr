@@ -12,6 +12,7 @@ ALLOWED = set("abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789 .,
 ALLOWED.update("\u00e1\u00e0\u00e2\u00e3\u00e9\u00ea\u00ed\u00f3\u00f4\u00f5\u00fa\u00e7")
 ALLOWED.update("\u00c1\u00c0\u00c2\u00c3\u00c9\u00ca\u00cd\u00d3\u00d4\u00d5\u00da\u00c7")
 ALLOWED.update("\u00f1\u00d1\u00fc\u00dc")
+ALLOWED.update("\u00b7")
 ALLOWED.update("\u2013\u2014\u201c\u201d\u2018\u2019\u2026\u00b0\u00ba\u00aa\u2192\u2022\u203a\u00d7\u00ae\u2122")
 
 

@@ -576,7 +576,7 @@ body.mapmode .stage.dragging{cursor:grabbing}
 <dialog class="fbd" id="fbd" aria-labelledby="fbt" data-ep="/api/feedback"><form id="fbf" novalidate><h2 id="fbt">Share feedback</h2><p class="fbs" id="fbs"></p><label class="vh" for="fbm">Your feedback</label><textarea id="fbm" name="message" maxlength="1000" rows="6" aria-describedby="fbe" placeholder="What was unclear, wrong or missing?"></textarea><input class="hp" type="text" name="website" id="fbh" tabindex="-1" autocomplete="off" aria-hidden="true"><div class="fbl"><span>Sent to the WoWT Guides team. Please don&#x27;t include personal info.</span><span class="num" id="fbn">0 / 1,000</span></div><p class="fbe" id="fbe" role="status" aria-live="polite"></p><div class="row"><button class="go" id="fbgo" type="submit">Send</button><button class="ghost" id="fbx" type="button">Cancel</button></div></form></dialog>
 
 
-<script src="/hyjal-summit/i18n.js?v=ee8fda6bc6"></script>
+<script src="/hyjal-summit/i18n.js?v=57276cbf0a"></script>
 <script src="vendor/three.min.js"></script>
 <script>
 {
@@ -6402,23 +6402,37 @@ void main(){
     const _ag = $('again'); if(_ag){ _ag.innerHTML = '<svg viewBox="0 0 16 16"><path d="M3.5 1.8v12.4L14 8z" fill="currentColor"/></svg>' + _wa; }
   }
   // ---------- cards, built from BOSS.cards
-  const cardEls={};
-  (BOSS.cards||[]).forEach(cd=>{
-    const el=document.createElement('div'); el.className='card c-'+cd.type; el.id='card-'+cd.id; el.setAttribute('aria-hidden','true'); let h=`<h4>${esc(cd.title)}${cd.note?`<em>${esc(cd.note)}</em>`:''}</h4>`;
-    if(cd.type==='bars'){ const mx=Math.max(...cd.rows.map(r=>r[2]));
-      h+=`<div class="dmg">${cd.rows.map(r=>`<div class="r" data-k="${r[0]}"${r[3]?` style="--hc:${r[3]}"`:''}><span>${esc(r[1])}</span><span class="b"><i style="--w:${Math.max(1.5,r[2]/mx*100)}%"></i></span><em>${r[2]}${cd.unit==null?'%':cd.unit}</em></div>`).join('')}</div>${cd.source?`<div class="src">${esc(cd.source)}</div>`:''}`; }
-    if(cd.type==='timeline'){ const pc=s=>(s/cd.max*100).toFixed(2)+'%';
-      h+=`<div class="tr">${cd.window?`<span class="k" style="left:${pc(cd.window[0])};width:${pc(cd.window[1]-cd.window[0])}"></span>`:''}${cd.median!=null?`<span class="md" style="left:${pc(cd.median)}"></span>`:''}${cd.bars.map((b,i)=>`<span class="sq" style="left:${pc(b[0])};width:${pc(b[1])}${b[3]?`;background:${b[3]}`:''}">${esc(b[2]||i+1)}</span>`).join('')}</div>`
-        +`<div class="ax">${(cd.ticks||[]).length&&cd.ticks[0][0]<cd.max*0.14?'':'<span style="left:0;transform:none">0:00</span>'}${(cd.ticks||[]).map(a=>`<span class="b" style="left:${pc(a[0])}">${esc(a[1])}</span>`).join('')}</div>`; }
-    if(cd.type==='meter'){ const pc=v=>(v/cd.max*100).toFixed(2)+'%';
-      h+=`<div class="tr">${cd.band?`<span class="iqr" style="left:${pc(cd.band[0])};width:${pc(cd.band[1]-cd.band[0])}"></span>`:''}<span class="fill"></span>${(cd.marks||[]).map(m=>`<span class="mk${m[2]?' c':''}" style="left:${pc(m[0])}"></span>`).join('')}</div>`
-        +`<div class="ax"><span style="left:0;transform:none">0</span>${(cd.marks||[]).map(m=>`<span class="${m[2]?'c':'g'}" style="left:${pc(m[0])}">${m[1]}</span>`).join('')}<span style="left:100%;transform:translateX(-100%)">${cd.max}</span></div>`
-        +`<div class="lg"><span>${esc(cd.legend||'')}</span><span>${esc(cd.valueLabel||'Value')} <b class="mv">0</b></span></div>`; }
-    if(cd.type==='checklist') h+=`<ul>${cd.items.map(it=>`<li><img src="${it[0]}" alt="">${esc(it[1])}<i>✓</i></li>`).join('')}</ul>`;
-    el.innerHTML=h; $('hud').insertBefore(el,$('cap'));
-    cardEls[cd.id]={el, def:cd, sq:[...el.querySelectorAll('.sq')], li:[...el.querySelectorAll('li')], fill:el.querySelector('.fill'), mv:el.querySelector('.mv')};
-  });
-
+  let cardEls={};
+  function renderCards(){
+    Object.values(cardEls).forEach(C=>{ if(C&&C.el&&C.el.parentNode) C.el.parentNode.removeChild(C.el); });
+    cardEls={};
+    const _cap = (typeof capLang==='function') ? capLang() : 'pt';
+    const _cardsI18n = ((typeof getI18n==='function' ? getI18n(GID,_cap) : null) || {}).cards || {};
+    (BOSS.cards||[]).forEach(cd=>{
+      const tr = (_cap==='pt' && _cardsI18n && _cardsI18n[cd.id]) ? _cardsI18n[cd.id] : {};
+      const title = (tr.title!=null ? tr.title : cd.title);
+      const note = (tr.note!=null ? tr.note : cd.note);
+      const legend = (tr.legend!=null ? tr.legend : cd.legend);
+      const valueLabel = (tr.valueLabel!=null ? tr.valueLabel : cd.valueLabel);
+      const source = (tr.source!=null ? tr.source : cd.source);
+      const rows = (Array.isArray(tr.rows) && Array.isArray(cd.rows) && tr.rows.length===cd.rows.length) ? cd.rows.map((r,i)=>[r[0], tr.rows[i], r[2], r[3]]) : (cd.rows||[]);
+      const items = (Array.isArray(tr.items) && Array.isArray(cd.items) && tr.items.length===cd.items.length) ? cd.items.map((it,i)=>[it[0], tr.items[i]]) : (cd.items||[]);
+      const el=document.createElement('div'); el.className='card c-'+cd.type; el.id='card-'+cd.id; el.setAttribute('aria-hidden','true'); let h=`<h4>${esc(title)}${note?`<em>${esc(note)}</em>`:''}</h4>`;
+      if(cd.type==='bars'){ const mx=Math.max(1, ...rows.map(r=>r[2]));
+        h+=`<div class="dmg">${rows.map(r=>`<div class="r" data-k="${r[0]}"${r[3]?` style="--hc:${r[3]}"`:''}><span>${esc(r[1])}</span><span class="b"><i style="--w:${Math.max(1.5,r[2]/mx*100)}%"></i></span><em>${r[2]}${cd.unit==null?'%':cd.unit}</em></div>`).join('')}</div>${source?`<div class="src">${esc(source)}</div>`:''}`; }
+      if(cd.type==='timeline'){ const pc=s=>(s/cd.max*100).toFixed(2)+'%';
+        h+=`<div class="tr">${cd.window?`<span class="k" style="left:${pc(cd.window[0])};width:${pc(cd.window[1]-cd.window[0])}"></span>`:''}${cd.median!=null?`<span class="md" style="left:${pc(cd.median)}"></span>`:''}${(cd.bars||[]).map((b,i)=>`<span class="sq" style="left:${pc(b[0])};width:${pc(b[1])}${b[3]?`;background:${b[3]}`:''}">${esc(b[2]||i+1)}</span>`).join('')}</div>`
+          +`<div class="ax">${(cd.ticks||[]).length&&cd.ticks[0][0]<cd.max*0.14?'':'<span style="left:0;transform:none">0:00</span>'}${(cd.ticks||[]).map(a=>`<span class="b" style="left:${pc(a[0])}">${esc(a[1])}</span>`).join('')}</div>`; }
+      if(cd.type==='meter'){ const pc=v=>(v/cd.max*100).toFixed(2)+'%';
+        h+=`<div class="tr">${cd.band?`<span class="iqr" style="left:${pc(cd.band[0])};width:${pc(cd.band[1]-cd.band[0])}"></span>`:''}<span class="fill"></span>${(cd.marks||[]).map(m=>`<span class="mk${m[2]?' c':''}" style="left:${pc(m[0])}"></span>`).join('')}</div>`
+          +`<div class="ax"><span style="left:0;transform:none">0</span>${(cd.marks||[]).map(m=>`<span class="${m[2]?'c':'g'}" style="left:${pc(m[0])}">${m[1]}</span>`).join('')}<span style="left:100%;transform:translateX(-100%)">${cd.max}</span></div>`
+          +`<div class="lg"><span>${esc(legend||'')}</span><span>${esc(valueLabel||'Value')} <b class="mv">0</b></span></div>`; }
+      if(cd.type==='checklist') h+=`<ul>${(items||[]).map(it=>`<li><img src="${it[0]}" alt="">${esc(it[1])}<i>\u2713</i></li>`).join('')}</ul>`;
+      el.innerHTML=h; $('hud').insertBefore(el,$('cap'));
+      cardEls[cd.id]={el, def:cd, sq:[...el.querySelectorAll('.sq')], li:[...el.querySelectorAll('li')], fill:el.querySelector('.fill'), mv:el.querySelector('.mv')};
+    });
+  }
+  renderCards();
   // ---------- state, audio
   let rate=1, t=0, playing=false, started=false, raf=0, last=0, cc=true, userCam={az:0,el:0,zoom:1,tx:0,tz:0}, ready=false, audioOK=true;
   // the narration is fetched whole when Play is first pressed, then played from memory, so jumping to any step works on any server
@@ -6730,6 +6744,8 @@ void main(){
     try{ localStorage.setItem('wf_cap_lang', LANG_CAP); }catch(e){}
     renderChapters(); refreshChapEls(); renderScript(); lastCap='';
     if(typeof renderSummary==='function') renderSummary();
+    if(typeof renderCards==='function') renderCards();
+    try{ ['enext','snext'].forEach(id=>{ const b=$(id); if(b && !b.hidden && b.dataset && b.dataset.bossName){ b.textContent=(capLang()==='pt'?`Próximo chefe: ${b.dataset.bossName}`:`Next boss: ${b.dataset.bossName}`); } }); }catch(e){}
     syncLangButtonsSafe(); dirty();
   }
   function syncLangButtonsSafe(){
