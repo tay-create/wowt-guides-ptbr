@@ -1,0 +1,816 @@
+{
+  "gid": "minderel",
+  "meta": {
+    "name": "Ancião Minderel",
+    "tab": "Minderel",
+    "order": "Caçadoras, adds, depois ele",
+    "face": "img/minderel/boss-face.png",
+    "subtitle": "Cume Hyjal, Picos do Sul",
+    "gate_line": "Caçadoras, adds e Ala'ro, passo a passo",
+    "end_title": "Esse é o Ancião Minderel",
+    "end_line": "Cure o Ala'ro; troque Caçadoras no Lunar Rage. Mate os Talons nos icebergs, junte Sentinelas, kite cada Garra. Burn nele enquanto congelado; troque tanks no Faerie Fire; cure no Moonfire.",
+    "foot": "",
+    "biome": [
+      "Nevado",
+      "Montanha"
+    ],
+    "av": "bcf9639d57"
+  },
+  "steps": [
+    {
+      "t": "Ancião Minderel",
+      "sub": "Cume Hyjal, Picos do Sul",
+      "short": "Caçadoras, adds, depois ele",
+      "li": [
+        "Duas <b>Caçadoras</b> e ondas de elfos noturnos primeiro",
+        "<b>Ala'ro</b>, o urso amigo, precisa de cura a luta inteira",
+        "Depois o Ancião Minderel entra"
+      ]
+    },
+    {
+      "t": "Posições",
+      "sub": "O pull",
+      "short": "Um tank em cada Caçadora",
+      "li": [
+        "Um tank em cada Caçadora, um pouco separadas",
+        "Melee na <b>Sylandris</b> primeiro; ranged e healers 15–20 yd ao norte",
+        "Healers: <b>curem o Ala'ro</b> desde o pull"
+      ]
+    },
+    {
+      "t": "As Caçadoras",
+      "sub": "Sylandris, depois Aelandra",
+      "short": "Ordem de kill; espalhe para Glaives",
+      "li": [
+        "Mate <b>Sylandris</b> primeiro, depois <b>Aelandra</b>",
+        "<b>Glaives</b> ricocheteiam entre jogadores próximos: não empilhem",
+        "<b>Feixe Lucente</b>: ~900 em um jogador; 3 s depois o ponto explode, ~1.600",
+        "<b>Saia do ponto</b> e não fique do lado de quem foi atingido"
+      ]
+    },
+    {
+      "t": "Fúria Lunar",
+      "sub": "Na metade da vida, uma vez cada",
+      "short": "Troque Caçadoras nisso",
+      "li": [
+        "Cada Caçadora conjura uma vez, na <b>metade da vida</b>; depois continua acertando todos perto dela",
+        "Sylandris na metade, então <b>troque para Aelandra</b>; volte quando Aelandra conjurar",
+        "Tanks também saem: com o melee, ou logo fora, pegando Sentinelas"
+      ]
+    },
+    {
+      "t": "Os adds",
+      "sub": "A partir de 0:24",
+      "short": "Junte Sentinelas, mate Talons",
+      "li": [
+        "<b>Sentinelas</b> pelo leste: tank principal junta, melee dá cleave",
+        "De ~0:37, a cada 30 s: <b>dois Druidas da Garra (Talons)</b> nos <b>icebergs</b>, noroeste e nordeste",
+        "Eles <b>Debilitam o Ala'ro</b>: não deixe vivos",
+        "Ranged: dano ao longo do tempo nos dois, ou um por vez",
+        "Melee sem nada para bater: <b>Draught of Water Walking</b>, vá pela água"
+      ]
+    },
+    {
+      "t": "Druidas da Garra",
+      "sub": "Um por minuto, a partir de ~1:07",
+      "short": "Kite, um slow em cada",
+      "li": [
+        "Um por vez, a cada minuto; <b>Berserk</b>, e alguns golpes matam qualquer um",
+        "Não dependa de stuns: um erro e ele solta",
+        "<b>Um hunter kita</b>, um jogador mantém <b>Hamstring</b> ou <b>Frost Trap</b>; a raid mata"
+      ]
+    },
+    {
+      "t": "Ancião Minderel",
+      "sub": "Entra quando Ala'ro estiver cheio",
+      "short": "Burn enquanto congelado",
+      "li": [
+        "Cure o Ala'ro <b>até encher</b> e ele entra",
+        "<b>Cristalizar</b>: congelado 10 s, ao entrar e a cada 45 s",
+        "Congelado: +25% de dano de Fogo recebido. <b>Burn nele</b>"
+      ]
+    },
+    {
+      "t": "Fogo Lunar e Ciclone",
+      "sub": "E Fogo Feérico no tank dele",
+      "short": "Cure, desvie, troque tanks",
+      "li": [
+        "<b>Fogo Lunar</b> em 7, depois 12 s de queimadura: <b>cure-os</b>",
+        "<b>Ciclone</b> vai e volta: desvie, ou 6 s atordoado",
+        "<b>Fogo Feérico</b> corta a armadura do tank por 25 s: <b>o outro tank provoca</b>"
+      ]
+    },
+    {
+      "t": "Aflição Prismática",
+      "sub": "A partir de ~3:40, a cada 47 s",
+      "short": "Cure, decurse, empurre",
+      "li": [
+        "Três debuffs em 4–5 jogadores cada",
+        "<b>Bloom</b>: veneno, cure. <b>Enfraquecer</b>: maldição, remova em 10 s ou ~3.700",
+        "<b>Murchar</b>: 30% mais lento"
+      ]
+    },
+    {
+      "t": "Resumo da luta",
+      "sub": "Resumo",
+      "short": "Cure Ala'ro, troque, kite, burn",
+      "li": [
+        "Cure o Ala'ro; troque Caçadoras no Lunar Rage",
+        "Mate os Talons nos icebergs, junte Sentinelas, kite cada Garra",
+        "Burn nele enquanto congelado; troque tanks no Faerie Fire; cure no Moonfire"
+      ]
+    }
+  ],
+  "tips": {
+    "img/minderel/rage.jpg": {
+      "n": "Lunar Rage",
+      "rows": [
+        [
+          "5 sec cast",
+          "60 yd range"
+        ]
+      ],
+      "d": "Elune empowers the Huntress with rage, inflicting about 3,200 Arcane damage to enemies within 12 yds and inflicting about 2,400 Arcane damage every 1 sec.",
+      "g": "Switch Huntresses on it"
+    },
+    "img/minderel/crys.jpg": {
+      "n": "Crystallize",
+      "rows": [
+        [
+          "Instant",
+          "200 yd range"
+        ]
+      ],
+      "d": "Attempts to freeze Elder Minderel in place, locking him in a block of ice and making him weak to Fire effects.",
+      "au": [
+        {
+          "lb": "Debuff",
+          "n": "Crystallize",
+          "d": "Stunned. Increases Fire damage taken by 25%.",
+          "rm": "10 seconds remaining"
+        }
+      ],
+      "g": "Burn him while frozen"
+    },
+    "img/minderel/cyclone.jpg": {
+      "n": "Cyclone",
+      "rows": [
+        [
+          "2 sec cast",
+          "100 yd range"
+        ]
+      ],
+      "d": "Summons a cyclone that travels outward and then returns, tossing any enemies impacted into the air, inflicting about 30 Nature damage. Targets are stunned for 6 sec and have their healing reduced by 75%.",
+      "au": [
+        {
+          "lb": "Debuff",
+          "n": "Cyclonic Winds",
+          "d": "Stunned.\nHealing effects reduced by 75%.",
+          "rm": "6 seconds remaining"
+        }
+      ],
+      "g": "Heal, sidestep, swap tanks"
+    },
+    "img/minderel/prism.jpg": {
+      "n": "Prismatic Affliction",
+      "rows": [
+        [
+          "2 sec cast",
+          ""
+        ]
+      ],
+      "d": null,
+      "au": [
+        {
+          "lb": "Debuff",
+          "n": "Bloom",
+          "d": "About 600 Nature damage inflicted every 1 sec.",
+          "ty": "Poison",
+          "rm": "30 seconds remaining"
+        },
+        {
+          "lb": "Debuff",
+          "n": "Enfeeble",
+          "d": "Inflicts about 3,700 Shadow damage after 10 sec and reduces damage dealt by 25%.",
+          "ty": "Curse",
+          "rm": "10 seconds remaining"
+        },
+        {
+          "lb": "Debuff",
+          "n": "Wither",
+          "d": "Movement speed, Attack speed, and Casting speed reduced by 30%.",
+          "ty": "Disease",
+          "rm": "10 seconds remaining"
+        }
+      ],
+      "g": "Cure, decurse, push through"
+    }
+  },
+  "tim": [
+    {
+      "id": "intro",
+      "t0": 0,
+      "ph": [
+        [
+          0.85,
+          2.56,
+          "Duas Caçadoras e ondas de elfos noturnos vêm primeiro."
+        ],
+        [
+          2.68,
+          5.78,
+          "Ala'ro, o urso amigo, precisa de cura a luta inteira. Depois o Ancião Minderel entra."
+        ],
+        [
+          5.9,
+          6.22,
+          "and Ala'ro,"
+        ],
+        [
+          6.34,
+          7.62,
+          "the friendly bear,"
+        ],
+        [
+          7.74,
+          9.18,
+          "needs healing the whole time."
+        ]
+      ],
+      "se": [
+        [
+          0.85,
+          2.56,
+          "Duas Caçadoras e ondas de elfos noturnos vêm primeiro."
+        ],
+        [
+          2.68,
+          5.78,
+          "Ala'ro, o urso amigo, precisa de cura a luta inteira. Depois o Ancião Minderel entra."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "pos",
+      "t0": 10.09,
+      "ph": [
+        [
+          10.95,
+          11.53,
+          "Um tank em cada Caçadora, um pouco separadas."
+        ],
+        [
+          11.65,
+          12.71,
+          "Melee na Sylandris primeiro; ranged e healers 15–20 jardas ao norte."
+        ],
+        [
+          12.83,
+          14.1,
+          "Healers: curem o Ala'ro desde o pull."
+        ],
+        [
+          14.22,
+          16.04,
+          "Melee start on Sylandris."
+        ],
+        [
+          19.36,
+          19.61,
+          "Healers,"
+        ]
+      ],
+      "se": [
+        [
+          10.95,
+          14.1,
+          "Um tank em cada Caçadora, um pouco separadas."
+        ],
+        [
+          14.22,
+          16.04,
+          "Melee na Sylandris primeiro; ranged e healers 15–20 jardas ao norte."
+        ],
+        [
+          16.16,
+          19.24,
+          "Healers: curem o Ala'ro desde o pull."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "hunt",
+      "t0": 21.94,
+      "ph": [
+        [
+          22.64,
+          24.08,
+          "Mate Sylandris primeiro, depois Aelandra."
+        ],
+        [
+          24.16,
+          25.36,
+          "Glaives ricocheteiam entre jogadores próximos: não empilhem."
+        ],
+        [
+          25.44,
+          27.6,
+          "Feixe Lucente acerta ~900 em um jogador; 3 segundos depois o ponto explode por ~1.600. Saia do ponto e não fique do lado de quem foi atingido."
+        ],
+        [
+          31.92,
+          33.2,
+          "e 3 segundos depois,"
+        ]
+      ],
+      "se": [
+        [
+          22.64,
+          25.36,
+          "Mate Sylandris primeiro, depois Aelandra."
+        ],
+        [
+          25.44,
+          29.12,
+          "Glaives ricocheteiam entre jogadores próximos: não empilhem."
+        ],
+        [
+          29.2,
+          33.2,
+          "Feixe Lucente acerta ~900 em um jogador; 3 segundos depois o ponto explode por ~1.600. Saia do ponto e não fique do lado de quem foi atingido."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "rage",
+      "t0": 40.877,
+      "ph": [
+        [
+          41.677,
+          44.077,
+          "Cada Caçadora conjura Lunar Rage uma vez, na metade da vida; depois continua acertando todos perto dela."
+        ],
+        [
+          44.157,
+          45.437,
+          "Sylandris na metade, então troque para Aelandra; volte quando Aelandra conjurar. Tanks também saem."
+        ],
+        [
+          47.117,
+          49.357,
+          "it keeps hitting everyone near her."
+        ],
+        [
+          49.437,
+          50.877,
+          "So bring Sylandris to half,"
+        ],
+        [
+          50.917,
+          53.197,
+          "and switch to Aelandra as she casts."
+        ],
+        [
+          53.277,
+          54.477,
+          "When Aelandra casts it,"
+        ],
+        [
+          54.557,
+          56.717,
+          "volte e termine a Sylandris."
+        ],
+        [
+          56.797,
+          58.157,
+          "Tanks can leave too:"
+        ]
+      ],
+      "se": [
+        [
+          41.677,
+          45.437,
+          "Cada Caçadora conjura Lunar Rage uma vez, na metade da vida; depois continua acertando todos perto dela."
+        ],
+        [
+          45.517,
+          49.357,
+          "Sylandris na metade, então troque para Aelandra; volte quando Aelandra conjurar. Tanks também saem."
+        ],
+        [
+          49.437,
+          50.877,
+          "So bring Sylandris to half,"
+        ],
+        [
+          50.917,
+          53.197,
+          "and switch to Aelandra as she casts."
+        ],
+        [
+          56.797,
+          58.157,
+          "Tanks can leave too:"
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "adds",
+      "t0": 62.267,
+      "ph": [
+        [
+          62.997,
+          64.397,
+          "Sentinelas pelo leste: tank principal junta, melee dá cleave."
+        ],
+        [
+          64.717,
+          66.217,
+          "A partir de ~37 segundos, a cada 30 segundos, dois Druidas da Garra (Talons) nos icebergs noroeste e nordeste. Eles Debilitam o Ala'ro: não deixe vivos."
+        ],
+        [
+          66.857,
+          67.957,
+          "Ranged: dano ao longo do tempo nos dois, ou um por vez. Melee sem nada para bater: use Draught of Water Walking e vá pela água."
+        ],
+        [
+          69.897,
+          70.297,
+          "because loose,"
+        ],
+        [
+          81.637,
+          83.057,
+          "e use Debilitate no Ala'ro dali."
+        ],
+        [
+          84.887,
+          86.117,
+          "Eles continuam machucando Ala'ro."
+        ],
+        [
+          86.687,
+          86.917,
+          "Ranged,"
+        ],
+        [
+          87.317,
+          88.817,
+          "put damage over time on both,"
+        ],
+        [
+          90.537,
+          91.157,
+          "whichever is faster."
+        ],
+        [
+          92.037,
+          92.157,
+          "Melee,"
+        ],
+        [
+          94.897,
+          95.737,
+          "help on the Talons:"
+        ]
+      ],
+      "se": [
+        [
+          62.997,
+          66.217,
+          "Sentinelas pelo leste: tank principal junta, melee dá cleave."
+        ],
+        [
+          66.857,
+          69.617,
+          "A partir de ~37 segundos, a cada 30 segundos, dois Druidas da Garra (Talons) nos icebergs noroeste e nordeste. Eles Debilitam o Ala'ro: não deixe vivos."
+        ],
+        [
+          69.897,
+          71.557,
+          "Ranged: dano ao longo do tempo nos dois, ou um por vez. Melee sem nada para bater: use Draught of Water Walking e vá pela água."
+        ],
+        [
+          94.897,
+          95.737,
+          "help on the Talons:"
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "claws",
+      "t0": 100.037,
+      "ph": [
+        [
+          100.827,
+          102.267,
+          "Um por vez, a cada minuto; entra em Berserk e alguns golpes matam qualquer um."
+        ],
+        [
+          102.307,
+          104.987,
+          "Não dependa de stuns. Um hunter kita, um jogador mantém Hamstring ou Frost Trap; a raid mata."
+        ],
+        [
+          105.067,
+          105.947,
+          "It goes Berserk,"
+        ],
+        [
+          108.067,
+          109.147,
+          "até mesmo um tank."
+        ],
+        [
+          109.227,
+          110.747,
+          "Don't rely on stuns:"
+        ],
+        [
+          110.827,
+          112.187,
+          "Um erro e ele escapa."
+        ],
+        [
+          112.667,
+          114.187,
+          "A hunter kites it instead,"
+        ],
+        [
+          116.387,
+          117.627,
+          "Hamstring or Frost Trap."
+        ]
+      ],
+      "se": [
+        [
+          100.827,
+          104.987,
+          "Um por vez, a cada minuto; entra em Berserk e alguns golpes matam qualquer um."
+        ],
+        [
+          105.067,
+          105.947,
+          "Não dependa de stuns. Um hunter kita, um jogador mantém Hamstring ou Frost Trap; a raid mata."
+        ],
+        [
+          112.667,
+          114.187,
+          "A hunter kites it instead,"
+        ],
+        [
+          116.387,
+          117.627,
+          "Hamstring or Frost Trap."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "elder",
+      "t0": 120.907,
+      "ph": [
+        [
+          121.627,
+          122.907,
+          "Cure o Ala'ro até encher e ele entra."
+        ],
+        [
+          122.947,
+          124.747,
+          "Cristalizar: congelado 10 segundos ao entrar e a cada 45 segundos. Congelado recebe +25% de dano de Fogo. Burn nele."
+        ],
+        [
+          124.827,
+          125.627,
+          "When he joins,"
+        ],
+        [
+          127.787,
+          130.107,
+          "Crystallize freezes him for 10 seconds,"
+        ],
+        [
+          133.627,
+          134.987,
+          "Burn him then."
+        ]
+      ],
+      "se": [
+        [
+          121.627,
+          124.747,
+          "Cure o Ala'ro até encher e ele entra."
+        ],
+        [
+          124.827,
+          127.707,
+          "Cristalizar: congelado 10 segundos ao entrar e a cada 45 segundos. Congelado recebe +25% de dano de Fogo. Burn nele."
+        ],
+        [
+          127.787,
+          130.107,
+          "Crystallize freezes him for 10 seconds,"
+        ],
+        [
+          133.627,
+          134.987,
+          "Burn him then."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "moon",
+      "t0": 135.867,
+      "ph": [
+        [
+          136.56,
+          138.317,
+          "Fogo Lunar em 7, depois 12 segundos de queimadura: cure-os."
+        ],
+        [
+          138.397,
+          140.397,
+          "Ciclone vai e volta: desvie, ou 6 segundos atordoado. Fogo Feérico corta a armadura do tank por 25 segundos: o outro tank provoca."
+        ],
+        [
+          140.477,
+          141.117,
+          "heal them up."
+        ],
+        [
+          143.917,
+          144.584,
+          "sidestep it,"
+        ],
+        [
+          144.61,
+          146.237,
+          "or you're stunned for 6 seconds."
+        ],
+        [
+          146.797,
+          149.997,
+          "Faerie Fire cuts his tank's armor for 25 seconds,"
+        ]
+      ],
+      "se": [
+        [
+          136.56,
+          140.397,
+          "Fogo Lunar em 7, depois 12 segundos de queimadura: cure-os."
+        ],
+        [
+          140.477,
+          141.117,
+          "Ciclone vai e volta: desvie, ou 6 segundos atordoado. Fogo Feérico corta a armadura do tank por 25 segundos: o outro tank provoca."
+        ],
+        [
+          146.797,
+          149.997,
+          "Faerie Fire cuts his tank's armor for 25 seconds,"
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "prism",
+      "t0": 153.51,
+      "ph": [
+        [
+          154.36,
+          154.87,
+          "Três debuffs em 4–5 jogadores cada."
+        ],
+        [
+          154.99,
+          157.78,
+          "Bloom: veneno, cure. Enfraquecer: maldição, remova em 10 segundos ou ~3.700. Murchar: 30% mais lento."
+        ],
+        [
+          162.29,
+          163.6,
+          "Bloom is a poison:"
+        ],
+        [
+          163.72,
+          164.54,
+          "cure it."
+        ],
+        [
+          164.66,
+          166.09,
+          "Enfeeble is a curse:"
+        ],
+        [
+          166.21,
+          167.51,
+          "decurse it within 10 seconds,"
+        ],
+        [
+          170.76,
+          172.79,
+          "Wither slows you by 30%."
+        ]
+      ],
+      "se": [
+        [
+          154.36,
+          157.78,
+          "Três debuffs em 4–5 jogadores cada."
+        ],
+        [
+          157.9,
+          159.82,
+          "Bloom: veneno, cure. Enfraquecer: maldição, remova em 10 segundos ou ~3.700. Murchar: 30% mais lento."
+        ],
+        [
+          162.29,
+          164.54,
+          "Bloom is a poison: cure it."
+        ],
+        [
+          170.76,
+          172.79,
+          "Wither slows you by 30%."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "recap",
+      "t0": 173.42,
+      "ph": [
+        [
+          174.06,
+          175.1,
+          "Cure o Ala'ro; troque Caçadoras no Lunar Rage."
+        ],
+        [
+          175.66,
+          177.12,
+          "Mate os Talons nos icebergs, junte Sentinelas, kite cada Garra."
+        ],
+        [
+          177.85,
+          179.28,
+          "Burn nele enquanto congelado; troque tanks no Faerie Fire; cure no Moonfire."
+        ],
+        [
+          179.52,
+          180.32,
+          "gather the Sentinels,"
+        ],
+        [
+          180.6,
+          181.62,
+          "e forçar o posicionamento de cada Claw."
+        ],
+        [
+          182.31,
+          183.54,
+          "Queime Minderel enquanto ele estiver congelado,"
+        ],
+        [
+          184.15,
+          185.22,
+          "swap tanks on Faerie Fire,"
+        ],
+        [
+          185.74,
+          186.7,
+          "e se curar com o Fogo Lunar."
+        ]
+      ],
+      "se": [
+        [
+          174.06,
+          175.1,
+          "Cure o Ala'ro; troque Caçadoras no Lunar Rage."
+        ],
+        [
+          175.66,
+          177.12,
+          "Mate os Talons nos icebergs, junte Sentinelas, kite cada Garra."
+        ],
+        [
+          177.85,
+          179.28,
+          "Burn nele enquanto congelado; troque tanks no Faerie Fire; cure no Moonfire."
+        ],
+        [
+          182.31,
+          183.54,
+          "Queime Minderel enquanto ele estiver congelado,"
+        ]
+      ],
+      "w": []
+    }
+  ]
+}

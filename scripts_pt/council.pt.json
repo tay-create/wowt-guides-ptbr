@@ -1,0 +1,887 @@
+{
+  "gid": "council",
+  "meta": {
+    "name": "Conselho dos Espinhos",
+    "tab": "Conselho",
+    "order": "Quatro druidas, uma barra de vida",
+    "face": "img/sendariel-face.png",
+    "subtitle": "Cume Hyjal, Agulha-raiz",
+    "gate_line": "Sendariel oeste, chute Mave, cooldowns no Baelin, passo a passo",
+    "end_title": "Esse é o Conselho dos Espinhos",
+    "end_line": "Sendariel oeste com o tank, os healers e todos os Treants. Saia do Furacão; interrompa toda Tranquilidade. Cooldowns de tank na forma de urso; cure o Enxame.",
+    "foot": "",
+    "biome": [
+      "Floresta",
+      "Montanha"
+    ],
+    "av": "45353b1b7d"
+  },
+  "steps": [
+    {
+      "t": "Conselho dos Espinhos",
+      "sub": "Cume Hyjal, Agulha-raiz",
+      "short": "Quatro druidas, uma barra de vida",
+      "li": [
+        "<b>Baelin</b>, <b>Mave</b>, <b>Lady Starsong</b> e <b>Ancião Sendariel</b>",
+        "Uma barra de vida compartilhada: dano em qualquer um conta",
+        "Cada um precisa do seu próprio tank"
+      ]
+    },
+    {
+      "t": "Posições",
+      "sub": "O pull",
+      "short": "Sendariel oeste, resto leste",
+      "li": [
+        "Quatro tanks, um por druida",
+        "<b>Sendariel</b> fica na <b>plataforma oeste</b>, com o tank dele, 2 healers e 1–2 hunters ou magos de gelo",
+        "Baelin, Mave e Starsong são levados para <b>leste</b>, cerca de 60 yd; a raid fica entre eles"
+      ]
+    },
+    {
+      "t": "Força da Natureza",
+      "sub": "A partir de 0:16, a cada ~35 s",
+      "short": "O tank dele anda com os Treants pela plataforma",
+      "li": [
+        "Sendariel traz um grupo de <b>Treants</b>",
+        "O tank dele pega todos e <b>continua andando</b> com eles pela plataforma; <b>Frost Trap</b> e <b>Frost Nova</b> desaceleram",
+        "Nunca mate: mais continuam vindo e acumulam"
+      ]
+    },
+    {
+      "t": "Furacão",
+      "sub": "A partir de 0:33, a cada 49 s",
+      "short": "Saia na hora",
+      "li": [
+        "Tempestade em jogadores perto do Sendariel: ~1.050 a cada 3 s, 25% de lentidão, 30 s",
+        "<b>Saia na hora</b>",
+        "A raid fica bem a leste, fora do caminho"
+      ]
+    },
+    {
+      "t": "Tranquilidade",
+      "sub": "A partir de 0:21, cerca de a cada 22 s",
+      "short": "Interrompa todas",
+      "li": [
+        "<b>Tranquilidade</b> da Mave: cast de 1,5 s",
+        "<b>Interrompa todas</b>: o tank dela, com rogues e shamans prontos",
+        "Uma que terminar cura os quatro em 18.000 a cada 2 s por 10 s: cerca de 350.000"
+      ]
+    },
+    {
+      "t": "Baelin",
+      "sub": "Ciclo de 70 s",
+      "short": "Cooldowns na forma de urso",
+      "li": [
+        "<b>Forma de gato</b> 30 s: Rake, Rip e Ferocious Bite no tank",
+        "<b>Forma de urso</b> 30 s: <b>Maul</b> a cada 6 s, cerca de quatro vezes o golpe normal",
+        "Cooldowns de tank vão na forma de urso"
+      ]
+    },
+    {
+      "t": "Rugido Fortalecedor",
+      "sub": "No fim da forma de urso",
+      "short": "+5% a cada vez; depois um stun",
+      "li": [
+        "Todos os quatro, e todo Treant, causam 5% a mais",
+        "Isso <b>acumula</b> pelo resto da luta",
+        "Depois Baelin fica <b>atordoado</b> por 10 s"
+      ]
+    },
+    {
+      "t": "Lady Starsong",
+      "sub": "Mass Insect Swarm a partir de 0:47, a cada 47 s",
+      "short": "Starsurge: atrás do pilar; saia do círculo; cure",
+      "li": [
+        "Tankeada em melee ao lado do <b>pilar sudeste</b>",
+        "<b>Starsurge</b> (cast de 3 s): o tank passa <b>para trás do pilar</b>, fora da visão dela, para falhar",
+        "<b>Dissipe Moonfire</b>; o círculo roxo de 3 yd: o tank <b>sai</b>",
+        "<b>Mass Insect Swarm</b> em 5, ~1.100 a cada 3 s: <b>cure na hora</b>"
+      ]
+    },
+    {
+      "t": "Resumo da luta",
+      "sub": "Resumo",
+      "short": "Oeste, saia, kick, cooldowns, cure",
+      "li": [
+        "Sendariel oeste com o tank, os healers e todos os Treants",
+        "Saia do Furacão; interrompa toda Tranquilidade",
+        "Cooldowns de tank na forma de urso; cure o Enxame"
+      ]
+    }
+  ],
+  "tips": {
+    "img/council/fon.jpg": {
+      "n": "Force of Nature",
+      "rows": [
+        [
+          "Instant",
+          ""
+        ]
+      ],
+      "d": "Places a magical seed that blooms after 5 sec. Treants are created every 0.5 sec.",
+      "g": "His tank walks every Treant round the platform"
+    },
+    "img/council/fon-face.png": {
+      "n": "Force of Nature",
+      "rows": [
+        [
+          "Instant",
+          ""
+        ]
+      ],
+      "d": "Places a magical seed that blooms after 5 sec. Treants are created every 0.5 sec.",
+      "g": "His tank walks every Treant round the platform"
+    },
+    "img/council/hurricane.jpg": {
+      "n": "Hurricane",
+      "rows": [
+        [
+          "3 sec cast",
+          "40 yd range"
+        ]
+      ],
+      "d": "The caster calls down a hurricane that lasts for 30 sec that inflicts about 1,050 Nature damage every 3 sec to all enemies in the area and reduces their movement speed by 25%.",
+      "au": [
+        {
+          "lb": "Debuff",
+          "n": "Hurricane",
+          "d": "About 1,050 Nature damage inflicted every 3 sec.\n25% reduced movement speed."
+        }
+      ],
+      "g": "Walk out at once"
+    },
+    "img/council/hurricane-face.png": {
+      "n": "Hurricane",
+      "rows": [
+        [
+          "3 sec cast",
+          "40 yd range"
+        ]
+      ],
+      "d": "The caster calls down a hurricane that lasts for 30 sec that inflicts about 1,050 Nature damage every 3 sec to all enemies in the area and reduces their movement speed by 25%.",
+      "au": [
+        {
+          "lb": "Debuff",
+          "n": "Hurricane",
+          "d": "About 1,050 Nature damage inflicted every 3 sec.\n25% reduced movement speed."
+        }
+      ],
+      "g": "Walk out at once"
+    },
+    "img/council/tranq.jpg": {
+      "n": "Tranquility",
+      "rows": [
+        [
+          "1.5 sec cast",
+          ""
+        ]
+      ],
+      "d": "Heals all nearby allies for 18,000 every 2 sec over 10 sec.",
+      "au": [
+        {
+          "lb": "Buff",
+          "n": "Tranquility",
+          "d": "Heals nearby party members for 18,000 every 2 sec.",
+          "rm": "10 seconds remaining"
+        }
+      ],
+      "g": "Kick every one"
+    },
+    "img/council/tranq-face.png": {
+      "n": "Tranquility",
+      "rows": [
+        [
+          "1.5 sec cast",
+          ""
+        ]
+      ],
+      "d": "Heals all nearby allies for 18,000 every 2 sec over 10 sec.",
+      "au": [
+        {
+          "lb": "Buff",
+          "n": "Tranquility",
+          "d": "Heals nearby party members for 18,000 every 2 sec.",
+          "rm": "10 seconds remaining"
+        }
+      ],
+      "g": "Kick every one"
+    },
+    "img/council/roar.jpg": {
+      "n": "Empowering Roar",
+      "rows": [
+        [
+          "Instant",
+          ""
+        ]
+      ],
+      "d": "Increases nearby allies' damage by 5%.",
+      "g": "+5% each time; then a stun"
+    },
+    "img/council/roar-face.png": {
+      "n": "Empowering Roar",
+      "rows": [
+        [
+          "Instant",
+          ""
+        ]
+      ],
+      "d": "Increases nearby allies' damage by 5%.",
+      "g": "+5% each time; then a stun"
+    },
+    "img/council/surge.jpg": {
+      "n": "Starsurge",
+      "rows": [
+        [
+          "3 sec cast",
+          "100 yd range"
+        ]
+      ],
+      "d": "Deals about 3,400 Arcane damage to the current target.",
+      "g": "Behind the pillar, out of her sight"
+    },
+    "img/council/surge-face.png": {
+      "n": "Starsurge",
+      "rows": [
+        [
+          "3 sec cast",
+          "100 yd range"
+        ]
+      ],
+      "d": "Deals about 3,400 Arcane damage to the current target.",
+      "g": "Behind the pillar, out of her sight"
+    }
+  },
+  "tim": [
+    {
+      "id": "intro",
+      "t0": 0.0,
+      "ph": [
+        [
+          0.85,
+          4.22,
+          "Conselho dos Espinhos reúne Baelin, Mave, Lady Starsong e Ancião Sendariel."
+        ],
+        [
+          4.71,
+          5.18,
+          "Uma barra de vida compartilhada: dano em qualquer um conta. Cada um precisa do seu próprio tank."
+        ],
+        [
+          5.4,
+          5.83,
+          "Mave,"
+        ],
+        [
+          6.12,
+          8.16,
+          "Lady Starsong and Elder Sendariel."
+        ]
+      ],
+      "se": [
+        [
+          0.85,
+          8.16,
+          "Conselho dos Espinhos reúne Baelin, Mave, Lady Starsong e Ancião Sendariel."
+        ],
+        [
+          8.78,
+          12.38,
+          "Uma barra de vida compartilhada: dano em qualquer um conta. Cada um precisa do seu próprio tank."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "pos",
+      "t0": 13.75,
+      "ph": [
+        [
+          14.84,
+          15.71,
+          "Quatro tanks, um por druida."
+        ],
+        [
+          16.3,
+          16.9,
+          "Sendariel fica na plataforma oeste, com o tank dele, 2 healers e 1–2 hunters ou magos de gelo."
+        ],
+        [
+          17.66,
+          19.71,
+          "Baelin, Mave e Starsong são levados para leste, cerca de 60 jardas; a raid fica entre eles."
+        ],
+        [
+          19.84,
+          20.54,
+          "com o tanque dele,"
+        ],
+        [
+          20.8,
+          21.42,
+          "two healers,"
+        ],
+        [
+          24.0,
+          25.37,
+          "Everyone else goes east,"
+        ],
+        [
+          25.4,
+          26.65,
+          "a cerca de 60 metros."
+        ],
+        [
+          27.08,
+          27.57,
+          "Baelin,"
+        ],
+        [
+          27.57,
+          29.77,
+          "Mave and Lady Starsong are tanked there,"
+        ]
+      ],
+      "se": [
+        [
+          15.12,
+          15.71,
+          "Quatro tanks, um por druida."
+        ],
+        [
+          16.18,
+          16.9,
+          "Sendariel fica na plataforma oeste, com o tank dele, 2 healers e 1–2 hunters ou magos de gelo."
+        ],
+        [
+          17.53,
+          23.49,
+          "Baelin, Mave e Starsong são levados para leste, cerca de 60 jardas; a raid fica entre eles."
+        ],
+        [
+          24.12,
+          26.65,
+          "Todos os outros vão para o leste, a cerca de 60 metros."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "treants",
+      "t0": 32.83,
+      "ph": [
+        [
+          33.6,
+          34.63,
+          "Sendariel traz um grupo de Treants."
+        ],
+        [
+          35.23,
+          36.51,
+          "O tank dele pega todos e continua andando com eles pela plataforma; Frost Trap e Frost Nova desaceleram."
+        ],
+        [
+          36.57,
+          38.6,
+          "Nunca mate: mais continuam vindo e acumulam."
+        ],
+        [
+          38.93,
+          40.91,
+          "Sendariel brings out a pack of Treants."
+        ],
+        [
+          45.19,
+          45.78,
+          "all fight,"
+        ],
+        [
+          46.03,
+          47.15,
+          "with Sendariel following."
+        ],
+        [
+          47.75,
+          49.36,
+          "Os caçadores mantêm a Armadilha de Gelo embaixo deles,"
+        ],
+        [
+          49.5,
+          50.55,
+          "e os magos os congelam."
+        ],
+        [
+          52.18,
+          53.09,
+          "mais pessoas continuam chegando,"
+        ],
+        [
+          54.65,
+          55.18,
+          "Let them loose,"
+        ]
+      ],
+      "se": [
+        [
+          33.6,
+          34.63,
+          "Sendariel traz um grupo de Treants."
+        ],
+        [
+          35.23,
+          40.91,
+          "O tank dele pega todos e continua andando com eles pela plataforma; Frost Trap e Frost Nova desaceleram."
+        ],
+        [
+          41.41,
+          47.15,
+          "Nunca mate: mais continuam vindo e acumulam."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "hurricane",
+      "t0": 57.71,
+      "ph": [
+        [
+          58.6,
+          59.13,
+          "Furacão cria uma tempestade em jogadores perto do Sendariel: ~1.050 a cada 3 segundos, 25% de lentidão, 30 segundos."
+        ],
+        [
+          59.75,
+          61.0,
+          "Saia na hora. A raid fica bem a leste, fora do caminho."
+        ],
+        [
+          61.1,
+          62.43,
+          "e depois a cada 49,"
+        ],
+        [
+          68.25,
+          69.78,
+          "and a 25% slow,"
+        ],
+        [
+          69.88,
+          70.83,
+          "for 30 seconds."
+        ],
+        [
+          73.23,
+          74.04,
+          "His group takes it,"
+        ],
+        [
+          75.36,
+          75.69,
+          "far to the east,"
+        ],
+        [
+          75.81,
+          76.76,
+          "stays out of its way."
+        ],
+        [
+          77.26,
+          78.13,
+          "Stand closer,"
+        ],
+        [
+          78.32,
+          80.12,
+          "and it catches several at once."
+        ]
+      ],
+      "se": [
+        [
+          58.6,
+          59.13,
+          "Furacão cria uma tempestade em jogadores perto do Sendariel: ~1.050 a cada 3 segundos, 25% de lentidão, 30 segundos."
+        ],
+        [
+          59.75,
+          70.83,
+          "Saia na hora. A raid fica bem a leste, fora do caminho."
+        ],
+        [
+          77.26,
+          80.12,
+          "Se você se aproximar, ela pega vários de uma vez."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "tranq",
+      "t0": 80.86,
+      "ph": [
+        [
+          81.73,
+          82.53,
+          "Tranquilidade da Mave é um cast de 1,5 segundo."
+        ],
+        [
+          83.11,
+          84.41,
+          "Interrompa todas: o tank dela, com rogues e shamans prontos."
+        ],
+        [
+          84.33,
+          85.73,
+          "Uma que terminar cura os quatro em 18.000 a cada 2 segundos por 10 segundos: cerca de 350.000."
+        ],
+        [
+          86.04,
+          87.46,
+          "Mave starts Tranquility,"
+        ],
+        [
+          87.69,
+          89.33,
+          "um lançamento de 1,5 segundo."
+        ],
+        [
+          89.77,
+          90.97,
+          "Kick every one:"
+        ],
+        [
+          98.87,
+          100.1,
+          "for 10 seconds:"
+        ],
+        [
+          100.37,
+          102.39,
+          "cerca de 350 mil anos atrás."
+        ]
+      ],
+      "se": [
+        [
+          81.86,
+          82.53,
+          "Tranquilidade da Mave é um cast de 1,5 segundo."
+        ],
+        [
+          83.1,
+          89.33,
+          "Interrompa todas: o tank dela, com rogues e shamans prontos."
+        ],
+        [
+          89.87,
+          94.48,
+          "Uma que terminar cura os quatro em 18.000 a cada 2 segundos por 10 segundos: cerca de 350.000."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "baelin",
+      "t0": 103.35,
+      "ph": [
+        [
+          104.31,
+          104.75,
+          "Forma de gato 30 segundos: Rake, Rip e Ferocious Bite no tank."
+        ],
+        [
+          105.19,
+          107.14,
+          "Forma de urso 30 segundos: Maul a cada 6 segundos, cerca de quatro vezes o golpe normal. Cooldowns de tank vão na forma de urso."
+        ],
+        [
+          107.59,
+          108.34,
+          "First cat form,"
+        ],
+        [
+          108.05,
+          109.44,
+          "for 30 seconds:"
+        ],
+        [
+          109.77,
+          110.13,
+          "Rake,"
+        ],
+        [
+          112.95,
+          113.7,
+          "Then bear form,"
+        ],
+        [
+          113.7,
+          114.56,
+          "for 30 seconds:"
+        ],
+        [
+          114.92,
+          116.4,
+          "Golpeie a cada 6 segundos,"
+        ],
+        [
+          116.57,
+          118.8,
+          "about four times as hard as his normal swings."
+        ],
+        [
+          119.29,
+          120.87,
+          "Tank cooldowns go in bear form,"
+        ],
+        [
+          121.01,
+          122.16,
+          "or his tank dies."
+        ]
+      ],
+      "se": [
+        [
+          104.31,
+          104.75,
+          "Forma de gato 30 segundos: Rake, Rip e Ferocious Bite no tank."
+        ],
+        [
+          105.34,
+          107.14,
+          "Forma de urso 30 segundos: Maul a cada 6 segundos, cerca de quatro vezes o golpe normal. Cooldowns de tank vão na forma de urso."
+        ],
+        [
+          119.33,
+          122.16,
+          "Os tempos de recarga do tank funcionam na forma de urso, ou o tank dele morre."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "roar",
+      "t0": 123.18,
+      "ph": [
+        [
+          124.2,
+          125.49,
+          "Rugido Fortalecedor faz todos os quatro, e todo Treant, causarem 5% a mais. Isso acumula pelo resto da luta."
+        ],
+        [
+          126.12,
+          127.26,
+          "Depois Baelin fica atordoado por 10 segundos."
+        ],
+        [
+          127.47,
+          128.55,
+          "Baelin roars:"
+        ],
+        [
+          129.04,
+          129.68,
+          "all four,"
+        ],
+        [
+          129.76,
+          130.86,
+          "e todos os Ents,"
+        ]
+      ],
+      "se": [
+        [
+          124.2,
+          125.49,
+          "Rugido Fortalecedor faz todos os quatro, e todo Treant, causarem 5% a mais. Isso acumula pelo resto da luta."
+        ],
+        [
+          126.12,
+          134.97,
+          "Depois Baelin fica atordoado por 10 segundos."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "starsong",
+      "t0": 140.19,
+      "ph": [
+        [
+          140.89,
+          141.77,
+          "Lady Starsong é tanqueada em melee ao lado do pilar sudeste."
+        ],
+        [
+          142.3,
+          143.38,
+          "Starsurge (cast de 3 segundos): o tank passa para trás do pilar, fora da visão dela, para falhar."
+        ],
+        [
+          143.53,
+          145.35,
+          "Dissipe Moonfire; no círculo roxo de 3 jardas o tank sai. Mass Insect Swarm em 5, ~1.100 a cada 3 segundos: cure na hora."
+        ],
+        [
+          145.88,
+          147.55,
+          "Each time she starts Starsurge,"
+        ],
+        [
+          147.69,
+          148.7,
+          "um lançamento de 3 segundos,"
+        ],
+        [
+          149.08,
+          150.74,
+          "O tank dela dá a volta no pilar,"
+        ],
+        [
+          150.9,
+          151.58,
+          "out of her sight:"
+        ],
+        [
+          152.03,
+          152.88,
+          "o gesso falha,"
+        ],
+        [
+          154.85,
+          156.35,
+          "Dispelar o Fogo Lunar do tank dela."
+        ],
+        [
+          163.0,
+          164.29,
+          "At 47 seconds,"
+        ],
+        [
+          164.49,
+          165.74,
+          "e depois a cada 47,"
+        ],
+        [
+          166.09,
+          168.63,
+          "Mass Insect Swarm poisons 5 players,"
+        ],
+        [
+          172.13,
+          173.45,
+          "Cure it at once."
+        ]
+      ],
+      "se": [
+        [
+          140.89,
+          141.77,
+          "Lady Starsong é tanqueada em melee ao lado do pilar sudeste."
+        ],
+        [
+          142.3,
+          145.35,
+          "Starsurge (cast de 3 segundos): o tank passa para trás do pilar, fora da visão dela, para falhar."
+        ],
+        [
+          145.88,
+          154.79,
+          "Dissipe Moonfire; no círculo roxo de 3 jardas o tank sai. Mass Insect Swarm em 5, ~1.100 a cada 3 segundos: cure na hora."
+        ],
+        [
+          154.85,
+          156.35,
+          "Dispelar o Fogo Lunar do tank dela."
+        ],
+        [
+          172.13,
+          173.45,
+          "Cure it at once."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "recap",
+      "t0": 173.63,
+      "ph": [
+        [
+          174.69,
+          175.08,
+          "Sendariel oeste com o tank, os healers e todos os Treants."
+        ],
+        [
+          175.39,
+          176.43,
+          "Saia do Furacão; interrompa toda Tranquilidade."
+        ],
+        [
+          176.13,
+          177.26,
+          "Cooldowns de tank na forma de urso; cure o Enxame."
+        ],
+        [
+          177.51,
+          178.32,
+          "his healers,"
+        ],
+        [
+          178.21,
+          179.22,
+          "e todos os Ents."
+        ],
+        [
+          179.83,
+          180.75,
+          "Walk out of Hurricane."
+        ],
+        [
+          181.37,
+          182.61,
+          "Kick every Tranquility."
+        ],
+        [
+          183.27,
+          184.46,
+          "Tank cooldowns for bear form."
+        ],
+        [
+          184.67,
+          186.05,
+          "E curar o Enxame."
+        ]
+      ],
+      "se": [
+        [
+          174.63,
+          175.08,
+          "Sendariel oeste com o tank, os healers e todos os Treants."
+        ],
+        [
+          175.36,
+          179.22,
+          "Saia do Furacão; interrompa toda Tranquilidade."
+        ],
+        [
+          179.74,
+          180.75,
+          "Cooldowns de tank na forma de urso; cure o Enxame."
+        ],
+        [
+          181.25,
+          182.61,
+          "Kick every Tranquility."
+        ],
+        [
+          183.12,
+          184.46,
+          "Tank cooldowns for bear form."
+        ],
+        [
+          184.8,
+          186.05,
+          "E curar o Enxame."
+        ]
+      ],
+      "w": []
+    }
+  ]
+}

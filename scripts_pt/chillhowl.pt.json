@@ -1,0 +1,676 @@
+{
+  "gid": "chillhowl",
+  "meta": {
+    "name": "Chillhowl",
+    "tab": "",
+    "order": "Um ciclo de Squall",
+    "face": "img/chillhowl/boss-face.png",
+    "subtitle": "Profundezas do Barrow",
+    "gate_line": "A luta inteira em um ciclo de 51 segundos, passo a passo",
+    "end_title": "Esse é o Chillhowl",
+    "end_line": "Espalhe, desvie, corra para fora, saia do Smash, tire-o do gelo.",
+    "foot": "",
+    "biome": [
+      "Nevado",
+      "Subterrâneo"
+    ],
+    "av": "9aa202210a"
+  },
+  "steps": [
+    {
+      "t": "Chillhowl",
+      "sub": "Profundezas do Barrow",
+      "short": "A luta em um ciclo",
+      "li": [
+        "Um ciclo de 51 s em torno do <b>Frigid Squall</b> em ~0:40, 1:30, 2:20",
+        "O mesmo ciclo a cada Squall, até ele morrer",
+        "1 ou 2 tanks; com dois, troque uma vez"
+      ]
+    },
+    {
+      "t": "Posições",
+      "sub": "O pull",
+      "short": "Tank, melee atrás, ranged recuado",
+      "li": [
+        "O tank vira ele <b>para longe da raid</b>",
+        "Melee: um semicírculo <b>atrás</b> dele",
+        "Ranged e healers mais atrás, todos a 5 yd de distância"
+      ]
+    },
+    {
+      "t": "Rime Slam",
+      "sub": "0:08, depois a cada ~10 s, no tank",
+      "short": "Pancada no tank; melee acumula Bitter Cold",
+      "li": [
+        "2.187 de Gelo no tank; 17% de todo o dano",
+        "Cada golpe melee adiciona <b>Bitter Cold</b>: +2% de dano do Rime Slam recebido",
+        "Bitter Cold <b>nunca cai</b>"
+      ]
+    },
+    {
+      "t": "Stalagmite Upheaval",
+      "sub": "0:12, depois a cada ~10 s, em um jogador aleatório",
+      "short": "Gelo sob um jogador, splash de 5 yd",
+      "li": [
+        "~1.300 de Gelo nele e em quem estiver a 5 yd",
+        "Empilhados: dois jogadores atingidos. Espalhados: um",
+        "36% de todo o dano: mantenham 5 yd de distância"
+      ]
+    },
+    {
+      "t": "Arremesso de Snowlder",
+      "sub": "0:16, depois a cada ~25 s, cast de 1,5 s",
+      "short": "Uma bola de neve: desvie",
+      "li": [
+        "Ele vira para um jogador: cast de 1,5 s no local dele",
+        "3.535 de Gelo em 5 yd",
+        "<b>Mova-se</b> 6 yd e não acerta ninguém"
+      ]
+    },
+    {
+      "t": "Frigid Squall",
+      "sub": "~0:40, 1:30 e 2:20, canalização de 10 s",
+      "short": "Puxão: corra para 20+ yd",
+      "li": [
+        "Puxa todos em direção a ele por 10 s",
+        "<b>Blizzard</b>: 525 a cada 2 s em todos, 17% de todo o dano",
+        "<b>Corra contra o puxão</b>, tanks também: 20 yd+"
+      ]
+    },
+    {
+      "t": "Furious Smash",
+      "sub": "Quando o Squall termina",
+      "short": "Pancada de 20 yd; deixa uma poça de gelo",
+      "li": [
+        "2.499 de Gelo em todos dentro de 20 yd",
+        "Fora do anel, não acerta <b>ninguém</b>",
+        "Deixa um <b>Snowdrift</b>: 1.250 a cada 2 s em cima dele"
+      ]
+    },
+    {
+      "t": "Mova ele",
+      "sub": "Depois de cada Smash",
+      "short": "Tire-o da poça",
+      "li": [
+        "O tank arrasta ele 30–55 yd para fora da poça, em direção à raid",
+        "Todos se reposicionam em volta do novo local",
+        "Contorne a sala sempre no <b>mesmo sentido</b>"
+      ]
+    },
+    {
+      "t": "Troca de tank",
+      "sub": "Em ~10 acúmulos, por volta de 0:59",
+      "short": "Troque uma vez em ~10 acúmulos",
+      "li": [
+        "Dois tanks: troquem <b>uma vez</b> em ~10 acúmulos",
+        "O off-tank provoca e segura até o fim",
+        "Um tank: guarde um cooldown grande para 15+ stacks"
+      ]
+    },
+    {
+      "t": "Resumo da luta",
+      "sub": "O mesmo ciclo a cada Squall",
+      "short": "Espalhe, desvie, corra, mova",
+      "li": [
+        "Espalhem 5 yd; desvie da bola de neve",
+        "Corra contra o Squall; saia dos 20 yd do Smash",
+        "Tire-o do gelo; repita a cada Squall até ele morrer"
+      ]
+    }
+  ],
+  "tips": {
+    "img/chillhowl/rime.jpg": {
+      "n": "Rime Slam",
+      "rows": [
+        [
+          "1 sec cast",
+          "100 yd range"
+        ]
+      ],
+      "d": "Inflicts 2,187 Frost damage to an enemy.",
+      "g": "Tank hit; melee stacks Bitter Cold"
+    },
+    "img/chillhowl/stalag.jpg": {
+      "n": "Stalagmite Upheaval",
+      "rows": [
+        [
+          "Instant",
+          ""
+        ]
+      ],
+      "d": "Summons a stalagmite at an enemy's location, inflicting about 1,300 Frost damage to that enemy and all enemies within 5 yds.",
+      "g": "Ice under a player, 5 yd splash"
+    },
+    "img/chillhowl/snowlder.jpg": {
+      "n": "Snowlder Toss",
+      "rows": [
+        [
+          "1.5 sec cast",
+          ""
+        ]
+      ],
+      "d": "Launches a snowlder at an enemy's location, inflicting 3,535 Frost damage to all enemies within 5 yds.",
+      "g": "A snowball: side-step it"
+    },
+    "img/chillhowl/squall.jpg": {
+      "n": "Frigid Squall",
+      "rows": [
+        [
+          "Channeled",
+          ""
+        ]
+      ],
+      "d": "Pulls nearby enemies toward the caster for 10 sec.",
+      "g": "Pull-in: run out 20+ yd"
+    },
+    "img/chillhowl/smash.jpg": {
+      "n": "Furious Smash",
+      "rows": [
+        [
+          "1 sec cast",
+          ""
+        ]
+      ],
+      "d": "Inflicts 2,499 Frost damage to nearby enemies within 20 yds.",
+      "g": "20 yd slam; leaves an ice patch"
+    },
+    "img/chillhowl/snowdrift.jpg": {
+      "n": "Snowdrift",
+      "rows": [
+        [
+          "Instant",
+          ""
+        ]
+      ],
+      "d": "A patch of upheaved snow that inflicts 1,250 Frost damage to any enemy standing on it every 2 sec.",
+      "au": [
+        {
+          "lb": "Debuff",
+          "n": "Snowdrift",
+          "d": "Inflicts 1,250 Frost damage every 2 sec."
+        }
+      ],
+      "g": "Move him off the patch"
+    },
+    "img/chillhowl/bitter.jpg": {
+      "n": "Bitter Cold",
+      "rows": [
+        [
+          "Instant",
+          "100 yd range"
+        ]
+      ],
+      "d": null,
+      "au": [
+        {
+          "lb": "Debuff",
+          "n": "Bitter Cold",
+          "d": "Increases damage taken from Rime Slam by 2%."
+        }
+      ],
+      "g": "Swap once at ~10 acúmulos"
+    }
+  },
+  "tim": [
+    {
+      "id": "intro",
+      "t0": 0.0,
+      "ph": [
+        [
+          0.83,
+          3.4,
+          "O Chillhowl luta em um ciclo de 51 segundos construído em torno do Frigid Squall."
+        ],
+        [
+          3.62,
+          5.06,
+          "A luta inteira é esse mesmo ciclo, repetido a cada Squall."
+        ]
+      ],
+      "se": [
+        [
+          0.83,
+          5.06,
+          "O Chillhowl luta em um ciclo de 51 segundos construído em torno do Frigid Squall."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "pos",
+      "t0": 5.98,
+      "ph": [
+        [
+          6.9,
+          9.16,
+          "O tank vira ele para longe da raid."
+        ],
+        [
+          9.32,
+          11.2,
+          "Melee fica em semicírculo atrás dele."
+        ],
+        [
+          11.7,
+          13.66,
+          "Ranged e healers ficam mais atrás, com todos a 5 jardas de distância."
+        ],
+        [
+          14.18,
+          15.83,
+          "Todos ficam a 5 metros de distância,"
+        ]
+      ],
+      "se": [
+        [
+          6.9,
+          11.2,
+          "O tank vira ele para longe da raid."
+        ],
+        [
+          11.7,
+          13.66,
+          "Melee fica em semicírculo atrás dele."
+        ],
+        [
+          14.18,
+          15.83,
+          "Ranged e healers ficam mais atrás, com todos a 5 jardas de distância."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "rime",
+      "t0": 20.32,
+      "ph": [
+        [
+          21.06,
+          22.1,
+          "Rime Slam acerta o tank por 2.187 de dano de Gelo cerca de 8 segundos após o pull, e depois a cada 10 segundos."
+        ],
+        [
+          22.27,
+          25.71,
+          "É 17% de todo o dano da luta, então mantenha o tank curado."
+        ],
+        [
+          26.26,
+          28.86,
+          "Cada golpe melee no Chillhowl aplica Frio Amargo: +2% de dano recebido do Rime Slam, e nunca cai."
+        ]
+      ],
+      "se": [
+        [
+          21.06,
+          25.71,
+          "Rime Slam acerta o tank por 2.187 de dano de Gelo cerca de 8 segundos após o pull, e depois a cada 10 segundos."
+        ],
+        [
+          26.26,
+          28.86,
+          "É 17% de todo o dano da luta, então mantenha o tank curado."
+        ],
+        [
+          29.4,
+          32.15,
+          "Cada golpe melee no Chillhowl aplica Frio Amargo: +2% de dano recebido do Rime Slam, e nunca cai."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "stalag",
+      "t0": 36.22,
+      "ph": [
+        [
+          36.84,
+          37.86,
+          "Erupção de Estalagmite atinge um jogador aleatório e qualquer um a 5 jardas por cerca de 1.300 de dano de Gelo."
+        ],
+        [
+          38.08,
+          39.14,
+          "Acontece cerca de 12 segundos após o pull e depois a cada 10 segundos."
+        ],
+        [
+          39.48,
+          43.55,
+          "Se a raid estiver empilhada, dois jogadores são atingidos. Se estiver espalhada, só um."
+        ],
+        [
+          43.92,
+          46.41,
+          "Isso é 36% de todo o dano da luta, então mantenham 5 jardas de distância."
+        ],
+        [
+          46.47,
+          46.83,
+          "Spread out,"
+        ]
+      ],
+      "se": [
+        [
+          36.84,
+          46.41,
+          "Erupção de Estalagmite atinge um jogador aleatório e qualquer um a 5 jardas por cerca de 1.300 de dano de Gelo."
+        ],
+        [
+          46.47,
+          49.02,
+          "Acontece cerca de 12 segundos após o pull e depois a cada 10 segundos."
+        ],
+        [
+          49.09,
+          51.21,
+          "Se a raid estiver empilhada, dois jogadores são atingidos. Se estiver espalhada, só um."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "toss",
+      "t0": 51.78,
+      "ph": [
+        [
+          52.47,
+          54.77,
+          "Arremesso de Snowlder é um cast de 1,5 segundo em um jogador aleatório."
+        ],
+        [
+          55.0,
+          56.5,
+          "O Chillhowl vira para esse jogador e arremessa uma bola de neve no local onde ele estava."
+        ],
+        [
+          57.02,
+          59.55,
+          "Ela acerta por 3.535 de dano de Gelo em 5 jardas."
+        ],
+        [
+          60.07,
+          61.06,
+          "Saia do local quando ele virar para você e não acerta ninguém."
+        ],
+        [
+          64.99,
+          67.68,
+          "cerca de 3.500 em quem estiver a 5 metros."
+        ],
+        [
+          68.19,
+          68.95,
+          "If he turns to you,"
+        ],
+        [
+          69.23,
+          70.46,
+          "mova-se cerca de 6 metros."
+        ]
+      ],
+      "se": [
+        [
+          52.47,
+          56.5,
+          "Arremesso de Snowlder é um cast de 1,5 segundo em um jogador aleatório."
+        ],
+        [
+          57.02,
+          59.55,
+          "O Chillhowl vira para esse jogador e arremessa uma bola de neve no local onde ele estava."
+        ],
+        [
+          60.07,
+          62.6,
+          "Ela acerta por 3.535 de dano de Gelo em 5 jardas."
+        ],
+        [
+          63.14,
+          67.68,
+          "Saia do local quando ele virar para você e não acerta ninguém."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "squall",
+      "t0": 71.16,
+      "ph": [
+        [
+          71.89,
+          74.11,
+          "Frigid Squall é uma canalização de 10 segundos que puxa todos em direção a ele."
+        ],
+        [
+          74.36,
+          75.7,
+          "Cerca de 40 segundos após o pull, e depois a cada 50 segundos."
+        ],
+        [
+          76.24,
+          78.94,
+          "Durante o puxão, uma nevasca acerta todos por 525 de dano de Gelo a cada 2 segundos — 17% de todo o dano da luta."
+        ],
+        [
+          79.19,
+          81.7,
+          "Corra contra o puxão, inclusive os tanks, e fique a 20 jardas ou mais."
+        ],
+        [
+          83.56,
+          84.32,
+          "tanks included:"
+        ],
+        [
+          84.78,
+          86.6,
+          "the Squall ends in Furious Smash,"
+        ],
+        [
+          86.68,
+          88.53,
+          "que atinge todos que estiverem a até 18 metros de distância."
+        ]
+      ],
+      "se": [
+        [
+          71.89,
+          75.7,
+          "Frigid Squall é uma canalização de 10 segundos que puxa todos em direção a ele."
+        ],
+        [
+          76.24,
+          81.7,
+          "Cerca de 40 segundos após o pull, e depois a cada 50 segundos."
+        ],
+        [
+          82.18,
+          88.53,
+          "Durante o puxão, uma nevasca acerta todos por 525 de dano de Gelo a cada 2 segundos — 17% de todo o dano da luta."
+        ],
+        [
+          88.97,
+          92.01,
+          "Corra contra o puxão, inclusive os tanks, e fique a 20 jardas ou mais."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "smash",
+      "t0": 92.64,
+      "ph": [
+        [
+          93.38,
+          94.4,
+          "Quando o Squall termina, ele usa Golpe Furioso."
+        ],
+        [
+          94.6,
+          98.98,
+          "Atinge todos dentro de 20 jardas por 2.499 de dano de Gelo."
+        ],
+        [
+          99.35,
+          101.11,
+          "Fora desse anel, não acerta ninguém — então fique a 20 jardas."
+        ],
+        [
+          101.54,
+          103.8,
+          "Ele também deixa uma mancha de Snowdrift no chão, causando 1.250 de dano de Gelo a cada 2 segundos em quem pisar nela."
+        ],
+        [
+          104.22,
+          105.15,
+          "Não fique em cima dela."
+        ]
+      ],
+      "se": [
+        [
+          93.38,
+          98.98,
+          "Quando o Squall termina, ele usa Golpe Furioso."
+        ],
+        [
+          99.35,
+          103.8,
+          "Atinge todos dentro de 20 jardas por 2.499 de dano de Gelo."
+        ],
+        [
+          104.22,
+          105.15,
+          "Fora desse anel, não acerta ninguém — então fique a 20 jardas."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "move",
+      "t0": 105.9,
+      "ph": [
+        [
+          106.66,
+          107.77,
+          "Depois de cada Smash, o tank arrasta ele 30 a 55 jardas para fora da poça, em direção à raid."
+        ],
+        [
+          107.93,
+          110.37,
+          "Todos se reposicionam em volta do novo local dele."
+        ],
+        [
+          110.45,
+          111.33,
+          "Contorne a sala sempre no mesmo sentido a cada vez."
+        ],
+        [
+          111.59,
+          113.31,
+          "e todos se reorganizam em torno dele."
+        ],
+        [
+          116.51,
+          118.09,
+          "para que os emplastros antigos fiquem para trás."
+        ]
+      ],
+      "se": [
+        [
+          106.66,
+          110.37,
+          "Depois de cada Smash, o tank arrasta ele 30 a 55 jardas para fora da poça, em direção à raid."
+        ],
+        [
+          110.45,
+          113.31,
+          "Todos se reposicionam em volta do novo local dele."
+        ],
+        [
+          113.84,
+          118.09,
+          "Contorne a sala sempre no mesmo sentido a cada vez."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "swap",
+      "t0": 118.83,
+      "ph": [
+        [
+          119.56,
+          122.04,
+          "Com dois tanks, troquem uma vez em cerca de 10 acúmulos de Frio Amargo, por volta de 59 segundos."
+        ],
+        [
+          122.22,
+          123.23,
+          "O off-tank provoca e segura até o fim; o dano do Rime Slam não sobe mais nele."
+        ],
+        [
+          123.79,
+          126.39,
+          "Com um tank só, guarde um cooldown grande de mitigação para 15 acúmulos ou mais."
+        ]
+      ],
+      "se": [
+        [
+          119.56,
+          123.23,
+          "Com dois tanks, troquem uma vez em cerca de 10 acúmulos de Frio Amargo, por volta de 59 segundos."
+        ],
+        [
+          123.79,
+          126.39,
+          "O off-tank provoca e segura até o fim; o dano do Rime Slam não sobe mais nele."
+        ],
+        [
+          126.95,
+          130.26,
+          "Com um tank só, guarde um cooldown grande de mitigação para 15 acúmulos ou mais."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "recap",
+      "t0": 130.52,
+      "ph": [
+        [
+          133.59,
+          134.62,
+          "Espalhem-se 5 jardas. Desvie da bola de neve."
+        ],
+        [
+          134.9,
+          136.06,
+          "Corra contra o Squall e saia dos 20 jardas do Smash."
+        ],
+        [
+          136.46,
+          137.58,
+          "Tire ele do gelo e repita a cada Squall até ele morrer."
+        ]
+      ],
+      "se": [
+        [
+          133.59,
+          134.62,
+          "Espalhem-se 5 jardas. Desvie da bola de neve."
+        ],
+        [
+          134.9,
+          136.06,
+          "Corra contra o Squall e saia dos 20 jardas do Smash."
+        ],
+        [
+          136.46,
+          140.58,
+          "Tire ele do gelo e repita a cada Squall até ele morrer."
+        ]
+      ],
+      "w": []
+    }
+  ]
+}

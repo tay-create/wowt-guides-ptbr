@@ -1,0 +1,589 @@
+{
+  "gid": "amethrax",
+  "meta": {
+    "name": "Amethrax",
+    "tab": "",
+    "order": "Ciclo de cristais",
+    "face": "img/amethrax/boss-face.png",
+    "subtitle": "Profundezas do Barrow",
+    "gate_line": "Cristais, Breakers e a caminhada pela parede, passo a passo",
+    "end_title": "Esse é o Amethrax",
+    "end_line": "Atrás dele, cure os Pulsos, troque em todo Breaker, afaste-o de cada cristal.",
+    "foot": "",
+    "biome": [
+      "Nevado",
+      "Subterrâneo"
+    ],
+    "av": "aacee533ab"
+  },
+  "steps": [
+    {
+      "t": "Amethrax",
+      "sub": "Profundezas do Barrow",
+      "short": "Um ciclo de cristais de 61 segundos",
+      "li": [
+        "Um ciclo de 61 s, repetindo sem parar",
+        "Cada ciclo deixa <b>cristais</b> para trás",
+        "A raid vai andando com ele pela parede"
+      ]
+    },
+    {
+      "t": "Posições",
+      "sub": "O pull",
+      "short": "Tank A na frente, todo mundo atrás",
+      "li": [
+        "Dois tanks: <b>A</b> segura ele, de costas para a parede",
+        "Todo o resto <b>atrás</b> dele",
+        "Ranged e healers 25–40 yd atrás",
+        "Com dano suficiente, um paladino pode tanquear sozinho"
+      ]
+    },
+    {
+      "t": "Pulso de Geodo",
+      "sub": "0:06 e 0:18, em todos",
+      "short": "O teste de cura",
+      "li": [
+        "~900 de dano Arcano em todos, depois ~120 por segundo",
+        "Duas vezes por ciclo, com 12 s de diferença",
+        "49% de todo o dano: o teste de cura"
+      ]
+    },
+    {
+      "t": "Sintonização de Ametista",
+      "sub": "0:30, cast de 3 s",
+      "short": "Um cristal cresce: ande com ele",
+      "li": [
+        "Um cristal grande cresce ao lado dele",
+        "<b>Ametista Instável</b>: ~500 por segundo perto dele",
+        "Mova ele ~25 yd ao longo da parede; todos acompanham"
+      ]
+    },
+    {
+      "t": "Quebrador de Cristal",
+      "sub": "0:40, 0:50 e 1:00, no tank da frente",
+      "short": "Tanks A, B, A: provoque toda vez",
+      "li": [
+        "~3.900 físico e um empurrão, só quem está na frente",
+        "Tanks se revezam: <b>A, B, A</b>; provoque depois de cada um",
+        "Sacerdotes: <b>escudo</b> no tank antes de cada um",
+        "Melee: fique atrás dele"
+      ]
+    },
+    {
+      "t": "Expulsão de Ametista",
+      "sub": "1:01, cast de 3 s",
+      "short": "Outro cristal: ande com ele de novo",
+      "li": [
+        "Um segundo cristal onde ele está",
+        "Mova ele mais 30–40 yd",
+        "Na mesma direção de antes"
+      ]
+    },
+    {
+      "t": "O ciclo",
+      "sub": "A cada 61 s",
+      "short": "Cristais ficam: a sala enche",
+      "li": [
+        "Dois Pulsos de Geodo, um cristal, Breakers em A, B, A, depois outro cristal",
+        "Cristais antigos <b>ficam</b>",
+        "Nunca fique perto de um"
+      ]
+    },
+    {
+      "t": "Resumo da luta",
+      "sub": "Antes que os cristais encham a sala",
+      "short": "Atrás, cure, troque, ande",
+      "li": [
+        "Atrás dele, tank A de costas para a parede",
+        "Cure os Pulsos; troque a provocação em todo Breaker",
+        "Afaste-o de cada cristal"
+      ]
+    }
+  ],
+  "tips": {
+    "img/amethrax/geode.jpg": {
+      "n": "Geode Pulse",
+      "rows": [
+        [
+          "1.9 sec cast",
+          ""
+        ]
+      ],
+      "d": "An initial blast of about 900 Arcane damage followed by about 120 Arcane damage inflicted every 1 sec.",
+      "au": [
+        {
+          "lb": "Debuff",
+          "n": "Geode Pulse",
+          "d": "About 120 Arcane damage inflicted every 1 sec.",
+          "rm": "5 seconds remaining"
+        }
+      ],
+      "g": "The healing check"
+    },
+    "img/amethrax/attune.jpg": {
+      "n": "Amethyst Attunement",
+      "rows": [
+        [
+          "3 sec cast",
+          ""
+        ]
+      ],
+      "d": "Amethrax attunes to nearby amethyst crystals.",
+      "g": "A crystal grows: walk him on"
+    },
+    "img/amethrax/breaker.jpg": {
+      "n": "Crystal Breaker",
+      "rows": [
+        [
+          "1 sec cast",
+          "100 yd range"
+        ]
+      ],
+      "d": "A massive crystalline punch dealing about 3,900 Physical damage in a cone and knocking back all targets struck.",
+      "g": "Tanks A, B, A: taunt each time"
+    },
+    "img/amethrax/expulsion.jpg": {
+      "n": "Amethyst Expulsion",
+      "rows": [
+        [
+          "3 sec cast",
+          ""
+        ]
+      ],
+      "d": "Amethrax releases stored amethyst energy.",
+      "g": "Another crystal: walk him on again"
+    },
+    "img/amethrax/unstable.jpg": {
+      "n": "Unstable Amethyst",
+      "rows": [
+        [
+          "Instant",
+          "100 yd range"
+        ]
+      ],
+      "d": null,
+      "au": [
+        {
+          "lb": "Debuff",
+          "n": "Unstable Amethyst",
+          "d": "About 500 Arcane damage inflicted every 1 sec."
+        }
+      ],
+      "g": "Crystals stay: never stand near one"
+    }
+  },
+  "tim": [
+    {
+      "id": "intro",
+      "t0": 0.0,
+      "ph": [
+        [
+          0.88,
+          3.26,
+          "Amethrax repete um ciclo de 61 segundos a luta inteira:"
+        ],
+        [
+          3.8,
+          6.78,
+          "pulsos de dano em área, um cristal, três batidas no tank, depois outro cristal."
+        ],
+        [
+          7.09,
+          8.77,
+          "Os cristais ficam no chão, então a raid vai andando com ele pela parede."
+        ]
+      ],
+      "se": [
+        [
+          0.88,
+          3.26,
+          "Amethrax repete um ciclo de 61 segundos a luta inteira:"
+        ],
+        [
+          3.8,
+          6.78,
+          "pulsos de dano em área, um cristal, três batidas no tank, depois outro cristal."
+        ],
+        [
+          7.09,
+          8.77,
+          "Os cristais ficam no chão, então a raid vai andando com ele pela parede."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "pos",
+      "t0": 9.64,
+      "ph": [
+        [
+          10.49,
+          11.7,
+          "Dois tanks: o tank A segura o Amethrax com as costas para a parede."
+        ],
+        [
+          12.17,
+          14.43,
+          "Todo o resto fica atrás dele."
+        ],
+        [
+          14.61,
+          16.22,
+          "Ranged e healers ficam 25 a 40 jardas atrás — longe o suficiente para reagir aos cristais."
+        ],
+        [
+          16.53,
+          19.21,
+          "Com dano suficiente, um paladino pode tanquear sozinho; se fizer isso, só enfrente os Breakers com escudo ativo."
+        ],
+        [
+          19.83,
+          20.86,
+          "With enough DPS,"
+        ],
+        [
+          23.08,
+          24.4,
+          "but two tanks is safer."
+        ]
+      ],
+      "se": [
+        [
+          10.49,
+          11.7,
+          "Dois tanks: o tank A segura o Amethrax com as costas para a parede."
+        ],
+        [
+          12.17,
+          14.43,
+          "Todo o resto fica atrás dele."
+        ],
+        [
+          14.61,
+          19.21,
+          "Ranged e healers ficam 25 a 40 jardas atrás — longe o suficiente para reagir aos cristais."
+        ],
+        [
+          19.83,
+          24.4,
+          "Com dano suficiente, um paladino pode tanquear sozinho; se fizer isso, só enfrente os Breakers com escudo ativo."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "geode",
+      "t0": 25.14,
+      "ph": [
+        [
+          25.84,
+          28.2,
+          "Aos 6 segundos e de novo aos 18 segundos, o Pulso de Geodo acerta todos por cerca de 900 de dano Arcano,"
+        ],
+        [
+          28.51,
+          31.43,
+          "e depois cerca de 120 por segundo por 5 segundos."
+        ],
+        [
+          31.64,
+          32.63,
+          "Acontece duas vezes por ciclo, com 12 segundos de diferença."
+        ],
+        [
+          33.24,
+          34.95,
+          "É 49% de todo o dano da luta, então mantenha o grupo com vida."
+        ],
+        [
+          35.37,
+          36.16,
+          "the healing check."
+        ]
+      ],
+      "se": [
+        [
+          25.84,
+          32.63,
+          "Aos 6 segundos e de novo aos 18 segundos, o Pulso de Geodo acerta todos por cerca de 900 de dano Arcano,"
+        ],
+        [
+          33.24,
+          36.16,
+          "e depois cerca de 120 por segundo por 5 segundos."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "attune",
+      "t0": 36.87,
+      "ph": [
+        [
+          37.63,
+          38.61,
+          "Aos 30 segundos ele conjura Sintonização de Ametista por 3 segundos, e um grande cristal cresce ao lado dele."
+        ],
+        [
+          38.78,
+          44.68,
+          "A Ametista Instável fica pulsando por cerca de 500 de dano Arcano por segundo em quem estiver perto."
+        ],
+        [
+          45.28,
+          47.94,
+          "Assim que ele terminar o cast, mova o boss cerca de 25 jardas ao longo da parede,"
+        ],
+        [
+          48.02,
+          49.15,
+          "e todo mundo acompanha. Comece a andar cedo — o cristal começa a pulsar logo."
+        ]
+      ],
+      "se": [
+        [
+          37.63,
+          44.68,
+          "Aos 30 segundos ele conjura Sintonização de Ametista por 3 segundos, e um grande cristal cresce ao lado dele."
+        ],
+        [
+          45.28,
+          49.15,
+          "A Ametista Instável fica pulsando por cerca de 500 de dano Arcano por segundo em quem estiver perto."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "breaker",
+      "t0": 49.86,
+      "ph": [
+        [
+          50.73,
+          52.15,
+          "Aos 40 segundos, 50 segundos e 1 minuto, o Quebrador de Cristal acerta quem estiver na frente por cerca de 3.900 de dano físico e empurra para trás."
+        ],
+        [
+          52.29,
+          54.29,
+          "Só quem está na frente é atingido, então o melee fica atrás dele."
+        ],
+        [
+          54.39,
+          56.04,
+          "Dois tanks se revezam: tank A pega o primeiro, tank B provoca logo depois da batida para pegar o segundo, tank A provoca de volta para o terceiro."
+        ],
+        [
+          56.33,
+          58.65,
+          "A provocação tem que vir logo após cada Breaker — esse intervalo é curto."
+        ],
+        [
+          59.18,
+          60.25,
+          "Sacerdotes: coloquem escudo no tank antes de cada um."
+        ],
+        [
+          60.33,
+          61.63,
+          "para que os melees fiquem atrás dele."
+        ],
+        [
+          64.48,
+          64.81,
+          "A,"
+        ],
+        [
+          65.05,
+          65.42,
+          "B,"
+        ],
+        [
+          65.64,
+          66.1,
+          "then A."
+        ],
+        [
+          66.75,
+          67.17,
+          "Priests,"
+        ]
+      ],
+      "se": [
+        [
+          50.73,
+          58.65,
+          "Aos 40 segundos, 50 segundos e 1 minuto, o Quebrador de Cristal acerta quem estiver na frente por cerca de 3.900 de dano físico e empurra para trás."
+        ],
+        [
+          59.18,
+          61.63,
+          "Só quem está na frente é atingido, então o melee fica atrás dele."
+        ],
+        [
+          62.2,
+          66.1,
+          "Dois tanks se revezam: tank A pega o primeiro, tank B provoca logo depois da batida para pegar o segundo, tank A provoca de volta para o terceiro."
+        ],
+        [
+          66.75,
+          69.13,
+          "A provocação tem que vir logo após cada Breaker — esse intervalo é curto."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "expulsion",
+      "t0": 69.76,
+      "ph": [
+        [
+          70.49,
+          71.33,
+          "À 1 minuto e 1 segundo ele conjura Expulsão de Ametista por 3 segundos, fazendo crescer um segundo cristal onde ele está."
+        ],
+        [
+          71.52,
+          74.59,
+          "Mova ele mais 30 a 40 jardas na mesma direção de antes, ao longo da parede."
+        ],
+        [
+          75.13,
+          77.09,
+          "Mova-o mais 30 a 40 metros,"
+        ],
+        [
+          77.19,
+          78.82,
+          "na mesma direção de antes,"
+        ]
+      ],
+      "se": [
+        [
+          70.49,
+          74.59,
+          "À 1 minuto e 1 segundo ele conjura Expulsão de Ametista por 3 segundos, fazendo crescer um segundo cristal onde ele está."
+        ],
+        [
+          75.13,
+          77.09,
+          "Mova ele mais 30 a 40 jardas na mesma direção de antes, ao longo da parede."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "loop",
+      "t0": 80.78,
+      "ph": [
+        [
+          81.49,
+          82.63,
+          "Depois disso o ciclo de 61 segundos recomeça: dois Pulsos de Geodo, um cristal, três Breakers nos tanks A, B, A, e outro cristal."
+        ],
+        [
+          83.04,
+          83.92,
+          "Os cristais antigos não desaparecem."
+        ],
+        [
+          84.11,
+          84.65,
+          "Toda volta encurta a sala, então nunca fique perto de um."
+        ],
+        [
+          84.93,
+          85.74,
+          "three Breakers,"
+        ],
+        [
+          85.96,
+          86.74,
+          "another crystal."
+        ],
+        [
+          87.31,
+          88.84,
+          "Os cristais nunca desaparecem,"
+        ],
+        [
+          90.39,
+          91.38,
+          "a soft enrage."
+        ],
+        [
+          91.87,
+          93.41,
+          "Nunca fique perto de um antigo."
+        ]
+      ],
+      "se": [
+        [
+          81.49,
+          86.74,
+          "Depois disso o ciclo de 61 segundos recomeça: dois Pulsos de Geodo, um cristal, três Breakers nos tanks A, B, A, e outro cristal."
+        ],
+        [
+          87.31,
+          91.38,
+          "Os cristais antigos não desaparecem."
+        ],
+        [
+          91.87,
+          93.41,
+          "Toda volta encurta a sala, então nunca fique perto de um."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "recap",
+      "t0": 93.66,
+      "ph": [
+        [
+          96.66,
+          97.23,
+          "Fique atrás dele, com o tank A de costas para a parede."
+        ],
+        [
+          97.45,
+          98.27,
+          "Cure o grupo durante os Pulsos de Geodo."
+        ],
+        [
+          98.74,
+          99.86,
+          "Troque a provocação em todo Quebrador de Cristal: A, B, A."
+        ],
+        [
+          100.28,
+          101.92,
+          "E afaste ele de cada cristal."
+        ]
+      ],
+      "se": [
+        [
+          96.66,
+          98.27,
+          "Fique atrás dele, com o tank A de costas para a parede."
+        ],
+        [
+          98.74,
+          99.86,
+          "Cure o grupo durante os Pulsos de Geodo."
+        ],
+        [
+          100.28,
+          101.92,
+          "Troque a provocação em todo Quebrador de Cristal: A, B, A."
+        ],
+        [
+          102.41,
+          106.0,
+          "E afaste ele de cada cristal."
+        ]
+      ],
+      "w": []
+    }
+  ]
+}

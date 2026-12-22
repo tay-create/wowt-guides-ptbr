@@ -1,0 +1,22 @@
+[
+   {id:'intro', t:'Chillhowl', sub:'Barrow Deeps', img:'img/chillhowl/boss-face.png', rnd:1, short:'The fight in one loop',
+    li:[`One ${T('51 s')} loop round <b>Frigid Squall</b> at ${T('~0:40')}, ${T('1:30')}, ${T('2:20')}`, `The same loop every Squall, until he dies`, `${T('1')} or ${T('2')} tanks; with two, swap once`]},
+   {id:'pos', t:'Positions', sub:'The pull', img:'img/role-tank.png', short:'Tank, melee behind, ranged back',
+    li:[`The tank faces him <b>away from the raid</b>`, `Melee: a half-circle <b>behind</b> him`, `Ranged and healers farther back, everyone ${T('5 yd')} apart`]},
+   {id:'rime', t:'Rime Slam', sub:'0:08, then every ~10 s, on the tank', img:IMG('rime'), short:'Tank hit; melee stacks Bitter Cold', c:'#72b4ff',
+    li:[`${T('2,187')} Frost on the tank; ${T('17%')} of all damage`, `Every melee hit adds <b>Bitter Cold</b>: ${T('+2%')} Rime Slam taken`, `Bitter Cold <b>never drops</b>`]},
+   {id:'stalag', t:'Stalagmite Upheaval', sub:'0:12, then every ~10 s, on a random player', img:IMG('stalag'), short:'Ice under a player, 5 yd splash', c:'#bfe6ff',
+    li:[`${T('~1,300')} Frost to them and anyone within ${T('5 yd')}`, `Stacked: two players hit. Spread: one`, `${T('36%')} of all damage: keep ${T('5 yd')} apart`]},
+   {id:'toss', t:'Snowlder Toss', sub:'0:16, then every ~25 s, a 1.5 s cast', img:IMG('snowlder'), short:'A snowball: side-step it', c:'#f2f7ff',
+    li:[`He turns to a player: ${T('1.5 s')} cast at their spot`, `${T('3,535')} Frost within ${T('5 yd')}`, `<b>Move</b> ${T('6 yd')} and it hits nobody`]},
+   {id:'squall', t:'Frigid Squall', sub:'~0:40, 1:30 and 2:20, a 10 s channel', img:IMG('squall'), short:'Pull-in: run out 20+ yd', c:'#8fb8ff',
+    li:[`Pulls everyone toward him for ${T('10 s')}`, `<b>Blizzard</b>: ${T('525')} every ${T('2 s')} on everyone, ${T('17%')} of all damage`, `<b>Run out against the pull</b>, tanks too: ${T('20 yd')}+`]},
+   {id:'smash', t:'Furious Smash', sub:'When the Squall ends', img:IMG('smash'), short:'20 yd slam; leaves an ice patch', c:'#ff655a',
+    li:[`${T('2,499')} Frost to everyone within ${T('20 yd')}`, `Outside the ring, it hits <b>nobody</b>`, `Leaves a <b>Snowdrift</b>: ${T('1,250')} every ${T('2 s')} on it`]},
+   {id:'move', t:'Move him', sub:'After every Smash', img:IMG('snowdrift'), short:'Move him off the patch', c:'#d6ecff',
+    li:[`The tank drags him ${T('30–55 yd')} off the patch, toward the raid`, `Everyone re-forms round his new spot`, `Go round the room the <b>same way</b> every time`]},
+   {id:'swap', t:'Tank swap', sub:'At ~10 stacks, about 0:59', img:IMG('bitter'), short:'Swap once at ~10 stacks', c:'#9fd3ff',
+    li:[`Two tanks: swap <b>once</b> at ${T('~10')} stacks`, `The off-tank taunts and holds him to the kill`, `One tank: save a big cooldown for ${T('15+')} stacks`]},
+   {id:'recap', t:'Fight Summary', sub:'The same loop every Squall', img:'img/chillhowl/boss-face.png', rnd:1, short:'Spread, side-step, run out, move',
+    li:[`Spread ${T('5 yd')}; sidestep the snowball`, `Run against the Squall; get out of the ${T('20 yd')} Smash`, `Move him off the ice; repeat every Squall until he dies`]}
+  ]

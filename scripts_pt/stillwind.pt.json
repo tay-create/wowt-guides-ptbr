@@ -1,0 +1,894 @@
+{
+  "gid": "stillwind",
+  "meta": {
+    "name": "Rastreador Ventofirme",
+    "tab": "Ventofirme",
+    "order": "Tiros, armadilhas e vento",
+    "face": "img/stillwind/boss-face.png",
+    "subtitle": "Cume Hyjal, Picos do Sul",
+    "gate_line": "Multi-Shot, armadilhas, sangramentos e o vento, passo a passo",
+    "end_title": "Esse é o Rastreador Ventofirme",
+    "end_line": "Fique longe do tank; cure os sangramentos e o tank a cada troca para fogo. Saia do Multi-Shot; saia da sua armadilha; enfrente o vento em uma poça de gelo. Troque no Pierce Armor ou em 2 stacks; mate antes do berserk.",
+    "foot": "",
+    "biome": [
+      "Nevado",
+      "Montanha"
+    ],
+    "av": "17b616f435"
+  },
+  "steps": [
+    {
+      "t": "Rastreador Ventofirme",
+      "sub": "Cume Hyjal, Picos do Sul",
+      "short": "Multi-Shot, armadilhas, sangramentos e vento",
+      "li": [
+        "Um cume e um <b>vento</b> que pode te soprar para fora",
+        "Saia do <b>Multi-Shot</b>; saia das <b>armadilhas</b>; cure os sangramentos",
+        "Quando vier o Vento: fique em uma <b>poça de gelo</b>"
+      ]
+    },
+    {
+      "t": "Posições",
+      "sub": "O pull",
+      "short": "Melee atrás dele, nunca na frente",
+      "li": [
+        "Dois tanks; o tank vira ele para longe da raid",
+        "Melee <b>atrás dele, nunca na frente</b>",
+        "Ranged 12–18 yd a sudeste, um pouco separados; healers entre eles",
+        "Fora da borda do cume: um vento forte pode te jogar para fora"
+      ]
+    },
+    {
+      "t": "Lâmina Ardente",
+      "sub": "Enquanto as armas dele queimam",
+      "short": "Nunca fique na frente",
+      "li": [
+        "Acerta o tank <b>e todos a 5 yd do tank</b>: ~3.000",
+        "O tank dele fica na frente: <b>nunca fique na frente</b>",
+        "Melee <b>atrás dele</b>, longe do tank"
+      ]
+    },
+    {
+      "t": "Farpas Serrilhadas",
+      "sub": "Em 0:16, 1:02, 1:23, 1:48",
+      "short": "Cure os sangramentos",
+      "li": [
+        "Sangramento em 5: ~2.100, depois ~840 a cada 3 s por 15 s",
+        "Healers: mantenham os sangrando cheios"
+      ]
+    },
+    {
+      "t": "Tiro Múltiplo",
+      "sub": "0:11, 0:32, duas vezes em cada metade de fogo",
+      "short": "Saia do cone para o lado",
+      "li": [
+        "Mira no ponto de um jogador",
+        "Depois um cone por 4 s: ~850 por segundo",
+        "Dentro dele: <b>saia para o lado</b>"
+      ]
+    },
+    {
+      "t": "Metade de gelo",
+      "sub": "A partir de 0:46",
+      "short": "Troque no Pierce Armor ou 2 stacks",
+      "li": [
+        "<b>Lâmina Gélida</b> acumula no tank, cada stack ticando mais forte",
+        "<b>Perfurar Armadura</b> em ~1:02 e 23 s depois: o outro tank provoca",
+        "Sem Pierce Armor ativo: <b>troque em 2 stacks</b>"
+      ]
+    },
+    {
+      "t": "Flecha Congelante",
+      "sub": "A partir de 0:55, cerca de a cada 17 s no gelo",
+      "short": "Saia da armadilha em 3 s",
+      "li": [
+        "Uma armadilha sob alguns jogadores, arma em 3 s",
+        "<b>Saia da sua</b> ou congela você por 6 s",
+        "Uma armadilha dispara uma vez e deixa uma poça de gelo; armadilhas não ativadas ficam"
+      ]
+    },
+    {
+      "t": "Vento Uivante",
+      "sub": "Em 1:00 e 1:29",
+      "short": "Ande contra ele, em uma poça de gelo",
+      "li": [
+        "Um <b>Vento</b> do norte, leste ou oeste: lado aleatório cada vez",
+        "Empurrão leve: <b>ande contra ele</b>; cerca de 7 s depois, empurrão forte para longe dele",
+        "Um jogador designado dispara uma armadilha no meio: <b>fique na poça de gelo dela</b>"
+      ]
+    },
+    {
+      "t": "Fogo de novo",
+      "sub": "Em 1:32 e 3:04",
+      "short": "Encha o tank antes",
+      "li": [
+        "A troca acerta mais forte no tank",
+        "Stacks de gelo ainda ticando quando a <b>Lâmina Ardente</b> começa",
+        "<b>Multi-Shot</b> duas vezes: saia dos cones"
+      ]
+    },
+    {
+      "t": "Enrage",
+      "sub": "Aos 15% de vida; berserk ~4:30",
+      "short": "Cooldowns; mate antes de 4:30",
+      "li": [
+        "Enfurece aos 15% de vida: <b>guarde cooldowns</b> para isso",
+        "Berserk por volta de 4:30: a raid não sobrevive",
+        "Mate ele antes disso"
+      ]
+    },
+    {
+      "t": "Resumo da luta",
+      "sub": "Resumo",
+      "short": "Tank, sangramentos, cones, armadilhas, vento",
+      "li": [
+        "Fique longe do tank; cure os sangramentos e o tank a cada troca para fogo",
+        "Saia do Multi-Shot; saia da sua armadilha; enfrente o vento em uma poça de gelo",
+        "Troque no Pierce Armor ou em 2 stacks; mate antes do berserk"
+      ]
+    }
+  ],
+  "tips": {
+    "img/stillwind/bblade.jpg": {
+      "n": "Burning Blade",
+      "rows": [
+        [
+          "Instant",
+          "20 yd range"
+        ]
+      ],
+      "d": "Inflicts about 3,000 Fire damage to the enemy.",
+      "g": "Never stand in front"
+    },
+    "img/stillwind/barb.jpg": {
+      "n": "Serrated Barb",
+      "rows": [
+        [
+          "0.5 sec cast",
+          "100 yd range"
+        ]
+      ],
+      "d": "Fires a serrated arrow at a target inflicting about 2,100 Physical damage and about 840 Physical damage every 3 sec for 15 sec.",
+      "au": [
+        {
+          "lb": "Debuff",
+          "n": "Serrated Barb",
+          "d": "About 840 Physical damage inflicted every 3 sec.",
+          "rm": "15 seconds remaining"
+        }
+      ],
+      "g": "Heal the bleeds"
+    },
+    "img/stillwind/multi.jpg": {
+      "n": "Multi-Shot",
+      "rows": [
+        [
+          "0.5 sec cast",
+          "100 yd range"
+        ]
+      ],
+      "d": "Unleashes a barrage of bolts at a target's location, inflicting Physical damage to players in a cone in front of the caster every sec for 4 sec.",
+      "au": [
+        {
+          "lb": "Buff",
+          "n": "Multi-Shot",
+          "d": "Unleashing a barrage of bolts inflicting about 850 Physical damage to players in a cone every sec.",
+          "rm": "4 seconds remaining"
+        }
+      ],
+      "g": "Out of the cone sideways"
+    },
+    "img/stillwind/frost.jpg": {
+      "n": "Frosted Armaments",
+      "rows": [
+        [
+          "Instant",
+          ""
+        ]
+      ],
+      "d": null,
+      "au": [
+        {
+          "lb": "Buff",
+          "n": "Frosted Armaments",
+          "d": "Attacks have a chance to apply Chilling Blade inflicting about 420 Frost damage a stack every 2 sec and slowing movement speed by 5%."
+        }
+      ],
+      "g": "Swap on Pierce Armor or 2 stacks"
+    },
+    "img/stillwind/arrow.jpg": {
+      "n": "Freezing Arrow",
+      "rows": [
+        [
+          "1 sec cast",
+          ""
+        ]
+      ],
+      "d": "Fires freezing arrow traps at multiple targets. After 3 sec these traps arm and freeze any target struck by them, stunning them for 6 sec and inflicting about 2,000 Frost damage. A large patch of ice forms at their location, slowing enemy movement speed by 35% and inflicting about 170 Frost damage every 2 sec.",
+      "g": "Off your trap in 3 s"
+    },
+    "img/stillwind/howl.jpg": {
+      "n": "Howling Wind",
+      "rows": [
+        [
+          "3 sec cast",
+          ""
+        ]
+      ],
+      "d": null,
+      "g": "Walk into it, in a frost patch"
+    },
+    "img/stillwind/fire.jpg": {
+      "n": "Fiery Armaments",
+      "rows": [
+        [
+          "Instant",
+          ""
+        ]
+      ],
+      "d": null,
+      "au": [
+        {
+          "lb": "Buff",
+          "n": "Fiery Armaments",
+          "d": "Attacks have a chance to inflict about 3,000 Fire damage."
+        }
+      ],
+      "g": "Top the tank off before it"
+    },
+    "img/stillwind/enrage.jpg": {
+      "n": "Enrage",
+      "rows": [
+        [
+          "Instant",
+          ""
+        ]
+      ],
+      "d": null,
+      "au": [
+        {
+          "lb": "Buff",
+          "n": "Enrage",
+          "d": "Physical damage dealt is increased by 10.\nAttack speed increased by 15%."
+        }
+      ],
+      "g": "Cooldowns; kill before 4:30"
+    }
+  },
+  "tim": [
+    {
+      "id": "intro",
+      "t0": 0.0,
+      "ph": [
+        [
+          0.78,
+          2.74,
+          "Rastreador Ventofirme luta em um cume com um vento que pode te soprar para fora."
+        ],
+        [
+          2.92,
+          4.61,
+          "Saia do Multi-Shot, saia das armadilhas, cure os sangramentos e, quando o vento vier, fique em uma poça de gelo."
+        ],
+        [
+          5.17,
+          7.21,
+          "Step out of his Multi-Shot cones,"
+        ],
+        [
+          7.27,
+          8.41,
+          "saia das armadilhas de gelo dele,"
+        ],
+        [
+          8.65,
+          9.93,
+          "e cure os sangramentos dele."
+        ],
+        [
+          10.53,
+          11.79,
+          "Quando o Vento vier,"
+        ],
+        [
+          11.84,
+          12.89,
+          "stand in a frost patch,"
+        ]
+      ],
+      "se": [
+        [
+          0.78,
+          4.61,
+          "Rastreador Ventofirme luta em um cume com um vento que pode te soprar para fora."
+        ],
+        [
+          5.17,
+          9.93,
+          "Saia do Multi-Shot, saia das armadilhas, cure os sangramentos e, quando o vento vier, fique em uma poça de gelo."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "pos",
+      "t0": 15.57,
+      "ph": [
+        [
+          16.48,
+          16.9,
+          "Dois tanks; o tank vira ele para longe da raid."
+        ],
+        [
+          17.86,
+          19.58,
+          "Melee atrás dele, nunca na frente. Ranged 12–18 jardas a sudeste, um pouco separados; healers entre eles."
+        ],
+        [
+          20.4,
+          21.46,
+          "Fora da borda do cume um vento forte pode te jogar para fora."
+        ],
+        [
+          21.72,
+          22.42,
+          "Nunca na frente."
+        ],
+        [
+          23.1,
+          25.3,
+          "Posição de tiro a 11 a 16 metros a sudeste,"
+        ],
+        [
+          26.06,
+          26.56,
+          "a little apart,"
+        ],
+        [
+          26.93,
+          27.58,
+          "com healers no meio."
+        ],
+        [
+          28.42,
+          29.72,
+          "Fique longe da borda do cume:"
+        ]
+      ],
+      "se": [
+        [
+          16.48,
+          16.9,
+          "Dois tanks; o tank vira ele para longe da raid."
+        ],
+        [
+          17.86,
+          19.58,
+          "Melee atrás dele, nunca na frente. Ranged 12–18 jardas a sudeste, um pouco separados; healers entre eles."
+        ],
+        [
+          20.4,
+          22.42,
+          "Fora da borda do cume um vento forte pode te jogar para fora."
+        ],
+        [
+          23.1,
+          25.3,
+          "Posição de tiro a 11 a 16 metros a sudeste,"
+        ],
+        [
+          26.06,
+          27.58,
+          "um pouco afastados, com healers entre eles."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "blade",
+      "t0": 32.62,
+      "ph": [
+        [
+          33.46,
+          34.38,
+          "Enquanto as armas dele queimam, Lâmina Ardente acerta o tank e todos a 5 jardas do tank por ~3.000."
+        ],
+        [
+          34.82,
+          36.04,
+          "O tank dele fica na frente: nunca fique na frente. Melee atrás dele, longe do tank."
+        ],
+        [
+          38.28,
+          39.62,
+          "for about 3,000."
+        ],
+        [
+          41.5,
+          42.74,
+          "Então, nunca fique na frente:"
+        ],
+        [
+          43.36,
+          44.64,
+          "Os combatentes melee ficam atrás dele,"
+        ]
+      ],
+      "se": [
+        [
+          33.46,
+          36.04,
+          "Enquanto as armas dele queimam, Lâmina Ardente acerta o tank e todos a 5 jardas do tank por ~3.000."
+        ],
+        [
+          36.04,
+          39.62,
+          "O tank dele fica na frente: nunca fique na frente. Melee atrás dele, longe do tank."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "barb",
+      "t0": 46.44,
+      "ph": [
+        [
+          47.18,
+          48.7,
+          "Farpas Serrilhadas aplicam sangramento em 5: ~2.100 e depois ~840 a cada 3 segundos por 15 segundos."
+        ],
+        [
+          48.88,
+          49.96,
+          "Healers, mantenham os sangrando cheios."
+        ],
+        [
+          50.19,
+          52.19,
+          "1 minuto e 23 segundos and 1 minuto e 48 segundos,"
+        ],
+        [
+          52.64,
+          55.32,
+          "Serrated Barb bleeds 5 players:"
+        ],
+        [
+          55.43,
+          56.67,
+          "about 2,100,"
+        ]
+      ],
+      "se": [
+        [
+          47.18,
+          60.87,
+          "Farpas Serrilhadas aplicam sangramento em 5: ~2.100 e depois ~840 a cada 3 segundos por 15 segundos."
+        ],
+        [
+          61.48,
+          63.56,
+          "Healers, mantenham os sangrando cheios."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "multi",
+      "t0": 64.29,
+      "ph": [
+        [
+          65.16,
+          66.86,
+          "Multi-Shot mira no ponto de um jogador e depois cria um cone por 4 segundos, causando ~850 por segundo."
+        ],
+        [
+          66.95,
+          68.66,
+          "Se estiver dentro, saia para o lado."
+        ],
+        [
+          69.06,
+          70.96,
+          "Multi-Shot aims at a player's spot,"
+        ],
+        [
+          73.75,
+          75.01,
+          "cerca de 850 por segundo."
+        ],
+        [
+          75.55,
+          76.08,
+          "If you're in it,"
+        ],
+        [
+          76.32,
+          77.64,
+          "step out sideways."
+        ]
+      ],
+      "se": [
+        [
+          65.16,
+          75.01,
+          "Multi-Shot mira no ponto de um jogador e depois cria um cone por 4 segundos, causando ~850 por segundo."
+        ],
+        [
+          75.55,
+          77.64,
+          "Se estiver dentro, saia para o lado."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "frost",
+      "t0": 78.34,
+      "ph": [
+        [
+          79.13,
+          80.27,
+          "Na metade de gelo, Lâmina Gélida acumula no tank e cada stack tica mais forte."
+        ],
+        [
+          80.34,
+          81.79,
+          "Perfurar Armadura acontece em ~1 minuto e 2 segundos e 23 segundos depois: o outro tank provoca. Sem Pierce Armor ativo, troque em 2 stacks."
+        ],
+        [
+          87.0,
+          88.11,
+          "At about 1 minuto e 2 segundos,"
+        ],
+        [
+          88.17,
+          89.95,
+          "e novamente 23 segundos depois,"
+        ],
+        [
+          96.64,
+          98.0,
+          "swap at 2 stacks too."
+        ]
+      ],
+      "se": [
+        [
+          79.13,
+          81.79,
+          "Na metade de gelo, Lâmina Gélida acumula no tank e cada stack tica mais forte."
+        ],
+        [
+          82.32,
+          84.42,
+          "Perfurar Armadura acontece em ~1 minuto e 2 segundos e 23 segundos depois: o outro tank provoca. Sem Pierce Armor ativo, troque em 2 stacks."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "arrow",
+      "t0": 98.97,
+      "ph": [
+        [
+          99.76,
+          100.99,
+          "Flecha Congelante coloca uma armadilha sob alguns jogadores; arma em 3 segundos."
+        ],
+        [
+          101.11,
+          103.73,
+          "Saia da sua ou congela você por 6 segundos. Uma armadilha dispara uma vez e deixa uma poça de gelo; as não ativadas ficam."
+        ],
+        [
+          104.27,
+          106.64,
+          "A Flecha Congelante coloca uma armadilha sob alguns jogadores."
+        ],
+        [
+          107.2,
+          108.96,
+          "As armadilhas são ativadas após 3 segundos:"
+        ],
+        [
+          109.35,
+          110.31,
+          "saia do seu,"
+        ],
+        [
+          112.68,
+          114.0,
+          "Each trap fires once,"
+        ],
+        [
+          114.08,
+          115.13,
+          "and leaves a frost patch."
+        ],
+        [
+          115.66,
+          116.89,
+          "Untouched traps stay,"
+        ],
+        [
+          117.04,
+          118.02,
+          "Cuidado com o degrau. "
+        ]
+      ],
+      "se": [
+        [
+          99.76,
+          103.73,
+          "Flecha Congelante coloca uma armadilha sob alguns jogadores; arma em 3 segundos."
+        ],
+        [
+          104.27,
+          106.64,
+          "Saia da sua ou congela você por 6 segundos. Uma armadilha dispara uma vez e deixa uma poça de gelo; as não ativadas ficam."
+        ],
+        [
+          107.2,
+          108.96,
+          "As armadilhas são ativadas após 3 segundos:"
+        ],
+        [
+          112.68,
+          115.13,
+          "Cada armadilha dispara uma vez e deixa uma área congelada."
+        ],
+        [
+          115.66,
+          118.02,
+          "As armadilhas intocadas permanecem, então tome cuidado por onde anda."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "howl",
+      "t0": 118.89,
+      "ph": [
+        [
+          119.76,
+          120.48,
+          "Vento Uivante vem do norte, leste ou oeste: lado aleatório cada vez."
+        ],
+        [
+          120.63,
+          122.11,
+          "Empurrão leve: ande contra ele; cerca de 7 segundos depois vem um empurrão forte para longe dele."
+        ],
+        [
+          122.45,
+          124.6,
+          "Um jogador designado dispara uma armadilha no meio: fique na poça de gelo dela."
+        ],
+        [
+          124.77,
+          125.74,
+          "east or west,"
+        ],
+        [
+          125.95,
+          127.3,
+          "a random side each time."
+        ],
+        [
+          127.91,
+          129.05,
+          "First a light push:"
+        ],
+        [
+          129.38,
+          130.01,
+          "walk toward it."
+        ],
+        [
+          130.64,
+          131.86,
+          "Cerca de 7 segundos depois,"
+        ],
+        [
+          135.46,
+          135.92,
+          "you die."
+        ],
+        [
+          136.59,
+          137.52,
+          "Antes de cada vento,"
+        ],
+        [
+          140.86,
+          142.15,
+          "stand in its frost patch,"
+        ]
+      ],
+      "se": [
+        [
+          119.76,
+          122.11,
+          "Vento Uivante vem do norte, leste ou oeste: lado aleatório cada vez."
+        ],
+        [
+          122.45,
+          124.6,
+          "Empurrão leve: ande contra ele; cerca de 7 segundos depois vem um empurrão forte para longe dele."
+        ],
+        [
+          124.77,
+          127.3,
+          "Um jogador designado dispara uma armadilha no meio: fique na poça de gelo dela."
+        ],
+        [
+          127.91,
+          130.01,
+          "First a light push: walk toward it."
+        ],
+        [
+          130.64,
+          131.86,
+          "Cerca de 7 segundos depois,"
+        ],
+        [
+          136.59,
+          137.52,
+          "Antes de cada vento,"
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "fire",
+      "t0": 144.05,
+      "ph": [
+        [
+          144.85,
+          145.89,
+          "A troca para fogo acerta mais forte no tank."
+        ],
+        [
+          146.01,
+          147.64,
+          "Os stacks de gelo ainda podem estar ticando quando a Lâmina Ardente começa. Multi-Shot duas vezes: saia dos cones."
+        ],
+        [
+          154.89,
+          156.43,
+          "Multi-Shot comes twice:"
+        ],
+        [
+          158.22,
+          160.02,
+          "Frost comes back at 2 minutos e 18 segundos,"
+        ],
+        [
+          160.14,
+          161.19,
+          "and fire at 3 minutos e 4 segundos."
+        ]
+      ],
+      "se": [
+        [
+          144.85,
+          147.64,
+          "A troca para fogo acerta mais forte no tank."
+        ],
+        [
+          147.76,
+          149.63,
+          "Os stacks de gelo ainda podem estar ticando quando a Lâmina Ardente começa. Multi-Shot duas vezes: saia dos cones."
+        ],
+        [
+          158.22,
+          161.19,
+          "Frost comes back at 2 minutos e 18 segundos, and fire at 3 minutos e 4 segundos."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "enrage",
+      "t0": 162.36,
+      "ph": [
+        [
+          163.13,
+          164.49,
+          "Enfurece aos 15% de vida: guarde cooldowns para isso."
+        ],
+        [
+          164.61,
+          165.68,
+          "Berserk por volta de 4 minutos e 30 segundos: a raid não sobrevive. Mate antes disso."
+        ],
+        [
+          167.37,
+          168.5,
+          "At about 4 minutos e 30 segundos,"
+        ],
+        [
+          168.62,
+          169.84,
+          "he goes berserk,"
+        ]
+      ],
+      "se": [
+        [
+          163.13,
+          167.25,
+          "Enfurece aos 15% de vida: guarde cooldowns para isso."
+        ],
+        [
+          167.37,
+          169.84,
+          "Berserk por volta de 4 minutos e 30 segundos: a raid não sobrevive. Mate antes disso."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "recap",
+      "t0": 173.61,
+      "ph": [
+        [
+          174.47,
+          176.03,
+          "Fique longe do tank; cure os sangramentos e o tank a cada troca para fogo."
+        ],
+        [
+          176.67,
+          177.35,
+          "Saia do Multi-Shot; saia da sua armadilha; enfrente o vento em uma poça de gelo."
+        ],
+        [
+          177.35,
+          179.27,
+          "Troque no Pierce Armor ou em 2 stacks; mate antes do berserk."
+        ],
+        [
+          179.97,
+          180.99,
+          "Step out of Multi-Shot,"
+        ],
+        [
+          182.55,
+          183.91,
+          "Pegue o vento em uma área congelada."
+        ],
+        [
+          184.67,
+          186.25,
+          "Swap on Pierce Armor or 2 stacks,"
+        ]
+      ],
+      "se": [
+        [
+          174.47,
+          176.03,
+          "Fique longe do tank; cure os sangramentos e o tank a cada troca para fogo."
+        ],
+        [
+          176.67,
+          179.27,
+          "Saia do Multi-Shot; saia da sua armadilha; enfrente o vento em uma poça de gelo."
+        ],
+        [
+          179.97,
+          181.99,
+          "Troque no Pierce Armor ou em 2 stacks; mate antes do berserk."
+        ],
+        [
+          182.55,
+          183.91,
+          "Pegue o vento em uma área congelada."
+        ],
+        [
+          184.67,
+          186.25,
+          "Swap on Pierce Armor or 2 stacks,"
+        ]
+      ],
+      "w": []
+    }
+  ]
+}

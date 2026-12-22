@@ -1,0 +1,832 @@
+{
+  "gid": "sylvestris",
+  "meta": {
+    "name": "Sylvestris Canção do Crepúsculo",
+    "tab": "Sylvestris",
+    "order": "Uma barra de vida, três partes",
+    "face": "img/hippogryph/boss-face.png",
+    "subtitle": "Cume Hyjal, Labirinto Verdejante",
+    "gate_line": "Espalhe, troque, decurse, espalhe, passo a passo",
+    "end_title": "Essa ? Sylvestris Canção do Crepúsculo",
+    "end_line": "Virem eles para longe da raid. Ranged e healers a 10 yd, a luta inteira; saia da chuva. Aos 80%: largue ela, pegue o Stormwraith. Remova toda maldição. Aos 60%: um tank em cada; todos no Stormwraith; cure quem ele cair em cima.",
+    "foot": "",
+    "biome": [
+      "Floresta",
+      "Montanha"
+    ],
+    "av": "cba50e1cf2"
+  },
+  "steps": [
+    {
+      "t": "Sylvestris Canção do Crepúsculo",
+      "sub": "Cume Hyjal, Labirinto Verdejante",
+      "short": "Uma barra de vida, três partes",
+      "li": [
+        "Ela e <b>Stormwraith</b> dividem uma barra de vida",
+        "100?80%: só ela",
+        "80?60%: ele",
+        "60% até o fim: ela monta nele"
+      ]
+    },
+    {
+      "t": "Posições",
+      "sub": "O pull",
+      "short": "Vire ela; espalhe atrás",
+      "li": [
+        "No pull, Stormwraith voa para longe",
+        "Um tank vira ela <b>para longe da raid</b>",
+        "Outro tank e melee atrás dela",
+        "Ranged e healers ~25 yd atrás, 10 yd separados"
+      ]
+    },
+    {
+      "t": "Ricochete",
+      "sub": "A cada 11 s",
+      "short": "10 jardas separados",
+      "li": [
+        "Cast de 2 s em um jogador aleatério",
+        "Pula para o jogador mais próximo a 10 yd que ainda não foi atingido, ~850 cada",
+        "10 yd separados: para depois de um ou dois",
+        "Pelo grupo melee acerta todos: curem"
+      ]
+    },
+    {
+      "t": "Tiro Carregado",
+      "sub": "A cada 17 s, no tank",
+      "short": "Empurrado para três: volte",
+      "li": [
+        "Cast de 4 s no tank",
+        "~9.300 físico antes da armadura",
+        "Empurra o tank ~10 yd para três",
+        "Caminhe de volta direto para ela"
+      ]
+    },
+    {
+      "t": "Chuva de Flechas",
+      "sub": "A cada ~20 s, a luta inteira",
+      "short": "Saia; fique espalhado a luta inteira",
+      "li": [
+        "A luta inteira, em um jogador: ~2.000 físico por segundo",
+        "Saia na hora",
+        "No começo ranged e healers; a partir de 80% o melee também",
+        "Ranged e healers <b>ficam espalhados a luta inteira</b>; ninguém vai para o melee para dividir Salto ou Ricochete"
+      ]
+    },
+    {
+      "t": "80%: Graça de Elune",
+      "sub": "Stormwraith pousa",
+      "short": "Largue ela; pegue ele",
+      "li": [
+        "A Graça passa para ela: 99% menos dano, <b>pare de bater nela</b>",
+        "Stormwraith pousa na hora",
+        "O tank dela pega ele, virado para longe da raid",
+        "Todos mantém as mesmas posições",
+        "<b>Ruptura</b>: o tank dele sangra 10 s, a cada 11 s"
+      ]
+    },
+    {
+      "t": "Salto da Tempestade",
+      "sub": "A cada 16 s",
+      "short": "10 jardas separados; tank fica",
+      "li": [
+        "Ele salta em um jogador aleatério",
+        "Todos a 10 yd: ~2.000 Natureza, lentidão de 30% por 10 s",
+        "10 yd separados: pega só um",
+        "Ele volta andando para o tank: <b>tank, fique parado</b>"
+      ]
+    },
+    {
+      "t": "Ruína",
+      "sub": "A cada 32?34 s",
+      "short": "Decurse na hora",
+      "li": [
+        "Uma maldição em 5 jogadores",
+        "Após 15 s: ~10.000 de Sombra, mata",
+        "<b>Mages e druidas removem na hora</b>"
+      ]
+    },
+    {
+      "t": "60%: Ela monta nele",
+      "sub": "Os dois ao mesmo tempo",
+      "short": "Um tank em cada",
+      "li": [
+        "A Graça dela cai; <b>Aura de Relâmpago</b>: ~190 Natureza a cada 2,5 s em 10 yd dele",
+        "Os dois kits ao mesmo tempo; pegue onde ela montar",
+        "Um tank nele; o outro segura ameaça dela",
+        "Todo o resto <b>fica no Stormwraith</b>: vida compartilhada, cleaves acertam ela também",
+        "Dano ao longo do tempo e <b>Sunder Armor</b> nela também"
+      ]
+    },
+    {
+      "t": "Após cada salto",
+      "sub": "Por cerca de 4 s",
+      "short": "Cure quem ele caiu em cima",
+      "li": [
+        "Por ~4 s ela atira nos jogadores perto de onde eles pousaram",
+        "Cure na hora; fiquem espalhados"
+      ]
+    },
+    {
+      "t": "Resumo da luta",
+      "sub": "Resumo",
+      "short": "Espalhe, troque, decurse",
+      "li": [
+        "Virem eles para longe da raid",
+        "Ranged e healers 10 yd separados, a luta inteira; saia da chuva",
+        "Aos 80%: largue ela, pegue o Stormwraith",
+        "Remova toda maldição",
+        "Aos 60%: um tank em cada; todos no Stormwraith; cure quem ele cair em cima"
+      ]
+    }
+  ],
+  "tips": {
+    "img/hippogryph/rico.jpg": {
+      "n": "Ricochet",
+      "rows": [
+        [
+          "2 sec cast",
+          ""
+        ]
+      ],
+      "d": "Strikes an enemy with an arrow that bounces to another nearby enemy. The spell affects up to 20 targets, causing about 850 Physical damage to each.",
+      "g": "10 yards apart"
+    },
+    "img/hippogryph/charged.jpg": {
+      "n": "Charged Shot",
+      "rows": [
+        [
+          "4 sec cast",
+          ""
+        ]
+      ],
+      "d": "Deals about 9,300 Physical damage to the current enemy target.",
+      "g": "Knocked back: walk back"
+    },
+    "img/hippogryph/rain.jpg": {
+      "n": "Rain of Arrows",
+      "rows": [
+        [
+          "Instant",
+          ""
+        ]
+      ],
+      "d": "Causes arrows to rain from the sky at the location of a random target, inflicting about 2,000 Physical damage every 1 sec.",
+      "au": [
+        {
+          "lb": "Debuff",
+          "n": "Rain of Arrows",
+          "d": "Inflicts about 2,000 Physical damage every 1 sec."
+        }
+      ],
+      "g": "Step out; stay spread all fight"
+    },
+    "img/hippogryph/grace.jpg": {
+      "n": "Elune's Grace",
+      "rows": [
+        [
+          "Instant",
+          ""
+        ]
+      ],
+      "d": "Elune blesses Sylvestris, reducing all incoming damage by 99%.",
+      "au": [
+        {
+          "lb": "Buff",
+          "n": "Elune's Grace",
+          "d": "Damage reduced by 99%."
+        }
+      ],
+      "g": "Leave her; pick him up"
+    },
+    "img/hippogryph/leap.jpg": {
+      "n": "Storm Leap",
+      "rows": [
+        [
+          "Instant",
+          "200 yd range"
+        ]
+      ],
+      "d": "Leaps to a target, dealing about 2,000 nature damage and slowing the target and all units within 10 yards by 30% for 10 sec.",
+      "au": [
+        {
+          "lb": "Debuff",
+          "n": "Storm Leap",
+          "d": "Slowed by 30% for 10 sec.",
+          "rm": "10 seconds remaining"
+        }
+      ],
+      "g": "10 yards apart; tank stays"
+    },
+    "img/hippogryph/ruin.jpg": {
+      "n": "Ruination",
+      "rows": [
+        [
+          "Instant",
+          ""
+        ]
+      ],
+      "d": "Applies a powerful curse to the target, dealing about 10,000 Shadow damage after 15 sec.",
+      "au": [
+        {
+          "lb": "Debuff",
+          "n": "Ruination",
+          "d": "Deals about 10,000 Shadow damage after 15 sec.",
+          "ty": "Curse",
+          "rm": "15 seconds remaining"
+        }
+      ],
+      "g": "Decurse at once"
+    }
+  },
+  "tim": [
+    {
+      "id": "intro",
+      "t0": 0.0,
+      "ph": [
+        [
+          0.85,
+          3.01,
+          "Sylvestris Canção do Crepúsculo e Stormwraith dividem uma barra de vida."
+        ],
+        [
+          3.01,
+          3.75,
+          "100 a 80%: só ela. 80 a 60%: ele. 60% até o fim: ela monta nele."
+        ],
+        [
+          3.94,
+          5.22,
+          "share one health pool."
+        ],
+        [
+          7.61,
+          9.12,
+          "her alone until 80%,"
+        ],
+        [
+          9.51,
+          11.14,
+          "depois nele até 60%,"
+        ]
+      ],
+      "se": [
+        [
+          0.85,
+          5.22,
+          "Sylvestris Canção do Crepúsculo e Stormwraith dividem uma barra de vida."
+        ],
+        [
+          5.8,
+          13.01,
+          "100 a 80%: só ela. 80 a 60%: ele. 60% até o fim: ela monta nele."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "pos",
+      "t0": 14.3,
+      "ph": [
+        [
+          15.58,
+          16.37,
+          "No pull, Stormwraith voa para longe."
+        ],
+        [
+          16.37,
+          17.64,
+          "Um tank vira ela para longe da raid. Outro tank e melee atrás dela."
+        ],
+        [
+          18.2,
+          20.78,
+          "Ranged e healers ~25 jardas atrás, 10 jardas separados."
+        ],
+        [
+          26.13,
+          27.6,
+          "a cerca de 25 metros de distância,"
+        ],
+        [
+          27.82,
+          28.62,
+          "10 yards apart."
+        ]
+      ],
+      "se": [
+        [
+          15.58,
+          17.64,
+          "No pull, Stormwraith voa para longe."
+        ],
+        [
+          18.2,
+          20.78,
+          "Um tank vira ela para longe da raid. Outro tank e melee atrás dela."
+        ],
+        [
+          21.27,
+          23.4,
+          "Ranged e healers ~25 jardas atrás, 10 jardas separados."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "rico",
+      "t0": 29.62,
+      "ph": [
+        [
+          30.59,
+          32.0,
+          "Ricochete ? um cast de 2 segundos em um jogador aleatério."
+        ],
+        [
+          32.37,
+          35.11,
+          "Pula para o jogador mais próximo a 10 jardas que ainda não foi atingido, ~850 cada."
+        ],
+        [
+          35.65,
+          39.03,
+          "A 10 jardas separados para depois de um ou dois. Pelo grupo melee acerta todos: curem."
+        ],
+        [
+          41.43,
+          42.19,
+          "Ten yards apart,"
+        ],
+        [
+          45.51,
+          46.46,
+          "it hits everyone,"
+        ]
+      ],
+      "se": [
+        [
+          30.59,
+          35.11,
+          "Ricochete ? um cast de 2 segundos em um jogador aleatério."
+        ],
+        [
+          35.65,
+          40.86,
+          "Pula para o jogador mais próximo a 10 jardas que ainda não foi atingido, ~850 cada."
+        ],
+        [
+          41.43,
+          43.94,
+          "A 10 jardas separados para depois de um ou dois. Pelo grupo melee acerta todos: curem."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "charged",
+      "t0": 48.58,
+      "ph": [
+        [
+          51.12,
+          53.73,
+          "Causa ~9.300 físico antes da armadura e empurra o tank ~10 jardas para três. Caminhe de volta direto para ela."
+        ],
+        [
+          54.13,
+          56.85,
+          "cerca de 9.300 de dano físico antes da armadura,"
+        ],
+        [
+          59.79,
+          60.97,
+          "Volte direto para ela."
+        ]
+      ],
+      "se": [
+        [
+          59.79,
+          60.97,
+          "Causa ~9.300 físico antes da armadura e empurra o tank ~10 jardas para três. Caminhe de volta direto para ela."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "rain",
+      "t0": 61.95,
+      "ph": [
+        [
+          62.88,
+          64.22,
+          "Chuva de Flechas acontece a luta inteira em um jogador: ~2.000 físico por segundo. Saia na hora."
+        ],
+        [
+          65.86,
+          67.38,
+          "Ranged e healers ficam espalhados a luta inteira; ninguém vai para o melee para dividir Salto ou Ricochete."
+        ],
+        [
+          70.86,
+          71.9,
+          "Step out at once."
+        ],
+        [
+          72.88,
+          73.22,
+          "At first,"
+        ],
+        [
+          75.5,
+          76.52,
+          "but from 80%,"
+        ]
+      ],
+      "se": [
+        [
+          62.88,
+          67.38,
+          "Chuva de Flechas acontece a luta inteira em um jogador: ~2.000 físico por segundo. Saia na hora."
+        ],
+        [
+          70.86,
+          71.9,
+          "Ranged e healers ficam espalhados a luta inteira; ninguém vai para o melee para dividir Salto ou Ricochete."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "grace",
+      "t0": 86.97,
+      "ph": [
+        [
+          87.95,
+          88.86,
+          "Aos 80% a Graça passa para ela: 99% menos dano, pare de bater nela."
+        ],
+        [
+          89.06,
+          90.57,
+          "Stormwraith pousa na hora. O tank dela pega ele, virado para longe da raid."
+        ],
+        [
+          91.06,
+          94.68,
+          "Todos mantém as mesmas posições. Ruptura: o tank dele sangra 10 segundos, a cada 11 segundos."
+        ],
+        [
+          94.88,
+          95.88,
+          "so stop hitting her."
+        ],
+        [
+          96.51,
+          98.01,
+          "O Espectro da Tempestade aterrissa imediatamente."
+        ],
+        [
+          101.03,
+          101.73,
+          "just like her."
+        ],
+        [
+          102.31,
+          104.04,
+          "Todos os outros mantêm os mesmos lugares."
+        ],
+        [
+          104.71,
+          105.9,
+          "A cada 11 segundos,"
+        ]
+      ],
+      "se": [
+        [
+          87.95,
+          90.57,
+          "Aos 80% a Graça passa para ela: 99% menos dano, pare de bater nela."
+        ],
+        [
+          91.06,
+          95.88,
+          "Stormwraith pousa na hora. O tank dela pega ele, virado para longe da raid."
+        ],
+        [
+          96.51,
+          98.01,
+          "Todos mantém as mesmas posições. Ruptura: o tank dele sangra 10 segundos, a cada 11 segundos."
+        ],
+        [
+          102.31,
+          104.04,
+          "Todos os outros mantêm os mesmos lugares."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "leap",
+      "t0": 109.38,
+      "ph": [
+        [
+          110.49,
+          111.7,
+          "Ele salta em um jogador aleatério."
+        ],
+        [
+          111.83,
+          114.1,
+          "Todos a 10 jardas levam ~2.000 Natureza e lentidão de 30% por 10 segundos."
+        ],
+        [
+          114.62,
+          120.2,
+          "A 10 jardas separados pega só um. Ele volta andando para o tank: tank, fique parado."
+        ],
+        [
+          120.73,
+          121.81,
+          "Ten yards apart,"
+        ],
+        [
+          125.38,
+          125.64,
+          "tank,"
+        ],
+        [
+          125.92,
+          126.97,
+          "stay where you are."
+        ]
+      ],
+      "se": [
+        [
+          110.49,
+          114.1,
+          "Ele salta em um jogador aleatério."
+        ],
+        [
+          114.62,
+          120.2,
+          "Todos a 10 jardas levam ~2.000 Natureza e lentidão de 30% por 10 segundos."
+        ],
+        [
+          120.73,
+          122.89,
+          "A 10 jardas separados pega só um. Ele volta andando para o tank: tank, fique parado."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "ruin",
+      "t0": 127.7,
+      "ph": [
+        [
+          128.82,
+          130.75,
+          "Ruína coloca uma maldição em 5 jogadores."
+        ],
+        [
+          130.89,
+          133.62,
+          "Após 15 segundos causa ~10.000 de Sombra, o que mata. Mages e druidas removem na hora."
+        ],
+        [
+          134.15,
+          135.25,
+          "Depois de 15 segundos"
+        ],
+        [
+          137.45,
+          138.05,
+          "which kills."
+        ]
+      ],
+      "se": [
+        [
+          128.82,
+          133.62,
+          "Ruína coloca uma maldição em 5 jogadores."
+        ],
+        [
+          134.15,
+          138.05,
+          "Após 15 segundos causa ~10.000 de Sombra, o que mata. Mages e druidas removem na hora."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "ride",
+      "t0": 141.96,
+      "ph": [
+        [
+          142.96,
+          144.0,
+          "Aos 60% a Graça dela cai e entra Aura de Relâmpago: ~190 Natureza a cada 2,5 segundos em 10 jardas dele."
+        ],
+        [
+          144.0,
+          145.44,
+          "Os dois kits ao mesmo tempo; pegue onde ela montar. Um tank nele; o outro segura ameaça dela."
+        ],
+        [
+          145.44,
+          146.38,
+          "Todo o resto fica no Stormwraith: vida compartilhada, cleaves acertam ela também. Dano ao longo do tempo e Sunder Armor nela também."
+        ],
+        [
+          146.82,
+          147.64,
+          "Her Grace drops."
+        ],
+        [
+          154.74,
+          156.14,
+          "Now both kits come at once."
+        ],
+        [
+          156.89,
+          157.76,
+          "Pick them up where she mounts,"
+        ],
+        [
+          159.4,
+          159.98,
+          "as before."
+        ],
+        [
+          160.76,
+          161.76,
+          "One tank keeps him."
+        ],
+        [
+          165.5,
+          167.12,
+          "Everyone else stays on Stormwraith."
+        ],
+        [
+          167.76,
+          168.42,
+          "Their health is shared,"
+        ],
+        [
+          169.68,
+          171.02,
+          "so cleaves hit her too."
+        ]
+      ],
+      "se": [
+        [
+          142.96,
+          146.38,
+          "Aos 60% a Graça dela cai e entra Aura de Relâmpago: ~190 Natureza a cada 2,5 segundos em 10 jardas dele."
+        ],
+        [
+          146.82,
+          147.64,
+          "Os dois kits ao mesmo tempo; pegue onde ela montar. Um tank nele; o outro segura ameaça dela."
+        ],
+        [
+          148.44,
+          153.94,
+          "Todo o resto fica no Stormwraith: vida compartilhada, cleaves acertam ela também. Dano ao longo do tempo e Sunder Armor nela também."
+        ],
+        [
+          154.74,
+          156.14,
+          "Now both kits come at once."
+        ],
+        [
+          160.76,
+          161.76,
+          "One tank keeps him."
+        ],
+        [
+          165.5,
+          167.12,
+          "Everyone else stays on Stormwraith."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "after",
+      "t0": 174.45,
+      "ph": [
+        [
+          174.7,
+          176.12,
+          "Por ~4 segundos após cada salto ela atira nos jogadores perto de onde pousaram."
+        ],
+        [
+          176.12,
+          177.38,
+          "Cure na hora; fiquem espalhados."
+        ],
+        [
+          181.09,
+          181.94,
+          "e mantenha as pernas afastadas."
+        ]
+      ],
+      "se": [
+        [
+          174.7,
+          179.53,
+          "Por ~4 segundos após cada salto ela atira nos jogadores perto de onde pousaram."
+        ],
+        [
+          179.98,
+          181.94,
+          "Cure na hora; fiquem espalhados."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "recap",
+      "t0": 182.46,
+      "ph": [
+        [
+          182.98,
+          184.07,
+          "Virem eles para longe da raid."
+        ],
+        [
+          184.83,
+          186.47,
+          "Ranged e healers 10 jardas separados, a luta inteira; saia da chuva."
+        ],
+        [
+          186.89,
+          187.53,
+          "Aos 80%: largue ela, pegue o Stormwraith. Remova toda maldição."
+        ],
+        [
+          188.11,
+          189.03,
+          "Aos 60%: um tank em cada; todos no Stormwraith; cure quem ele cair em cima."
+        ],
+        [
+          189.87,
+          190.57,
+          "At 80%,"
+        ],
+        [
+          190.92,
+          192.37,
+          "leave her and pick up Stormwraith."
+        ],
+        [
+          192.97,
+          193.93,
+          "Remove every curse."
+        ],
+        [
+          194.78,
+          195.53,
+          "At 60%,"
+        ],
+        [
+          197.25,
+          198.05,
+          "stay on Stormwraith,"
+        ],
+        [
+          198.05,
+          199.69,
+          "and heal whoever he lands on."
+        ]
+      ],
+      "se": [
+        [
+          182.98,
+          184.07,
+          "Virem eles para longe da raid."
+        ],
+        [
+          184.83,
+          187.53,
+          "Ranged e healers 10 jardas separados, a luta inteira; saia da chuva."
+        ],
+        [
+          188.11,
+          189.03,
+          "Aos 80%: largue ela, pegue o Stormwraith. Remova toda maldição."
+        ],
+        [
+          189.87,
+          192.37,
+          "Aos 60%: um tank em cada; todos no Stormwraith; cure quem ele cair em cima."
+        ],
+        [
+          192.97,
+          193.93,
+          "Remove every curse."
+        ]
+      ],
+      "w": []
+    }
+  ]
+}

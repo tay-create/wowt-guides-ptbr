@@ -1,0 +1,137 @@
+[
+  {
+    "i": 0,
+    "t": "Sonya Darkhallow",
+    "sub": "Three phases: Sonya, her Avatar, a burn",
+    "time": "0:00",
+    "li": [
+      "Three phases: <b>Sonya</b>, her <b>Avatar</b>, then a final burn",
+      "Tank her against a <b>wall</b>",
+      "Heal through her shadows; <b>two ranged out</b> for her knives"
+    ]
+  },
+  {
+    "i": 1,
+    "t": "Positions",
+    "sub": "Tanks back to the wall, two ranged out",
+    "time": "0:13",
+    "li": [
+      "Tanks: <b>back to the wall</b>. Her kick knocks the tank back",
+      "Two tanks; melee beside her",
+      "Healers and other ranged: <b>in melee range</b>",
+      "Only <b>two ranged</b> stand out, <span class=\"t\">13+ yd</span> from anyone"
+    ]
+  },
+  {
+    "i": 2,
+    "t": "Shadow Strike",
+    "sub": "A kick, then Shadow Strike: taunt after it",
+    "time": "0:29",
+    "li": [
+      "A kick, then <b>Shadow Strike</b> on her tank",
+      "About <span class=\"t\">2,000</span>, then <span class=\"t\">1,200</span> every <span class=\"t\">2 s</span>",
+      "<span class=\"t\">95%</span> less armor for <span class=\"t\">14 s</span>: the other tank <b>taunts</b>",
+      "Shadow damage: a resisted strike does nothing. Tanks get <b>Shadow Resistance Aura</b> and <b>Shadow Protection</b>"
+    ]
+  },
+  {
+    "i": 3,
+    "t": "Fan of Knives",
+    "sub": "Two ranged out take it",
+    "time": "0:57",
+    "li": [
+      "She blinks to a <b>random player out of melee</b>",
+      "<span class=\"t\">1 s</span> later: everyone close to her, about <span class=\"t\">1,800</span>",
+      "Then a bleed: <span class=\"t\">1,200</span> every <span class=\"t\">3 s</span> for <span class=\"t\">15 s</span>",
+      "Only two ranged out: <b>always one of them</b>, and only one caught",
+      "Heal the bleed"
+    ]
+  },
+  {
+    "i": 4,
+    "t": "Enveloping Shadows",
+    "sub": "Everyone takes damage for 22 s",
+    "time": "1:21",
+    "li": [
+      "At <span class=\"t\">75%</span>, <span class=\"t\">50%</span> and <span class=\"t\">25%</span> health, she vanishes into the shadows",
+      "Black beyond a few yards: everyone runs to the <b>tank</b>, just off the wall, and <b>stacks</b>",
+      "Everyone: about <span class=\"t\">140</span> a second for <span class=\"t\">22 s</span>",
+      "It hits everyone at once: <b>healer cooldowns</b> here"
+    ]
+  },
+  {
+    "i": 5,
+    "t": "Shadow Barrage",
+    "sub": "Move out together; keep the void zones in one clump",
+    "time": "1:46",
+    "li": [
+      "Traps in a grid across the whole room: <b>stay stacked</b>",
+      "She appears next to a player: a <span class=\"t\">3 s</span> cast, <span class=\"t\">3,500</span> within <span class=\"t\">10 yd</span> and a knock-back",
+      "<b>Move out together</b>, <span class=\"t\">10+ yd</span>, around the traps",
+      "Each leaves a void zone (about <span class=\"t\">500</span> a second): stack beside it so all three <b>clump</b>; next time, a new part of the room",
+      "A trap roots everyone within <span class=\"t\">2 yd</span> for <span class=\"t\">6 s</span>: use a freedom effect"
+    ]
+  },
+  {
+    "i": 6,
+    "t": "Mark of the Raven",
+    "sub": "Run the beam away from the raid",
+    "time": "2:30",
+    "li": [
+      "A Guardian Effigy casts at a player for <span class=\"t\">3 s</span>",
+      "A beam chases them for <span class=\"t\">10 s</span>: about <span class=\"t\">1,700</span> a second to anyone in it",
+      "The target runs it <b>away from everyone</b>",
+      "If Enveloping Shadows starts while you're out: run back <b>blind</b> to the raid's stack, where the healers can see you"
+    ]
+  },
+  {
+    "i": 7,
+    "t": "Avatar of Vengeance",
+    "sub": "Stun the Avatar after the taunt; all damage on it",
+    "time": "3:01",
+    "li": [
+      "After the <span class=\"t\">25%</span> Shadows, <b>keep hitting her</b>: the lower she goes, the shorter the burn",
+      "About <span class=\"t\">8 s</span> after its last Barrage, she calls her Avatar",
+      "While it lives, Sonya takes <span class=\"t\">99%</span> less damage, and keeps fighting",
+      "The <b>other tank</b> picks up the Avatar, back to the wall",
+      "Shadow Strike on Sonya's tank: the <b>Avatar tank taunts her</b> and holds both",
+      "<b>Save a stun</b>: stun the Avatar right after that taunt",
+      "All damage on the Avatar"
+    ]
+  },
+  {
+    "i": 8,
+    "t": "Spirits of Vengeance",
+    "sub": "They stop when the Avatar dies: kill it fast",
+    "time": "3:38",
+    "li": [
+      "Up to <span class=\"t\">7</span>, and they can't be hurt",
+      "Each bolts the closest player for about <span class=\"t\">900</span>",
+      "They stop when the Avatar dies: <b>kill it fast</b>, use defensives"
+    ]
+  },
+  {
+    "i": 9,
+    "t": "Assimilate",
+    "sub": "Stunned for 10 s: burn her",
+    "time": "3:59",
+    "li": [
+      "The spirits vanish",
+      "Sonya: stunned <span class=\"t\">10 s</span>, <span class=\"t\">15%</span> more damage taken",
+      "Burn her from about <span class=\"t\">20%</span>: kicks, knives and beams go on"
+    ]
+  },
+  {
+    "i": 10,
+    "t": "Resumo da luta",
+    "sub": "Back to the wall, two out, move together",
+    "time": "4:15",
+    "li": [
+      "Tanks back to the wall; taunt after every Shadow Strike",
+      "Two ranged out for the knives; heal through Enveloping Shadows",
+      "In the shadows: stack and move together around the traps",
+      "The beam away from the raid",
+      "After the last Shadows keep hitting her; then <b>save a stun for the Avatar</b>: kill it fast, then burn her"
+    ]
+  }
+]

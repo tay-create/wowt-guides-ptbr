@@ -1,0 +1,1006 @@
+{
+  "gid": "amethrax",
+  "dur": 109.22,
+  "tim": [
+    {
+      "id": "intro",
+      "t0": 0.0,
+      "ph": [
+        [
+          0.88,
+          3.26,
+          "Amethrax runs on a 61-second loop."
+        ],
+        [
+          3.8,
+          6.78,
+          "Each loop leaves two crystals that damage anyone near them,"
+        ],
+        [
+          7.09,
+          8.77,
+          "so the tanks move him along the wall."
+        ]
+      ],
+      "se": [
+        [
+          0.88,
+          3.26,
+          "Amethrax runs on a 61-second loop."
+        ],
+        [
+          3.8,
+          6.78,
+          "Each loop leaves two crystals that damage anyone near them,"
+        ],
+        [
+          7.09,
+          8.77,
+          "so the tanks move him along the wall."
+        ]
+      ]
+    },
+    {
+      "id": "pos",
+      "t0": 9.64,
+      "ph": [
+        [
+          10.49,
+          11.7,
+          "He needs two tanks."
+        ],
+        [
+          12.17,
+          14.43,
+          "The main tank holds him with their back to the wall,"
+        ],
+        [
+          14.61,
+          16.22,
+          "and everyone else stands behind him,"
+        ],
+        [
+          16.53,
+          19.21,
+          "ranged and healers 25 to 40 yards back."
+        ],
+        [
+          19.83,
+          20.86,
+          "With enough DPS,"
+        ],
+        [
+          20.93,
+          22.85,
+          "one paladin can solo-tank him,"
+        ],
+        [
+          23.08,
+          24.4,
+          "but two tanks is safer."
+        ]
+      ],
+      "se": [
+        [
+          10.49,
+          11.7,
+          "He needs two tanks."
+        ],
+        [
+          12.17,
+          14.43,
+          "The main tank holds him with their back to the wall,"
+        ],
+        [
+          14.61,
+          19.21,
+          "and everyone else stands behind him, ranged and healers 25 to 40 yards back."
+        ],
+        [
+          19.83,
+          24.4,
+          "With enough DPS, one paladin can solo-tank him, but two tanks is safer."
+        ]
+      ]
+    },
+    {
+      "id": "geode",
+      "t0": 25.14,
+      "ph": [
+        [
+          25.84,
+          28.2,
+          "At 6 seconds and again at 18,"
+        ],
+        [
+          28.51,
+          31.43,
+          "Geode Pulse hits the raid for about 900 Arcane,"
+        ],
+        [
+          31.64,
+          32.63,
+          "plus a DoT."
+        ],
+        [
+          33.24,
+          34.95,
+          "It's half the raid's damage taken:"
+        ],
+        [
+          35.37,
+          36.16,
+          "the healing check."
+        ]
+      ],
+      "se": [
+        [
+          25.84,
+          32.63,
+          "At 6 seconds and again at 18, Geode Pulse hits the raid for about 900 Arcane, plus a DoT."
+        ],
+        [
+          33.24,
+          36.16,
+          "It's half the raid's damage taken: the healing check."
+        ]
+      ],
+      "w": [
+        [
+          25.84,
+          26.0,
+          "At"
+        ],
+        [
+          26.08,
+          26.24,
+          "6"
+        ],
+        [
+          26.32,
+          26.8,
+          "seconds"
+        ],
+        [
+          26.88,
+          27.12,
+          "and"
+        ],
+        [
+          27.28,
+          27.44,
+          "again"
+        ],
+        [
+          27.48,
+          27.52,
+          "at"
+        ],
+        [
+          27.6,
+          28.48,
+          "18,"
+        ],
+        [
+          28.56,
+          28.88,
+          "Geode"
+        ],
+        [
+          28.96,
+          29.2,
+          "Pulse"
+        ],
+        [
+          29.32,
+          29.44,
+          "hits"
+        ],
+        [
+          29.48,
+          29.52,
+          "the"
+        ],
+        [
+          29.6,
+          29.84,
+          "raid"
+        ],
+        [
+          29.88,
+          29.92,
+          "for"
+        ],
+        [
+          30.0,
+          30.32,
+          "about"
+        ],
+        [
+          30.4,
+          30.56,
+          "900"
+        ],
+        [
+          30.64,
+          31.6,
+          "Arcane,"
+        ],
+        [
+          31.76,
+          31.92,
+          "plus"
+        ],
+        [
+          32.0,
+          32.04,
+          "a"
+        ],
+        [
+          32.08,
+          32.64,
+          "DoT."
+        ],
+        [
+          33.2,
+          33.44,
+          "It's"
+        ],
+        [
+          33.56,
+          33.68,
+          "half"
+        ],
+        [
+          33.76,
+          33.84,
+          "the"
+        ],
+        [
+          33.96,
+          34.16,
+          "raid's"
+        ],
+        [
+          34.32,
+          34.48,
+          "damage"
+        ],
+        [
+          34.56,
+          35.28,
+          "taken:"
+        ],
+        [
+          35.32,
+          35.36,
+          "the"
+        ],
+        [
+          35.44,
+          35.76,
+          "healing"
+        ],
+        [
+          35.84,
+          36.16,
+          "check."
+        ]
+      ]
+    },
+    {
+      "id": "attune",
+      "t0": 36.87,
+      "ph": [
+        [
+          37.63,
+          38.61,
+          "At 30 seconds,"
+        ],
+        [
+          38.78,
+          44.68,
+          "Amethyst Attunement spawns a big crystal next to him that deals about 500 Arcane per second to anyone near it."
+        ],
+        [
+          45.28,
+          47.94,
+          "The tank moves him about 25 yards along the wall,"
+        ],
+        [
+          48.02,
+          49.15,
+          "and everyone follows."
+        ]
+      ],
+      "se": [
+        [
+          37.63,
+          44.68,
+          "At 30 seconds, Amethyst Attunement spawns a big crystal next to him that deals about 500 Arcane per second to anyone near it."
+        ],
+        [
+          45.28,
+          49.15,
+          "The tank moves him about 25 yards along the wall, and everyone follows."
+        ]
+      ],
+      "w": [
+        [
+          37.63,
+          37.71,
+          "At"
+        ],
+        [
+          37.79,
+          38.03,
+          "30"
+        ],
+        [
+          38.11,
+          38.75,
+          "seconds,"
+        ],
+        [
+          38.83,
+          39.15,
+          "Amethyst"
+        ],
+        [
+          39.23,
+          39.63,
+          "Attunement"
+        ],
+        [
+          39.71,
+          40.03,
+          "spawns"
+        ],
+        [
+          40.15,
+          40.27,
+          "a"
+        ],
+        [
+          40.35,
+          40.43,
+          "big"
+        ],
+        [
+          40.51,
+          40.91,
+          "crystal"
+        ],
+        [
+          41.03,
+          41.15,
+          "next"
+        ],
+        [
+          41.19,
+          41.23,
+          "to"
+        ],
+        [
+          41.31,
+          41.39,
+          "him"
+        ],
+        [
+          41.47,
+          41.55,
+          "that"
+        ],
+        [
+          41.63,
+          41.79,
+          "deals"
+        ],
+        [
+          41.87,
+          42.19,
+          "about"
+        ],
+        [
+          42.27,
+          42.43,
+          "500"
+        ],
+        [
+          42.51,
+          43.15,
+          "Arcane"
+        ],
+        [
+          43.23,
+          43.31,
+          "per"
+        ],
+        [
+          43.39,
+          43.71,
+          "second"
+        ],
+        [
+          43.83,
+          43.95,
+          "to"
+        ],
+        [
+          44.03,
+          44.35,
+          "anyone"
+        ],
+        [
+          44.43,
+          44.59,
+          "near"
+        ],
+        [
+          44.67,
+          45.23,
+          "it."
+        ],
+        [
+          45.27,
+          45.31,
+          "The"
+        ],
+        [
+          45.39,
+          45.55,
+          "tank"
+        ],
+        [
+          45.63,
+          45.87,
+          "moves"
+        ],
+        [
+          45.91,
+          45.95,
+          "him"
+        ],
+        [
+          46.03,
+          46.27,
+          "about"
+        ],
+        [
+          46.35,
+          46.83,
+          "25"
+        ],
+        [
+          46.91,
+          47.15,
+          "yards"
+        ],
+        [
+          47.27,
+          47.39,
+          "along"
+        ],
+        [
+          47.43,
+          47.47,
+          "the"
+        ],
+        [
+          47.55,
+          47.95,
+          "wall,"
+        ],
+        [
+          48.03,
+          48.27,
+          "and"
+        ],
+        [
+          48.43,
+          48.59,
+          "everyone"
+        ],
+        [
+          48.67,
+          49.15,
+          "follows."
+        ]
+      ]
+    },
+    {
+      "id": "breaker",
+      "t0": 49.86,
+      "ph": [
+        [
+          50.73,
+          52.15,
+          "Crystal Breaker lands at 40,"
+        ],
+        [
+          52.29,
+          54.29,
+          "50 and 60 seconds:"
+        ],
+        [
+          54.39,
+          56.04,
+          "a tank buster on whoever's in front,"
+        ],
+        [
+          56.33,
+          58.65,
+          "about 3,900 with a knockback."
+        ],
+        [
+          59.18,
+          60.25,
+          "It's frontal only,"
+        ],
+        [
+          60.33,
+          61.63,
+          "so melee stay behind him."
+        ],
+        [
+          62.2,
+          64.07,
+          "The tanks taunt-swap after each one:"
+        ],
+        [
+          64.48,
+          64.81,
+          "A,"
+        ],
+        [
+          65.05,
+          65.42,
+          "B,"
+        ],
+        [
+          65.64,
+          66.1,
+          "then A."
+        ],
+        [
+          66.75,
+          67.17,
+          "Priests,"
+        ],
+        [
+          67.35,
+          69.13,
+          "shield the tank before each one."
+        ]
+      ],
+      "se": [
+        [
+          50.73,
+          58.65,
+          "Crystal Breaker lands at 40, 50 and 60 seconds: a tank buster on whoever's in front, about 3,900 with a knockback."
+        ],
+        [
+          59.18,
+          61.63,
+          "It's frontal only, so melee stay behind him."
+        ],
+        [
+          62.2,
+          66.1,
+          "The tanks taunt-swap after each one: A, B, then A."
+        ],
+        [
+          66.75,
+          69.13,
+          "Priests, shield the tank before each one."
+        ]
+      ],
+      "w": [
+        [
+          50.73,
+          50.89,
+          "Crystal"
+        ],
+        [
+          50.97,
+          51.21,
+          "Breaker"
+        ],
+        [
+          51.29,
+          51.53,
+          "lands"
+        ],
+        [
+          51.65,
+          51.77,
+          "at"
+        ],
+        [
+          51.89,
+          52.33,
+          "40,"
+        ],
+        [
+          52.37,
+          52.65,
+          "50"
+        ],
+        [
+          52.81,
+          53.05,
+          "and"
+        ],
+        [
+          53.17,
+          53.37,
+          "60"
+        ],
+        [
+          53.45,
+          54.17,
+          "seconds:"
+        ],
+        [
+          54.25,
+          54.33,
+          "a"
+        ],
+        [
+          54.41,
+          54.65,
+          "tank"
+        ],
+        [
+          54.73,
+          55.05,
+          "buster"
+        ],
+        [
+          55.13,
+          55.21,
+          "on"
+        ],
+        [
+          55.29,
+          55.61,
+          "whoever's"
+        ],
+        [
+          55.65,
+          55.69,
+          "in"
+        ],
+        [
+          55.77,
+          56.25,
+          "front,"
+        ],
+        [
+          56.33,
+          56.57,
+          "about"
+        ],
+        [
+          56.65,
+          57.85,
+          "3,900"
+        ],
+        [
+          57.93,
+          58.01,
+          "with"
+        ],
+        [
+          58.09,
+          58.13,
+          "a"
+        ],
+        [
+          58.17,
+          59.13,
+          "knockback."
+        ],
+        [
+          59.17,
+          59.37,
+          "It's"
+        ],
+        [
+          59.49,
+          59.77,
+          "frontal"
+        ],
+        [
+          59.85,
+          60.25,
+          "only,"
+        ],
+        [
+          60.33,
+          60.41,
+          "so"
+        ],
+        [
+          60.49,
+          60.81,
+          "melee"
+        ],
+        [
+          60.89,
+          61.05,
+          "stay"
+        ],
+        [
+          61.17,
+          61.45,
+          "behind"
+        ],
+        [
+          61.53,
+          62.17,
+          "him."
+        ],
+        [
+          62.21,
+          62.25,
+          "The"
+        ],
+        [
+          62.33,
+          62.65,
+          "tanks"
+        ],
+        [
+          62.73,
+          63.29,
+          "taunt-swap"
+        ],
+        [
+          63.41,
+          63.53,
+          "after"
+        ],
+        [
+          63.61,
+          63.77,
+          "each"
+        ],
+        [
+          63.85,
+          64.49,
+          "one:"
+        ],
+        [
+          64.57,
+          64.81,
+          "A,"
+        ],
+        [
+          65.13,
+          65.61,
+          "B,"
+        ],
+        [
+          65.69,
+          65.77,
+          "then"
+        ],
+        [
+          65.93,
+          66.17,
+          "A."
+        ],
+        [
+          66.73,
+          67.37,
+          "Priests,"
+        ],
+        [
+          67.45,
+          67.69,
+          "shield"
+        ],
+        [
+          67.73,
+          67.77,
+          "the"
+        ],
+        [
+          67.85,
+          68.09,
+          "tank"
+        ],
+        [
+          68.25,
+          68.41,
+          "before"
+        ],
+        [
+          68.49,
+          68.57,
+          "each"
+        ],
+        [
+          68.73,
+          69.13,
+          "one."
+        ]
+      ]
+    },
+    {
+      "id": "expulsion",
+      "t0": 69.76,
+      "ph": [
+        [
+          70.49,
+          71.33,
+          "At 1:01,"
+        ],
+        [
+          71.52,
+          74.59,
+          "Amethyst Expulsion spawns a second crystal where he stands."
+        ],
+        [
+          75.13,
+          77.09,
+          "Move him another 30 to 40 yards,"
+        ],
+        [
+          77.19,
+          78.82,
+          "the same direction as before,"
+        ],
+        [
+          78.88,
+          80.09,
+          "so the crystals stay behind you."
+        ]
+      ],
+      "se": [
+        [
+          70.49,
+          74.59,
+          "At 1:01, Amethyst Expulsion spawns a second crystal where he stands."
+        ],
+        [
+          75.13,
+          77.09,
+          "Move him another 30 to 40 yards,"
+        ],
+        [
+          77.19,
+          80.09,
+          "the same direction as before, so the crystals stay behind you."
+        ]
+      ]
+    },
+    {
+      "id": "loop",
+      "t0": 80.78,
+      "ph": [
+        [
+          81.49,
+          82.63,
+          "Then the loop repeats:"
+        ],
+        [
+          83.04,
+          83.92,
+          "Geode Pulses,"
+        ],
+        [
+          84.11,
+          84.65,
+          "a crystal,"
+        ],
+        [
+          84.93,
+          85.74,
+          "three Breakers,"
+        ],
+        [
+          85.96,
+          86.74,
+          "another crystal."
+        ],
+        [
+          87.31,
+          88.84,
+          "The crystals never despawn,"
+        ],
+        [
+          88.88,
+          89.96,
+          "so the room fills up:"
+        ],
+        [
+          90.39,
+          91.38,
+          "a soft enrage."
+        ],
+        [
+          91.87,
+          93.41,
+          "Never stand near an old one."
+        ]
+      ],
+      "se": [
+        [
+          81.49,
+          86.74,
+          "Then the loop repeats: Geode Pulses, a crystal, three Breakers, another crystal."
+        ],
+        [
+          87.31,
+          91.38,
+          "The crystals never despawn, so the room fills up: a soft enrage."
+        ],
+        [
+          91.87,
+          93.41,
+          "Never stand near an old one."
+        ]
+      ]
+    },
+    {
+      "id": "recap",
+      "t0": 93.66,
+      "ph": [
+        [
+          96.66,
+          97.23,
+          "Behind him,"
+        ],
+        [
+          97.45,
+          98.27,
+          "back to the wall."
+        ],
+        [
+          98.74,
+          99.86,
+          "Heal through the Pulses."
+        ],
+        [
+          100.28,
+          101.92,
+          "Taunt-swap on every Breaker."
+        ],
+        [
+          102.41,
+          104.1,
+          "Move him away from every crystal,"
+        ],
+        [
+          104.22,
+          106.0,
+          "and kill him before they fill the room."
+        ]
+      ],
+      "se": [
+        [
+          96.66,
+          98.27,
+          "Behind him, back to the wall."
+        ],
+        [
+          98.74,
+          99.86,
+          "Heal through the Pulses."
+        ],
+        [
+          100.28,
+          101.92,
+          "Taunt-swap on every Breaker."
+        ],
+        [
+          102.41,
+          106.0,
+          "Move him away from every crystal, and kill him before they fill the room."
+        ]
+      ]
+    }
+  ]
+}

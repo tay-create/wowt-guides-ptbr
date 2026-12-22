@@ -1,0 +1,691 @@
+{
+  "gid": "khalith",
+  "meta": {
+    "name": "Khalith, a Tecedora do Pavor",
+    "tab": "Khalith",
+    "order": "Duas aranhas",
+    "face": "img/khalith/khalith-face.png",
+    "subtitle": "Profundezas do Barrow",
+    "gate_line": "Duas aranhas, uma morte, passo a passo",
+    "end_title": "Essa é a Khalith",
+    "end_line": "Tanke o Arrax parado, puxe a Khalith passando pelo melee, mantenha-a lenta, dissipe o Blight.",
+    "foot": "",
+    "biome": [
+      "Pântano",
+      "Subterrâneo"
+    ],
+    "av": "805fc7ccca"
+  },
+  "steps": [
+    {
+      "t": "Khalith, a Tecedora do Pavor",
+      "sub": "Profundezas do Barrow",
+      "short": "Duas aranhas, uma morte",
+      "li": [
+        "<b>Arrax, a Cria-teia</b>: a grande, tanqueada parada",
+        "<b>Khalith</b>: persegue um jogador por vez",
+        "Mate as duas <b>juntas</b>"
+      ]
+    },
+    {
+      "t": "Posições",
+      "sub": "O pull",
+      "short": "Tank no Arrax, ranged ao sul",
+      "li": [
+        "Um tank segura o <b>Arrax</b> onde ela está",
+        "Melee no Arrax",
+        "Ranged e healers 25–35 yd ao sul"
+      ]
+    },
+    {
+      "t": "Fixar",
+      "sub": "0:00, depois a cada 21 s, por 20 s",
+      "short": "Ela persegue um jogador: puxe pelo melee",
+      "li": [
+        "Cast de 1 s, depois ela persegue um jogador por 20 s",
+        "Pode ser qualquer um, até o tank; ela ignora ameaça",
+        "Fixado: <b>puxe ela passando pelo Arrax e pelo melee</b>",
+        "Fixado no meleeé Só dê um passinho para o lado"
+      ]
+    },
+    {
+      "t": "Mantenha ela lenta",
+      "sub": "A luta inteira, um jogador responsável",
+      "short": "Lenta, ela nunca te alcança",
+      "li": [
+        "Hamstring, Crippling Poison, Frost Shock, Wing Clip",
+        "<b>Um jogador</b> cuida disso: nunca deixe cair",
+        "Sem slow, ela alcança o alvo"
+      ]
+    },
+    {
+      "t": "Forca Enrolada",
+      "sub": "Se ela te alcançar",
+      "short": "Uma teia: tirem a pessoa",
+      "li": [
+        "Alcançado: preso em uma teia, <b>não pode agir</b>",
+        "Todos perto quebram a teia juntos",
+        "Liberte primeiro, depois volte para o Arrax"
+      ]
+    },
+    {
+      "t": "Perfuração Terrível",
+      "sub": "0:11, depois a cada ~15 s, cast de 2 s",
+      "short": "Pancada forte no tank",
+      "li": [
+        "~2.200 físico no tank",
+        "Cast de 2 s: escudo ou cooldown em cada uma",
+        "10% de todo o dano"
+      ]
+    },
+    {
+      "t": "Praga Ruinosa",
+      "sub": "0:20, depois a cada 25,5 s, em todos",
+      "short": "Dano na raid, depois veneno: dissipe",
+      "li": [
+        "~1.700 de Natureza em todos, depois ~260 a cada 3 s",
+        "<b>Dissipe o veneno</b> rápido, ou use um antídoto barato",
+        "57% de todo o dano; pior em cima de um Pierce"
+      ]
+    },
+    {
+      "t": "Mate as duas juntas",
+      "sub": "Com segundos de diferença, ou a outra enfurece",
+      "short": "As duas caem com poucos segundos de diferença",
+      "li": [
+        "Uma morre: a outra <b>enfurece</b> ~10 s depois",
+        "Arrax tem mais vida: a maior parte do dano nela",
+        "Melee cleave a Khalith quando ela passar",
+        "Derrube <b>as duas</b> com poucos segundos de diferença"
+      ]
+    },
+    {
+      "t": "Resumo da luta",
+      "sub": "Duas aranhas, uma morte",
+      "short": "Kite, slow, teias, dissipe",
+      "li": [
+        "Tanke o Arrax parado; kite a Khalith passando pelo melee",
+        "Mantenha a Khalith lenta; quebre as teias",
+        "Dissipe a Praga; mate as duas juntas"
+      ]
+    }
+  ],
+  "tips": {
+    "img/khalith/fixate.jpg": {
+      "n": "Fixate",
+      "rows": [
+        [
+          "1 sec cast",
+          "200 yd range"
+        ]
+      ],
+      "d": null,
+      "au": [
+        {
+          "lb": "Debuff",
+          "n": "Fixate",
+          "d": "Fixated.",
+          "rm": "20 seconds remaining"
+        }
+      ],
+      "g": "She chases one player: kite her through the melee"
+    },
+    "img/khalith/gallows.jpg": {
+      "n": "Coiled Gallows",
+      "rows": [
+        [
+          "4 sec cast",
+          "20 yd range"
+        ]
+      ],
+      "d": "Traps the target in a web.",
+      "au": [
+        {
+          "lb": "Debuff",
+          "n": "Coiled Gallows",
+          "d": "Immobilized."
+        }
+      ],
+      "g": "A web: break them out"
+    },
+    "img/khalith/pierce.jpg": {
+      "n": "Dreadful Pierce",
+      "rows": [
+        [
+          "2 sec cast",
+          "10 yd range"
+        ]
+      ],
+      "d": "Deals about 2,200 Physical damage to the primary target.",
+      "g": "A big hit on the tank"
+    },
+    "img/khalith/blight.jpg": {
+      "n": "Ruinous Blight",
+      "rows": [
+        [
+          "Instant",
+          "200 yd range"
+        ]
+      ],
+      "d": "Inflicts about 1,700 Nature damage to all players within 200 yds, applying an aura that inflicts about 260 Nature damage every 3 sec.",
+      "au": [
+        {
+          "lb": "Debuff",
+          "n": "Ruinous Blight",
+          "d": "Inflicting about 260 Nature damage every 3 sec.",
+          "ty": "Poison",
+          "rm": "15 seconds remaining"
+        }
+      ],
+      "g": "Raid hit, then poison: dispel"
+    }
+  },
+  "tim": [
+    {
+      "id": "intro",
+      "t0": 0.0,
+      "ph": [
+        [
+          0.86,
+          3.0,
+          "Khalith, a Tecedora do Pavor, luta junto de Arrax, a Cria-teia."
+        ],
+        [
+          3.43,
+          4.63,
+          "O Arrax fica parado no lugar, tanqueado."
+        ],
+        [
+          4.77,
+          5.5,
+          "A Khalith persegue um jogador por vez — é ela que se move."
+        ],
+        [
+          5.82,
+          6.39,
+          "Matem as duas juntas."
+        ],
+        [
+          6.62,
+          8.35,
+          "who fixates one player at a time."
+        ],
+        [
+          8.94,
+          10.31,
+          "They have to die together."
+        ]
+      ],
+      "se": [
+        [
+          0.86,
+          3.0,
+          "Khalith, a Tecedora do Pavor, luta junto de Arrax, a Cria-teia."
+        ],
+        [
+          3.43,
+          8.35,
+          "O Arrax fica parado no lugar, tanqueado."
+        ],
+        [
+          8.94,
+          10.31,
+          "A Khalith persegue um jogador por vez — é ela que se move."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "pos",
+      "t0": 11.54,
+      "ph": [
+        [
+          12.78,
+          14.69,
+          "Um tank segura o Arrax onde ela está."
+        ],
+        [
+          14.78,
+          15.91,
+          "Melee fica no Arrax."
+        ],
+        [
+          16.41,
+          19.53,
+          "Ranged e healers ficam 25 a 35 jardas ao sul."
+        ]
+      ],
+      "se": [
+        [
+          12.78,
+          15.91,
+          "Um tank segura o Arrax onde ela está."
+        ],
+        [
+          16.41,
+          19.53,
+          "Melee fica no Arrax."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "fixate",
+      "t0": 20.66,
+      "ph": [
+        [
+          21.83,
+          22.43,
+          "No pull, e depois a cada 21 segundos, a Khalith lança Fixar."
+        ],
+        [
+          22.6,
+          24.17,
+          "Depois de um cast de 1 segundo ela persegue um jogador por 20 segundos."
+        ],
+        [
+          24.44,
+          27.43,
+          "Pode ser qualquer um, até o tank, e ela ignora ameaça."
+        ],
+        [
+          27.96,
+          29.12,
+          "Se for fixado, puxe a Khalith passando pelo Arrax e pelo melee para ela levar cleave."
+        ],
+        [
+          29.19,
+          30.17,
+          "Se você for fixado no melee, só dê um passinho para o lado."
+        ],
+        [
+          30.72,
+          32.7,
+          "She ignores threat and can pick anyone,"
+        ],
+        [
+          33.01,
+          33.75,
+          "o tanque também."
+        ],
+        [
+          34.34,
+          35.23,
+          "Se você for fixado,"
+        ],
+        [
+          37.48,
+          38.37,
+          "so she takes cleave."
+        ]
+      ],
+      "se": [
+        [
+          21.83,
+          24.17,
+          "No pull, e depois a cada 21 segundos, a Khalith lança Fixar."
+        ],
+        [
+          24.44,
+          27.43,
+          "Depois de um cast de 1 segundo ela persegue um jogador por 20 segundos."
+        ],
+        [
+          27.96,
+          30.17,
+          "Pode ser qualquer um, até o tank, e ela ignora ameaça."
+        ],
+        [
+          30.72,
+          33.75,
+          "Se for fixado, puxe a Khalith passando pelo Arrax e pelo melee para ela levar cleave."
+        ],
+        [
+          34.34,
+          38.37,
+          "Se você for fixado no melee, só dê um passinho para o lado."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "slow",
+      "t0": 41.74,
+      "ph": [
+        [
+          42.89,
+          43.67,
+          "Mantenha a Khalith lenta a luta inteira."
+        ],
+        [
+          44.13,
+          44.76,
+          "Hamstring, Crippling Poison, Frost Shock, Wing Clip — qualquer slow serve."
+        ],
+        [
+          44.88,
+          45.84,
+          "Um jogador fica responsável por isso. Nunca deixe cair."
+        ],
+        [
+          45.88,
+          46.54,
+          "Se ela não estiver lenta, alcança o alvo."
+        ],
+        [
+          46.67,
+          47.19,
+          "Wing Clip."
+        ],
+        [
+          49.47,
+          49.94,
+          "Slowed,"
+        ],
+        [
+          50.08,
+          51.23,
+          "she can't catch her target."
+        ]
+      ],
+      "se": [
+        [
+          42.89,
+          47.19,
+          "Mantenha a Khalith lenta a luta inteira."
+        ],
+        [
+          47.68,
+          48.95,
+          "Hamstring, Crippling Poison, Frost Shock, Wing Clip — qualquer slow serve."
+        ],
+        [
+          49.47,
+          51.23,
+          "Um jogador fica responsável por isso. Nunca deixe cair."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "gallows",
+      "t0": 52.29,
+      "ph": [
+        [
+          53.35,
+          54.17,
+          "Se a Khalith alcança o alvo, ela usa Forca Enrolada."
+        ],
+        [
+          54.44,
+          55.93,
+          "O jogador fica preso em uma teia e não pode agir."
+        ],
+        [
+          55.99,
+          56.67,
+          "Todos que estiverem perto precisam quebrar a teia juntos."
+        ],
+        [
+          57.14,
+          59.08,
+          "Libertem a pessoa primeiro e depois voltem para o Arrax."
+        ]
+      ],
+      "se": [
+        [
+          53.35,
+          56.67,
+          "Se a Khalith alcança o alvo, ela usa Forca Enrolada."
+        ],
+        [
+          57.14,
+          60.46,
+          "O jogador fica preso em uma teia e não pode agir."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "pierce",
+      "t0": 61.51,
+      "ph": [
+        [
+          62.53,
+          63.64,
+          "Aos 11 segundos, e depois a cada 15 segundos, o Arrax lança Perfuração Terrível, um cast de 2 segundos."
+        ],
+        [
+          63.86,
+          65.34,
+          "Causa cerca de 2.200 de dano físico no tank."
+        ],
+        [
+          65.69,
+          68.11,
+          "É 10% de todo o dano da luta, então use escudo ou cooldown em cada uma."
+        ],
+        [
+          72.13,
+          72.39,
+          "Tank,"
+        ]
+      ],
+      "se": [
+        [
+          62.53,
+          71.48,
+          "Aos 11 segundos, e depois a cada 15 segundos, o Arrax lança Perfuração Terrível, um cast de 2 segundos."
+        ],
+        [
+          72.13,
+          75.17,
+          "Causa cerca de 2.200 de dano físico no tank."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "blight",
+      "t0": 76.18,
+      "ph": [
+        [
+          77.24,
+          78.24,
+          "Aos 20 segundos, e depois a cada 25,5 segundos, o Arrax lança Praga Ruinosa."
+        ],
+        [
+          78.39,
+          80.14,
+          "Causa cerca de 1.700 de dano de Natureza em todos, e depois um veneno que causa cerca de 260 a cada 3 segundos."
+        ],
+        [
+          80.54,
+          85.67,
+          "Dissipe o veneno rápido, ou use um antídoto barato."
+        ],
+        [
+          85.74,
+          86.85,
+          "É 57% de todo o dano da luta e é o pior momento em cima de um Pierce."
+        ],
+        [
+          86.99,
+          88.33,
+          "or use a cheap anti-venom."
+        ]
+      ],
+      "se": [
+        [
+          77.24,
+          85.67,
+          "Aos 20 segundos, e depois a cada 25,5 segundos, o Arrax lança Praga Ruinosa."
+        ],
+        [
+          85.74,
+          88.33,
+          "Causa cerca de 1.700 de dano de Natureza em todos, e depois um veneno que causa cerca de 260 a cada 3 segundos."
+        ],
+        [
+          88.82,
+          90.9,
+          "Dissipe o veneno rápido, ou use um antídoto barato."
+        ],
+        [
+          91.48,
+          94.28,
+          "É 57% de todo o dano da luta e é o pior momento em cima de um Pierce."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "together",
+      "t0": 95.11,
+      "ph": [
+        [
+          96.15,
+          97.61,
+          "As duas precisam morrer com poucos segundos de diferença."
+        ],
+        [
+          97.75,
+          99.99,
+          "Se uma morrer, a outra enfurece cerca de 10 segundos depois."
+        ],
+        [
+          100.6,
+          102.97,
+          "O Arrax tem mais vida, então a maior parte do dano fica nela."
+        ],
+        [
+          103.22,
+          105.16,
+          "Melee dá cleave na Khalith quando ela passar."
+        ],
+        [
+          105.25,
+          106.43,
+          "Derrube as duas com poucos segundos de diferença."
+        ],
+        [
+          107.0,
+          107.52,
+          "Either way,"
+        ],
+        [
+          107.7,
+          108.19,
+          "it's a wipe."
+        ],
+        [
+          108.79,
+          109.87,
+          "Arrax has more health,"
+        ],
+        [
+          109.92,
+          111.66,
+          "so most DPS goes on her,"
+        ]
+      ],
+      "se": [
+        [
+          96.15,
+          99.99,
+          "As duas precisam morrer com poucos segundos de diferença."
+        ],
+        [
+          100.6,
+          102.97,
+          "Se uma morrer, a outra enfurece cerca de 10 segundos depois."
+        ],
+        [
+          103.22,
+          106.43,
+          "O Arrax tem mais vida, então a maior parte do dano fica nela."
+        ],
+        [
+          107.0,
+          108.19,
+          "Melee dá cleave na Khalith quando ela passar."
+        ],
+        [
+          108.79,
+          111.66,
+          "Derrube as duas com poucos segundos de diferença."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "recap",
+      "t0": 117.25,
+      "ph": [
+        [
+          120.25,
+          121.52,
+          "Tanke o Arrax parado. Puxe a Khalith passando pelo melee."
+        ],
+        [
+          121.97,
+          122.66,
+          "Mantenha a Khalith lenta. Quebre as teias."
+        ],
+        [
+          122.94,
+          124.33,
+          "Dissipe a Praga. Mate as duas juntas."
+        ],
+        [
+          124.72,
+          125.48,
+          "Keep her slowed."
+        ],
+        [
+          126.0,
+          126.71,
+          "Break webs,"
+        ],
+        [
+          126.8,
+          127.72,
+          "e dissipar a Praga."
+        ],
+        [
+          128.17,
+          129.28,
+          "Kill both together."
+        ]
+      ],
+      "se": [
+        [
+          120.25,
+          121.52,
+          "Tanke o Arrax parado. Puxe a Khalith passando pelo melee."
+        ],
+        [
+          121.97,
+          124.33,
+          "Mantenha a Khalith lenta. Quebre as teias."
+        ],
+        [
+          124.72,
+          125.48,
+          "Dissipe a Praga. Mate as duas juntas."
+        ],
+        [
+          126.0,
+          127.72,
+          "Quebre as teias e dissipe a Praga."
+        ],
+        [
+          128.17,
+          129.28,
+          "Kill both together."
+        ]
+      ],
+      "w": []
+    }
+  ]
+}

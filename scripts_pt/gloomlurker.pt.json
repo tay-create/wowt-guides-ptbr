@@ -1,0 +1,597 @@
+{
+  "gid": "gloomlurker",
+  "meta": {
+    "name": "Velho Espreita-sombras",
+    "tab": "Espreita-sombras",
+    "order": "Horrores da névoa",
+    "face": "img/gloomlurker/boss-face.png",
+    "subtitle": "Cume Hyjal, Sub-bosque",
+    "gate_line": "O Foglurker, lamentos, Horrores e pancada, passo a passo",
+    "end_title": "Esse é o Velho Espreita-sombras",
+    "end_line": "Tanke na parede, segure o Foglurker, cure os lamentos, mate cada Horror.",
+    "foot": "",
+    "biome": [
+      "Floresta",
+      "Montanha"
+    ],
+    "av": "0370504f14"
+  },
+  "steps": [
+    {
+      "t": "Velho Espreita-sombras",
+      "sub": "Cume Hyjal, Sub-bosque",
+      "short": "Foglurker, lamentos, Horrores, pancada",
+      "li": [
+        "Um <b>Foglurker</b> aparece cedo na luta",
+        "<b>Lamento Horrível</b> na raid",
+        "Um <b>Horror</b> a cada 44 s",
+        "<b>Golpe Lamentoso</b> empurra o tank para trás"
+      ]
+    },
+    {
+      "t": "Posições",
+      "sub": "O pull",
+      "short": "Tank principal na parede; raid empilhada atrás",
+      "li": [
+        "Tank principal: com uma parede ou encosta nas costas",
+        "Ele fica virado para longe da raid",
+        "Todo o resto empilha atrás dele: a névoa esconde quem não estiver perto"
+      ]
+    },
+    {
+      "t": "O Foglurker",
+      "sub": "Cedo na luta",
+      "short": "Um off-tank segura a luta inteira",
+      "li": [
+        "Ele aparece cedo na luta",
+        "Um <b>off-tank</b> pega ele e tanka o resto da luta",
+        "O off-tank pode procurar os Horrores levando ele junto",
+        "<b>Não ataque ele</b>: guarde dano para os Horrores"
+      ]
+    },
+    {
+      "t": "Lamento Horrível",
+      "sub": "~0:18, depois a cada ~18 s",
+      "short": "Acerta todos em 30 yd",
+      "li": [
+        "~1.000 em todos dentro de 30 yd",
+        "Acerta a raid inteira",
+        "Healers: mantenham todos cheios entre os lamentos"
+      ]
+    },
+    {
+      "t": "Suplicar às Brumas",
+      "sub": "0:33, depois a cada 44 s",
+      "short": "Off-tank acha e marca; matem",
+      "li": [
+        "Um <b>Horror</b> em um ponto aleatório; ele não se move; <b>Agonia Retorcida</b> a cada 3 s",
+        "O <b>off-tank</b> vai procurar e <b>marca</b> (marcador ou ping): todos trocam",
+        "Mantenha o tank principal marcado também",
+        "<b>Dois healers</b> ficam com o tank principal; todos os outros matam"
+      ]
+    },
+    {
+      "t": "Névoa Renovadora",
+      "sub": "Horror a 30 yd dele",
+      "short": "Arraste o boss para longe",
+      "li": [
+        "Cura o Horror ~5.600 por segundo",
+        "Um Horror tão perto demora muito mais para morrer",
+        "Tank arrasta o boss para fora do alcance primeiro"
+      ]
+    },
+    {
+      "t": "Golpe Lamentoso",
+      "sub": "0:35, depois a cada 35 s",
+      "short": "Empurrão: tank numa parede",
+      "li": [
+        "Empurra o tank para trás, até 40 yd em área aberta",
+        "Parede nas costas: ele mal se move",
+        "Sem perda de ameaça por enquanto: <b>sem taunt</b>"
+      ]
+    },
+    {
+      "t": "O ciclo",
+      "sub": "Sem enrage",
+      "short": "Horrores em 1:17, 2:01, 2:44",
+      "li": [
+        "Horrores em 1:17, 2:01, 2:44",
+        "Lamento a cada ~18 s, Golpe a cada 35 s",
+        "Sem enrage"
+      ]
+    },
+    {
+      "t": "Resumo da luta",
+      "sub": "Resumo",
+      "short": "Parede, Foglurker, lamentos, marque, Horrores",
+      "li": [
+        "Tankeie contra uma parede",
+        "Um off-tank segura o Foglurker e procura cada Horror",
+        "Marque o tank principal e cada Horror",
+        "Dois healers ficam; o resto mata cada Horror",
+        "Tire o boss de perto de um Horror próximo"
+      ]
+    }
+  ],
+  "tips": {
+    "img/gloomlurker/wail.jpg": {
+      "n": "Gruesome Wail",
+      "rows": [
+        [
+          "Instant",
+          "30 yd range"
+        ]
+      ],
+      "d": "Inflicts about 1,000 Physical damage to all players within 30 yds.",
+      "g": "Hits everyone within 30 yd"
+    },
+    "img/gloomlurker/beseech.jpg": {
+      "n": "Beseech the Mists",
+      "rows": [
+        [
+          "3 sec cast",
+          "50 yd range"
+        ]
+      ],
+      "d": "Summons a Mist-Forgotten Horror at a random location.",
+      "g": "Off-tank finds and marks it; kill it"
+    },
+    "img/gloomlurker/fog.jpg": {
+      "n": "Renewing Fog",
+      "rows": [
+        [
+          "Instant",
+          ""
+        ]
+      ],
+      "d": "Heals for 10% of maximum health every 1 sec as long as Old Gloomlurker is near.",
+      "au": [
+        {
+          "lb": "Buff",
+          "n": "Renewing Fog",
+          "d": "Healing for 10% of maximum health every 1 sec."
+        }
+      ],
+      "g": "Drag him away from it"
+    },
+    "img/gloomlurker/blow.jpg": {
+      "n": "Mournful Blow",
+      "rows": [
+        [
+          "Instant",
+          "15 yd range"
+        ]
+      ],
+      "d": null,
+      "g": "Knockback: tank on a wall"
+    }
+  },
+  "tim": [
+    {
+      "id": "intro",
+      "t0": 0.0,
+      "ph": [
+        [
+          0.45,
+          3.47,
+          "O Velho Espreita-sombras luta acompanhado de um Foglurker que aparece cedo na luta."
+        ],
+        [
+          4.16,
+          5.09,
+          "Ele causa Lamento Horrível na raid, invoca um Horror a cada 44 segundos e usa Golpe Lamentoso que empurra o tank."
+        ]
+      ],
+      "se": [
+        [
+          0.45,
+          3.47,
+          "O Velho Espreita-sombras luta acompanhado de um Foglurker que aparece cedo na luta."
+        ],
+        [
+          4.16,
+          8.03,
+          "Ele causa Lamento Horrível na raid, invoca um Horror a cada 44 segundos e usa Golpe Lamentoso que empurra o tank."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "pos",
+      "t0": 11.5,
+      "ph": [
+        [
+          12.05,
+          13.16,
+          "O tank principal fica com uma parede ou encosta nas costas."
+        ],
+        [
+          13.78,
+          16.06,
+          "O boss vira para longe da raid."
+        ],
+        [
+          16.44,
+          17.72,
+          "Todo o resto empilha atrás dele: a névoa esconde quem não estiver perto."
+        ],
+        [
+          18.5,
+          20.28,
+          "Todos os outros se agrupam perto, atrás dele:"
+        ],
+        [
+          20.84,
+          22.52,
+          "a névoa esconde qualquer coisa que não esteja perto,"
+        ]
+      ],
+      "se": [
+        [
+          12.05,
+          13.16,
+          "O tank principal fica com uma parede ou encosta nas costas."
+        ],
+        [
+          13.78,
+          16.06,
+          "O boss vira para longe da raid."
+        ],
+        [
+          16.44,
+          17.72,
+          "Todo o resto empilha atrás dele: a névoa esconde quem não estiver perto."
+        ],
+        [
+          18.5,
+          20.28,
+          "Todos os outros se agrupam perto, atrás dele:"
+        ],
+        [
+          20.84,
+          22.52,
+          "a névoa esconde qualquer coisa que não esteja perto,"
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "fog_add",
+      "t0": 25.56,
+      "ph": [
+        [
+          26.35,
+          28.19,
+          "O Foglurker aparece cedo na luta."
+        ],
+        [
+          30.12,
+          31.49,
+          "Não ataque o Foglurker: guarde dano para os Horrores."
+        ],
+        [
+          34.65,
+          35.91,
+          "dragging the Foglurker along."
+        ],
+        [
+          36.6,
+          37.41,
+          "Don't attack it:"
+        ]
+      ],
+      "se": [
+        [
+          26.35,
+          28.19,
+          "O Foglurker aparece cedo na luta."
+        ],
+        [
+          32.23,
+          35.91,
+          "Não ataque o Foglurker: guarde dano para os Horrores."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "wail",
+      "t0": 40.32,
+      "ph": [
+        [
+          41.15,
+          42.75,
+          "Lamento Horrível causa cerca de 1.000 de dano em todos dentro de 30 jardas."
+        ],
+        [
+          43.0,
+          43.85,
+          "Acerta a raid inteira. Healers, mantenham todos cheios entre os lamentos."
+        ],
+        [
+          50.55,
+          51.97,
+          "Sirva mais uma dose para todos entre um lamento e outro."
+        ]
+      ],
+      "se": [
+        [
+          41.15,
+          50.5,
+          "Lamento Horrível causa cerca de 1.000 de dano em todos dentro de 30 jardas."
+        ],
+        [
+          50.55,
+          51.97,
+          "Acerta a raid inteira. Healers, mantenham todos cheios entre os lamentos."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "horror",
+      "t0": 52.9,
+      "ph": [
+        [
+          53.8,
+          55.03,
+          "Suplicar às Brumas cria um Horror em um ponto aleatório; ele não se move e usa Agonia Retorcida a cada 3 segundos."
+        ],
+        [
+          55.17,
+          56.46,
+          "O off-tank vai procurar e marca (marcador ou ping): todos trocam."
+        ],
+        [
+          56.9,
+          60.23,
+          "Mantenha o tank principal marcado também. Dois healers ficam com o tank principal; todos os outros matam o Horror."
+        ],
+        [
+          60.88,
+          62.07,
+          "As he casts it,"
+        ],
+        [
+          70.93,
+          71.98,
+          "so everyone can find both."
+        ],
+        [
+          72.59,
+          73.61,
+          "Nunca se move,"
+        ]
+      ],
+      "se": [
+        [
+          53.8,
+          60.23,
+          "Suplicar às Brumas cria um Horror em um ponto aleatório; ele não se move e usa Agonia Retorcida a cada 3 segundos."
+        ],
+        [
+          60.88,
+          63.35,
+          "O off-tank vai procurar e marca (marcador ou ping): todos trocam."
+        ],
+        [
+          63.89,
+          68.65,
+          "Mantenha o tank principal marcado também. Dois healers ficam com o tank principal; todos os outros matam o Horror."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "fog",
+      "t0": 86.73,
+      "ph": [
+        [
+          87.53,
+          93.09,
+          "Névoa Renovadora cura o Horror em cerca de 5.600 por segundo se ele estiver perto do boss."
+        ],
+        [
+          93.21,
+          96.19,
+          "Um Horror tão perto demora muito mais para morrer. O tank arrasta o boss para fora do alcance primeiro."
+        ],
+        [
+          96.31,
+          97.56,
+          "If one spawns close,"
+        ]
+      ],
+      "se": [
+        [
+          87.53,
+          93.09,
+          "Névoa Renovadora cura o Horror em cerca de 5.600 por segundo se ele estiver perto do boss."
+        ],
+        [
+          93.21,
+          96.19,
+          "Um Horror tão perto demora muito mais para morrer. O tank arrasta o boss para fora do alcance primeiro."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "blow",
+      "t0": 100.32,
+      "ph": [
+        [
+          101.15,
+          102.43,
+          "Golpe Lamentoso empurra o tank para trás, até 40 jardas em área aberta."
+        ],
+        [
+          102.55,
+          103.95,
+          "Com a parede nas costas ele mal se move. Sem perda de ameaça por enquanto: sem taunt."
+        ],
+        [
+          106.35,
+          106.99,
+          "in the open,"
+        ],
+        [
+          107.03,
+          108.19,
+          "up to 40 yards,"
+        ],
+        [
+          109.87,
+          110.99,
+          "Com uma parede atrás deles,"
+        ],
+        [
+          111.03,
+          112.03,
+          "Elas mal se mexem."
+        ],
+        [
+          112.51,
+          112.99,
+          "For now,"
+        ],
+        [
+          113.07,
+          114.19,
+          "it doesn't wipe threat,"
+        ]
+      ],
+      "se": [
+        [
+          101.15,
+          106.27,
+          "Golpe Lamentoso empurra o tank para trás, até 40 jardas em área aberta."
+        ],
+        [
+          106.35,
+          109.39,
+          "Com a parede nas costas ele mal se move. Sem perda de ameaça por enquanto: sem taunt."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "loop",
+      "t0": 116.51,
+      "ph": [
+        [
+          117.34,
+          119.48,
+          "Horrores em 1 minuto e 17 segundos, 2 minutos e 1 segundo, 2 minutos e 44 segundos."
+        ],
+        [
+          119.6,
+          120.72,
+          "Lamento a cada ~18 segundos, Golpe a cada 35 segundos. Sem enrage."
+        ],
+        [
+          120.84,
+          122.91,
+          "2 minutos e 1 segundo and 2 minutos e 44 segundos."
+        ],
+        [
+          123.03,
+          124.86,
+          "Um lamento a cada 18 segundos,"
+        ],
+        [
+          124.98,
+          126.87,
+          "e um golpe a cada 35."
+        ],
+        [
+          126.99,
+          127.77,
+          "There's no enrage."
+        ]
+      ],
+      "se": [
+        [
+          117.34,
+          122.91,
+          "Horrores em 1 minuto e 17 segundos, 2 minutos e 1 segundo, 2 minutos e 44 segundos."
+        ],
+        [
+          123.03,
+          126.87,
+          "Lamento a cada ~18 segundos, Golpe a cada 35 segundos. Sem enrage."
+        ],
+        [
+          126.99,
+          127.77,
+          "There's no enrage."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "recap",
+      "t0": 128.69,
+      "ph": [
+        [
+          129.51,
+          130.53,
+          "Tankeie contra uma parede."
+        ],
+        [
+          131.33,
+          134.47,
+          "Um off-tank segura o Foglurker e procura cada Horror."
+        ],
+        [
+          134.95,
+          135.91,
+          "Marque o tank principal e cada Horror."
+        ],
+        [
+          136.76,
+          137.47,
+          "Dois healers ficam; o resto mata cada Horror. Tire o boss de perto de um Horror próximo."
+        ],
+        [
+          137.73,
+          139.03,
+          "e cada Horror à medida que for encontrado."
+        ],
+        [
+          144.59,
+          146.43,
+          "Drag him off a Horror that's too close."
+        ]
+      ],
+      "se": [
+        [
+          129.51,
+          130.53,
+          "Tankeie contra uma parede."
+        ],
+        [
+          131.33,
+          134.47,
+          "Um off-tank segura o Foglurker e procura cada Horror."
+        ],
+        [
+          134.95,
+          135.91,
+          "Marque o tank principal e cada Horror."
+        ],
+        [
+          136.76,
+          139.03,
+          "Dois healers ficam; o resto mata cada Horror. Tire o boss de perto de um Horror próximo."
+        ],
+        [
+          144.59,
+          146.43,
+          "Drag him off a Horror that's too close."
+        ]
+      ],
+      "w": []
+    }
+  ]
+}

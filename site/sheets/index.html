@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Raid sheets | WoWT Guides</title>
+<meta name="description" content="Type in your raid and every boss's jobs fill in: tanks, healers, positions and calls. Share one link with your raid.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0d0d0d">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Inter";font-style:normal;font-weight:100 900;font-display:swap;src:url(/fonts/inter-latin-wght-normal.woff2) format("woff2")}
+html{color-scheme:dark;background:#0d0d0d}
+body{margin:0;background:#0d0d0d}
+a{color:#e0c28a}a:hover{color:#e7d1a6}
+button{font-family:inherit}
+@keyframes fpIn{from{opacity:0;transform:translate(-50%,-48%) scale(.94)}to{opacity:1;transform:translate(-50%,-50%) scale(1)}}
+@keyframes fpFade{from{opacity:0}to{opacity:1}}
+@keyframes tipIn{from{opacity:0;transform:translate(-8px,-50%)}to{opacity:1;transform:translate(0,-50%)}}
+@keyframes tipShine{0%{left:-70%}38%{left:135%}100%{left:135%}}
+@media (max-width:1100px){.rtip{position:relative!important;top:auto!important;right:auto!important;width:auto!important;transform:none!important;margin:0 0 14px 10px}.rtip-arrow{top:auto!important;bottom:-8px;right:auto!important;left:22px;width:16px!important;height:8px!important;transform:none!important;clip-path:polygon(0 0,100% 0,50% 100%)!important;background:#d9b97c!important}}
+@media (prefers-reduced-motion:reduce){.rtip{animation:none!important}.rtip-shine{display:none!important}}
+#app:empty::before{content:"Loading raid sheets\2026";display:block;padding:48px 28px;color:#b3b3b3;font:500 16px/1.5 Inter,system-ui,sans-serif}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<noscript><p style="padding:48px 28px;color:#b3b3b3;font:500 16px/1.5 Inter,system-ui,sans-serif">Raid sheets need JavaScript.</p></noscript>
+<script src="/sheets/app/react.production.min.js?v=d949f1c368"></script>
+<script src="/sheets/app/react-dom.production.min.js?v=35f4f974f4"></script>
+<script src="/sheets/app/dc-lite.js?v=f0552f341a"></script>
+<script src="/sheets/app/template.js?v=139d12f3b7"></script>
+<script src="/sheets/app/board.js?v=c8ce3e6e94"></script>
+<script src="/sheets/app/prod.js?v=6cd12ab6bf"></script>
+</body>
+</html>

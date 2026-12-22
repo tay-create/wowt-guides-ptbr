@@ -1,0 +1,22 @@
+[
+   {id:'intro', t:'Gharalis the Abyssal', sub:'Hyjal Summit, Undergrove', img:'img/gharalis/boss-face.png', rnd:1, short:'Body, then the ghost',
+    li:[`A drowned beast ridden by the ghost <b>Kathris</b>`, `Body, ghost, body, ghost`, `Won when Kathris reaches ${T('40%')}`]},
+   {id:'pos', t:'Positions', sub:'Two tanks, along the water', img:'img/role-tank.png', short:'Melee spread behind him, ranged along his side',
+    li:[`Two tanks, taking turns`, `Tank him along the <b>water's edge</b>, facing along it`, `Melee <b>spread out evenly</b> behind him, close to the water`, `Ranged and healers <b>spread out</b> along his inland side`]},
+   {id:'spit', t:'Rotting Spit', sub:'0:11, then about every 18 s', img:IMG('spit'), short:'Everyone spread: it catches one', c:'#b98cff',
+    li:[`Hits a group, leaves a pool of acid`, `Everyone <b>spread</b>: it catches one, who steps out at once`, `Acid builds up round him: <b>move him on</b> along the water`]},
+   {id:'scream', t:'Boiling Scream', sub:'0:14, then every 20 to 35 s', img:IMG('scream'), short:'Heal the raid through it', c:'#ff655a',
+    li:[`${T('~600')}, then ${T('~100')} every ${T('2 s')} for ${T('30 s')}`, `Nobody can avoid it`, `Healers: keep the raid topped up`]},
+   {id:'miasma', t:'Reeking Miasma', sub:'0:15, then about every 18 s, on 3', img:IMG('miasma'), short:'Into the water, out before the Scream', c:'#9fd86b',
+    li:[`Slows you, hits everyone near you, stays until washed off`, `<b>Walk into the water</b>: it washes off`, `Out before the next Scream: the water boils`, `On the tank: <b>the other tank taunts</b>, so they can wash it off`]},
+   {id:'bite', t:'Vicious Bite', sub:'0:20, then about every 20 s', img:IMG('bite'), short:'Swap tanks on the bleed', c:'#72b4ff',
+    li:[`Hits the tank hard, then a ${T('20 s')} bleed`, `Bleed lands: <b>the other tank taunts</b> and takes the next Bite`, `A healer on the bleeding tank`]},
+   {id:'ghost', t:'Kathris', sub:'Below 10%: to the middle', img:'img/gharalis/kathris-face.png', rnd:1, short:'Tank to the middle; grab her', c:'#bcd8ff',
+    li:[`Below ${T('10%')}: the tank brings him to the middle`, `He goes still; <b>Kathris</b> always comes out in the middle, ~${T('30 s')}`, `No mechanics: she only melees the tank`, `The tank grabs her; everyone swaps`, `${T('40%')} before she goes back in: <b>skip the rest of the fight</b>`]},
+   {id:'possess', t:'Unstable Possession', sub:'She goes back in', img:IMG('possession'), short:'Back to the water, then the middle', c:'#e8a35c',
+    li:[`Full health, takes ${T('20%')} more damage`, `Drag him back to the water`, `Below ${T('10%')}, the middle: she comes out with the health she had`]},
+   {id:'wail', t:'Piercing Wail', sub:'Kathris at 40%', img:IMG('wail'), short:'Stuns 8 s, she flees: won', c:'#bcd8ff',
+    li:[`Stuns everyone ${T('8 s')}; she flees the cave`, `That's the win`, `${T('40%')} in her first window skips the second body`]},
+   {id:'recap', t:'Fight Summary', sub:'Summary', img:'img/gharalis/boss-face.png', rnd:1, short:'Water, Scream, acid, Kathris',
+    li:[`Two tanks at the water: swap on each Bite bleed, and on Miasma`, `Heal the Scream; everyone spread, step out of the acid`, `Miasma: into the water, out before the Scream`, `Below ${T('10%')}: tank to the middle; burn Kathris to ${T('40%')}`]}
+  ]

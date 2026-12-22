@@ -1,0 +1,106 @@
+[
+  {
+    "i": 0,
+    "t": "Del'lynar Songwood",
+    "sub": "An arcane mage with four images",
+    "time": "0:00",
+    "li": [
+      "A mage with <b>four Arcane Images</b> that can't be hurt",
+      "Block his <b>Orbs</b>, run from his <b>wall</b>",
+      "Get him to <span class=\"t\">9%</span>"
+    ]
+  },
+  {
+    "i": 1,
+    "t": "Positions",
+    "sub": "Melee on one side, ranged on the other",
+    "time": "0:09",
+    "li": [
+      "Two tanks; everyone else <b>stacks close</b> around him",
+      "<b>Melee</b> on one side, <b>ranged and healers</b> on the other",
+      "At least <span class=\"t\">3</span> on each side",
+      "Ranged just a few yards out, so a tank can run through them"
+    ]
+  },
+  {
+    "i": 2,
+    "t": "Arcane Orb",
+    "sub": "Four charges; each player in the way takes one",
+    "time": "0:25",
+    "li": [
+      "At his tank: a <span class=\"t\">3.5 s</span> cast",
+      "Each player in the way: about <span class=\"t\">900</span>, and one charge off",
+      "At the tank it bursts on everyone, <b>once per charge left</b>",
+      "Three in the way: about <span class=\"t\">1,300</span>. Nobody: <span class=\"t\">4×</span> that"
+    ]
+  },
+  {
+    "i": 3,
+    "t": "Block the Orb",
+    "sub": "Tank runs through a group; the other tank taunts",
+    "time": "0:55",
+    "li": [
+      "On the cast, the tank runs out about <span class=\"t\">20 yd</span>",
+      "<b>Tank 1</b> through the melee, <b>Tank 2</b> through the ranged",
+      "<span class=\"t\">3</span> in the way is enough",
+      "Arcane Vulnerability, <span class=\"t\">30 s</span>: the next Orb hits <b>much harder</b>",
+      "The other tank <b>taunts after every Orb</b>"
+    ]
+  },
+  {
+    "i": 4,
+    "t": "Arcane Images",
+    "sub": "Step 8 yards away from them",
+    "time": "1:23",
+    "li": [
+      "They teleport onto players, a few seconds after each Orb",
+      "<span class=\"t\">2 s</span> later: Arcane Cascade, every <span class=\"t\">2 s</span> within <span class=\"t\">8 yd</span>",
+      "Move <span class=\"t\">8 yd</span> away, and stay out"
+    ]
+  },
+  {
+    "i": 5,
+    "t": "Runic Tempest",
+    "sub": "One hit: stay put",
+    "time": "1:44",
+    "li": [
+      "A few seconds after an Orb",
+      "<span class=\"t\">1 s</span> later: about <span class=\"t\">400</span> to them and anyone within <span class=\"t\">5 yd</span>",
+      "It hits <b>once</b>: stay where you are"
+    ]
+  },
+  {
+    "i": 6,
+    "t": "Inexorable Advance",
+    "sub": "Run to the far wall",
+    "time": "1:59",
+    "li": [
+      "He teleports to the middle of one side; a wall of five forms",
+      "Three steps (<span class=\"t\">5</span>, <span class=\"t\">2.5</span>, <span class=\"t\">2.5</span> s), each about <span class=\"t\">3,100</span> within <span class=\"t\">10 yd</span>",
+      "Pools for <span class=\"t\">6 s</span>; it stops one line short of the far wall",
+      "<b>Run to the far wall</b>, then pick him up"
+    ]
+  },
+  {
+    "i": 7,
+    "t": "Time Stop",
+    "sub": "Get him to 9%",
+    "time": "2:34",
+    "li": [
+      "At <span class=\"t\">9%</span>: everyone stunned for <span class=\"t\">12 s</span>",
+      "Then he opens a portal and leaves: <b>the fight is won</b>"
+    ]
+  },
+  {
+    "i": 8,
+    "t": "Resumo da luta",
+    "sub": "Three in the way of every Orb",
+    "time": "2:47",
+    "li": [
+      "Melee on one side, ranged on the other",
+      "Every Orb: through one group, three in the way, then taunt",
+      "Out of the images; stay put for the Tempest",
+      "Far wall on every Advance; get him to <span class=\"t\">9%</span>"
+    ]
+  }
+]

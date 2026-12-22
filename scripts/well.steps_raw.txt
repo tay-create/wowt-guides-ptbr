@@ -1,0 +1,20 @@
+[
+   {id:'intro', t:'Well of Sorrow', sub:'Barrow Deeps', img:'img/well/boss-face.png', rnd:1, short:'One tank, one buff, a 5:00 enrage',
+    li:[`It <b>never moves</b>; one tank holds it`, `<b>Enrage at 5:00</b>: kill it before then`, `The fight turns on <b>Power Overwhelming</b>`, `Enter from Hyjal and it's the first boss, right by the door`]},
+   {id:'pos', t:'Positions', sub:'The pull', img:'img/role-tank.png', short:'Melee round it, ranged west, spread',
+    li:[`Melee loosely round the well`, `Ranged and healers ${T('20–35 yd')} west`, `Everyone ${T('5 yd')}+ apart`, `Melee: not far behind it or the pool's pillars, or healers lose sight`]},
+   {id:'power', t:'Power Overwhelming', sub:'0:11, then every 30 s, on 3 players', img:IMG('po'), short:'Free spells, but it pulses Frost', c:'#7fd0ff',
+    li:[`Like Burning Adrenaline on Vaelastrasz: free spells, faster each stack`, `A stack every ${T('3 s')}: Frost on you <b>and anyone near</b>`, `Carriers: stand apart`]},
+   {id:'hold', t:'Hold, then clear', sub:'About 18 stacks', img:IMG('po'), short:'Carry it while healers keep up', c:'#7fd0ff',
+    li:[`${T('49%')} of all damage: carry it while the healers can cope`, `Clear at about ${T('18')} stacks, sooner if they struggle`, `Below ${T('20%')}: warriors keep stacks and chain Execute`]},
+   {id:'tears', t:'Corrupted Tears', sub:'0:30, then every 40 s, 3 at once', img:IMG('tears'), short:'Tank grabs three Tears', c:'#9fd86b',
+    li:[`Three rise west of the well`, `The tank grabs <b>all three</b>`, `The raid kills them`]},
+   {id:'puddles', t:'Fel puddles', sub:'Where each Tear dies', img:IMG('fel'), short:'Step in one: Power clears', c:'#79e05a',
+    li:[`Step in one: your Power clears`, `<b>One carrier per puddle</b>: it's used up`, `Kill the Tears apart: touching puddles vanish together`]},
+   {id:'flood', t:'Merciless Flood', sub:'0:23, then about every 28 s, a 2 s cast', img:IMG('flood'), short:'Raid-wide Frost: top everyone up', c:'#5aa8ff',
+    li:[`${T('~1,300')} Frost on everyone`, `${T('2 s')} cast: top everyone up before it lands`, `${T('20%')} of all damage`]},
+   {id:'press', t:'Hydraulic Press', sub:'About every 18 s, on the tank', img:IMG('press'), short:'A big Frost hit on the tank', c:'#72b4ff',
+    li:[`${T('2,652')} Frost on the tank`, `Keep the tank topped up`, `Keep Power pulses off the tank`]},
+   {id:'recap', t:'Fight Summary', sub:'Burn the well down', img:'img/well/boss-face.png', rnd:1, short:'Spread, carry, Tears, puddles',
+    li:[`Spread out; carry Power while healers keep up`, `Tank the Tears, kill them apart`, `Clear your stacks in a puddle; kill it before ${T('5:00')}`]}
+  ]

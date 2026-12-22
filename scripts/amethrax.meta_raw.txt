@@ -1,0 +1,1 @@
+{"name":"Amethrax","tab":"","order":"Crystal loop","face":"img/amethrax/boss-face.png","subtitle":"Barrow Deeps","gate_line":"Crystals, Breakers and the walk along the wall, step by step","end_title":"That's Amethrax","end_line":"Behind him, heal the Pulses, swap on every Breaker, walk him away from every crystal.","foot":"","biome":["Snowy","Underground"],"av":"aacee533ab"}

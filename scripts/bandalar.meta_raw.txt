@@ -1,0 +1,1 @@
+{"name":"Bandalar","tab":"","order":"Summit Guardian","face":"img/bandalar/boss-face.png","subtitle":"Hyjal Summit, Entrance","gate_line":"Treants, roots and Heaven's Wrath, step by step","end_title":"That's Bandalar","end_line":"Tank in front, Treants on the melee, marked players out.","foot":"","biome":["Forest","Mountain"],"av":"a439bea1a1"}

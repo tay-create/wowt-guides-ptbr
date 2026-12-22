@@ -1,0 +1,22 @@
+[
+   {id:'intro', t:'The Haunted', sub:'Hyjal Summit, Undergrove', img:'img/haunted/boss-face.png', rnd:1, short:'Kathris; souls at 30, 20, 10%',
+    li:[`Kathris starts at ${T('40%')} health`, `At ${T('30%')}, ${T('20%')}, ${T('10%')}: Soul Tether`, `One tank holds her, the whole fight`]},
+   {id:'pos', t:'Positions', sub:'The pull', img:'img/role-tank.png', short:'One tank, in the middle; melee at max range',
+    li:[`<b>One tank</b> holds her where she stands: <b>the middle of the cave</b>`, `She stays there <b>the whole fight</b>`, `Melee on her back, at <b>max melee range</b>`, `Ranged and healers together behind her, toward her arch`]},
+   {id:'shriek', t:'Shriek', sub:'0:07, then about every 20 s', img:IMG('shriek'), short:'Two kick teams, taking turns', c:'#ff8fb0',
+    li:[`${T('2 s')} cast: <b>kick every one</b>`, `<b>Two kick teams</b>, taking turns`, `Lands: ${T('~3,000')} to everyone`, `And casting locked out ${T('6 s')}`]},
+   {id:'bolt', t:'Shrouding Bolt', sub:'0:06, then every 23 s or more', img:IMG('bolt'), short:'One tank takes every Bolt', c:'#72b4ff',
+    li:[`The tank (${T('~6,500')}) and ${T('2')} players near`, `For ${T('15 s')}, the next on that tank: <b>double</b>`, `It wears off before the next Bolt: <b>one tank takes them all</b>`, `Melee behind her, <b>away from the tank</b>`]},
+   {id:'haunt', t:'Haunt', sub:'~0:22, then about once a minute', img:IMG('haunt'), short:'A healing cooldown for each', c:'#9f7bff',
+    li:[`${T('~600')} to everyone every second, for ${T('5 s')}`, `About once a minute`, `Healers: <b>a cooldown for each one</b>`]},
+   {id:'mind', t:'Tortured Mind', sub:'0:16, about once a minute', img:IMG('mind'), short:'Curse on 5: remove it', c:'#c9a4ff',
+    li:[`Curse on ${T('5')} players; hurts until removed`, `Left ${T('12 s')}: <b>Cause Insanity</b>, mind-controlled`, `Mages and druids: <b>decurse it fast</b>`]},
+   {id:'tether', t:'Soul Tether', sub:'At 30% health', img:IMG('tether'), short:'Melee stay on her; Soul Rip on 5: out to the right spot', c:'#bcd8ff',
+    li:[`A <b>small ring</b> round her fears anyone inside it`, `Melee without Soul Rip: <b>max melee range</b>, just outside it; keep hitting her until the souls rise, then go kill them`, `<b>Soul Rip</b> on ${T('5')}: run out behind the raid, past the stone ring`, `Near each other, <b>not on top</b>: the burst is ${T('30%')} of your health to all close`, `Each soul leaves a <b>void pool</b> that stays: never run through one`, `So every wave goes to a <b>new spot</b>: right, then middle, then left`]},
+   {id:'souls', t:'Fragmented Souls', sub:'Float to her', img:'img/haunted/soul-face.png', rnd:1, short:'Stun the closest; Holy Wrath the pack', c:'#bcd8ff',
+    li:[`Each soul floats to her, right past the raid: <b>closest first</b>`, `More stuns, easier fight; slows and roots don't hold them`, `<b>Stun the closest</b>, the rest bunch up; then <b>Holy Wrath</b> the pack, paladins take turns`, `Reaches her, or alive when the tether ends (${T('30 s')}): <b>it erupts</b>, Malady ${T('~550')} a second`, `Haunt right after the tether: <b>a healing cooldown</b>`]},
+   {id:'waves', t:'The waves', sub:'20% and 10%', img:IMG('rip'), short:'Middle spot, then left; at 10%, kill or burn', c:'#bcd8ff',
+    li:[`${T('20%')}: ${T('8')} ripped, to the <b>middle spot</b>; the raid kills all 8`, `${T('10%')}: ${T('10')} ripped, to the <b>left spot</b>`, `Option 1: <b>kill all 10</b>, with every stun you have`, `Option 2: <b>burn her</b> before the tether ends`, `Each soul ripped: +${T('2%')} to her damage; a healing cooldown for the last wave`]},
+   {id:'recap', t:'Fight Summary', sub:'Summary', img:'img/haunted/boss-face.png', rnd:1, short:'Kick teams, tank in the middle, stun the souls',
+    li:[`Two kick teams for Shriek`, `Tank her in the middle; melee at max melee range`, `Cooldowns for Haunt and after every tether; decurse fast`, `Ripped: a new spot each wave, near each other, not on top`, `Stun the closest, Holy Wrath the pack; at ${T('10%')}: kill them, or burn her`]}
+  ]

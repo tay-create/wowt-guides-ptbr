@@ -1,0 +1,1474 @@
+{
+  "gid": "umbrinoth",
+  "meta": {
+    "name": "Umbrinoth",
+    "tab": "Umbrinoth",
+    "order": "Nono boss oculto",
+    "face": "img/umbrinoth/umbrinoth-face.png",
+    "subtitle": "Profundezas do Barrow",
+    "gate_line": "Vire ele para a parede, soque todo Slash, leve as marcas para fora, arraste-o até cada portal, burn aos 20%",
+    "end_title": "Esse ? o Umbrinoth",
+    "end_line": "Tanqueado virado para a parede sob cada portal, a raid 5 yd separada ao lado dele, todo Slash virado para a raid e dividido, Doom decursado na hora, Chaos levado para o próximo ponto na parede, a trilha de fogo do tank feita dentro do alcance melee, imps segurados pelo tank, Felguard kitado e morto, links dos Felhunters atordoados e deixados no tank, e aos 20% atordoe os links, kite o Felguard, atordoe no Cave In e faça burn.",
+    "foot": "",
+    "biome": [
+      "Subterrâneo"
+    ],
+    "av": "582f064ad7"
+  },
+  "steps": [
+    {
+      "t": "Umbrinoth",
+      "sub": "Portais em 80, 60, 40 e 20%",
+      "short": "Portais e burn aos 20%",
+      "li": [
+        "Berserk por volta de <span class=\"t\">8:30</span>",
+        "Um portal de demônios aos <span class=\"t\">80%</span>, <span class=\"t\">60%</span> e <span class=\"t\">40%</span>, cada um em uma parede",
+        "Os três ao mesmo tempo aos <span class=\"t\">20%</span>"
+      ]
+    },
+    {
+      "t": "Posições",
+      "sub": "Vire ele para a parede; todos 5 yd separados ao lado",
+      "short": "Parede, 5 yd separados",
+      "li": [
+        "Portais nunca mudam: imps na <b>parede norte</b> (centro), Felguard na <b>leste</b>, Felhunters na <b>oeste</b>",
+        "Puxe ele sob o portal dos imps; tankeie <b>virado para a parede</b>, de onde os adds saem",
+        "Todo o resto junto <b>atrás e ao lado dele</b>, a <span class=\"t\">5 yd</span> de distância",
+        "Antes de cada portal, logo após um Slash, o tank <b>arrasta ele para aquela parede</b>; a raid vai junto"
+      ]
+    },
+    {
+      "t": "Infernal Slash",
+      "sub": "O tank vira ele para a raid; todos absorvem",
+      "short": "Vire para a raid e divida",
+      "li": [
+        "Um cone estreito na frente dele que alcança <b>a sala inteira</b>",
+        "Cerca de <span class=\"t\">10.000</span> de Fogo, <b>dividido igualmente</b> entre todos atingidos. Resistência a Fogo não ajuda",
+        "Sozinho: cerca de <span class=\"t\">9.000</span> no tank. Em dez: cerca de <span class=\"t\">1.000</span> cada",
+        "Logo antes de cada Slash o <b>tank dá a volta</b> e vira ele para a raid. Ninguém mais se mexe",
+        "Todos dentro, <b>nunca menos que 5</b>. Depois volta para a parede"
+      ]
+    },
+    {
+      "t": "Chuva do Caos",
+      "sub": "Raid inteira, 6 s: curem",
+      "short": "Dano na raid toda por 6 s",
+      "li": [
+        "Fogo na <b>raid inteira</b> por <span class=\"t\">6 s</span>: não dá para sair",
+        "Cerca de <span class=\"t\">5.600</span> por jogador antes das resistências",
+        "Mais de <b>metade do dano</b> que você toma",
+        "Fire Resistance Aura e <b>Juju Ember</b>; curem durante"
+      ]
+    },
+    {
+      "t": "Marca da Ruína",
+      "sub": "Já a 5 yd: decurse na hora",
+      "short": "Doom: decurse imediato",
+      "li": [
+        "Marcas da Legião: <b>dois jogadores</b>, um Doom, um Chaos",
+        "Doom ? uma <b>maldição</b>, muitas vezes no tank",
+        "Todos já estáo a <span class=\"t\">5 yd</span>: <b>decurse na hora</b>",
+        "Remover causa cerca de <span class=\"t\">2.400</span> de Sombra em você e em quem estiver a <span class=\"t\">5 yd</span>",
+        "Se ficar <span class=\"t\">10 s</span>: cerca de <span class=\"t\">22.000</span>. Mata você"
+      ]
+    },
+    {
+      "t": "Marca do Caos",
+      "sub": "Corra para o próximo ponto na parede, depois dissipe",
+      "short": "Corra e depois dissipe",
+      "li": [
+        "Uma marca <b>mágica</b>. Quando acaba, dissipada ou não, um <b>Infernal</b> cai onde você está",
+        "O Hellfire dele queima quem estiver a cerca de <span class=\"t\">10 yd</span>: <b>corra primeiro</b>, depois dissipe",
+        "Até cerca de <span class=\"t\">10</span> Infernais: <b>uma linha pelas paredes</b>, um ao lado do outro",
+        "Parede norte a leste dele, depois sentido horário: leste, sul, oeste",
+        "Não dá para chegar Qualquer lugar seguro, depois volte para o dano. Deixe-os quietos"
+      ]
+    },
+    {
+      "t": "Trilha de fogo do tank",
+      "sub": "Tank: faça a trilha em zigue-zague dentro do alcance melee",
+      "short": "Zigue-zague perto do boss",
+      "li": [
+        "Enquanto alguém tiver <b>Marca do Caos</b>, o tank deixa fogo por onde anda",
+        "Faça zigue-zague <b>dentro do alcance melee</b>: desça pelo lado dele, atravesse, suba pela borda",
+        "Cada poça em <b>chão limpo</b>, longe da raid, nunca embaixo de você",
+        "A trilha para quando esse Chaos acaba: <b>dissipe quando o portador estiver no lugar</b>",
+        "O fogo que já caiu queima por até <span class=\"t\">15 s</span>"
+      ]
+    },
+    {
+      "t": "Diabretes Fel",
+      "sub": "O tank segura todos; mate rápido ou ignore",
+      "short": "Tank segura; AoE ou ignore",
+      "li": [
+        "<span class=\"t\">12</span> diabretes saem do centro da <b>parede norte</b>, duas ondas de seis. <b>O tank pega todos</b>",
+        "Fel Blasts só acertam <b>quem eles estáo atacando</b>: no tank, só dano extra no tank",
+        "Um imp quase morto pisca até <span class=\"t\">10 yd</span>, conjura por <span class=\"t\">1,5 s</span> e causa cerca de <span class=\"t\">3.000</span> em 10 yd",
+        "<b>Mate rápido</b> no boss com AoE (Holy Wrath atordoa todos por <span class=\"t\">2 s</span>), <b>ou ignore</b> e faça burn. Nunca deixe pela metade",
+        "Se um piscar perto de você, afaste-se. Healers: <span class=\"t\">10+ yd</span> do grupo"
+      ]
+    },
+    {
+      "t": "Guarda Vil Enfurecido",
+      "sub": "Arraste para leste; um ranged kita; atordoe e mate",
+      "short": "Kite, stun e mate",
+      "li": [
+        "Aos <span class=\"t\">65%</span>, logo após um Slash, o tank <b>arrasta ele para a parede leste</b>; a raid vai junto",
+        "<b>Não tanqueie</b>: cerca de <span class=\"t\">12.000</span> por golpe antes da armadura, e cada golpe cura ele",
+        "Um ranged acerta ele <b>assim que sair</b> e mantém a cerca de <span class=\"t\">20 yd</span> atrás; ele anda devagar",
+        "Leve passando pelo melee: <b>atordoe</b> e mate. Ele não deve acertar nenhum golpe"
+      ]
+    },
+    {
+      "t": "Caçadores Vis",
+      "sub": "Arraste para oeste; atordoe os links; deixe no tank",
+      "short": "Stun nos links, deixe no tank",
+      "li": [
+        "Aos <span class=\"t\">45%</span>, logo após um Slash, o tank <b>arrasta ele para a parede oeste</b>. Ele fica lá",
+        "Quatro Felhunters se ligam a ele: cerca de <span class=\"t\">1.400</span> de cura por segundo cada, <span class=\"t\">5.500</span> com quatro",
+        "Quando os links aparecerem: <b>um stun nos quatro</b>. Holy Wrath, War Stomp ou granada. Link quebrado não volta",
+        "Eles <b>não podem ser provocados</b>: o tank pega com ameaça em área. No tank fazem quase nada",
+        "<b>Não ataque eles</b>"
+      ]
+    },
+    {
+      "t": "Os últimos 20%",
+      "sub": "Stun nos links, kite, stun no Cave In, burn",
+      "short": "Stun, kite, burn",
+      "li": [
+        "Os três portais; ele ataca <span class=\"t\">15%</span> mais rápido até morrer",
+        "Atordoe os novos links; <b>o tank pega</b> os Felhunters e os imps da parede norte",
+        "O kiter leva o novo Felguard ao redor da sala: <b>ninguém ataca ele</b>",
+        "Por volta de <span class=\"t\">14%</span>, Cave In: <span class=\"t\">4 s</span>, depois todos atordoados por <span class=\"t\">2 s</span>. <b>Atordoe o Felguard durante o cast</b>",
+        "Curem os adds soltos. Nem todo mundo full ? ok: <b>fiquem juntos e façam burn</b>"
+      ]
+    },
+    {
+      "t": "Resumo da luta",
+      "sub": "Parede, absorva todo Slash, portais, burn",
+      "short": "Parede, soque, portais, burn",
+      "li": [
+        "Virado para a parede sob o portal dos imps; todos 5 yd separados atrás e ao lado dele",
+        "Vire ele para a raid em cada Slash. Decurse Doom na hora; Chaos para o próximo ponto da parede",
+        "Tank faz a trilha de fogo. Imps no tank. 65%: leste, kite e mate o Felguard. 45%: oeste, stun nos links",
+        "20%: stun nos links, tank os adds, kite o Felguard, stun no Cave In, burn"
+      ]
+    }
+  ],
+  "tips": {
+    "img/umbrinoth/slash.jpg": {
+      "n": "Infernal Slash",
+      "rows": [
+        [
+          "1.5 sec cast",
+          "100 yd range"
+        ]
+      ],
+      "d": "Deals about 10,000 Fire damage split between enemy targets within 100 yds in front of the caster. Increases Infernal Slash damage taken to all targets affected by 50%.",
+      "au": [
+        {
+          "lb": "Debuff",
+          "n": "Infernal Slash",
+          "d": "Infernal Slash damage taken increased by 50%.",
+          "rm": "20 seconds remaining"
+        }
+      ],
+      "g": "The tank turns him to the raid; everyone soaks it"
+    },
+    "img/umbrinoth/rain.jpg": {
+      "n": "Rain of Chaos",
+      "rows": [
+        [
+          "0.5 sec cast",
+          "100 yd range"
+        ]
+      ],
+      "d": "Calls down a rain of hellfire for 6 sec, dealing about 460 Fire damage every 0.5 sec to enemies in the area.",
+      "au": [
+        {
+          "lb": "Debuff",
+          "n": "Rain of Chaos",
+          "d": "About 460 Fire damage every 0.5 sec.",
+          "rm": "6 seconds remaining"
+        }
+      ],
+      "g": "The whole raid, 6 s: Fire Resistance, heal through it"
+    },
+    "img/umbrinoth/doom.jpg": {
+      "n": "Mark of Doom",
+      "rows": [
+        [
+          "Instant",
+          "100 yd range"
+        ]
+      ],
+      "d": "Marks the target with Doom. Dispelling Mark of Doom causes it to detonate inflicting about 2,400 Shadow damage to allies within 5 yds. If not dispelled the target is instantly killed.",
+      "au": [
+        {
+          "lb": "Debuff",
+          "n": "Mark of Doom",
+          "d": "",
+          "ty": "Curse",
+          "rm": "10 seconds remaining"
+        }
+      ],
+      "g": "Already 5 yd apart: decurse at once"
+    },
+    "img/umbrinoth/chaos.jpg": {
+      "n": "Mark of Chaos",
+      "rows": [
+        [
+          "Instant",
+          ""
+        ]
+      ],
+      "d": null,
+      "au": [
+        {
+          "lb": "Debuff",
+          "n": "Mark of Chaos",
+          "d": "Flame begins to spread from your body, inflicting about 340 Fire damage every 1 sec. You create Legion Flames every 1 sec that last 10 sec. Upon expiry an Infernal is summoned at your location.",
+          "ty": "Magic",
+          "rm": "10 seconds remaining"
+        }
+      ],
+      "g": "Run to the next spot on the wall, then get dispelled"
+    },
+    "img/umbrinoth/hellfire.jpg": {
+      "n": "Mark of Chaos",
+      "rows": [
+        [
+          "Instant",
+          ""
+        ]
+      ],
+      "d": null,
+      "au": [
+        {
+          "lb": "Debuff",
+          "n": "Mark of Chaos",
+          "d": "Flame begins to spread from your body, inflicting about 340 Fire damage every 1 sec.",
+          "ty": "Magic",
+          "rm": "While a Mark of Chaos is out"
+        }
+      ],
+      "g": "Tank: snake the trail inside melee range"
+    },
+    "img/umbrinoth/impsum.jpg": {
+      "n": "Nether Tear",
+      "rows": [
+        [
+          "3 sec cast",
+          "100 yd range"
+        ]
+      ],
+      "d": "Umbrinoth summons a Nether Portal at a nearby location that periodically summons Fel Imps to assault enemies.",
+      "g": "The tank holds them all; kill them fast or leave them"
+    },
+    "img/umbrinoth/infusion.jpg": {
+      "n": "Fel Infusion",
+      "rows": [
+        [
+          "Channeled",
+          "45 yd range"
+        ]
+      ],
+      "d": null,
+      "au": [
+        {
+          "lb": "Buff",
+          "n": "Fel Infusion",
+          "d": "Damage taken reduced by 15%. Periodically heals for 1% of the target's max health."
+        }
+      ],
+      "g": "Stun all four once the links show; leave them on the tank"
+    },
+    "img/umbrinoth/tear.jpg": {
+      "n": "Nether Tear",
+      "rows": [
+        [
+          "3 sec cast",
+          "100 yd range"
+        ]
+      ],
+      "d": "Umbrinoth summons a Nether Portal at a nearby location that periodically summons Fel Imps to assault enemies.",
+      "g": "Stun the links, kite the Felguard, stun it in Cave In, burn"
+    },
+    "img/umbrinoth/phasex.jpg": {
+      "n": "Phase Explosion",
+      "rows": [
+        [
+          "1.5 sec cast",
+          ""
+        ]
+      ],
+      "d": "The Fel Imp's Phase Blink causes a Phase Explosion, inflicting about 3,000 Fire damage to enemies within 10 yds.",
+      "g": "If it blinks next to you, step 10 yd away"
+    }
+  },
+  "tim": [
+    {
+      "id": "intro",
+      "t0": 0,
+      "ph": [
+        [
+          0.85,
+          1.41,
+          "Umbrinoth tem berserk por volta de 8 minutos e 30 segundos."
+        ],
+        [
+          2.01,
+          5.01,
+          "Um portal de demônios abre aos 80%, 60% e 40%, cada um em uma parede diferente."
+        ],
+        [
+          5.56,
+          6.42,
+          "Aos 20%, os três portais abrem ao mesmo tempo."
+        ],
+        [
+          6.42,
+          7.68,
+          "60 and 40 percent,"
+        ],
+        [
+          10.53,
+          11.35,
+          "At 20 percent,"
+        ],
+        [
+          11.69,
+          13.22,
+          "all three open at once."
+        ]
+      ],
+      "se": [
+        [
+          0.85,
+          1.41,
+          "Umbrinoth tem berserk por volta de 8 minutos e 30 segundos."
+        ],
+        [
+          2.01,
+          5.01,
+          "Um portal de demônios abre aos 80%, 60% e 40%, cada um em uma parede diferente."
+        ],
+        [
+          5.56,
+          10.06,
+          "Aos 20%, os três portais abrem ao mesmo tempo."
+        ],
+        [
+          10.53,
+          13.22,
+          "At 20 percent, all three open at once."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "pos",
+      "t0": 14.57,
+      "ph": [
+        [
+          15.92,
+          16.5,
+          "Os portais nunca mudam: imps na parede norte, Felguard na leste e Felhunters na oeste."
+        ],
+        [
+          17.11,
+          18.32,
+          "Puxe ele sob o portal dos imps e tanque virado para a parede, de onde os adds saem."
+        ],
+        [
+          18.82,
+          20.62,
+          "Todo o resto fica junto, atrás e ao lado dele, a 5 jardas de distância."
+        ],
+        [
+          20.95,
+          22.41,
+          "Antes de cada portal, logo após um Slash, o tank arrasta ele para aquela parede; a raid vai junto."
+        ],
+        [
+          27.55,
+          28.95,
+          "bem embaixo do portal dos diabretes,"
+        ],
+        [
+          37.23,
+          38.14,
+          "Todos os outros ficam juntos atrás e ao lado dele,"
+        ],
+        [
+          38.66,
+          39.44,
+          "a 5 metros de distância."
+        ],
+        [
+          39.44,
+          40.99,
+          "Assim, o Doom sai de uma vez,"
+        ],
+        [
+          42.83,
+          44.29,
+          "Antes de cada portal,"
+        ],
+        [
+          44.29,
+          45.04,
+          "logo após uma barra,"
+        ]
+      ],
+      "se": [
+        [
+          15.92,
+          16.5,
+          "Os portais nunca mudam: imps na parede norte, Felguard na leste e Felhunters na oeste."
+        ],
+        [
+          17.11,
+          24.24,
+          "Puxe ele sob o portal dos imps e tanque virado para a parede, de onde os adds saem."
+        ],
+        [
+          24.85,
+          30.41,
+          "Todo o resto fica junto, atrás e ao lado dele, a 5 jardas de distância."
+        ],
+        [
+          30.41,
+          37.05,
+          "Antes de cada portal, logo após um Slash, o tank arrasta ele para aquela parede; a raid vai junto."
+        ],
+        [
+          37.23,
+          39.44,
+          "Todos os outros ficam juntos atrás e ao lado dele, a 5 metros de distância."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "slash",
+      "t0": 50.26,
+      "ph": [
+        [
+          51.42,
+          52.46,
+          "Infernal Slash ? um cone estreito na frente dele que alcança a sala inteira."
+        ],
+        [
+          53.05,
+          54.21,
+          "Causa cerca de 10.000 de dano de Fogo, dividido igualmente entre todos atingidos. Resistência a Fogo não ajuda."
+        ],
+        [
+          54.21,
+          56.43,
+          "Sozinho, o tank leva cerca de 9.000. Em dez pessoas, cerca de 1.000 cada."
+        ],
+        [
+          56.68,
+          58.37,
+          "Logo antes de cada Slash o tank dá a volta e vira ele para a raid. Ninguém mais se mexe."
+        ],
+        [
+          58.92,
+          61.04,
+          "Todos dentro, nunca menos que 5. Depois volta para a parede."
+        ],
+        [
+          61.21,
+          63.18,
+          "dividido igualmente entre todos os afetados,"
+        ],
+        [
+          63.5,
+          65.65,
+          "and Fire Resistance does nothing against it."
+        ],
+        [
+          66.29,
+          66.81,
+          "Taken alone,"
+        ],
+        [
+          69.12,
+          69.74,
+          "Split ten ways,"
+        ],
+        [
+          69.74,
+          71.43,
+          "Custa cerca de mil cada."
+        ],
+        [
+          80.6,
+          81.3,
+          "Ninguém mais se move,"
+        ],
+        [
+          85.5,
+          86.46,
+          "Everyone stands in it,"
+        ],
+        [
+          86.63,
+          87.83,
+          "nunca menos de cinco."
+        ]
+      ],
+      "se": [
+        [
+          51.42,
+          52.46,
+          "Infernal Slash ? um cone estreito na frente dele que alcança a sala inteira."
+        ],
+        [
+          53.05,
+          58.37,
+          "Causa cerca de 10.000 de dano de Fogo, dividido igualmente entre todos atingidos. Resistência a Fogo não ajuda."
+        ],
+        [
+          58.92,
+          65.65,
+          "Sozinho, o tank leva cerca de 9.000. Em dez pessoas, cerca de 1.000 cada."
+        ],
+        [
+          66.29,
+          68.75,
+          "Logo antes de cada Slash o tank dá a volta e vira ele para a raid. Ninguém mais se mexe."
+        ],
+        [
+          69.12,
+          71.43,
+          "Todos dentro, nunca menos que 5. Depois volta para a parede."
+        ],
+        [
+          85.5,
+          87.83,
+          "Todos ficam dentro dela, nunca menos de cinco."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "rain",
+      "t0": 91.28,
+      "ph": [
+        [
+          92.46,
+          93.42,
+          "Chuva do Caos causa dano de Fogo na raid inteira por 6 segundos."
+        ],
+        [
+          94.01,
+          95.35,
+          "Não dá para sair. Dá cerca de 5.600 por jogador antes das resistências."
+        ],
+        [
+          95.35,
+          98.14,
+          "? mais de metade de todo o dano que você toma."
+        ],
+        [
+          98.61,
+          99.74,
+          "Use Fire Resistance Aura e Juju Ember e curem durante."
+        ],
+        [
+          100.04,
+          101.39,
+          "about 5,600 per player,"
+        ],
+        [
+          101.39,
+          103.43,
+          "before resistances."
+        ],
+        [
+          105.93,
+          107.95,
+          "so bring Fire Resistance Aura and Juju Ember,"
+        ]
+      ],
+      "se": [
+        [
+          92.46,
+          93.42,
+          "Chuva do Caos causa dano de Fogo na raid inteira por 6 segundos."
+        ],
+        [
+          94.01,
+          98.14,
+          "Não dá para sair. Dá cerca de 5.600 por jogador antes das resistências."
+        ],
+        [
+          98.61,
+          103.43,
+          "? mais de metade de todo o dano que você toma."
+        ],
+        [
+          103.98,
+          109.17,
+          "Use Fire Resistance Aura e Juju Ember e curem durante."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "doom",
+      "t0": 110.33,
+      "ph": [
+        [
+          111.49,
+          112.32,
+          "Marcas da Legião coloca dois debuffs: um Doom e um Chaos em dois jogadores."
+        ],
+        [
+          112.93,
+          114.34,
+          "Doom ? uma maldição, muitas vezes no tank. Todos já estáo a 5 jardas separados, então decurse na hora."
+        ],
+        [
+          114.34,
+          115.98,
+          "Remover causa cerca de 2.400 de dano de Sombra em você e em quem estiver a 5 jardas."
+        ],
+        [
+          115.98,
+          117.18,
+          "Se ficar 10 segundos, explode por cerca de 22.000. Mata você."
+        ],
+        [
+          120.57,
+          122.42,
+          "Mark of Doom is a curse,"
+        ],
+        [
+          123.88,
+          127.21,
+          "Você já está a 5 metros de distância de todos,"
+        ],
+        [
+          131.16,
+          132.79,
+          "e para qualquer pessoa a menos de 5 metros."
+        ]
+      ],
+      "se": [
+        [
+          111.49,
+          112.32,
+          "Marcas da Legião coloca dois debuffs: um Doom e um Chaos em dois jogadores."
+        ],
+        [
+          112.93,
+          120.01,
+          "Doom ? uma maldição, muitas vezes no tank. Todos já estáo a 5 jardas separados, então decurse na hora."
+        ],
+        [
+          120.57,
+          123.32,
+          "Remover causa cerca de 2.400 de dano de Sombra em você e em quem estiver a 5 jardas."
+        ],
+        [
+          123.88,
+          128.71,
+          "Se ficar 10 segundos, explode por cerca de 22.000. Mata você."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "chaos",
+      "t0": 138.74,
+      "ph": [
+        [
+          139.89,
+          140.88,
+          "Marca do Caos ? uma marca mágica. Quando acaba, dissipada ou não, um Infernal cai onde você está."
+        ],
+        [
+          141.46,
+          142.81,
+          "O Hellfire do Infernal queima quem estiver a cerca de 10 jardas: corra primeiro, depois dissipe."
+        ],
+        [
+          143.29,
+          143.89,
+          "Até cerca de 10 Infernais: faça uma linha pelas paredes, cada um ao lado do anterior."
+        ],
+        [
+          143.89,
+          144.86,
+          "Parede norte a leste dele, depois sentido horário: leste, sul, oeste. Se não der para chegar, vá para qualquer lugar seguro e depois volte."
+        ],
+        [
+          145.2,
+          147.18,
+          "um infernal pousa exatamente onde você está,"
+        ],
+        [
+          147.35,
+          150.19,
+          "e seu Fogo Infernal queima qualquer um que esteja a cerca de 10 metros."
+        ],
+        [
+          151.22,
+          152.67,
+          "e depois se dissipam."
+        ],
+        [
+          159.03,
+          159.83,
+          "Start on the north wall,"
+        ],
+        [
+          160.82,
+          162.57,
+          "and work round clockwise:"
+        ],
+        [
+          163.04,
+          163.89,
+          "ao longo da parede leste,"
+        ],
+        [
+          164.16,
+          166.04,
+          "ao longo da parede sul, passando pela entrada,"
+        ],
+        [
+          169.19,
+          170.38,
+          "drop it anywhere safe,"
+        ],
+        [
+          171.77,
+          173.38,
+          "Leave the Infernals alone."
+        ]
+      ],
+      "se": [
+        [
+          139.89,
+          140.88,
+          "Marca do Caos ? uma marca mágica. Quando acaba, dissipada ou não, um Infernal cai onde você está."
+        ],
+        [
+          141.46,
+          142.81,
+          "O Hellfire do Infernal queima quem estiver a cerca de 10 jardas: corra primeiro, depois dissipe."
+        ],
+        [
+          143.29,
+          150.19,
+          "Até cerca de 10 Infernais: faça uma linha pelas paredes, cada um ao lado do anterior."
+        ],
+        [
+          150.61,
+          152.67,
+          "Parede norte a leste dele, depois sentido horário: leste, sul, oeste. Se não der para chegar, vá para qualquer lugar seguro e depois volte."
+        ],
+        [
+          171.77,
+          173.38,
+          "Leave the Infernals alone."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "trail",
+      "t0": 174.5,
+      "ph": [
+        [
+          175.6,
+          176.81,
+          "Enquanto alguém tiver Marca do Caos, o tank deixa fogo por onde anda."
+        ],
+        [
+          177.44,
+          179.36,
+          "Faça zigue-zague dentro do alcance melee: desça pelo lado dele, atravesse, suba pela borda."
+        ],
+        [
+          179.36,
+          180.75,
+          "Cada poça em chão limpo, longe da raid, nunca embaixo de você."
+        ],
+        [
+          181.03,
+          183.24,
+          "A trilha para quando esse Chaos acaba: dissipe quando o portador estiver no lugar."
+        ],
+        [
+          183.73,
+          185.26,
+          "O fogo que já caiu queima por até 15 segundos."
+        ],
+        [
+          185.85,
+          187.13,
+          "Stay in melee range,"
+        ],
+        [
+          187.13,
+          188.93,
+          "e caminhar um pouco em zigue-zague ao lado dele:"
+        ],
+        [
+          189.33,
+          190.53,
+          "down his side up close,"
+        ],
+        [
+          190.79,
+          191.38,
+          "across,"
+        ],
+        [
+          194.1,
+          196.32,
+          "Every patch lands on clean floor,"
+        ],
+        [
+          197.19,
+          198.36,
+          "e nunca abaixo de você."
+        ]
+      ],
+      "se": [
+        [
+          175.6,
+          176.81,
+          "Enquanto alguém tiver Marca do Caos, o tank deixa fogo por onde anda."
+        ],
+        [
+          177.44,
+          183.24,
+          "Faça zigue-zague dentro do alcance melee: desça pelo lado dele, atravesse, suba pela borda."
+        ],
+        [
+          183.73,
+          185.26,
+          "Cada poça em chão limpo, longe da raid, nunca embaixo de você."
+        ],
+        [
+          185.85,
+          193.49,
+          "A trilha para quando esse Chaos acaba: dissipe quando o portador estiver no lugar."
+        ],
+        [
+          194.1,
+          198.36,
+          "O fogo que já caiu queima por até 15 segundos."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "imps",
+      "t0": 208.65,
+      "ph": [
+        [
+          209.63,
+          210.27,
+          "12 diabretes saem do centro da parede norte, em duas ondas de seis. O tank pega todos."
+        ],
+        [
+          211.8,
+          215.08,
+          "Um imp quase morto pisca até 10 jardas, conjura por 1,5 segundo e explode por cerca de 3.000 em 10 jardas."
+        ],
+        [
+          215.37,
+          216.96,
+          "Mate rápido no boss com AoE, ou ignore e faça burn. Nunca deixe pela metade."
+        ],
+        [
+          217.17,
+          218.44,
+          "Se um piscar perto de você, afaste-se. Healers fiquem a 10+ jardas do grupo."
+        ],
+        [
+          220.97,
+          223.36,
+          "Suas Explosões Vil apenas atingem quem elas estão atacando,"
+        ],
+        [
+          227.29,
+          229.4,
+          "Os diabretes só ficam perigosos quando estão com pouca energia."
+        ],
+        [
+          233.97,
+          235.94,
+          "inicia um conjuro de 1,5 segundo,"
+        ],
+        [
+          236.2,
+          237.12,
+          "then explodes:"
+        ],
+        [
+          237.5,
+          240.62,
+          "cerca de 3.000 de Fogo em todos que estiverem a até 10 metros,"
+        ],
+        [
+          240.86,
+          241.91,
+          "before resistances."
+        ],
+        [
+          244.91,
+          245.58,
+          "with AoE:"
+        ],
+        [
+          245.58,
+          246.14,
+          "Consecration,"
+        ],
+        [
+          246.5,
+          247.51,
+          "Fire Nova,"
+        ],
+        [
+          247.51,
+          248.36,
+          "Magma Totems,"
+        ],
+        [
+          248.36,
+          249.76,
+          "dynamite."
+        ],
+        [
+          259.07,
+          259.76,
+          "afaste-se."
+        ],
+        [
+          260.27,
+          260.66,
+          "Healers,"
+        ]
+      ],
+      "se": [
+        [
+          209.63,
+          210.27,
+          "12 diabretes saem do centro da parede norte, em duas ondas de seis. O tank pega todos."
+        ],
+        [
+          219.01,
+          220.39,
+          "Um imp quase morto pisca até 10 jardas, conjura por 1,5 segundo e explode por cerca de 3.000 em 10 jardas."
+        ],
+        [
+          220.97,
+          226.67,
+          "Mate rápido no boss com AoE, ou ignore e faça burn. Nunca deixe pela metade."
+        ],
+        [
+          227.29,
+          229.4,
+          "Se um piscar perto de você, afaste-se. Healers fiquem a 10+ jardas do grupo."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "felguard",
+      "t0": 263.75,
+      "ph": [
+        [
+          264.71,
+          265.87,
+          "Aos 65%, logo após um Slash, o tank arrasta ele para a parede leste; a raid vai junto."
+        ],
+        [
+          266.44,
+          267.62,
+          "Não tanqueie o Felguard: cerca de 12.000 por golpe antes da armadura e cada golpe cura ele."
+        ],
+        [
+          267.79,
+          268.8,
+          "Um ranged acerta ele assim que sair e mantém a cerca de 20 jardas atrás; ele anda devagar."
+        ],
+        [
+          269.12,
+          271.56,
+          "Leve passando pelo melee: atordoe e mate. Ele não deve acertar nenhum golpe."
+        ],
+        [
+          273.49,
+          274.36,
+          "At 60 percent,"
+        ],
+        [
+          281.07,
+          282.48,
+          "One ranged player,"
+        ],
+        [
+          283.05,
+          284.79,
+          "like a warlock,"
+        ],
+        [
+          289.46,
+          290.48,
+          "It walks slowly."
+        ],
+        [
+          291.82,
+          292.89,
+          "who stun it,"
+        ],
+        [
+          294.62,
+          296.18,
+          "It should never land a swing."
+        ]
+      ],
+      "se": [
+        [
+          264.71,
+          265.87,
+          "Aos 65%, logo após um Slash, o tank arrasta ele para a parede leste; a raid vai junto."
+        ],
+        [
+          266.44,
+          272.9,
+          "Não tanqueie o Felguard: cerca de 12.000 por golpe antes da armadura e cada golpe cura ele."
+        ],
+        [
+          273.49,
+          276.46,
+          "Um ranged acerta ele assim que sair e mantém a cerca de 20 jardas atrás; ele anda devagar."
+        ],
+        [
+          276.89,
+          277.9,
+          "Leve passando pelo melee: atordoe e mate. Ele não deve acertar nenhum golpe."
+        ],
+        [
+          289.46,
+          290.48,
+          "It walks slowly."
+        ],
+        [
+          294.62,
+          296.18,
+          "It should never land a swing."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "felhunters",
+      "t0": 297.16,
+      "ph": [
+        [
+          298.11,
+          298.85,
+          "Aos 45%, logo após um Slash, o tank arrasta ele para a parede oeste. Ele fica lá."
+        ],
+        [
+          299.34,
+          300.28,
+          "Quatro Felhunters se ligam a ele: cerca de 1.400 de cura por segundo cada, 5.500 com quatro."
+        ],
+        [
+          300.28,
+          301.6,
+          "Quando os links aparecerem, dá um stun nos quatro. Holy Wrath, War Stomp ou granada. Link quebrado não volta."
+        ],
+        [
+          301.94,
+          304.06,
+          "Eles não podem ser provocados: o tank pega com ameaça em área. No tank fazem quase nada. Não ataque eles."
+        ],
+        [
+          308.92,
+          310.48,
+          "At 40 percent,"
+        ],
+        [
+          310.48,
+          311.88,
+          "four Felhunters come out,"
+        ],
+        [
+          313.17,
+          315.78,
+          "curando-o a cerca de 1.400 por segundo."
+        ],
+        [
+          319.69,
+          320.88,
+          "As soon as the links show,"
+        ],
+        [
+          321.36,
+          322.91,
+          "Holy Wrath,"
+        ],
+        [
+          323.26,
+          323.82,
+          "War Stomp,"
+        ],
+        [
+          324.0,
+          325.35,
+          "or a grenade."
+        ],
+        [
+          327.69,
+          328.15,
+          "Once broken,"
+        ],
+        [
+          331.2,
+          332.56,
+          "Felhunters can't be taunted,"
+        ],
+        [
+          337.92,
+          338.84,
+          "Não ataque eles."
+        ]
+      ],
+      "se": [
+        [
+          298.11,
+          298.85,
+          "Aos 45%, logo após um Slash, o tank arrasta ele para a parede oeste. Ele fica lá."
+        ],
+        [
+          299.34,
+          304.06,
+          "Quatro Felhunters se ligam a ele: cerca de 1.400 de cura por segundo cada, 5.500 com quatro."
+        ],
+        [
+          304.65,
+          308.68,
+          "Quando os links aparecerem, dá um stun nos quatro. Holy Wrath, War Stomp ou granada. Link quebrado não volta."
+        ],
+        [
+          308.92,
+          315.78,
+          "Eles não podem ser provocados: o tank pega com ameaça em área. No tank fazem quase nada. Não ataque eles."
+        ],
+        [
+          337.92,
+          338.84,
+          "Não ataque eles."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "last",
+      "t0": 340.07,
+      "ph": [
+        [
+          341.31,
+          342.65,
+          "Aos 20%, os três portais abrem e ele ataca 15% mais rápido até morrer."
+        ],
+        [
+          343.19,
+          344.07,
+          "Atordoe os novos links; o tank pega os Felhunters e os imps da parede norte."
+        ],
+        [
+          344.29,
+          345.51,
+          "O kiter leva o novo Felguard ao redor da sala: ninguém ataca ele."
+        ],
+        [
+          345.51,
+          347.71,
+          "Por volta de 14% vem o Cave In: 4 segundos de cast, depois todos atordoados por 2 segundos. Atordoe o Felguard durante o cast."
+        ],
+        [
+          347.71,
+          348.97,
+          "Curem os adds soltos. Nem todo mundo full ? necessário: fiquem juntos e façam burn."
+        ],
+        [
+          354.74,
+          355.87,
+          "Não ataque os Caçadores Vil."
+        ],
+        [
+          360.45,
+          361.46,
+          "Nobody attacks it."
+        ],
+        [
+          361.8,
+          362.85,
+          "At about 14 percent,"
+        ],
+        [
+          363.4,
+          364.62,
+          "he casts Cave In:"
+        ],
+        [
+          364.78,
+          365.98,
+          "4 seconds,"
+        ],
+        [
+          371.82,
+          372.57,
+          "and smashed."
+        ],
+        [
+          374.89,
+          375.43,
+          "pop a cooldown,"
+        ],
+        [
+          378.45,
+          380.02,
+          "Heal through it,"
+        ],
+        [
+          382.02,
+          383.48,
+          "Short on room for Infernais"
+        ],
+        [
+          385.61,
+          387.06,
+          "Don't panic."
+        ],
+        [
+          390.99,
+          392.55,
+          "and that's fine."
+        ],
+        [
+          392.55,
+          393.26,
+          "Stay together,"
+        ],
+        [
+          393.64,
+          395.19,
+          "and burn him."
+        ]
+      ],
+      "se": [
+        [
+          341.31,
+          342.65,
+          "Aos 20%, os três portais abrem e ele ataca 15% mais rápido até morrer."
+        ],
+        [
+          343.19,
+          347.71,
+          "Atordoe os novos links; o tank pega os Felhunters e os imps da parede norte."
+        ],
+        [
+          347.71,
+          354.74,
+          "O kiter leva o novo Felguard ao redor da sala: ninguém ataca ele."
+        ],
+        [
+          354.74,
+          355.87,
+          "Por volta de 14% vem o Cave In: 4 segundos de cast, depois todos atordoados por 2 segundos. Atordoe o Felguard durante o cast."
+        ],
+        [
+          356.41,
+          360.45,
+          "Curem os adds soltos. Nem todo mundo full ? necessário: fiquem juntos e façam burn."
+        ],
+        [
+          360.45,
+          361.46,
+          "Nobody attacks it."
+        ],
+        [
+          382.02,
+          383.48,
+          "Short on room for Infernais"
+        ],
+        [
+          385.61,
+          387.06,
+          "Don't panic."
+        ],
+        [
+          392.55,
+          395.19,
+          "Stay together, and burn him."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "recap",
+      "t0": 398.83,
+      "ph": [
+        [
+          399.88,
+          400.57,
+          "Virado para a parede sob o portal dos imps; todos 5 jardas separados atrás e ao lado dele."
+        ],
+        [
+          401.12,
+          402.64,
+          "Vire ele para a raid em cada Slash. Decurse Doom na hora; Chaos para o próximo ponto da parede."
+        ],
+        [
+          402.64,
+          403.91,
+          "Tank faz a trilha de fogo. Imps no tank. 65%: leste, kite e mate o Felguard. 45%: oeste, stun nos links."
+        ],
+        [
+          406.96,
+          407.77,
+          "a 5 metros de distância."
+        ],
+        [
+          408.39,
+          409.45,
+          "Antes de cada corte,"
+        ],
+        [
+          410.83,
+          411.65,
+          "e todo mundo absorve isso."
+        ],
+        [
+          412.14,
+          413.79,
+          "Remova a maldição do Destino imediatamente."
+        ],
+        [
+          416.9,
+          417.76,
+          "then dispel it."
+        ],
+        [
+          418.31,
+          418.62,
+          "Tank,"
+        ],
+        [
+          418.86,
+          419.96,
+          "snake the fire trail."
+        ],
+        [
+          422.38,
+          423.41,
+          "mate-os rápido,"
+        ],
+        [
+          423.41,
+          424.41,
+          "ou abandoná-los e queimar."
+        ],
+        [
+          424.98,
+          426.1,
+          "At 65 percent,"
+        ],
+        [
+          426.1,
+          426.97,
+          "drag him east,"
+        ],
+        [
+          429.27,
+          430.02,
+          "At 45 percent,"
+        ],
+        [
+          430.02,
+          431.44,
+          "drag him west,"
+        ],
+        [
+          431.62,
+          432.5,
+          "stun the Felhunters' links,"
+        ],
+        [
+          434.69,
+          435.53,
+          "At 20 percent:"
+        ],
+        [
+          435.79,
+          436.63,
+          "stun the links,"
+        ],
+        [
+          438.36,
+          440.19,
+          "kite the Felguard without attacking it,"
+        ],
+        [
+          440.48,
+          441.69,
+          "stun it during Cave In,"
+        ],
+        [
+          441.91,
+          442.88,
+          "stay together,"
+        ],
+        [
+          442.88,
+          443.71,
+          "and burn him."
+        ]
+      ],
+      "se": [
+        [
+          399.88,
+          400.57,
+          "Virado para a parede sob o portal dos imps; todos 5 jardas separados atrás e ao lado dele."
+        ],
+        [
+          401.12,
+          403.91,
+          "Vire ele para a raid em cada Slash. Decurse Doom na hora; Chaos para o próximo ponto da parede."
+        ],
+        [
+          404.45,
+          407.77,
+          "Tank faz a trilha de fogo. Imps no tank. 65%: leste, kite e mate o Felguard. 45%: oeste, stun nos links."
+        ],
+        [
+          412.14,
+          413.79,
+          "Remova a maldição do Destino imediatamente."
+        ],
+        [
+          418.31,
+          419.96,
+          "Tank, siga o rastro de fogo."
+        ]
+      ],
+      "w": []
+    }
+  ]
+}

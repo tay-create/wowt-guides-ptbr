@@ -1,0 +1,695 @@
+{
+  "gid": "dellynar",
+  "meta": {
+    "name": "Del'lynar Songwood",
+    "tab": "Del'lynar",
+    "order": "Mago arcano",
+    "face": "img/dellynar/dellynar-face.png",
+    "subtitle": "Profundezas do Barrow",
+    "gate_line": "Bloqueie os Orbes, vença a parede, passo a passo",
+    "end_title": "Esse ? Del'lynar Songwood",
+    "end_line": "Três no caminho de cada Orbe, tanks trocam, saia das imagens e corra da parede.",
+    "foot": "",
+    "biome": [
+      "Floresta",
+      "Subterrâneo"
+    ],
+    "av": "8f0d901b37"
+  },
+  "steps": [
+    {
+      "t": "Del'lynar Songwood",
+      "sub": "Um mago arcano com quatro imagens",
+      "short": "Quatro imagens, bloqueie os Orbes",
+      "li": [
+        "Um mago com <b>quatro Imagens Arcanas</b> que não podem ser feridas",
+        "Bloqueie os <b>Orbes</b>, corra da <b>parede</b>",
+        "Leve ele até <span class=\"t\">9%</span>"
+      ]
+    },
+    {
+      "t": "Posições",
+      "sub": "Melee de um lado, ranged do outro",
+      "short": "Melee de um lado, ranged do outro",
+      "li": [
+        "Dois tanks; todo o resto <b>empilhado perto</b> dele",
+        "<b>Melee</b> de um lado, <b>ranged e healers</b> do outro",
+        "Pelo menos <span class=\"t\">3</span> de cada lado",
+        "Ranged só alguns metros para fora, para um tank conseguir passar por eles"
+      ]
+    },
+    {
+      "t": "Orbe Arcano",
+      "sub": "Quatro cargas; cada jogador no caminho leva uma",
+      "short": "Três no caminho de cada Orbe",
+      "li": [
+        "No tank dele: um cast de <span class=\"t\">3,5 s</span>",
+        "Cada jogador no caminho: cerca de <span class=\"t\">900</span>, e uma carga a menos",
+        "No tank ele explode em todos, <b>uma vez por carga restante</b>",
+        "Três no caminho: cerca de <span class=\"t\">1.300</span>. Ninguém: <span class=\"t\">4?</span> isso"
+      ]
+    },
+    {
+      "t": "Bloquear o Orbe",
+      "sub": "Tank corre por um grupo; o outro tank provoca",
+      "short": "Corra pelo grupo, depois provoque",
+      "li": [
+        "No cast, o tank corre para fora cerca de <span class=\"t\">20 yd</span>",
+        "<b>Tank 1</b> passa pelo melee, <b>Tank 2</b> passa pelo ranged",
+        "<span class=\"t\">3</span> no caminho ? suficiente",
+        "Vulnerabilidade Arcana, <span class=\"t\">30 s</span>: o próximo Orbe acerta <b>muito mais forte</b>",
+        "O outro tank <b>provoca depois de cada Orbe</b>"
+      ]
+    },
+    {
+      "t": "Imagens Arcanas",
+      "sub": "Fique 8 jardas longe delas",
+      "short": "Saia de perto das imagens",
+      "li": [
+        "Elas teleportam para cima de jogadores, alguns segundos após cada Orbe",
+        "<span class=\"t\">2 s</span> depois: Cascata Arcana, a cada <span class=\"t\">2 s</span> em 8 yd",
+        "Mova-se <span class=\"t\">8 yd</span> para longe e fique fora"
+      ]
+    },
+    {
+      "t": "Tempestade Rúnica",
+      "sub": "Um golpe: fique parado",
+      "short": "Um golpe só: não se mexa",
+      "li": [
+        "Alguns segundos após um Orbe",
+        "<span class=\"t\">1 s</span> depois: cerca de <span class=\"t\">400</span> neles e em quem estiver a <span class=\"t\">5 yd</span>",
+        "Acerta <b>uma vez</b>: fique onde você está"
+      ]
+    },
+    {
+      "t": "Avanão Inexorável",
+      "sub": "Corra para a parede mais distante",
+      "short": "Corra para a parede oposta",
+      "li": [
+        "Ele teleporta para o meio de um lado; uma parede de cinco se forma",
+        "Três passos (<span class=\"t\">5</span>, <span class=\"t\">2,5</span>, <span class=\"t\">2,5</span> s), cada um cerca de <span class=\"t\">3.100</span> em 10 yd",
+        "Poças por <span class=\"t\">6 s</span>; para uma linha antes da parede oposta",
+        "<b>Corra para a parede mais distante</b>, depois pegue ele de volta"
+      ]
+    },
+    {
+      "t": "Parada no Tempo",
+      "sub": "Leve ele a 9%",
+      "short": "Aos 9% a luta acaba",
+      "li": [
+        "Aos <span class=\"t\">9%</span>: todos atordoados por <span class=\"t\">12 s</span>",
+        "Depois ele abre um portal e vai embora: <b>a luta está vencida</b>"
+      ]
+    },
+    {
+      "t": "Resumo da luta",
+      "sub": "Três no caminho de cada Orbe",
+      "short": "Três no caminho, troque, desvie da parede",
+      "li": [
+        "Melee de um lado, ranged do outro",
+        "Cada Orbe: passe por um grupo, três no caminho, depois provoque",
+        "Saia das imagens; fique parado na Tempestade",
+        "Parede mais distante em todo Avanão; leve ele a <span class=\"t\">9%</span>"
+      ]
+    }
+  ],
+  "tips": {
+    "img/dellynar/orb.jpg": {
+      "n": "Arcane Orb",
+      "rows": [
+        [
+          "3.5 sec cast",
+          "100 yd range"
+        ]
+      ],
+      "d": "Del'lynar forms an orb of magical energy with 4 charges that travels unerringly towards his current target. Players struck suffer about 900 Arcane damage and gain Arcane Vulnerability for 30 sec. Each collision reduces the orb's charges, to a minimum of 1.\n\nThe orb erupts upon reaching its initial target, inflicting about 900 Arcane damage to all players for each remaining charge and applying Arcane Vulnerability for 30 sec to the initial target.",
+      "g": "Four charges; each player in the way takes one"
+    },
+    "img/dellynar/vuln.jpg": {
+      "n": "Arcane Vulnerability",
+      "rows": [
+        [
+          "Instant",
+          ""
+        ]
+      ],
+      "d": null,
+      "au": [
+        {
+          "lb": "Debuff",
+          "n": "Arcane Vulnerability",
+          "d": "500% increased damage taken from Arcane Orb",
+          "rm": "30 seconds remaining"
+        }
+      ],
+      "g": "Tank runs through a group; the other tank taunts"
+    },
+    "img/dellynar/tempest.jpg": {
+      "n": "Runic Tempest",
+      "rows": [
+        [
+          "Instant",
+          ""
+        ]
+      ],
+      "d": "Del'lynar inscribes an arcane rune upon the target, causing them to thrum with arcane power that inflicts about 400 Arcane damage to all players within 5 yds for 12 sec.",
+      "au": [
+        {
+          "lb": "Debuff",
+          "n": "Runic Tempest",
+          "d": "About 400 Arcane damage inflicted to all players within 5 yds"
+        }
+      ],
+      "g": "One hit: stay put"
+    },
+    "img/dellynar/advance.jpg": {
+      "n": "Inexorable Advance",
+      "rows": [
+        [
+          "Instant",
+          ""
+        ]
+      ],
+      "d": "Del'lynar commands each of his images to flank him before teleporting across his prison while unleashing several blasts of magical energy. Each of these blasts inflicts about 3,100 Arcane damage to all players within 10 yds of an Arcane Image or Del'lynar.\n\nIn addition, the arcane reverberations leave a pool of Overflowing Mana behind for 6 sec.",
+      "g": "Run to the far wall"
+    },
+    "img/dellynar/timestop.jpg": {
+      "n": "Time Stop",
+      "rows": [
+        [
+          "Instant",
+          ""
+        ]
+      ],
+      "d": "Del'lynar manipulates the timestreams, stopping time for all players, causing them to become stunned for 12 sec.",
+      "au": [
+        {
+          "lb": "Debuff",
+          "n": "Time Stop",
+          "d": "Stunned.",
+          "rm": "12 seconds remaining"
+        }
+      ],
+      "g": "Get him to 9%"
+    },
+    "img/dellynar/cascade.jpg": {
+      "n": "Arcane Cascade",
+      "rows": [
+        [
+          "Instant",
+          ""
+        ]
+      ],
+      "d": "The Arcane Image releases a blast of magical energy every 2 sec for 24 sec that inflicts about 1,250 Arcane damage to all players within 8 yds of the Image.",
+      "g": "Step 8 yards away from the images"
+    }
+  },
+  "tim": [
+    {
+      "id": "intro",
+      "t0": 0.0,
+      "ph": [
+        [
+          0.85,
+          1.94,
+          "Del'lynar Songwood ? um mago arcano com quatro Imagens Arcanas que não podem ser feridas."
+        ],
+        [
+          2.47,
+          5.19,
+          "Você vai bloquear os Orbes, correr da parede dele e levar ele até 9%."
+        ],
+        [
+          5.72,
+          6.57,
+          "Block his Orbs,"
+        ],
+        [
+          6.75,
+          7.64,
+          "fuja da parede dele,"
+        ]
+      ],
+      "se": [
+        [
+          0.85,
+          1.94,
+          "Del'lynar Songwood ? um mago arcano com quatro Imagens Arcanas que não podem ser feridas."
+        ],
+        [
+          2.47,
+          5.19,
+          "Você vai bloquear os Orbes, correr da parede dele e levar ele até 9%."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "pos",
+      "t0": 9.9,
+      "ph": [
+        [
+          10.8,
+          11.38,
+          "Dois tanks; todo o resto fica empilhado perto dele."
+        ],
+        [
+          11.93,
+          12.6,
+          "Melee de um lado, ranged e healers do outro."
+        ],
+        [
+          12.6,
+          15.01,
+          "Pelo menos 3 de cada lado."
+        ],
+        [
+          15.52,
+          16.77,
+          "Ranged fica só alguns metros para fora, para um tank conseguir passar por eles."
+        ],
+        [
+          21.42,
+          22.72,
+          "a poucos metros de distância,"
+        ]
+      ],
+      "se": [
+        [
+          10.8,
+          11.38,
+          "Dois tanks; todo o resto fica empilhado perto dele."
+        ],
+        [
+          11.93,
+          15.01,
+          "Melee de um lado, ranged e healers do outro."
+        ],
+        [
+          15.52,
+          19.99,
+          "Pelo menos 3 de cada lado."
+        ],
+        [
+          20.54,
+          24.58,
+          "Ranged fica só alguns metros para fora, para um tank conseguir passar por eles."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "orb",
+      "t0": 25.36,
+      "ph": [
+        [
+          26.11,
+          27.1,
+          "No tank dele ele conjura Orbe Arcano, um cast de 3,5 segundos."
+        ],
+        [
+          27.71,
+          29.42,
+          "Cada jogador no caminho leva cerca de 900 de dano e remove uma carga."
+        ],
+        [
+          29.6,
+          31.04,
+          "Se chegar no tank, ele explode em todos, uma vez por carga que sobrou."
+        ],
+        [
+          31.47,
+          33.17,
+          "Três no caminho: cerca de 1.300. Ninguém no caminho: 4 vezes isso."
+        ],
+        [
+          33.73,
+          35.34,
+          "Del'lynar casts it at his tank:"
+        ],
+        [
+          37.9,
+          39.42,
+          "The Orb has four charges."
+        ],
+        [
+          45.59,
+          47.0,
+          "it bursts on everyone,"
+        ],
+        [
+          50.63,
+          52.19,
+          "that's about 1,300."
+        ],
+        [
+          52.65,
+          53.3,
+          "Com ninguém,"
+        ],
+        [
+          53.54,
+          54.67,
+          "four times that."
+        ]
+      ],
+      "se": [
+        [
+          26.11,
+          27.1,
+          "No tank dele ele conjura Orbe Arcano, um cast de 3,5 segundos."
+        ],
+        [
+          27.71,
+          33.17,
+          "Cada jogador no caminho leva cerca de 900 de dano e remove uma carga."
+        ],
+        [
+          33.73,
+          37.3,
+          "Se chegar no tank, ele explode em todos, uma vez por carga que sobrou."
+        ],
+        [
+          37.9,
+          39.42,
+          "Três no caminho: cerca de 1.300. Ninguém no caminho: 4 vezes isso."
+        ],
+        [
+          52.65,
+          54.67,
+          "Sem ninguém, quatro vezes isso."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "block",
+      "t0": 55.22,
+      "ph": [
+        [
+          56.12,
+          56.81,
+          "Block the Orb."
+        ],
+        [
+          60.57,
+          61.81,
+          "straight through one group."
+        ]
+      ],
+      "se": [
+        [
+          56.12,
+          56.81,
+          "Block the Orb."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "images",
+      "t0": 83.34,
+      "ph": [
+        [
+          84.1,
+          85.04,
+          "As imagens teleportam para cima de jogadores, alguns segundos após cada Orbe."
+        ],
+        [
+          85.57,
+          86.93,
+          "2 segundos depois elas usam Cascata Arcana, a cada 2 segundos em 8 jardas."
+        ],
+        [
+          86.93,
+          89.28,
+          "Mova-se 8 jardas para longe e fique fora."
+        ],
+        [
+          89.82,
+          90.57,
+          "2 seconds later,"
+        ],
+        [
+          90.57,
+          92.34,
+          "they start Arcane Cascade:"
+        ],
+        [
+          100.37,
+          101.48,
+          "and stay out."
+        ]
+      ],
+      "se": [
+        [
+          84.1,
+          85.04,
+          "As imagens teleportam para cima de jogadores, alguns segundos após cada Orbe."
+        ],
+        [
+          85.57,
+          89.28,
+          "2 segundos depois elas usam Cascata Arcana, a cada 2 segundos em 8 jardas."
+        ],
+        [
+          89.82,
+          97.24,
+          "Mova-se 8 jardas para longe e fique fora."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "tempest",
+      "t0": 104.65,
+      "ph": [
+        [
+          105.4,
+          106.48,
+          "Alguns segundos após um Orbe vem a Tempestade Rúnica."
+        ],
+        [
+          107.06,
+          108.61,
+          "1 segundo depois ela acerta por cerca de 400 neles e em quem estiver a 5 jardas."
+        ],
+        [
+          108.84,
+          110.6,
+          "Acerta uma vez: fique onde você está."
+        ],
+        [
+          111.11,
+          112.03,
+          "A second later,"
+        ]
+      ],
+      "se": [
+        [
+          105.4,
+          106.48,
+          "Alguns segundos após um Orbe vem a Tempestade Rúnica."
+        ],
+        [
+          107.06,
+          110.6,
+          "1 segundo depois ela acerta por cerca de 400 neles e em quem estiver a 5 jardas."
+        ],
+        [
+          111.11,
+          115.52,
+          "Acerta uma vez: fique onde você está."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "advance",
+      "t0": 119.01,
+      "ph": [
+        [
+          119.95,
+          121.13,
+          "Ele teleporta para o meio de um lado e uma parede de cinco se forma."
+        ],
+        [
+          121.71,
+          123.31,
+          "Ela avança em três passos (5, 2,5 e 2,5 segundos), cada um causando cerca de 3.100 em 10 jardas."
+        ],
+        [
+          123.42,
+          124.99,
+          "Deixa poças por 6 segundos e para uma linha antes da parede oposta."
+        ],
+        [
+          125.39,
+          128.18,
+          "Corra para a parede mais distante, depois pegue ele de volta."
+        ],
+        [
+          128.7,
+          130.65,
+          "He and his images form a wall there,"
+        ],
+        [
+          132.76,
+          133.49,
+          "three steps,"
+        ],
+        [
+          133.71,
+          134.66,
+          "depois de 5 segundos:"
+        ],
+        [
+          135.02,
+          135.99,
+          "depois 2 anos e meio,"
+        ],
+        [
+          136.29,
+          137.35,
+          "depois 2 anos e meio."
+        ],
+        [
+          147.99,
+          149.09,
+          "So when he teleports,"
+        ],
+        [
+          150.69,
+          151.45,
+          "em ficar longe dele."
+        ],
+        [
+          151.67,
+          152.14,
+          "and wait."
+        ]
+      ],
+      "se": [
+        [
+          119.95,
+          121.13,
+          "Ele teleporta para o meio de um lado e uma parede de cinco se forma."
+        ],
+        [
+          121.71,
+          128.18,
+          "Ela avança em três passos (5, 2,5 e 2,5 segundos), cada um causando cerca de 3.100 em 10 jardas."
+        ],
+        [
+          128.7,
+          137.35,
+          "Deixa poças por 6 segundos e para uma linha antes da parede oposta."
+        ],
+        [
+          137.96,
+          144.89,
+          "Corra para a parede mais distante, depois pegue ele de volta."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "timestop",
+      "t0": 154.28,
+      "ph": [
+        [
+          154.51,
+          155.16,
+          "Time Stop."
+        ],
+        [
+          155.71,
+          156.73,
+          "At 9 percent,"
+        ],
+        [
+          156.73,
+          158.26,
+          "Del'lynar casts Time Stop,"
+        ],
+        [
+          161.26,
+          162.76,
+          "Então ele abre um portal e sai,"
+        ]
+      ],
+      "se": [
+        [
+          154.51,
+          155.16,
+          "Time Stop."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "recap",
+      "t0": 167.3,
+      "ph": [
+        [
+          167.86,
+          168.55,
+          "Melee de um lado, ranged do outro."
+        ],
+        [
+          169.06,
+          170.18,
+          "Cada Orbe: passe por um grupo, três no caminho, depois provoque."
+        ],
+        [
+          170.66,
+          171.74,
+          "Saia das imagens; fique parado na Tempestade."
+        ],
+        [
+          171.91,
+          172.87,
+          "Parede mais distante em todo Avanão; leve ele a 9%."
+        ],
+        [
+          173.38,
+          174.18,
+          "On every Orb,"
+        ],
+        [
+          182.98,
+          184.13,
+          "Stay put for Runic Tempest."
+        ]
+      ],
+      "se": [
+        [
+          167.86,
+          168.55,
+          "Melee de um lado, ranged do outro."
+        ],
+        [
+          169.06,
+          172.87,
+          "Cada Orbe: passe por um grupo, três no caminho, depois provoque."
+        ],
+        [
+          173.38,
+          178.78,
+          "Saia das imagens; fique parado na Tempestade."
+        ],
+        [
+          179.28,
+          182.91,
+          "Parede mais distante em todo Avanão; leve ele a 9%."
+        ],
+        [
+          182.98,
+          184.13,
+          "Stay put for Runic Tempest."
+        ]
+      ],
+      "w": []
+    }
+  ]
+}

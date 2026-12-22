@@ -1,0 +1,939 @@
+{
+  "meta": {
+    "name": "Onyxia",
+    "tab": "",
+    "order": "Três fases",
+    "face": "img/onyxia/boss-face.png",
+    "subtitle": "Covil da Onyxia",
+    "gate_line": "As três fases, passo a passo",
+    "end_title": "Essa é a Onyxia",
+    "end_line": "Focinho na parede, raid no lado esquerdo dela, e todo medo no tank quebrado.",
+    "foot": "",
+    "biome": [
+      "Vulcânico",
+      "Subterrâneo"
+    ],
+    "av": "5f794a5173"
+  },
+  "steps": [
+    {
+      "t": "Onyxia",
+      "sub": "Covil da Onyxia",
+      "short": "Três fases; fique no lado esquerdo dela",
+      "li": [
+        "No chão até 65%, no ar até 40%, depois no chão de novo",
+        "A <b>frente</b> e a <b>cauda</b> dela causam a maior parte do dano",
+        "A fase 3 adiciona um medo em toda a raid"
+      ]
+    },
+    {
+      "t": "Posições",
+      "sub": "O pull",
+      "short": "Focinho na parede, raid no lado esquerdo",
+      "li": [
+        "A raid inteira entra colada na parede <b>esquerda</b>",
+        "O tank puxa ela até a parede de trás: ela fica virada para a parede",
+        "Melee no lado esquerdo dela; ranged e healers mais para fora, no mesmo lado"
+      ]
+    },
+    {
+      "t": "Sopro de Fogo",
+      "sub": "Cast de 2 s, cone na frente dela",
+      "short": "O tank leva; escudo no cast",
+      "li": [
+        "Até cerca de 7.000 de dano de Fogo no tank",
+        "Dê escudo no tank <b>quando o cast começar</b>",
+        "Bufar de Asa: cone frontal, joga o tank para trás contra a parede"
+      ]
+    },
+    {
+      "t": "Varrida de Cauda",
+      "sub": "Cone atrás dela",
+      "short": "Nunca fique atrás dela; cuidado com os ovos",
+      "li": [
+        "Acerta todos atrás dela e joga para o outro lado da sala",
+        "Perto demais das cavernas lateraisó Os <b>ovos eclodem</b>: 10 a 20 dragonetes",
+        "Deixe um off-tank e AoE prontos para eles"
+      ]
+    },
+    {
+      "t": "Fase dois",
+      "sub": "Aos 65% de vida",
+      "short": "Ela voa; dragonetes das duas cavernas",
+      "li": [
+        "Ela fica pairando sobre o meio da sala",
+        "Dragonetes saem das duas cavernas: um tank junta eles e o grupo cleava"
+      ]
+    },
+    {
+      "t": "Guardas do Covil",
+      "sub": "Aos 40 whelps mortos",
+      "short": "Um off-tank segura cada um; não tanque junto dos dragonetes",
+      "li": [
+        "Cada guarda aplica em quem estiver perto: <b>+10% de dano recebido</b>, até 10 stacks",
+        "Um off-tank pega cada um e os leva para longe dos dragonetes"
+      ]
+    },
+    {
+      "t": "Bola de Fogo",
+      "sub": "Durante o voo",
+      "short": "O grupo se espalha",
+      "li": [
+        "Atinge 10 jogadores por cerca de 2.700 de dano de Fogo cada",
+        "Fiquem espalhados para não ser pego em grupo"
+      ]
+    },
+    {
+      "t": "Respiração Profunda",
+      "sub": "Ela pousa com aviso",
+      "short": "Fuja para o lado dela, nunca para frente ou para trás",
+      "li": [
+        "Ela grita “Isso me dá um ódio enorme!” e se posiciona",
+        "Um raio de Fogo cruza a sala inteira — é fatal para qualquer um no caminho",
+        "Quando ela se posicionar: corra para o <b>lado</b> dela (norte ou sul), nunca fique na linha dela"
+      ]
+    },
+    {
+      "t": "Aterrissagem",
+      "sub": "Aos 40%",
+      "short": "Volte para a posição da fase um",
+      "li": [
+        "Ela pousa e o medo da fase 3 começa",
+        "Leve-a de volta ao canto, focinho na parede, raid no lado esquerdo"
+      ]
+    },
+    {
+      "t": "Rugido Aterrorizante",
+      "sub": "A cada 25–35 s na fase 3",
+      "short": "Fique na posição e quebre o medo do tank primeiro",
+      "li": [
+        "Medo em toda a raid por 3 s",
+        "Tremor Totêmico, Fear Ward no tank, ou Berserker Rage",
+        "O mais importante: quebrar o medo do <b>tank</b>",
+        "Erupção de Fogo: 2.100–2.900 de Fogo em toda a raid. Cure o grupo"
+      ]
+    },
+    {
+      "t": "Resumo da luta",
+      "sub": "Fique do lado, sem ficar atrás",
+      "short": "Lado esquerdo; corra lateral no sopro; quebre o medo",
+      "li": [
+        "Fase 1: raid no lado esquerdo dela. A frente e a cauda matam",
+        "Fase 2: espalhem-se, matem dragonetes, off-tanks nos guardas, corra para o lado no sopro",
+        "Fase 3: volte para a posição da fase 1 e quebre todo medo no tank"
+      ]
+    }
+  ],
+  "tips": {
+    "img/onyxia/flamebreath.jpg": {
+      "n": "Flame Breath",
+      "rows": [
+        [
+          "2 sec cast",
+          "45 yd range"
+        ]
+      ],
+      "d": "Inflicts up to about 7,000 Fire damage to enemies in a cone in front of the caster.",
+      "g": "The tank takes it; shield on the cast"
+    },
+    "img/onyxia/tailsweep.jpg": {
+      "n": "Tail Sweep",
+      "rows": [
+        [
+          "Instant",
+          "30 yd range"
+        ]
+      ],
+      "d": "Inflicts about 650 damage on enemies in a cone behind the caster, knocking them back.",
+      "g": "Never stand behind her; keep off the eggs"
+    },
+    "img/onyxia/ignite.jpg": {
+      "n": "Ignite Weapon",
+      "rows": [
+        [
+          "2 sec cast",
+          ""
+        ]
+      ],
+      "d": "Melee attacks inflict 2,499 Fire damage to all enemies within 5 yds of the target.",
+      "g": "One off-tank each; move out of Blast Nova"
+    },
+    "img/onyxia/fireball.jpg": {
+      "n": "Fireball",
+      "rows": [
+        [
+          "3 sec cast",
+          ""
+        ]
+      ],
+      "d": "Inflicts about 3,000 Fire damage to all enemies in a selected area.",
+      "g": "Take it away from the group"
+    },
+    "img/onyxia/deepbreath.jpg": {
+      "n": "Breath",
+      "rows": [
+        [
+          "5 sec cast",
+          ""
+        ]
+      ],
+      "d": null,
+      "g": "Her spot shows the line: move as she settles"
+    },
+    "img/onyxia/roar.jpg": {
+      "n": "Bellowing Roar",
+      "rows": [
+        [
+          "1.5 sec cast",
+          ""
+        ]
+      ],
+      "d": null,
+      "au": [
+        {
+          "lb": "Debuff",
+          "n": "Bellowing Roar",
+          "d": "Fleeing in fear.",
+          "rm": "4 seconds remaining"
+        }
+      ],
+      "g": "Never let the tank stay feared"
+    },
+    "img/onyxia/blastnova.jpg": {
+      "n": "Blast Nova",
+      "rows": [
+        [
+          "5 sec cast",
+          ""
+        ]
+      ],
+      "d": "Inflicts 3,124 Fire damage to enemies within 12 yds.",
+      "g": "Move out of 12 yd"
+    },
+    "img/onyxia/wingbuffet.jpg": {
+      "n": "Wing Buffet",
+      "rows": [
+        [
+          "1 sec cast",
+          "20 yd range"
+        ]
+      ],
+      "d": "Inflicts about 1,300 damage to enemies in a cone in front of the caster, knocking them back.",
+      "g": "Front cone: knocks the tank into the wall"
+    }
+  },
+  "tim": [
+    {
+      "id": "intro",
+      "t0": 0.0,
+      "ph": [
+        [
+          0.0,
+          3.222,
+          "A Onyxia tem três fases: no chão até 65%,"
+        ],
+        [
+          3.222,
+          7.161,
+          "no ar até 40%, depois no chão de novo, com medos."
+        ],
+        [
+          7.161,
+          11.815,
+          "O sopro frontal e a cauda dela causam a maior parte do dano."
+        ],
+        [
+          11.815,
+          12.889,
+          "then ground again,"
+        ],
+        [
+          12.889,
+          13.605,
+          "with fears."
+        ]
+      ],
+      "se": [
+        [
+          0.0,
+          3.222,
+          "A Onyxia tem três fases: no chão até 65%,"
+        ],
+        [
+          3.222,
+          7.161,
+          "no ar até 40%, depois no chão de novo, com medos."
+        ],
+        [
+          7.161,
+          11.815,
+          "O sopro frontal e a cauda dela causam a maior parte do dano."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "pos",
+      "t0": 12.415,
+      "ph": [
+        [
+          12.415,
+          14.942,
+          "A raid inteira entra colada na parede esquerda."
+        ],
+        [
+          14.942,
+          19.995,
+          "O tank puxa ela até a parede de trás, virando o focinho dela para a parede."
+        ],
+        [
+          19.995,
+          25.048,
+          "Melee fica no lado esquerdo dela; ranged e healers ficam mais para fora, no mesmo lado."
+        ],
+        [
+          25.048,
+          28.522,
+          "Ficar no lado evita o sopro e a varrida de cauda."
+        ],
+        [
+          28.522,
+          30.733,
+          "Nunca fique na frente ou atrás dela."
+        ],
+        [
+          35.47,
+          30.733,
+          "Nunca fique na frente nem atrás dela."
+        ]
+      ],
+      "se": [
+        [
+          12.415,
+          14.942,
+          "A raid inteira entra colada na parede esquerda."
+        ],
+        [
+          14.942,
+          19.995,
+          "O tank puxa ela até a parede de trás, virando o focinho dela para a parede."
+        ],
+        [
+          19.995,
+          25.048,
+          "Melee fica no lado esquerdo dela; ranged e healers ficam mais para fora, no mesmo lado."
+        ],
+        [
+          25.048,
+          28.522,
+          "Ficar no lado evita o sopro e a varrida de cauda."
+        ],
+        [
+          28.522,
+          30.733,
+          "Nunca fique na frente ou atrás dela."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "breath",
+      "t0": 31.333,
+      "ph": [
+        [
+          31.333,
+          35.331,
+          "Sopro de Fogo é um cast de 2 segundos, um cone na frente dela."
+        ],
+        [
+          35.331,
+          38.472,
+          "Causa até cerca de 7.000 de dano de Fogo no tank."
+        ],
+        [
+          40.757,
+          45.612,
+          "Bufar de Asa acerta todos na frente dela e joga o tank para trás contra a parede."
+        ],
+        [
+          45.612,
+          46.468,
+          "with a knockback."
+        ],
+        [
+          48.467,
+          45.612,
+          "the knockback does nothing."
+        ]
+      ],
+      "se": [
+        [
+          31.333,
+          35.331,
+          "Sopro de Fogo é um cast de 2 segundos, um cone na frente dela."
+        ],
+        [
+          35.331,
+          38.472,
+          "Causa até cerca de 7.000 de dano de Fogo no tank."
+        ],
+        [
+          40.757,
+          45.612,
+          "Bufar de Asa acerta todos na frente dela e joga o tank para trás contra a parede."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "tail",
+      "t0": 46.212,
+      "ph": [
+        [
+          46.212,
+          51.401,
+          "Varrida de Cauda acerta todos atrás dela e joga para o outro lado da sala."
+        ],
+        [
+          51.401,
+          52.784,
+          "Nunca fique atrás dela."
+        ],
+        [
+          52.784,
+          57.974,
+          "Fique perto o suficiente para que a cauda passe por cima, mas fora da frente."
+        ],
+        [
+          57.974,
+          63.855,
+          "Se a cauda te jogar para perto das cavernas laterais, os ovos eclodem: 10 a 20 dragonetes."
+        ],
+        [
+          63.855,
+          66.968,
+          "Mantenha a raid no centro e longe das cavernas."
+        ],
+        [
+          66.968,
+          71.465,
+          "Tenha um off-tank e dano em área prontos para os dragonetes que nascerem."
+        ]
+      ],
+      "se": [
+        [
+          46.212,
+          51.401,
+          "Varrida de Cauda acerta todos atrás dela e joga para o outro lado da sala."
+        ],
+        [
+          51.401,
+          52.784,
+          "Nunca fique atrás dela."
+        ],
+        [
+          52.784,
+          57.974,
+          "Fique perto o suficiente para que a cauda passe por cima, mas fora da frente."
+        ],
+        [
+          57.974,
+          63.855,
+          "Se a cauda te jogar para perto das cavernas laterais, os ovos eclodem: 10 a 20 dragonetes."
+        ],
+        [
+          63.855,
+          66.968,
+          "Mantenha a raid no centro e longe das cavernas."
+        ],
+        [
+          66.968,
+          71.465,
+          "Tenha um off-tank e dano em área prontos para os dragonetes que nascerem."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "air",
+      "t0": 72.065,
+      "ph": [
+        [
+          72.065,
+          77.029,
+          "Aos 65% de vida, a Onyxia levanta voo e paira sobre o meio da sala."
+        ],
+        [
+          77.029,
+          81.001,
+          "Ela não pode ser tankada aqui. A raid se espalha pelo meio."
+        ],
+        [
+          81.001,
+          83.648,
+          "Dragonetes começam a sair das duas cavernas laterais."
+        ],
+        [
+          83.648,
+          87.62,
+          "Um tank junta eles e o grupo limpa com dano em área."
+        ],
+        [
+          91.591,
+          87.62,
+          "Os rangeds continuam atacando a Onyxia."
+        ]
+      ],
+      "se": [
+        [
+          72.065,
+          77.029,
+          "Aos 65% de vida, a Onyxia levanta voo e paira sobre o meio da sala."
+        ],
+        [
+          77.029,
+          81.001,
+          "Ela não pode ser tankada aqui. A raid se espalha pelo meio."
+        ],
+        [
+          81.001,
+          83.648,
+          "Dragonetes começam a sair das duas cavernas laterais."
+        ],
+        [
+          83.648,
+          87.62,
+          "Um tank junta eles e o grupo limpa com dano em área."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "guards",
+      "t0": 88.22,
+      "ph": [
+        [
+          88.22,
+          93.909,
+          "A cada 40 dragonetes mortos, um Guarda do Covil aparece de cada caverna lateral."
+        ],
+        [
+          93.909,
+          101.63,
+          "Cada guarda aplica Chama Irresistível em quem estiver perto: +10% de dano de Fogo recebido, acumulando até 10 vezes."
+        ],
+        [
+          101.63,
+          104.475,
+          "Não tanque os guardas junto dos dragonetes."
+        ],
+        [
+          104.475,
+          110.164,
+          "Um off-tank pega cada um e os leva para longe, virados para a parede."
+        ],
+        [
+          110.164,
+          113.415,
+          "Mate os guardas enquanto continuam limpando os dragonetes."
+        ]
+      ],
+      "se": [
+        [
+          88.22,
+          93.909,
+          "A cada 40 dragonetes mortos, um Guarda do Covil aparece de cada caverna lateral."
+        ],
+        [
+          93.909,
+          101.63,
+          "Cada guarda aplica Chama Irresistível em quem estiver perto: +10% de dano de Fogo recebido, acumulando até 10 vezes."
+        ],
+        [
+          101.63,
+          104.475,
+          "Não tanque os guardas junto dos dragonetes."
+        ],
+        [
+          104.475,
+          110.164,
+          "Um off-tank pega cada um e os leva para longe, virados para a parede."
+        ],
+        [
+          110.164,
+          113.415,
+          "Mate os guardas enquanto continuam limpando os dragonetes."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "fireball",
+      "t0": 114.015,
+      "ph": [
+        [
+          114.015,
+          122.139,
+          "Durante o voo, a Onyxia joga Bola de Fogo em 10 jogadores, causando cerca de 2.700 de dano de Fogo em cada um."
+        ],
+        [
+          122.139,
+          126.377,
+          "Fiquem espalhados pelo meio para não levar várias bolas ao mesmo tempo."
+        ],
+        [
+          126.377,
+          128.849,
+          "Curem o dano enquanto continuam limpando adds."
+        ]
+      ],
+      "se": [
+        [
+          114.015,
+          122.139,
+          "Durante o voo, a Onyxia joga Bola de Fogo em 10 jogadores, causando cerca de 2.700 de dano de Fogo em cada um."
+        ],
+        [
+          122.139,
+          126.377,
+          "Fiquem espalhados pelo meio para não levar várias bolas ao mesmo tempo."
+        ],
+        [
+          126.377,
+          128.849,
+          "Curem o dano enquanto continuam limpando adds."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "deep",
+      "t0": 129.449,
+      "ph": [
+        [
+          129.449,
+          134.331,
+          "Várias vezes durante o voo, a Onyxia grita: “Isso me dá um ódio enorme!”"
+        ],
+        [
+          134.331,
+          137.121,
+          "Isso significa que a Respiração Profunda está chegando."
+        ],
+        [
+          137.121,
+          143.05,
+          "Ela escolhe uma direção, se posiciona e então cospe um raio de Fogo por toda a sala."
+        ],
+        [
+          143.05,
+          146.188,
+          "O raio é fatal para qualquer um no caminho."
+        ],
+        [
+          146.188,
+          152.465,
+          "Quando ela se posicionar e você vir a direção dela, corra para o lado dela, norte ou sul."
+        ],
+        [
+          152.465,
+          155.604,
+          "Nunca fique na linha à frente ou atrás dela."
+        ],
+        [
+          155.604,
+          159.091,
+          "Siga para o lado onde os outros jogadores estão indo."
+        ],
+        [
+          159.091,
+          162.23,
+          "A área segura é grande quando você reage cedo."
+        ],
+        [
+          162.23,
+          166.763,
+          "Depois que o raio passar, volte para o meio e continue limpando adds."
+        ],
+        [
+          166.763,
+          169.553,
+          "Ela pousa quando chega a 40% de vida."
+        ],
+        [
+          169.553,
+          170.599,
+          "for about 5,000."
+        ],
+        [
+          170.599,
+          173.04,
+          "Cada ponto sempre sopra do mesmo jeito,"
+        ],
+        [
+          178.62,
+          181.061,
+          "As she settles on a new spot,"
+        ],
+        [
+          186.292,
+          169.553,
+          "or behind her."
+        ]
+      ],
+      "se": [
+        [
+          129.449,
+          134.331,
+          "Várias vezes durante o voo, a Onyxia grita: “Isso me dá um ódio enorme!”"
+        ],
+        [
+          134.331,
+          137.121,
+          "Isso significa que a Respiração Profunda está chegando."
+        ],
+        [
+          137.121,
+          143.05,
+          "Ela escolhe uma direção, se posiciona e então cospe um raio de Fogo por toda a sala."
+        ],
+        [
+          143.05,
+          146.188,
+          "O raio é fatal para qualquer um no caminho."
+        ],
+        [
+          146.188,
+          152.465,
+          "Quando ela se posicionar e você vir a direção dela, corra para o lado dela, norte ou sul."
+        ],
+        [
+          152.465,
+          155.604,
+          "Nunca fique na linha à frente ou atrás dela."
+        ],
+        [
+          155.604,
+          159.091,
+          "Siga para o lado onde os outros jogadores estão indo."
+        ],
+        [
+          159.091,
+          162.23,
+          "A área segura é grande quando você reage cedo."
+        ],
+        [
+          162.23,
+          166.763,
+          "Depois que o raio passar, volte para o meio e continue limpando adds."
+        ],
+        [
+          166.763,
+          169.553,
+          "Ela pousa quando chega a 40% de vida."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "land",
+      "t0": 170.153,
+      "ph": [
+        [
+          170.153,
+          172.892,
+          "Aos 40% ela pousa e a fase 3 começa."
+        ],
+        [
+          172.892,
+          176.544,
+          "O tank a pega imediatamente e a leva de volta ao canto."
+        ],
+        [
+          176.544,
+          181.413,
+          "Vire o focinho dela para a parede e coloque a raid de volta no lado esquerdo."
+        ],
+        [
+          181.413,
+          185.065,
+          "Mesmas regras de posicionamento da fase 1, com um perigo a mais."
+        ]
+      ],
+      "se": [
+        [
+          170.153,
+          172.892,
+          "Aos 40% ela pousa e a fase 3 começa."
+        ],
+        [
+          172.892,
+          176.544,
+          "O tank a pega imediatamente e a leva de volta ao canto."
+        ],
+        [
+          176.544,
+          181.413,
+          "Vire o focinho dela para a parede e coloque a raid de volta no lado esquerdo."
+        ],
+        [
+          181.413,
+          185.065,
+          "Mesmas regras de posicionamento da fase 1, com um perigo a mais."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "roar",
+      "t0": 185.665,
+      "ph": [
+        [
+          185.665,
+          190.589,
+          "Na fase 3, a Onyxia usa Rugido Aterrorizante a cada 25 a 35 segundos."
+        ],
+        [
+          190.589,
+          194.107,
+          "Ele causa medo em toda a raid por 3 segundos."
+        ],
+        [
+          194.107,
+          199.735,
+          "Durante o medo, o tank pode sair da posição e ela pode virar para a raid."
+        ],
+        [
+          206.066,
+          209.584,
+          "Se ela virar, afaste-se da frente até o tank recuperá-la."
+        ],
+        [
+          214.508,
+          221.895,
+          "Na fase 3 ela também usa Erupção de Fogo, causando 2.100 a 2.900 de dano de Fogo em toda a raid."
+        ],
+        [
+          221.895,
+          226.468,
+          "Cure o grupo depois de cada Erupção de Fogo e de cada medo."
+        ],
+        [
+          226.468,
+          226.82,
+          "taunts,"
+        ]
+      ],
+      "se": [
+        [
+          185.665,
+          190.589,
+          "Na fase 3, a Onyxia usa Rugido Aterrorizante a cada 25 a 35 segundos."
+        ],
+        [
+          190.589,
+          194.107,
+          "Ele causa medo em toda a raid por 3 segundos."
+        ],
+        [
+          194.107,
+          199.735,
+          "Durante o medo, o tank pode sair da posição e ela pode virar para a raid."
+        ],
+        [
+          206.066,
+          209.584,
+          "Se ela virar, afaste-se da frente até o tank recuperá-la."
+        ],
+        [
+          214.508,
+          221.895,
+          "Na fase 3 ela também usa Erupção de Fogo, causando 2.100 a 2.900 de dano de Fogo em toda a raid."
+        ],
+        [
+          221.895,
+          226.468,
+          "Cure o grupo depois de cada Erupção de Fogo e de cada medo."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "recap",
+      "t0": 227.068,
+      "ph": [
+        [
+          227.068,
+          233.66,
+          "Fase 1: tank com ela virada para a parede, raid no lado esquerdo. Nunca fique na frente ou atrás."
+        ],
+        [
+          233.66,
+          238.863,
+          "Fase 2: espalhem-se pelo meio, matem dragonetes e guardas, corra para o lado no sopro."
+        ],
+        [
+          238.863,
+          245.108,
+          "Fase 3: volte para a posição da fase 1 e quebre o medo do tank em todo rugido."
+        ],
+        [
+          245.108,
+          249.965,
+          "Mantenha o tank vivo nos sopros e cure o grupo na Erupção de Fogo."
+        ],
+        [
+          249.965,
+          251.352,
+          "Isso é a Onyxia."
+        ],
+        [
+          251.352,
+          252.74,
+          "split the Lair Guards,"
+        ],
+        [
+          256.556,
+          257.944,
+          "and dodge Deep Breath."
+        ],
+        [
+          257.944,
+          259.331,
+          "On the ground again:"
+        ]
+      ],
+      "se": [
+        [
+          227.068,
+          233.66,
+          "Fase 1: tank com ela virada para a parede, raid no lado esquerdo. Nunca fique na frente ou atrás."
+        ],
+        [
+          233.66,
+          238.863,
+          "Fase 2: espalhem-se pelo meio, matem dragonetes e guardas, corra para o lado no sopro."
+        ],
+        [
+          238.863,
+          245.108,
+          "Fase 3: volte para a posição da fase 1 e quebre o medo do tank em todo rugido."
+        ],
+        [
+          245.108,
+          249.965,
+          "Mantenha o tank vivo nos sopros e cure o grupo na Erupção de Fogo."
+        ],
+        [
+          249.965,
+          251.352,
+          "Isso é a Onyxia."
+        ]
+      ],
+      "w": []
+    }
+  ],
+  "dur": 251.352,
+  "audio": "audio/onyxia.pt.mp3",
+  "av": "ptm1"
+}

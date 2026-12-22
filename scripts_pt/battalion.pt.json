@@ -1,0 +1,1076 @@
+{
+  "gid": "battalion",
+  "meta": {
+    "name": "Batalhão Perdido no Tempo",
+    "tab": "Batalhão",
+    "order": "Três bosses se revezam",
+    "face": "img/boss-face.png",
+    "subtitle": "Cume Hyjal, Labirinto Verdejante",
+    "gate_line": "Vaelorian, Basaltus e Astraea, passo a passo",
+    "end_title": "Esse é o Batalhão Perdido no Tempo",
+    "end_line": "Todos os três bosses onde os Arqueiros param. Troque no Chaos Brand; leve o fogo para o norte. Melee mata os Arqueiros; espalhe-se na Metamorfose. Veja para onde o Basaltus está virado. Dissipe a Flor; quebre o Aegis; finalize cada boss.",
+    "foot": "",
+    "biome": [
+      "Floresta",
+      "Montanha"
+    ],
+    "av": "b6cbd8a671"
+  },
+  "steps": [
+    {
+      "t": "Batalhão Perdido no Tempo",
+      "sub": "Cume Hyjal, Labirinto Verdejante",
+      "short": "Três bosses se revezam",
+      "li": [
+        "<b>Vaelorian</b>, <b>Basaltus</b>, depois <b>Astraea</b>, cada um com tropas",
+        "Depois os três voltam, um por vez",
+        "Cada um com a vida que tinha sobrando"
+      ]
+    },
+    {
+      "t": "Posições",
+      "sub": "O pull",
+      "short": "Todos os três onde os Arqueiros param",
+      "li": [
+        "Dois tanks; os três bosses são tankados <b>onde os Arqueiros e a Caçadora param</b>, logo dentro da abertura oeste",
+        "Vaelorian virado para longe da raid, melee atrás dele",
+        "Ranged e healers ~25 yd a <b>leste</b> dele"
+      ]
+    },
+    {
+      "t": "A troca",
+      "sub": "Em ~45%, depois ~12 s juntos",
+      "short": "Tank livre pega o novo boss",
+      "li": [
+        "O próximo boss entra em ~45% do atual",
+        "O <b>tank livre</b> pega ele na hora",
+        "O boss antigo sai ~12 s depois: continue batendo, ele volta com essa vida"
+      ]
+    },
+    {
+      "t": "Vaelorian",
+      "sub": "Chaos Brand, Fel Kindling",
+      "short": "Troque no Brand; fogo para o norte",
+      "li": [
+        "<b>Chaos Brand</b>: o tank dele queima por 8 s e deixa <b>Fel Fire</b> onde andar",
+        "<b>Troque tanks</b>: o outro provoca e mantém ele no lugar",
+        "O tank marcado coloca o fogo em linha <b>para o norte</b>, longe da raid; fica ~30 s",
+        "<b>Fel Kindling</b>: magia em 5 jogadores, dissipe"
+      ]
+    },
+    {
+      "t": "As tropas",
+      "sub": "A partir de ~0:20",
+      "short": "Arqueiros ao lado do boss: melee mata",
+      "li": [
+        "2 <b>Arqueiros</b> e uma <b>Caçadora</b> pela <b>abertura oeste</b>",
+        "Os Arqueiros param <b>bem ao lado do boss</b> e atiram; <b>Flecha Perdida no Tempo</b> acerta qualquer um",
+        "Eles nunca vêm até você: <b>melee mata primeiro</b>, sem sair do boss",
+        "O off-tank segura a Caçadora; a <b>Glaive</b> dela ricocheteia em até 5"
+      ]
+    },
+    {
+      "t": "Metamorfose",
+      "sub": "~35 s na vez dele",
+      "short": "Normalmente breve; espalhe-se",
+      "li": [
+        "Cerca de 35 s depois: vira demônio, normalmente por poucos segundos",
+        "A cada 1–2 s acerta alguns jogadores, inclusive ranged, cerca de 1.300",
+        "Cada acerto respinga em quem estiver perto: <b>espalhem-se de leve</b>"
+      ]
+    },
+    {
+      "t": "Basaltus",
+      "sub": "Maldição, Onda de Avalanche, tropas",
+      "short": "Mesmo lugar; decurse; cure",
+      "li": [
+        "Quando ele entra, o tank livre pega e tanka <b>no mesmo ponto</b>",
+        "<b>Maldição da Montanha</b>: decurse",
+        "<b>Onda de Avalanche</b>: cast de 4 s, todos, ~650, depois ~950",
+        "O <b>Druida da Garra</b> e os <b>Rebentos</b> vão para o off-tank"
+      ]
+    },
+    {
+      "t": "Arremesso de Pedra",
+      "sub": "Uma linha saindo do Basaltus",
+      "short": "Rola para onde ele está virado",
+      "li": [
+        "Rola <b>reto na direção em que ele está virado</b>, rápido",
+        "~1.900 em todos no caminho",
+        "Rápido? Fique perto e <b>passe por dentro dele</b>. Se não, fique longe e espalhe",
+        "Nunca em linha ou agrupado"
+      ]
+    },
+    {
+      "t": "Astraea",
+      "sub": "Rasgo Fásico, Flor Arcana, uma Dríade",
+      "short": "Dissipe a Flor; mate as tropas",
+      "li": [
+        "<b>Rasgo Fásico</b> no tank dela a cada 6–10 s, ~850",
+        "<b>Flor Arcana</b>: marca de 5 s, dissipe; se ficar, ~3.000 e uma flor por um minuto",
+        "Uma <b>Dríade</b>, um <b>Arqueiro</b> e um <b>Rebento</b>: um tank segura Dríade e Rebento perto dela; mate os três. <b>Lança Envenenada</b> desacelera: cure"
+      ]
+    },
+    {
+      "t": "Égide Prismática",
+      "sub": "Um escudo de 60.000",
+      "short": "Todos quebram o escudo",
+      "li": [
+        "Um escudo de 60.000 na Astraea",
+        "A partir de 5 s, a cada 2 s: um jogador e quem estiver perto, ~2.200",
+        "<b>Fiquem a alguns metros</b> e todos continuem dando dano para quebrar"
+      ]
+    },
+    {
+      "t": "Segundas rodadas",
+      "sub": "Astraea em ~45%",
+      "short": "Pegue o Vaelorian; finalize cada um",
+      "li": [
+        "Vaelorian volta com a vida que tinha: <b>pegue na hora</b>",
+        "<b>Chaos Brand</b> primeiro: se ninguém puder provocar, coloque o fogo em local seguro",
+        "Depois cada boss volta <b>só quando o anterior morrer</b>: finalize cada um",
+        "Tropas cerca de uma vez por minuto: um <b>terceiro tank</b> pode pegá-las"
+      ]
+    },
+    {
+      "t": "Resumo da luta",
+      "sub": "Resumo",
+      "short": "Ponto dos Arqueiros, troque, fogo norte, desvie, finalize",
+      "li": [
+        "Os três bosses onde os Arqueiros param",
+        "Troque no Chaos Brand; leve o fogo para o norte",
+        "Melee mata os Arqueiros; espalhe-se de leve na Metamorfose",
+        "Veja para onde o Basaltus está virado",
+        "Dissipe a Flor; quebre o Aegis; finalize cada boss"
+      ]
+    }
+  ],
+  "tips": {
+    "img/battalion/brand.jpg": {
+      "n": "Chaos Brand",
+      "rows": [
+        [
+          "Instant",
+          "200 yd range"
+        ]
+      ],
+      "d": null,
+      "au": [
+        {
+          "lb": "Debuff",
+          "n": "Chaos Brand",
+          "d": "Suffering about 610 Fire damage every 1 sec, leaving patches of fel fire in their wake.",
+          "rm": "8 seconds remaining"
+        }
+      ],
+      "g": "Swap on the Brand; fire north"
+    },
+    "img/battalion/brand-face.png": {
+      "n": "Chaos Brand",
+      "rows": [
+        [
+          "Instant",
+          "200 yd range"
+        ]
+      ],
+      "d": null,
+      "au": [
+        {
+          "lb": "Debuff",
+          "n": "Chaos Brand",
+          "d": "Suffering about 610 Fire damage every 1 sec, leaving patches of fel fire in their wake.",
+          "rm": "8 seconds remaining"
+        }
+      ],
+      "g": "Swap on the Brand; fire north"
+    },
+    "img/battalion/meta.jpg": {
+      "n": "Metamorphosis",
+      "rows": [
+        [
+          "3 sec cast",
+          ""
+        ]
+      ],
+      "d": "Vaelorian abandons his mortal form, transforming into a powerful demon. While transformed his attacks become infused with chaotic fel energy.",
+      "au": [
+        {
+          "lb": "Buff",
+          "n": "Metamorphosis",
+          "d": "Transformed into a demon, empowering Vaelorian's attacks with chaotic fel energy.",
+          "rm": "20 seconds remaining"
+        }
+      ],
+      "g": "Usually brief; spread loosely"
+    },
+    "img/battalion/meta-face.png": {
+      "n": "Metamorphosis",
+      "rows": [
+        [
+          "3 sec cast",
+          ""
+        ]
+      ],
+      "d": "Vaelorian abandons his mortal form, transforming into a powerful demon. While transformed his attacks become infused with chaotic fel energy.",
+      "au": [
+        {
+          "lb": "Buff",
+          "n": "Metamorphosis",
+          "d": "Transformed into a demon, empowering Vaelorian's attacks with chaotic fel energy.",
+          "rm": "20 seconds remaining"
+        }
+      ],
+      "g": "Usually brief; spread loosely"
+    },
+    "img/battalion/boulder.jpg": {
+      "n": "Boulder Toss",
+      "rows": [
+        [
+          "2 sec cast",
+          ""
+        ]
+      ],
+      "d": "Boulder Toss hits you for about 1,900 Physical damage and launches you backwards.",
+      "g": "It rolls the way he faces"
+    },
+    "img/battalion/boulder-face.png": {
+      "n": "Boulder Toss",
+      "rows": [
+        [
+          "2 sec cast",
+          ""
+        ]
+      ],
+      "d": "Boulder Toss hits you for about 1,900 Physical damage and launches you backwards.",
+      "g": "It rolls the way he faces"
+    },
+    "img/battalion/aegis.jpg": {
+      "n": "Prismatic Aegis",
+      "rows": [
+        [
+          "Channeled",
+          ""
+        ]
+      ],
+      "d": "A barrage of prismatic missiles deals about 2,200 Arcane damage to all nearby enemies.",
+      "au": [
+        {
+          "lb": "Buff",
+          "n": "Prismatic Aegis",
+          "d": "Absorbs 60,000 damage. Immune to interrupts."
+        }
+      ],
+      "g": "Everyone breaks the shield"
+    },
+    "img/battalion/aegis-face.png": {
+      "n": "Prismatic Aegis",
+      "rows": [
+        [
+          "Channeled",
+          ""
+        ]
+      ],
+      "d": "A barrage of prismatic missiles deals about 2,200 Arcane damage to all nearby enemies.",
+      "au": [
+        {
+          "lb": "Buff",
+          "n": "Prismatic Aegis",
+          "d": "Absorbs 60,000 damage. Immune to interrupts."
+        }
+      ],
+      "g": "Everyone breaks the shield"
+    },
+    "img/battalion/wave.jpg": {
+      "n": "Avalanche Wave",
+      "rows": [
+        [
+          "4 sec cast",
+          ""
+        ]
+      ],
+      "d": "Basaltus stomps the ground, dealing about 650 Physical damage to all players, launching them high into the air.",
+      "g": "Everyone: about 650, then about 950: top off"
+    },
+    "img/battalion/wave-face.png": {
+      "n": "Avalanche Wave",
+      "rows": [
+        [
+          "4 sec cast",
+          ""
+        ]
+      ],
+      "d": "Basaltus stomps the ground, dealing about 650 Physical damage to all players, launching them high into the air.",
+      "g": "Everyone: about 650, then about 950: top off"
+    }
+  },
+  "tim": [
+    {
+      "id": "intro",
+      "t0": 0.0,
+      "ph": [
+        [
+          0.85,
+          3.82,
+          "Batalhão Perdido no Tempo traz Vaelorian, Basaltus e depois Astraea, cada um com tropas."
+        ],
+        [
+          4.29,
+          4.92,
+          "Depois os três voltam, um por vez, cada um com a vida que tinha sobrando."
+        ],
+        [
+          5.16,
+          5.62,
+          "Basaltus,"
+        ],
+        [
+          5.98,
+          6.79,
+          "then Astraea,"
+        ],
+        [
+          7.08,
+          7.93,
+          "cada um com tropas."
+        ],
+        [
+          9.69,
+          10.93,
+          "one at a time,"
+        ]
+      ],
+      "se": [
+        [
+          0.85,
+          3.82,
+          "Batalhão Perdido no Tempo traz Vaelorian, Basaltus e depois Astraea, cada um com tropas."
+        ],
+        [
+          4.29,
+          7.93,
+          "Depois os três voltam, um por vez, cada um com a vida que tinha sobrando."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "pos",
+      "t0": 13.32,
+      "ph": [
+        [
+          14.15,
+          14.59,
+          "Dois tanks; os três bosses são tankados onde os Arqueiros e a Caçadora param, logo dentro da abertura oeste."
+        ],
+        [
+          15.62,
+          18.73,
+          "Vaelorian virado para longe da raid, melee atrás dele."
+        ],
+        [
+          19.09,
+          20.31,
+          "Ranged e healers ~25 jardas a leste dele."
+        ],
+        [
+          21.11,
+          22.37,
+          "O tanque segura Vaelorian ali,"
+        ],
+        [
+          24.43,
+          25.49,
+          "com os melees atrás dele."
+        ]
+      ],
+      "se": [
+        [
+          14.15,
+          14.59,
+          "Dois tanks; os três bosses são tankados onde os Arqueiros e a Caçadora param, logo dentro da abertura oeste."
+        ],
+        [
+          15.62,
+          18.73,
+          "Vaelorian virado para longe da raid, melee atrás dele."
+        ],
+        [
+          19.09,
+          20.31,
+          "Ranged e healers ~25 jardas a leste dele."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "relay",
+      "t0": 29.99,
+      "ph": [
+        [
+          30.64,
+          34.48,
+          "O próximo boss entra em ~45% do atual. O tank livre pega ele na hora."
+        ],
+        [
+          34.49,
+          36.32,
+          "O boss antigo sai ~12 segundos depois: continue batendo, ele volta com essa vida."
+        ],
+        [
+          36.37,
+          38.25,
+          "before he hits anyone else."
+        ],
+        [
+          41.51,
+          42.62,
+          "continuar batendo nele até que ele saia,"
+        ]
+      ],
+      "se": [
+        [
+          30.64,
+          34.48,
+          "O próximo boss entra em ~45% do atual. O tank livre pega ele na hora."
+        ],
+        [
+          34.49,
+          36.32,
+          "O boss antigo sai ~12 segundos depois: continue batendo, ele volta com essa vida."
+        ],
+        [
+          36.37,
+          38.25,
+          "before he hits anyone else."
+        ],
+        [
+          41.51,
+          42.62,
+          "continuar batendo nele até que ele saia,"
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "vael",
+      "t0": 46.36,
+      "ph": [
+        [
+          47.17,
+          48.23,
+          "Chaos Brand faz o tank dele queimar por 8 segundos e deixar Fel Fire onde andar."
+        ],
+        [
+          48.58,
+          50.87,
+          "Troque tanks: o outro provoca e mantém ele no lugar. O tank marcado coloca o fogo em linha para o norte, longe da raid."
+        ],
+        [
+          51.35,
+          53.47,
+          "Fel Kindling é magia em 5 jogadores, dissipe."
+        ],
+        [
+          54.21,
+          55.07,
+          "So swap tanks:"
+        ],
+        [
+          57.45,
+          58.45,
+          "and keeps him where he is."
+        ],
+        [
+          66.68,
+          68.93,
+          "Fel Kindling puts a magic debuff on 5 players:"
+        ],
+        [
+          69.64,
+          70.07,
+          "dispel it."
+        ]
+      ],
+      "se": [
+        [
+          47.17,
+          50.87,
+          "Chaos Brand faz o tank dele queimar por 8 segundos e deixar Fel Fire onde andar."
+        ],
+        [
+          51.35,
+          53.47,
+          "Troque tanks: o outro provoca e mantém ele no lugar. O tank marcado coloca o fogo em linha para o norte, longe da raid."
+        ],
+        [
+          54.21,
+          58.45,
+          "Fel Kindling é magia em 5 jogadores, dissipe."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "troops",
+      "t0": 70.97,
+      "ph": [
+        [
+          71.6,
+          72.67,
+          "2 Arqueiros e uma Caçadora entram pela abertura oeste."
+        ],
+        [
+          73.06,
+          75.51,
+          "Os Arqueiros param bem ao lado do boss e atiram; Flecha Perdida no Tempo acerta qualquer um."
+        ],
+        [
+          76.32,
+          77.57,
+          "Eles nunca vêm até você: melee mata primeiro, sem sair do boss. O off-tank segura a Caçadora."
+        ],
+        [
+          79.34,
+          79.61,
+          "and shoot:"
+        ],
+        [
+          84.22,
+          84.53,
+          "so melee,"
+        ],
+        [
+          85.03,
+          85.63,
+          "mate-os primeiro,"
+        ],
+        [
+          85.87,
+          86.85,
+          "sem deixar o chefe."
+        ]
+      ],
+      "se": [
+        [
+          71.6,
+          75.51,
+          "2 Arqueiros e uma Caçadora entram pela abertura oeste."
+        ],
+        [
+          76.32,
+          79.61,
+          "Os Arqueiros param bem ao lado do boss e atiram; Flecha Perdida no Tempo acerta qualquer um."
+        ],
+        [
+          80.36,
+          82.35,
+          "Eles nunca vêm até você: melee mata primeiro, sem sair do boss. O off-tank segura a Caçadora."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "meta",
+      "t0": 93.11,
+      "ph": [
+        [
+          93.87,
+          95.92,
+          "Cerca de 35 segundos depois ele vira demônio, normalmente por poucos segundos."
+        ],
+        [
+          96.16,
+          98.63,
+          "A cada 1–2 segundos acerta alguns jogadores, inclusive ranged, cerca de 1.300. Cada acerto respinga em quem estiver perto: espalhem-se de leve."
+        ],
+        [
+          98.71,
+          100.68,
+          "mas geralmente termina em poucos segundos."
+        ],
+        [
+          101.25,
+          101.82,
+          "Enquanto estiver ativo,"
+        ],
+        [
+          102.09,
+          103.26,
+          "ele bate em alguns jogadores,"
+        ],
+        [
+          103.46,
+          104.12,
+          "ranged too,"
+        ],
+        [
+          104.48,
+          106.57,
+          "for about 1,300,"
+        ],
+        [
+          109.56,
+          110.88,
+          "So spread out loosely."
+        ]
+      ],
+      "se": [
+        [
+          93.87,
+          100.68,
+          "Cerca de 35 segundos depois ele vira demônio, normalmente por poucos segundos."
+        ],
+        [
+          101.25,
+          109.14,
+          "A cada 1–2 segundos acerta alguns jogadores, inclusive ranged, cerca de 1.300. Cada acerto respinga em quem estiver perto: espalhem-se de leve."
+        ],
+        [
+          109.56,
+          110.88,
+          "So spread out loosely."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "basal",
+      "t0": 111.61,
+      "ph": [
+        [
+          112.13,
+          113.4,
+          "Quando ele entra, o tank livre pega e tanka no mesmo ponto."
+        ],
+        [
+          113.59,
+          114.86,
+          "Maldição da Montanha: decurse. Onda de Avalanche: cast de 4 segundos, acerta todos por ~650 e depois ~950."
+        ],
+        [
+          114.95,
+          116.43,
+          "O Druida da Garra e os Rebentos vão para o off-tank."
+        ],
+        [
+          117.04,
+          118.2,
+          "He brings Curse of the Mountain:"
+        ],
+        [
+          118.67,
+          119.26,
+          "decurse it."
+        ],
+        [
+          122.91,
+          124.22,
+          "about 650,"
+        ]
+      ],
+      "se": [
+        [
+          112.13,
+          116.43,
+          "Quando ele entra, o tank livre pega e tanka no mesmo ponto."
+        ],
+        [
+          117.04,
+          119.26,
+          "Maldição da Montanha: decurse. Onda de Avalanche: cast de 4 segundos, acerta todos por ~650 e depois ~950."
+        ],
+        [
+          119.81,
+          129.08,
+          "O Druida da Garra e os Rebentos vão para o off-tank."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "boulder",
+      "t0": 133.48,
+      "ph": [
+        [
+          134.15,
+          137.37,
+          "O pedregulho rola reto na direção em que ele está virado, rápido, causando ~1.900 em todos no caminho."
+        ],
+        [
+          137.64,
+          138.17,
+          "Se for rápido, fique perto e passe por dentro dele. Se não, fique longe e espalhe. Nunca em linha ou agrupado."
+        ],
+        [
+          138.44,
+          141.9,
+          "cerca de 1.900 para todos em seu caminho."
+        ],
+        [
+          141.96,
+          142.8,
+          "With quick reactions,"
+        ],
+        [
+          142.93,
+          143.68,
+          "stand close,"
+        ],
+        [
+          143.75,
+          145.4,
+          "e passe por ele enquanto ele arremessa."
+        ],
+        [
+          145.87,
+          146.28,
+          "If not,"
+        ],
+        [
+          146.57,
+          147.82,
+          "fique longe,"
+        ],
+        [
+          147.9,
+          148.3,
+          "\"E abre isso!\""
+        ],
+        [
+          148.79,
+          151.25,
+          "Nunca fiquem em fila um atrás do outro:"
+        ],
+        [
+          151.3,
+          151.93,
+          "in a clump,"
+        ],
+        [
+          151.99,
+          153.32,
+          "it crushes several at once."
+        ]
+      ],
+      "se": [
+        [
+          134.15,
+          141.9,
+          "O pedregulho rola reto na direção em que ele está virado, rápido, causando ~1.900 em todos no caminho."
+        ],
+        [
+          141.96,
+          145.4,
+          "Se for rápido, fique perto e passe por dentro dele. Se não, fique longe e espalhe. Nunca em linha ou agrupado."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "astr",
+      "t0": 154.1,
+      "ph": [
+        [
+          154.7,
+          158.37,
+          "Rasgo Fásico no tank dela a cada 6–10 segundos, ~850."
+        ],
+        [
+          158.62,
+          160.03,
+          "Flor Arcana: marca de 5 segundos, dissipe; se ficar, ~3.000 e uma flor por um minuto."
+        ],
+        [
+          160.68,
+          163.09,
+          "Uma Dríade, um Arqueiro e um Rebento: um tank segura Dríade e Rebento perto dela; mate os três."
+        ],
+        [
+          163.46,
+          164.66,
+          "dispel it at once."
+        ],
+        [
+          165.2,
+          165.78,
+          "Left on,"
+        ],
+        [
+          173.22,
+          174.42,
+          "Then a Dryad comes,"
+        ],
+        [
+          174.47,
+          176.2,
+          "com um Arqueiro e um Muda de Ent."
+        ],
+        [
+          181.38,
+          183.21,
+          "The Dryad's Poison Spear slows:"
+        ],
+        [
+          183.7,
+          184.46,
+          "cure the poison."
+        ]
+      ],
+      "se": [
+        [
+          154.7,
+          158.37,
+          "Rasgo Fásico no tank dela a cada 6–10 segundos, ~850."
+        ],
+        [
+          158.62,
+          160.03,
+          "Flor Arcana: marca de 5 segundos, dissipe; se ficar, ~3.000 e uma flor por um minuto."
+        ],
+        [
+          160.68,
+          164.66,
+          "Uma Dríade, um Arqueiro e um Rebento: um tank segura Dríade e Rebento perto dela; mate os três."
+        ],
+        [
+          181.38,
+          184.46,
+          "A Lança Envenenada da Dríade causa lentidão: cure o veneno."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "aegis",
+      "t0": 185.56,
+      "ph": [
+        [
+          186.16,
+          189.34,
+          "Égide Prismática coloca um escudo de 60.000 na Astraea."
+        ],
+        [
+          189.87,
+          191.0,
+          "A partir de 5 segundos, a cada 2 segundos, acerta um jogador e quem estiver perto por ~2.200."
+        ],
+        [
+          191.21,
+          192.18,
+          "Fiquem a alguns metros e todos continuem dando dano para quebrar."
+        ],
+        [
+          194.66,
+          196.19,
+          "for about 2,200,"
+        ],
+        [
+          196.4,
+          197.59,
+          "até que o escudo se quebre."
+        ],
+        [
+          198.11,
+          199.58,
+          "Então, mantenham-se a alguns metros de distância,"
+        ],
+        [
+          202.31,
+          203.29,
+          "the faster it breaks,"
+        ],
+        [
+          203.46,
+          204.72,
+          "the fewer hits land."
+        ]
+      ],
+      "se": [
+        [
+          186.16,
+          189.34,
+          "Égide Prismática coloca um escudo de 60.000 na Astraea."
+        ],
+        [
+          189.87,
+          197.59,
+          "A partir de 5 segundos, a cada 2 segundos, acerta um jogador e quem estiver perto por ~2.200."
+        ],
+        [
+          198.11,
+          204.72,
+          "Fiquem a alguns metros e todos continuem dando dano para quebrar."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "round2",
+      "t0": 205.5,
+      "ph": [
+        [
+          206.13,
+          208.47,
+          "Vaelorian volta com a vida que tinha: pegue na hora."
+        ],
+        [
+          208.63,
+          209.57,
+          "Chaos Brand primeiro: se ninguém puder provocar, coloque o fogo em local seguro."
+        ],
+        [
+          209.57,
+          210.85,
+          "Depois cada boss volta só quando o anterior morrer: finalize cada um. Tropas cerca de uma vez por minuto."
+        ],
+        [
+          211.41,
+          212.23,
+          "Grab him at once,"
+        ],
+        [
+          212.23,
+          213.57,
+          "or he goes for the healers."
+        ],
+        [
+          214.34,
+          215.65,
+          "Chaos Brand is his first cast:"
+        ],
+        [
+          221.37,
+          221.79,
+          "Depois disso,"
+        ],
+        [
+          226.45,
+          227.39,
+          "Troops keep coming,"
+        ],
+        [
+          227.59,
+          228.41,
+          "about once a minute:"
+        ],
+        [
+          228.41,
+          229.47,
+          "a third tank,"
+        ],
+        [
+          229.83,
+          230.51,
+          "a cat druid,"
+        ],
+        [
+          230.69,
+          232.27,
+          "or a warrior or paladin with a shield,"
+        ]
+      ],
+      "se": [
+        [
+          206.13,
+          210.85,
+          "Vaelorian volta com a vida que tinha: pegue na hora."
+        ],
+        [
+          211.41,
+          213.57,
+          "Chaos Brand primeiro: se ninguém puder provocar, coloque o fogo em local seguro."
+        ],
+        [
+          214.34,
+          215.65,
+          "Depois cada boss volta só quando o anterior morrer: finalize cada um. Tropas cerca de uma vez por minuto."
+        ],
+        [
+          226.45,
+          228.41,
+          "As tropas continuam chegando, mais ou menos a cada minuto:"
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "recap",
+      "t0": 234.28,
+      "ph": [
+        [
+          235.08,
+          236.99,
+          "Os três bosses onde os Arqueiros param."
+        ],
+        [
+          237.44,
+          238.94,
+          "Troque no Chaos Brand; leve o fogo para o norte."
+        ],
+        [
+          239.03,
+          240.16,
+          "Melee mata os Arqueiros; espalhe-se de leve na Metamorfose."
+        ],
+        [
+          240.88,
+          241.32,
+          "Veja para onde o Basaltus está virado. Dissipe a Flor; quebre o Aegis; finalize cada boss."
+        ],
+        [
+          241.56,
+          242.35,
+          "Matar os arqueiros."
+        ],
+        [
+          242.78,
+          244.53,
+          "Spread loosely for Metamorphosis,"
+        ],
+        [
+          246.58,
+          248.28,
+          "Watch which way Basaltus faces."
+        ],
+        [
+          248.76,
+          249.57,
+          "Dispel the Bloom,"
+        ],
+        [
+          249.83,
+          250.69,
+          "break the Aegis,"
+        ]
+      ],
+      "se": [
+        [
+          235.08,
+          236.99,
+          "Os três bosses onde os Arqueiros param."
+        ],
+        [
+          237.44,
+          240.16,
+          "Troque no Chaos Brand; leve o fogo para o norte."
+        ],
+        [
+          240.88,
+          242.35,
+          "Melee mata os Arqueiros; espalhe-se de leve na Metamorfose."
+        ],
+        [
+          242.78,
+          246.05,
+          "Veja para onde o Basaltus está virado. Dissipe a Flor; quebre o Aegis; finalize cada boss."
+        ],
+        [
+          246.58,
+          248.28,
+          "Watch which way Basaltus faces."
+        ]
+      ],
+      "w": []
+    }
+  ]
+}

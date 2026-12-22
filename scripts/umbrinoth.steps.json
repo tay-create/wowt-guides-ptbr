@@ -1,0 +1,152 @@
+[
+  {
+    "i": 0,
+    "t": "Umbrinoth",
+    "sub": "Portals at 80, 60, 40 and 20%",
+    "time": "0:00",
+    "li": [
+      "Berserk at about <span class=\"t\">8:30</span>",
+      "A demon portal at <span class=\"t\">80%</span>, <span class=\"t\">60%</span> and <span class=\"t\">40%</span>, each on its own wall",
+      "All three at once at <span class=\"t\">20%</span>"
+    ]
+  },
+  {
+    "i": 1,
+    "t": "Positions",
+    "sub": "Face him to the wall; everyone 5 yd apart beside him",
+    "time": "0:14",
+    "li": [
+      "Portals never move: imps <b>north wall</b> (centre), Felguard <b>east</b>, Felhunters <b>west</b>",
+      "Pull him under the imp portal; tank him <b>facing the wall</b>, where the adds come out",
+      "Everyone else together <b>behind and beside him</b>, <span class=\"t\">5 yd</span> apart",
+      "Before each portal, right after a Slash, the tank <b>drags him to that wall</b>; the raid moves with him"
+    ]
+  },
+  {
+    "i": 2,
+    "t": "Infernal Slash",
+    "sub": "The tank turns him to the raid; everyone soaks it",
+    "time": "0:50",
+    "li": [
+      "A narrow cone in front of him that reaches <b>across the whole room</b>",
+      "About <span class=\"t\">10,000</span> Fire, <b>split evenly</b> between everyone hit. Fire Resistance does nothing",
+      "Alone: about <span class=\"t\">9,000</span> on the tank. Ten ways: about <span class=\"t\">1,000</span> each",
+      "Just before each Slash the <b>tank steps around</b> and turns him to the raid. Nobody else moves",
+      "Everyone in it, <b>never fewer than 5</b>. Then back to the wall"
+    ]
+  },
+  {
+    "i": 3,
+    "t": "Rain of Chaos",
+    "sub": "The whole raid, 6 s: heal through it",
+    "time": "1:31",
+    "li": [
+      "Fire on the <b>whole raid</b> for <span class=\"t\">6 s</span>: no moving out of it",
+      "About <span class=\"t\">5,600</span> per player before resistances",
+      "More than <b>half the damage</b> you take",
+      "Fire Resistance Aura and <b>Juju Ember</b>; heal through it"
+    ]
+  },
+  {
+    "i": 4,
+    "t": "Mark of Doom",
+    "sub": "Already 5 yd apart: decurse at once",
+    "time": "1:50",
+    "li": [
+      "Marks of the Legion: <b>two players</b>, one Doom, one Chaos",
+      "Doom is a <b>curse</b>, often on the tank",
+      "Everyone's already <span class=\"t\">5 yd</span> apart: <b>decurse right away</b>",
+      "Removing it: about <span class=\"t\">2,400</span> Shadow to you and anyone within <span class=\"t\">5 yd</span>",
+      "Left <span class=\"t\">10 s</span>: about <span class=\"t\">22,000</span>. It kills you"
+    ]
+  },
+  {
+    "i": 5,
+    "t": "Mark of Chaos",
+    "sub": "Run to the next spot on the wall, then get dispelled",
+    "time": "2:18",
+    "li": [
+      "A <b>magic</b> mark. When it ends, dispelled or not, an <b>Infernal</b> lands where you stand",
+      "Its Hellfire burns everyone within about <span class=\"t\">10 yd</span>: <b>run out first</b>, then get dispelled",
+      "Up to about <span class=\"t\">10</span> Infernals: <b>one line round the walls</b>, each next to the last",
+      "North wall east of him, then clockwise: east wall, south wall, west wall",
+      "Can't get there? Anywhere safe, then back to damage. Leave them alone"
+    ]
+  },
+  {
+    "i": 6,
+    "t": "The tank's fire trail",
+    "sub": "Tank: snake the trail inside melee range",
+    "time": "2:54",
+    "li": [
+      "While anyone has <b>Mark of Chaos</b>, the tank leaves fire wherever the tank walks",
+      "Play snake <b>inside melee range</b>: down his side up close, across, back up at the edge",
+      "Every patch on <b>clean floor</b>, away from the raid, never under you",
+      "The trail stops when that Chaos ends: <b>dispel it once the carrier is in place</b>",
+      "Fire already down burns for up to <span class=\"t\">15 s</span>"
+    ]
+  },
+  {
+    "i": 7,
+    "t": "Fel Imps",
+    "sub": "The tank holds them all; kill them fast or leave them",
+    "time": "3:28",
+    "li": [
+      "<span class=\"t\">12</span> imps from the centre of the <b>north wall</b>, two waves of six. <b>The tank picks them all up</b>",
+      "Fel Blasts only hit <b>whoever they're attacking</b>: on the tank, just extra tank damage",
+      "A nearly dead imp blinks up to about <span class=\"t\">10 yd</span>, casts <span class=\"t\">1.5 s</span>, then about <span class=\"t\">3,000</span> within <span class=\"t\">10 yd</span>",
+      "<b>Kill them fast</b> on the boss with AoE (Holy Wrath stuns all for <span class=\"t\">2 s</span>), <b>or leave them</b> and burn. Never half dead",
+      "If one blinks next to you, step away. Healers: <span class=\"t\">10+ yd</span> from the pack"
+    ]
+  },
+  {
+    "i": 8,
+    "t": "Enraged Felguard",
+    "sub": "Drag him east; one ranged kites it; stun it and kill it",
+    "time": "4:23",
+    "li": [
+      "At <span class=\"t\">65%</span>, right after a Slash, the tank <b>drags him to the east wall</b>; the raid moves with him",
+      "<b>Don't tank it</b>: about <span class=\"t\">12,000</span> a swing before armor, and every hit heals it",
+      "One ranged player hits it <b>the moment it steps out</b> and keeps it about <span class=\"t\">20 yd</span> behind; it walks slowly",
+      "Lead it past the melee: <b>stun it</b> and kill it. It should never land a swing"
+    ]
+  },
+  {
+    "i": 9,
+    "t": "Felhunters",
+    "sub": "Drag him west; stun the links; leave them on the tank",
+    "time": "4:57",
+    "li": [
+      "At <span class=\"t\">45%</span>, right after a Slash, the tank <b>drags him to the west wall</b>. He stays there",
+      "Four Felhunters link to him: about <span class=\"t\">1,400</span> healing a second each, <span class=\"t\">5,500</span> with four",
+      "Once the links show: <b>one stun on all four</b>. Holy Wrath, War Stomp or a grenade. Broken links don't come back",
+      "They <b>can't be taunted</b>: the tank picks them up with AoE threat. On the tank they do almost nothing",
+      "<b>Don't attack them</b>"
+    ]
+  },
+  {
+    "i": 10,
+    "t": "The last 20 percent",
+    "sub": "Stun the links, kite, stun it in Cave In, burn",
+    "time": "5:40",
+    "li": [
+      "All three portals; he attacks <span class=\"t\">15%</span> faster until he dies",
+      "Stun the new links; <b>the tank picks up</b> the Felhunters and the imps from the north wall",
+      "The kiter walks the new Felguard round the room: <b>nobody attacks it</b>",
+      "At about <span class=\"t\">14%</span>, Cave In: <span class=\"t\">4 s</span>, then everyone stunned <span class=\"t\">2 s</span>. <b>Stun the Felguard during the cast</b>",
+      "Heal through loose adds. Not everyone topped up is fine: <b>stay together and burn</b>"
+    ]
+  },
+  {
+    "i": 11,
+    "t": "Resumo da luta",
+    "sub": "Face the wall; soak every Slash; portals; burn",
+    "time": "6:38",
+    "li": [
+      "Facing the wall under the imp portal; everyone 5 yd apart behind and beside him",
+      "Turn him to the raid for each Slash. Decurse Doom at once; Chaos to the next wall spot",
+      "Tank snakes the fire. Imps on the tank. 65%: east, kite and kill the Felguard. 45%: west, stun the links",
+      "20%: stun the links, tank the adds, kite the Felguard, stun it in Cave In, burn"
+    ]
+  }
+]

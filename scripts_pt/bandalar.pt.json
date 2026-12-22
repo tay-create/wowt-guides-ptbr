@@ -1,0 +1,586 @@
+{
+  "gid": "bandalar",
+  "meta": {
+    "name": "Bandalar",
+    "tab": "",
+    "order": "Guardião do Cume",
+    "face": "img/bandalar/boss-face.png",
+    "subtitle": "Cume Hyjal, Entrada",
+    "gate_line": "Treants, raízes e Ira dos Céus, passo a passo",
+    "end_title": "Esse é o Bandalar",
+    "end_line": "Só o tank na frente, Treants no melee, jogadores marcados para fora.",
+    "foot": "",
+    "biome": [
+      "Floresta",
+      "Montanha"
+    ],
+    "av": "a439bea1a1"
+  },
+  "steps": [
+    {
+      "t": "Bandalar",
+      "sub": "Guardião do Cume",
+      "short": "Um ciclo de um minuto",
+      "li": [
+        "Um ciclo de um minuto: <b>adds</b>, depois <b>raízes</b>, depois <b>Ira dos Céus</b>",
+        "Dissipe as raízes dos jogadores marcados para eles poderem correr",
+        "Sem enrage"
+      ]
+    },
+    {
+      "t": "Posições",
+      "sub": "O pull",
+      "short": "Tank a leste; melee e healers empilhados",
+      "li": [
+        "Tank principal no lado leste, virado para longe da raid",
+        "Melee <b>e healers</b> empilham atrás dele, junto com o off-tank",
+        "Ranged: empilha atrás dele ou espalha 10 yd",
+        "Espalhe desde o início e os ranged nunca precisam se mover"
+      ]
+    },
+    {
+      "t": "Raízes Enredantes",
+      "sub": "0:49, em 5 jogadores",
+      "short": "5 jogadores presos por 9 s",
+      "li": [
+        "5 jogadores enraizados por 9 s",
+        "Sozinhas não são perigosas",
+        "Enraizado, você não consegue sair da Ira dos Céus"
+      ]
+    },
+    {
+      "t": "Ira dos Céus",
+      "sub": "3 s após as raízes",
+      "short": "3 marcados: 10 yd para fora",
+      "li": [
+        "3 marcados, ~3 s após as raízes",
+        "6 s até a explosão: ~2.200 em 10 yd",
+        "Mais de uma explosão pode matar",
+        "Marcados: 10 yd de todos e uns dos outros",
+        "Healers: dissipe primeiro os marcados que estão enraizados"
+      ]
+    },
+    {
+      "t": "Força da Natureza",
+      "sub": "0:20, canalização de 10 s",
+      "short": "7 Treants: junte e cleave",
+      "li": [
+        "7 Treants crescem na raid, um por vez",
+        "Off-tank puxa eles para o melee; todos dão cleave",
+        "Healers no stack: os Treants andam até os cleaves",
+        "Se um Treant vier em você, leve até o off-tank"
+      ]
+    },
+    {
+      "t": "Aura de Espinhos",
+      "sub": "A luta inteira",
+      "short": "Cada golpe melee machuca o melee",
+      "li": [
+        "~70 de Natureza de volta para cada golpe melee",
+        "É o maior dano recebido da luta, todo no melee",
+        "Healers: curas em grupo no stack melee"
+      ]
+    },
+    {
+      "t": "Corte Selvagem",
+      "sub": "0:14, depois a cada ~20 s",
+      "short": "Cone na frente: só o tank",
+      "li": [
+        "Cast de 1 s, cone de 15 yd na frente dele",
+        "~4.000: ok para o tank, pode matar qualquer outro",
+        "<b>Só o tank</b> na frente"
+      ]
+    },
+    {
+      "t": "O ciclo",
+      "sub": "A cada 61 s",
+      "short": "De novo em 1:21",
+      "li": [
+        "Treants 1:21, raízes 1:50, Ira logo depois",
+        "Sem enrage"
+      ]
+    },
+    {
+      "t": "Resumo da luta",
+      "sub": "Resumo",
+      "short": "Frente, Treants, raízes, Ira",
+      "li": [
+        "Só o tank na frente",
+        "Treants no melee, cleave neles",
+        "Dissipe os marcados que estiverem enraizados",
+        "Marcados: 10 yd para fora",
+        "Mantenha o melee curado"
+      ]
+    }
+  ],
+  "tips": {
+    "img/bandalar/roots.jpg": {
+      "n": "Entangling Roots",
+      "rows": [
+        [
+          "3 sec cast",
+          ""
+        ]
+      ],
+      "d": null,
+      "au": [
+        {
+          "lb": "Debuff",
+          "n": "Entangling Roots",
+          "d": "Entangled in powerful roots and unable to move.",
+          "ty": "Magic",
+          "rm": "9 seconds remaining"
+        }
+      ],
+      "g": "5 players held 9 s"
+    },
+    "img/bandalar/wrath.jpg": {
+      "n": "Heaven's Wrath",
+      "rows": [
+        [
+          "2 sec cast",
+          ""
+        ]
+      ],
+      "d": "Primal magic primes the target to explode, dealing about 2,200 damage to the target and their nearby allies after 6 sec.",
+      "au": [
+        {
+          "lb": "Debuff",
+          "n": "Heaven's Wrath",
+          "d": "Primed to explode, dealing about 2,200 Nature damage to yourself and nearby allies.",
+          "rm": "6 seconds remaining"
+        }
+      ],
+      "g": "3 marked: 10 yd out"
+    },
+    "img/bandalar/fon.jpg": {
+      "n": "Force of Nature",
+      "rows": [
+        [
+          "Channeled",
+          ""
+        ]
+      ],
+      "d": null,
+      "au": [
+        {
+          "lb": "Buff",
+          "n": "Force of Nature",
+          "d": "Periodically summoning inactive Treants.",
+          "rm": "10 seconds remaining"
+        }
+      ],
+      "g": "7 Treants: gather, cleave"
+    },
+    "img/bandalar/thorns.jpg": {
+      "n": "Thorns Aura",
+      "rows": [],
+      "d": "Magical thorns deal about 70 Nature damage to anyone who attacks in melee.",
+      "g": "Every melee hit hurts the melee"
+    },
+    "img/bandalar/wildslash.jpg": {
+      "n": "Wild Slash",
+      "rows": [
+        [
+          "1 sec cast",
+          "15 yd range"
+        ]
+      ],
+      "d": "Swings at the target, dealing about 4,000 Nature damage to all targets in a cone.",
+      "g": "Cone in front: tank only"
+    }
+  },
+  "tim": [
+    {
+      "id": "intro",
+      "t0": 0.0,
+      "ph": [
+        [
+          0.8,
+          1.32,
+          "Bandalar, Guardião do Cume, repete um ciclo de um minuto a luta inteira:"
+        ],
+        [
+          1.58,
+          2.1,
+          "invoca adds, depois enraíza alguns jogadores e depois coloca um debuff chamado Ira dos Céus, fazendo-os explodir."
+        ],
+        [
+          2.67,
+          4.32,
+          "O truque é dissipar as raízes dos jogadores marcados para eles poderem correr para longe da raid se levarem a Ira dos Céus."
+        ],
+        [
+          4.92,
+          5.52,
+          "summoning adds,"
+        ]
+      ],
+      "se": [
+        [
+          0.8,
+          4.32,
+          "Bandalar, Guardião do Cume, repete um ciclo de um minuto a luta inteira:"
+        ],
+        [
+          4.92,
+          6.86,
+          "invoca adds, depois enraíza alguns jogadores e depois coloca um debuff chamado Ira dos Céus, fazendo-os explodir."
+        ],
+        [
+          7.48,
+          9.92,
+          "O truque é dissipar as raízes dos jogadores marcados para eles poderem correr para longe da raid se levarem a Ira dos Céus."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "pos",
+      "t0": 19.72,
+      "ph": [
+        [
+          20.42,
+          22.2,
+          "O tank principal segura ele no lado leste, virado para longe da raid."
+        ],
+        [
+          22.48,
+          23.7,
+          "Melee e healers empilham atrás dele, junto com o off-tank, que vai pegar os adds."
+        ],
+        [
+          24.52,
+          26.18,
+          "Ranged pode empilhar atrás do boss ou espalhar a pelo menos 10 jardas de distância."
+        ],
+        [
+          26.34,
+          27.04,
+          "Se quiser maximizar o DPS, comece espalhado para nunca precisar se mover."
+        ],
+        [
+          36.4,
+          37.6,
+          "faça com que comecem espalhados,"
+        ]
+      ],
+      "se": [
+        [
+          20.42,
+          22.2,
+          "O tank principal segura ele no lado leste, virado para longe da raid."
+        ],
+        [
+          22.48,
+          23.7,
+          "Melee e healers empilham atrás dele, junto com o off-tank, que vai pegar os adds."
+        ],
+        [
+          24.52,
+          27.04,
+          "Ranged pode empilhar atrás do boss ou espalhar a pelo menos 10 jardas de distância."
+        ],
+        [
+          27.04,
+          28.12,
+          "Se quiser maximizar o DPS, comece espalhado para nunca precisar se mover."
+        ],
+        [
+          36.4,
+          37.6,
+          "faça com que comecem espalhados,"
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "roots",
+      "t0": 40.74,
+      "ph": [
+        [
+          41.44,
+          42.68,
+          "Por volta de 49 segundos, Raízes Enredantes prendem 5 jogadores por 9 segundos."
+        ],
+        [
+          43.06,
+          46.3,
+          "Raízes sozinhas não são perigosas."
+        ],
+        [
+          47.04,
+          48.1,
+          "Elas importam porque jogadores enraizados não conseguem correr se levarem a Ira dos Céus."
+        ]
+      ],
+      "se": [
+        [
+          41.44,
+          42.68,
+          "Por volta de 49 segundos, Raízes Enredantes prendem 5 jogadores por 9 segundos."
+        ],
+        [
+          43.06,
+          46.3,
+          "Raízes sozinhas não são perigosas."
+        ],
+        [
+          47.04,
+          48.1,
+          "Elas importam porque jogadores enraizados não conseguem correr se levarem a Ira dos Céus."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "wrath",
+      "t0": 54.2,
+      "ph": [
+        [
+          54.87,
+          57.46,
+          "Cerca de 3 segundos após as Raízes, a Ira dos Céus marca 3 jogadores."
+        ],
+        [
+          57.62,
+          59.51,
+          "Você tem seis segundos antes de cada um explodir por cerca de 2.200 em todos dentro de 10 jardas."
+        ],
+        [
+          60.03,
+          65.77,
+          "Levar mais de uma explosão pode matar, então os marcados correm 10 jardas para longe de todos e uns dos outros."
+        ],
+        [
+          66.37,
+          68.72,
+          "Um marcado enraizado não consegue correr, então healers devem priorizar dissipar os marcados que estiverem enraizados."
+        ]
+      ],
+      "se": [
+        [
+          54.87,
+          59.51,
+          "Cerca de 3 segundos após as Raízes, a Ira dos Céus marca 3 jogadores."
+        ],
+        [
+          60.03,
+          65.77,
+          "Você tem seis segundos antes de cada um explodir por cerca de 2.200 em todos dentro de 10 jardas."
+        ],
+        [
+          66.37,
+          72.37,
+          "Levar mais de uma explosão pode matar, então os marcados correm 10 jardas para longe de todos e uns dos outros."
+        ],
+        [
+          73.01,
+          79.86,
+          "Um marcado enraizado não consegue correr, então healers devem priorizar dissipar os marcados que estiverem enraizados."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "treants",
+      "t0": 80.3,
+      "ph": [
+        [
+          81.0,
+          82.28,
+          "Aos 20 segundos, ele canaliza Força da Natureza por 10 segundos: sete Treants crescem na raid, um por vez."
+        ],
+        [
+          82.66,
+          84.76,
+          "O off-tank pega eles e arrasta para o melee, e a raid dá cleave junto."
+        ],
+        [
+          84.76,
+          86.92,
+          "Se os healers estiverem empilhados com o melee, os Treants vão direto para os cleaves."
+        ],
+        [
+          86.92,
+          87.84,
+          "Se um Treant vier em você, leve até o off-tank."
+        ]
+      ],
+      "se": [
+        [
+          81.0,
+          84.76,
+          "Aos 20 segundos, ele canaliza Força da Natureza por 10 segundos: sete Treants crescem na raid, um por vez."
+        ],
+        [
+          84.76,
+          87.84,
+          "O off-tank pega eles e arrasta para o melee, e a raid dá cleave junto."
+        ],
+        [
+          88.52,
+          90.96,
+          "Se os healers estiverem empilhados com o melee, os Treants vão direto para os cleaves."
+        ],
+        [
+          90.96,
+          92.92,
+          "Se um Treant vier em você, leve até o off-tank."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "thorns",
+      "t0": 101.52,
+      "ph": [
+        [
+          102.26,
+          103.94,
+          "Aura de Espinhos fica ativa a luta inteira: cada golpe melee devolve cerca de 70 de dano de Natureza."
+        ]
+      ],
+      "se": [
+        [
+          102.26,
+          107.69,
+          "Aura de Espinhos fica ativa a luta inteira: cada golpe melee devolve cerca de 70 de dano de Natureza."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "slash",
+      "t0": 115.18,
+      "ph": [
+        [
+          115.96,
+          117.3,
+          "A cada 20 segundos, Corte Selvagem acerta tudo na frente dele por cerca de 4.000."
+        ],
+        [
+          117.43,
+          120.72,
+          "Não é problema para o tank, mas qualquer outro pode morrer, então só o tank fica na frente."
+        ]
+      ],
+      "se": [
+        [
+          115.96,
+          120.72,
+          "A cada 20 segundos, Corte Selvagem acerta tudo na frente dele por cerca de 4.000."
+        ],
+        [
+          121.24,
+          127.36,
+          "Não é problema para o tank, mas qualquer outro pode morrer, então só o tank fica na frente."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "loop",
+      "t0": 128.39,
+      "ph": [
+        [
+          129.09,
+          129.88,
+          "Depois o ciclo se repete: Treants em 1 minuto e 21 segundos, raízes em 1 minuto e 50 segundos e Ira logo depois."
+        ],
+        [
+          129.88,
+          131.34,
+          "Não há enrage."
+        ],
+        [
+          132.36,
+          133.02,
+          "roots at 1 minuto e 50 segundos,"
+        ],
+        [
+          135.42,
+          136.18,
+          "There's no enrage."
+        ]
+      ],
+      "se": [
+        [
+          129.09,
+          133.02,
+          "Depois o ciclo se repete: Treants em 1 minuto e 21 segundos, raízes em 1 minuto e 50 segundos e Ira logo depois."
+        ],
+        [
+          133.76,
+          134.76,
+          "Não há enrage."
+        ],
+        [
+          135.42,
+          136.18,
+          "There's no enrage."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "recap",
+      "t0": 137.53,
+      "ph": [
+        [
+          138.23,
+          139.14,
+          "Só o tank na frente."
+        ],
+        [
+          139.83,
+          141.0,
+          "Junte os Treants no melee e dê cleave."
+        ],
+        [
+          141.0,
+          141.92,
+          "Dissipe os marcados que estiverem enraizados."
+        ],
+        [
+          142.64,
+          144.12,
+          "Marcados correm 10 jardas para fora."
+        ],
+        [
+          144.98,
+          146.56,
+          "Mantenha o melee curado contra os Espinhos."
+        ]
+      ],
+      "se": [
+        [
+          138.23,
+          139.14,
+          "Só o tank na frente."
+        ],
+        [
+          139.83,
+          141.92,
+          "Junte os Treants no melee e dê cleave."
+        ],
+        [
+          142.64,
+          144.12,
+          "Dissipe os marcados que estiverem enraizados."
+        ],
+        [
+          144.98,
+          146.56,
+          "Marcados correm 10 jardas para fora."
+        ],
+        [
+          146.93,
+          148.72,
+          "Mantenha o melee curado contra os Espinhos."
+        ]
+      ],
+      "w": []
+    }
+  ]
+}

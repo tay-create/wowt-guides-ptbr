@@ -1,0 +1,138 @@
+[
+  {
+    "i": 0,
+    "t": "The Wild King",
+    "sub": "Beasts, then spirits, then Wild Form",
+    "time": "0:00",
+    "li": [
+      "A beast form every <span class=\"t\">~40 s</span>, <span class=\"t\">30 s</span> each, in random order",
+      "<span class=\"t\">85%</span>: Dreamfall",
+      "<span class=\"t\">65%</span>: Wild Spirits",
+      "<span class=\"t\">44%</span>: Wild Form"
+    ]
+  },
+  {
+    "i": 1,
+    "t": "Positions",
+    "sub": "One tank in front, everyone behind",
+    "time": "0:20",
+    "li": [
+      "Pull him off his spawn, into the middle",
+      "One tank holds him, facing away from the raid",
+      "The other tank and the melee at his back",
+      "Healers <span class=\"t\">~12 yd</span> behind him, ranged <span class=\"t\">~18 yd</span>"
+    ]
+  },
+  {
+    "i": 2,
+    "t": "Cosmic Wrath",
+    "sub": "Heal the tank; Grounding eats one",
+    "time": "0:35",
+    "li": [
+      "<span class=\"t\">2 s</span> casts, back to back, between forms",
+      "<span class=\"t\">~6,400</span> Nature each",
+      "A Grounding Totem in the tank group eats one"
+    ]
+  },
+  {
+    "i": 3,
+    "t": "Spider form",
+    "sub": "Stack, cleanse, break the cocoons",
+    "time": "0:46",
+    "li": [
+      "Everyone within <span class=\"t\">~10 yd</span> of him",
+      "Malignancy twice: poison on up to <span class=\"t\">5</span>; cleanse at once",
+      "Silken Tomb <span class=\"t\">~18 s</span> in: <span class=\"t\">5</span> cocoons, <span class=\"t\">~11,000</span> health each",
+      "Dynamite and sapper charges break them fastest",
+      "Sapper: <span class=\"t\">5 min</span> cooldown. Save it for a spider form after <span class=\"t\">65%</span>"
+    ]
+  },
+  {
+    "i": 4,
+    "t": "Thunder Lizard form",
+    "sub": "Spread; 10 yards from his tank",
+    "time": "1:18",
+    "li": [
+      "Ranged and healers <span class=\"t\">~22 yd</span> back, <span class=\"t\">5 yd</span> apart",
+      "Chain Lightning on his tank, <span class=\"t\">3</span> times",
+      "Jumps to anyone within <span class=\"t\">10 yd</span>, harder every jump",
+      "Melee and the other tank: <span class=\"t\">10+ yd</span> from his tank",
+      "A <b>Grounding Totem</b> eats one: shamans in the tank's group take turns"
+    ]
+  },
+  {
+    "i": 5,
+    "t": "Savage Slam",
+    "sub": "Run out of 15 yards",
+    "time": "1:43",
+    "li": [
+      "He leaps at a random player",
+      "<span class=\"t\">3 s</span> cast: <span class=\"t\">~3,350</span> and a <span class=\"t\">4 s</span> stun within <span class=\"t\">15 yd</span>",
+      "Whoever he lands near runs out; melee, don't chase",
+      "The tanks pick him back up"
+    ]
+  },
+  {
+    "i": 6,
+    "t": "Dread Raven form",
+    "sub": "Swap tanks; remove the fear",
+    "time": "2:03",
+    "li": [
+      "Dire Laceration: <span class=\"t\">30 s</span> bleed, half healing taken",
+      "Swap tanks after every one",
+      "Screech <span class=\"t\">~16 s</span> in: fears up to <span class=\"t\">5</span>",
+      "Dispel it (Magic) or Tremor Totem",
+      "A spirit hunting you? Stay far from it: a fear can run you into it"
+    ]
+  },
+  {
+    "i": 7,
+    "t": "Dreamfall",
+    "sub": "All fight long; Nature resistance",
+    "time": "2:28",
+    "li": [
+      "From <span class=\"t\">85%</span> to the end",
+      "<span class=\"t\">~110</span> Nature to all <span class=\"t\">20</span>, every <span class=\"t\">2 s</span>",
+      "The most damage you take",
+      "Nature resistance helps"
+    ]
+  },
+  {
+    "i": 8,
+    "t": "Wild Spirits",
+    "sub": "Kite them through the boss; keep walking",
+    "time": "2:40",
+    "li": [
+      "One every <span class=\"t\">8 s</span> near the edge; fixates a random player",
+      "<span class=\"t\">~14,000</span> health: ranged kill it at once",
+      "Yours? <b>Kite it through the boss</b> so the melee cleave it, and keep walking",
+      "Melee: kite it through, then hit a spirit on the far side",
+      "If it reaches you: <span class=\"t\">~3,400</span> Nature within <span class=\"t\">10 yd</span>"
+    ]
+  },
+  {
+    "i": 9,
+    "t": "Wild Form",
+    "sub": "Everything at once; out of the pools",
+    "time": "3:18",
+    "li": [
+      "<span class=\"t\">15 s</span> cast, then until he dies:",
+      "Chain Lightning every <span class=\"t\">13 s</span>; Malignancy and Laceration about every <span class=\"t\">20 s</span>",
+      "Assimilation pools every <span class=\"t\">10 s</span>: <span class=\"t\">~1,700</span> a hit, and it heals him",
+      "Spirits and Dreamfall keep going"
+    ]
+  },
+  {
+    "i": 10,
+    "t": "Resumo da luta",
+    "sub": "Stack, spread, swap, kill spirits",
+    "time": "3:48",
+    "li": [
+      "One tank in front, everyone behind",
+      "Spider: stack, cleanse, cocoons",
+      "Lizard: spread, 10 yards from the tank, run from the slam",
+      "Raven: swap tanks, remove the fear",
+      "Kill every spirit; stay out of the pools"
+    ]
+  }
+]

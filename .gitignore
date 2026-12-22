@@ -1,0 +1,20 @@
+﻿# generated output
+/dist/
+
+# temp / backups
+**/_tmp_*/
+*.bak
+*.tmp
+
+# scratch tool outputs
+/tools/_en_remaining*.json
+/tools/_recap_*.json
+/tools/_regen_changed.py
+
+# python cache
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db

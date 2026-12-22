@@ -1,0 +1,626 @@
+{
+  "gid": "ancientofdecay",
+  "meta": {
+    "name": "Ancião da Decomposição",
+    "tab": "Ancião da Decomposição",
+    "order": "Esporos e doença",
+    "face": "img/ancientofdecay/boss-face.png",
+    "subtitle": "Cume Hyjal, Entrada",
+    "gate_line": "Micose, Sopro Podre e cogumelos, passo a passo",
+    "end_title": "Esse é o Ancião da Decomposição",
+    "end_line": "Tanke na borda; dissipe atrás dele; troque a cada sopro; mova em sentido horário.",
+    "foot": "",
+    "biome": [
+      "Floresta",
+      "Montanha"
+    ],
+    "av": "72b6f78be7"
+  },
+  "steps": [
+    {
+      "t": "Ancião da Decomposição",
+      "sub": "Cume Hyjal, Entrada",
+      "short": "Doença, sopro, cogumelos",
+      "li": [
+        "<b>Micose</b> na raid, <b>Sopro Podre</b> nos tanks",
+        "<b>Putrefação</b>: cogumelos a cada 51 s",
+        "Dois tanks"
+      ]
+    },
+    {
+      "t": "Posições",
+      "sub": "O pull",
+      "short": "Na borda; 4 pontos, sentido horário",
+      "li": [
+        "Tankeie na <b>borda</b> da sala, nunca no meio",
+        "Tank principal vira ele para longe da raid; off-tank ao lado",
+        "Melee atrás dele; ranged e healers ~20 yd atrás",
+        "Ele se move muito: <b>sentido horário</b>, pelo menos 4 pontos pela sala"
+      ]
+    },
+    {
+      "t": "Golpe Pútrido",
+      "sub": "0:08, depois a cada ~13 s",
+      "short": "Pancada forte no tank principal",
+      "li": [
+        "Uma pancada forte no tank principal, ~3.300",
+        "A cada ~13 s",
+        "Mantenha o tank cheio"
+      ]
+    },
+    {
+      "t": "Micose",
+      "sub": "A cada ~12 s, em 3 jogadores",
+      "short": "Saia por trás, avise e dissipe",
+      "li": [
+        "Doença: ~180 por segundo até ser limpa",
+        "Limpar deixa uma mancha de pequenos cogumelos <b>laranja</b>: difícil de ver, fica a luta inteira",
+        "Pisar na mancha e você pega também",
+        "Portadores saem <b>por trás dele</b>, evitando manchas antigas, e então <b>pedem para dissipar</b>",
+        "Cada dispel deixa <b>Marcado por Esporos</b>: +20% de dano de Natureza recebido por stack",
+        "<b>Nunca</b> use Totem de Limpeza de Doenças ou Abolish Disease"
+      ]
+    },
+    {
+      "t": "Sopro Podre",
+      "sub": "A cada ~18 s",
+      "short": "Troca de tank a cada sopro",
+      "li": [
+        "Mecânica de <b>troca de tank</b>: cone frontal no tank",
+        "25% menos cura recebida por stack",
+        "<b>Troque a provocação após cada sopro</b>",
+        "Ninguém mais na frente"
+      ]
+    },
+    {
+      "t": "Putrefação",
+      "sub": "~0:29, canalização de 8 s",
+      "short": "Mãos para cima: ande no sentido horário",
+      "li": [
+        "As <b>mãos dele sobem</b>: canalização de 8 s",
+        "Cogumelos crescem sob todos; cada um estoura 5 s depois: ~2.000 perto dele",
+        "<b>A raid anda no sentido horário pela borda</b>, sem parar até limpar",
+        "Depois ele corre de volta para o tank, em chão limpo",
+        "Espalhem-se um pouco: deixa área limpa para os próximos portadores"
+      ]
+    },
+    {
+      "t": "O ciclo",
+      "sub": "A cada 51 s",
+      "short": "De novo por volta de 1:20",
+      "li": [
+        "Putrefação de novo por volta de 1:20",
+        "Cada vez: siga no sentido horário, o boss pela borda",
+        "Manchas ficam <b>atrás de você</b>; chão limpo à frente"
+      ]
+    },
+    {
+      "t": "Resumo da luta",
+      "sub": "Resumo",
+      "short": "Borda, atrás, troque, horário",
+      "li": [
+        "Tankeie na borda, virado para longe",
+        "Micose: saia por trás dele, contorne manchas antigas e dissipe",
+        "Troque após cada sopro",
+        "Continue andando no sentido horário até o último cogumelo estourar, depois espalhe um pouco",
+        "Nunca pise em uma mancha"
+      ]
+    }
+  ],
+  "tips": {
+    "img/ancientofdecay/strike.jpg": {
+      "n": "Putrid Strike",
+      "rows": [
+        [
+          "Instant",
+          "20 yd range"
+        ]
+      ],
+      "d": null,
+      "g": "Heavy hit on the main tank"
+    },
+    "img/ancientofdecay/mycosis.jpg": {
+      "n": "Mycosis",
+      "rows": [
+        [
+          "Instant",
+          ""
+        ]
+      ],
+      "d": null,
+      "au": [
+        {
+          "lb": "Debuff",
+          "n": "Mycosis",
+          "d": "Infected by parasitic spores. Suffering about 180 Nature damage every sec.",
+          "ty": "Disease"
+        }
+      ],
+      "g": "Walk out behind him, call, then dispel"
+    },
+    "img/ancientofdecay/breath.jpg": {
+      "n": "Rotting Breath",
+      "rows": [
+        [
+          "Instant",
+          "15 yd range"
+        ]
+      ],
+      "d": null,
+      "au": [
+        {
+          "lb": "Debuff",
+          "n": "Rotting Breath",
+          "d": "Incoming healing reduced by 25%.",
+          "rm": "30 seconds remaining"
+        }
+      ],
+      "g": "Tank swap on every breath"
+    },
+    "img/ancientofdecay/putre.jpg": {
+      "n": "Putrefaction",
+      "rows": [
+        [
+          "Channeled",
+          ""
+        ]
+      ],
+      "d": null,
+      "g": "Hands up: walk clockwise"
+    }
+  },
+  "tim": [
+    {
+      "id": "intro",
+      "t0": 0.0,
+      "ph": [
+        [
+          0.85,
+          4.58,
+          "O Ancião da Decomposição coloca uma doença na raid e um sopro com acúmulos nos tanks,"
+        ],
+        [
+          4.7,
+          6.44,
+          "e a cada 51 segundos faz crescer cogumelos sob seus pés."
+        ],
+        [
+          6.56,
+          8.46,
+          "ele faz crescer cogumelos sob seus pés."
+        ]
+      ],
+      "se": [
+        [
+          0.85,
+          4.58,
+          "O Ancião da Decomposição coloca uma doença na raid e um sopro com acúmulos nos tanks,"
+        ],
+        [
+          4.7,
+          8.46,
+          "e a cada 51 segundos faz crescer cogumelos sob seus pés."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "pos",
+      "t0": 9.49,
+      "ph": [
+        [
+          10.04,
+          11.36,
+          "Tankeie na borda da sala, nunca no meio."
+        ],
+        [
+          11.87,
+          12.62,
+          "O tank principal vira ele para longe da raid; o off-tank fica ao lado."
+        ],
+        [
+          12.88,
+          14.12,
+          "Melee atrás dele; ranged e healers cerca de 20 jardas atrás."
+        ],
+        [
+          14.12,
+          15.22,
+          "Ele se move muito: sentido horário, pelo menos 4 pontos pela sala."
+        ],
+        [
+          16.12,
+          16.96,
+          "Melee atrás dele."
+        ],
+        [
+          23.07,
+          25.94,
+          "in a clockwise rotation of at least 4 points in the room."
+        ]
+      ],
+      "se": [
+        [
+          10.04,
+          12.62,
+          "Tankeie na borda da sala, nunca no meio."
+        ],
+        [
+          12.88,
+          15.22,
+          "O tank principal vira ele para longe da raid; o off-tank fica ao lado."
+        ],
+        [
+          16.12,
+          16.96,
+          "Melee atrás dele; ranged e healers cerca de 20 jardas atrás."
+        ],
+        [
+          17.57,
+          19.5,
+          "Ele se move muito: sentido horário, pelo menos 4 pontos pela sala."
+        ],
+        [
+          23.07,
+          25.94,
+          "in a clockwise rotation of at least 4 points in the room."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "strike",
+      "t0": 26.62,
+      "ph": [
+        [
+          27.36,
+          28.24,
+          "Golpe Pútrido é uma pancada forte no tank principal, cerca de 3.300."
+        ],
+        [
+          28.36,
+          29.83,
+          "Acontece a cada 13 segundos. Mantenha o tank cheio."
+        ]
+      ],
+      "se": [
+        [
+          27.36,
+          29.83,
+          "Golpe Pútrido é uma pancada forte no tank principal, cerca de 3.300."
+        ],
+        [
+          29.95,
+          33.79,
+          "Acontece a cada 13 segundos. Mantenha o tank cheio."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "mycosis",
+      "t0": 35.88,
+      "ph": [
+        [
+          36.54,
+          37.84,
+          "Micose é uma doença: cerca de 180 por segundo até ser limpa."
+        ],
+        [
+          38.17,
+          40.3,
+          "Limpar deixa uma mancha de pequenos cogumelos laranja, difícil de ver, que fica a luta inteira. Pisar na mancha faz você pegar também."
+        ],
+        [
+          41.02,
+          42.01,
+          "Os portadores saem por trás dele, evitando manchas antigas, e então pedem para dissipar."
+        ],
+        [
+          42.14,
+          45.77,
+          "Cada dispel deixa Marcado por Esporos: +20% de dano de Natureza recebido por stack. Nunca use Totem de Limpeza de Doenças ou Abolish Disease."
+        ],
+        [
+          57.29,
+          58.15,
+          "avoiding old patches,"
+        ],
+        [
+          58.86,
+          60.13,
+          "e os healers os dissipam lá:"
+        ],
+        [
+          60.7,
+          62.07,
+          "Cure Disease or Cleanse."
+        ],
+        [
+          66.47,
+          68.25,
+          "20% mais dano da Natureza sofrido,"
+        ],
+        [
+          68.27,
+          68.95,
+          "per stack."
+        ]
+      ],
+      "se": [
+        [
+          36.54,
+          40.3,
+          "Micose é uma doença: cerca de 180 por segundo até ser limpa."
+        ],
+        [
+          41.02,
+          42.01,
+          "Limpar deixa uma mancha de pequenos cogumelos laranja, difícil de ver, que fica a luta inteira. Pisar na mancha faz você pegar também."
+        ],
+        [
+          42.14,
+          45.77,
+          "Os portadores saem por trás dele, evitando manchas antigas, e então pedem para dissipar."
+        ],
+        [
+          46.24,
+          47.85,
+          "Cada dispel deixa Marcado por Esporos: +20% de dano de Natureza recebido por stack. Nunca use Totem de Limpeza de Doenças ou Abolish Disease."
+        ],
+        [
+          57.29,
+          62.07,
+          "evitando as poças antigas, e os healers dissipam ali: Cure Disease ou Cleanse."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "breath",
+      "t0": 89.24,
+      "ph": [
+        [
+          89.88,
+          91.41,
+          "Sopro Podre é a mecânica de troca de tank: um cone frontal no tank que aplica 25% menos cura recebida por stack."
+        ],
+        [
+          91.73,
+          93.17,
+          "Troque a provocação após cada sopro. Ninguém mais fica na frente."
+        ],
+        [
+          93.69,
+          94.19,
+          "Rotting Breath,"
+        ],
+        [
+          99.95,
+          101.65,
+          "Troca de provocação a cada respiração."
+        ],
+        [
+          102.21,
+          103.65,
+          "Ninguém mais fica na frente."
+        ]
+      ],
+      "se": [
+        [
+          89.88,
+          94.19,
+          "Sopro Podre é a mecânica de troca de tank: um cone frontal no tank que aplica 25% menos cura recebida por stack."
+        ],
+        [
+          94.89,
+          99.23,
+          "Troque a provocação após cada sopro. Ninguém mais fica na frente."
+        ],
+        [
+          99.95,
+          101.65,
+          "Troca de provocação a cada respiração."
+        ],
+        [
+          102.21,
+          103.65,
+          "Ninguém mais fica na frente."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "putre",
+      "t0": 104.53,
+      "ph": [
+        [
+          105.3,
+          106.84,
+          "Quando as mãos dele sobem, ele canaliza Putrefação por 8 segundos."
+        ],
+        [
+          106.99,
+          109.33,
+          "Cogumelos crescem sob todos; cada um estoura 5 segundos depois por cerca de 2.000 perto dele."
+        ],
+        [
+          109.86,
+          113.56,
+          "A raid anda no sentido horário pela borda, sem parar até limpar. Depois ele corre de volta para o tank, em chão limpo."
+        ],
+        [
+          114.19,
+          117.42,
+          "Espalhem-se um pouco para deixar área limpa para os próximos portadores."
+        ],
+        [
+          122.93,
+          123.66,
+          "Fique parado."
+        ],
+        [
+          133.98,
+          134.97,
+          "Quando ele terminar de canalizar,"
+        ],
+        [
+          136.83,
+          138.02,
+          "onto clean ground,"
+        ],
+        [
+          138.09,
+          138.81,
+          "e todos se afastam um pouco,"
+        ]
+      ],
+      "se": [
+        [
+          105.3,
+          109.33,
+          "Quando as mãos dele sobem, ele canaliza Putrefação por 8 segundos."
+        ],
+        [
+          109.86,
+          113.56,
+          "Cogumelos crescem sob todos; cada um estoura 5 segundos depois por cerca de 2.000 perto dele."
+        ],
+        [
+          114.19,
+          122.37,
+          "A raid anda no sentido horário pela borda, sem parar até limpar. Depois ele corre de volta para o tank, em chão limpo."
+        ],
+        [
+          122.93,
+          126.6,
+          "Espalhem-se um pouco para deixar área limpa para os próximos portadores."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "loop",
+      "t0": 143.83,
+      "ph": [
+        [
+          144.65,
+          147.24,
+          "Putrefação acontece de novo por volta de 1 minuto e 20 segundos."
+        ],
+        [
+          147.6,
+          149.15,
+          "Cada vez siga no sentido horário, com o boss pela borda. As manchas ficam atrás de você e o chão limpo à frente."
+        ],
+        [
+          149.77,
+          150.34,
+          "Each time,"
+        ],
+        [
+          154.44,
+          156.02,
+          "Os emplastros ficam para trás,"
+        ],
+        [
+          156.09,
+          157.31,
+          "with clean ground ahead."
+        ]
+      ],
+      "se": [
+        [
+          144.65,
+          149.15,
+          "Putrefação acontece de novo por volta de 1 minuto e 20 segundos."
+        ],
+        [
+          149.77,
+          154.39,
+          "Cada vez siga no sentido horário, com o boss pela borda. As manchas ficam atrás de você e o chão limpo à frente."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "recap",
+      "t0": 158.14,
+      "ph": [
+        [
+          158.72,
+          159.52,
+          "Tankeie na borda, virado para longe."
+        ],
+        [
+          159.9,
+          160.32,
+          "Micose: saia por trás dele, contorne manchas antigas e dissipe."
+        ],
+        [
+          161.14,
+          161.68,
+          "Troque após cada sopro."
+        ],
+        [
+          162.03,
+          162.96,
+          "Continue andando no sentido horário até o último cogumelo estourar, depois espalhe um pouco. Nunca pise em uma mancha."
+        ],
+        [
+          163.28,
+          163.98,
+          "round the old patches,"
+        ],
+        [
+          164.55,
+          164.84,
+          "then dispel."
+        ],
+        [
+          165.68,
+          167.04,
+          "Troque após cada respiração."
+        ],
+        [
+          170.56,
+          171.48,
+          "em seguida, espalhe um pouco."
+        ],
+        [
+          172.04,
+          173.38,
+          "Nunca pise em um adesivo."
+        ]
+      ],
+      "se": [
+        [
+          158.72,
+          160.32,
+          "Tankeie na borda, virado para longe."
+        ],
+        [
+          161.14,
+          164.84,
+          "Micose: saia por trás dele, contorne manchas antigas e dissipe."
+        ],
+        [
+          165.68,
+          167.04,
+          "Troque após cada sopro."
+        ],
+        [
+          167.76,
+          171.48,
+          "Continue andando no sentido horário até o último cogumelo estourar, depois espalhe um pouco. Nunca pise em uma mancha."
+        ],
+        [
+          172.04,
+          173.38,
+          "Nunca pise em um adesivo."
+        ]
+      ],
+      "w": []
+    }
+  ]
+}

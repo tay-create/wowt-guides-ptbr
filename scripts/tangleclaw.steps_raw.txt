@@ -1,0 +1,22 @@
+[
+   {id:'intro', t:'Elder Tangleclaw', sub:'Barrow Deeps', img:'img/tangleclaw/boss-face.png', rnd:1, short:'One tank; kill the totems',
+    li:[`<b>One tank</b> holds him all fight`, `Everyone else kills the totems, in order`, `Two totems about ${T('15 s')} in, then every ${T('45 s')}; all four at ${T('30%')}`]},
+   {id:'pos', t:'Positions', sub:'The pull', img:'img/role-tank.png', short:'Tank on him, melee stacked, ranged spread',
+    li:[`One tank holds him where he stands`, `Melee stack on him`, `Ranged and healers back, ${T('5 yd')} apart`]},
+   {id:'chain', t:'Chain Lightning', sub:'0:06, then every 14.5 s, a 3 s cast', img:IMG('chain'), short:'Jumps between close players', c:'#9ec9ff',
+    li:[`${T('~1,700')} Nature, jumps to nearby players (up to ${T('5')})`, `Spread out and it hits just ${T('1')}`, `${T('19%')} of all damage: stay ${T('5 yd')} apart`]},
+   {id:'totems', t:'Summon Totem', sub:'About 0:15, then every 45 s', img:IMG('summon'), short:'Two random totems', c:'#e6c069',
+    li:[`Two random totems within ${T('8 yd')} of him (any two of the four)`, `<b>Single-target damage only</b>`, `Order: <b>Fire › Water › Wind › Earth</b>`]},
+   {id:'fire', t:'Fire Totem', sub:'Kill it first', img:IMG('fire'), short:'Flame Nova on everyone', c:'#ff7a4a',
+    li:[`Flame Nova: ${T('~460')} Fire to everyone, ${T('+20%')} each pulse`, `${T('35%')} of all damage`, `Kill it <b>first</b>: every pulse hits harder`]},
+   {id:'water', t:'Water Totem', sub:'Second', img:IMG('water'), short:'A player in a bubble', c:'#5aa8ff',
+    li:[`Crushing Waters: can't act, ${T('~500')} every ${T('1.5 s')}`, `Healer bubbled: ranged break it, melee stay on the totem`, `The bubble <b>stays</b> when the totem dies; <b>Blessing of Protection</b> frees them`]},
+   {id:'wind', t:'Wind Totem', sub:'Third', img:IMG('wind'), short:'He swings faster', c:'#cfe8ff',
+    li:[`Furious Assault: his swings ${T('+10%')} speed per stack`, `Tank: cooldowns while it's up`, `Kill it and the stacks reset`]},
+   {id:'earth', t:'Earth Totem', sub:'Fourth', img:IMG('earth'), short:'Rumblers on the tank', c:'#b9a06a',
+    li:[`Call of the Earth: ${T('4')} Rumblers, then ${T('1')} every ${T('5 s')}`, `The tank holds them`, `Kill the totem: every Rumbler vanishes`]},
+   {id:'resurgence', t:'Totemic Resurgence', sub:'At about 30% health', img:IMG('resurgence'), short:'All four totems at once', c:'#ffd36b',
+    li:[`Every missing totem comes back; any still up heals to full`, `Near ${T('30%')} with totems up: leave them, push him`, `Same order: Fire › Water › Wind › Earth; cooldowns here`]},
+   {id:'recap', t:'Fight Summary', sub:'Totems to the kill', img:'img/tangleclaw/boss-face.png', rnd:1, short:'Spread, order, bubbles, 30%',
+    li:[`Spread for Chain Lightning`, `Fire › Water › Wind › Earth, single target`, `Break every bubble; all four again at ${T('30%')}`]}
+  ]

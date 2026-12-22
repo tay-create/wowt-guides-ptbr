@@ -1,0 +1,20 @@
+[
+   {id:'intro', t:'Bandalar', sub:'Summit Guardian', img:'img/bandalar/boss-face.png', rnd:1, short:'A one-minute loop',
+    li:[`A one-minute loop: <b>adds</b>, then <b>roots</b>, then <b>Heaven's Wrath</b>`, `Dispel the roots on marked players, so they can run`, `No enrage`]},
+   {id:'pos', t:'Positions', sub:'The pull', img:'img/role-tank.png', short:'Tank east; melee and healers stacked',
+    li:[`Main tank on the east side, facing away from the raid`, `Melee <b>and healers</b> stack behind him, with the off-tank`, `Ranged: stack behind him, or spread ${T('10 yd')} apart`, `Spread from the start, ranged never have to move`]},
+   {id:'roots', t:'Entangling Roots', sub:'0:49, on 5 players', img:IMG('roots'), short:'5 players held 9 s', c:'#78dca2',
+    li:[`${T('5')} players rooted for ${T('9 s')}`, `Harmless on their own`, `Rooted players can't run out of Heaven's Wrath`]},
+   {id:'wrath', t:"Heaven's Wrath", sub:'3 s after the roots', img:IMG('wrath'), short:'3 marked: 10 yd out', c:'#ffc66b',
+    li:[`${T('3')} marked, ${T('~3 s')} after the roots`, `${T('6 s')} to the blast: ${T('~2,200')} within ${T('10 yd')}`, `More than one blast can kill`, `Marked: ${T('10 yd')} from everyone and each other`, `Healers: dispel rooted marked players first`]},
+   {id:'treants', t:'Force of Nature', sub:'0:20, a 10 s channel', img:IMG('fon'), short:'7 Treants: gather, cleave', c:'#cdaa72',
+    li:[`${T('7')} Treants grow in the raid, one at a time`, `Off-tank drags them onto the melee; everyone cleaves`, `Healers in the stack: Treants walk into the cleaves`, `A Treant on you: walk it to the off-tank`]},
+   {id:'thorns', t:'Thorns Aura', sub:'All fight', img:IMG('thorns'), short:'Every melee hit hurts the melee', c:'#ff655a',
+    li:[`${T('~70')} Nature back for every melee hit`, `The most damage taken in the fight, all on the melee`, `Healers: group heals on the melee stack`]},
+   {id:'slash', t:'Wild Slash', sub:'0:14, then about every 20 s', img:IMG('wildslash'), short:'Cone in front: tank only', c:'#ff655a',
+    li:[`${T('1 s')} cast, ${T('15 yd')} cone in front of him`, `${T('~4,000')}: fine for the tank, can kill anyone else`, `<b>Only the tank</b> in front`]},
+   {id:'loop', t:'The loop', sub:'Every 61 s', img:IMG('fon'), short:'Again at 1:21', c:'#cdaa72',
+    li:[`Treants ${T('1:21')}, roots ${T('1:50')}, Wrath right after`, `No enrage`]},
+   {id:'recap', t:'Fight Summary', sub:'Summary', img:'img/bandalar/boss-face.png', rnd:1, short:'Front, Treants, roots, Wrath',
+    li:[`Only the tank in front`, `Treants on the melee, cleave them`, `Dispel marked players who are rooted`, `Marked: ${T('10 yd')} out`, `Keep the melee healed`]}
+  ]

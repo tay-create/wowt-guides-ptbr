@@ -1,0 +1,1203 @@
+{
+  "gid": "wildking",
+  "meta": {
+    "name": "O Rei Selvagem",
+    "tab": "Rei Selvagem",
+    "order": "Bestas, espíritos, Forma Selvagem",
+    "face": "img/wildking/boss-face.png",
+    "subtitle": "Cume Hyjal, Pináculo do Sonho",
+    "gate_line": "Feras, espíritos e Forma Selvagem, passo a passo",
+    "end_title": "Esse é o Rei Selvagem",
+    "end_line": "Um tank na frente, todos atrás. Aranha: empilhe, limpe, casulos. Lagarto: espalhe, 10 jardas do tank, corra do golpe. Corvo: troque tanks, remova o medo. Mate todo espírito; fique fora das poças.",
+    "foot": "",
+    "biome": [
+      "Floresta",
+      "Montanha"
+    ],
+    "av": "ca08c66153"
+  },
+  "steps": [
+    {
+      "t": "O Rei Selvagem",
+      "sub": "Bestas, espíritos, Forma Selvagem",
+      "short": "Bestas, espíritos, Forma Selvagem",
+      "li": [
+        "Uma forma de besta a cada <span class=\"t\">~40 s</span>, <span class=\"t\">30 s</span> cada, em ordem aleatória",
+        "<span class=\"t\">85%</span>: Queda do Sonho",
+        "<span class=\"t\">65%</span>: Espíritos Selvagens",
+        "<span class=\"t\">44%</span>: Forma Selvagem"
+      ]
+    },
+    {
+      "t": "Posições",
+      "sub": "Um tank na frente, todos atrás",
+      "short": "Um tank na frente, todos atrás",
+      "li": [
+        "Puxe ele do spawn para o meio",
+        "Um tank segura, virado para longe da raid",
+        "O outro tank e melee nas costas",
+        "Healers <span class=\"t\">~12 yd</span> atrás, ranged <span class=\"t\">~18 yd</span>"
+      ]
+    },
+    {
+      "t": "Ira Cósmica",
+      "sub": "Cure o tank; Grounding come um",
+      "short": "Cure o tank",
+      "li": [
+        "Casts de <span class=\"t\">2 s</span>, em sequência, entre as formas",
+        "<span class=\"t\">~6.400</span> de Natureza cada",
+        "Um Totem de Grounding no grupo do tank come um"
+      ]
+    },
+    {
+      "t": "Forma de Aranha",
+      "sub": "Empilhe, limpe, quebre os casulos",
+      "short": "Stack, limpe, casulos",
+      "li": [
+        "Todos a <span class=\"t\">~10 yd</span> dele",
+        "Malignidade duas vezes: veneno em até <span class=\"t\">5</span>; limpe na hora",
+        "Tumba de Seda <span class=\"t\">~18 s</span> dentro: <span class=\"t\">5</span> casulos, <span class=\"t\">~11.000</span> de vida cada",
+        "Dinamite e cargas de sapador quebram mais rápido",
+        "Sapador: cooldown de <span class=\"t\">5 min</span>. Guarde para uma forma de aranha após <span class=\"t\">65%</span>"
+      ]
+    },
+    {
+      "t": "Forma de Lagarto Trovão",
+      "sub": "Espalhe; 10 jardas do tank dele",
+      "short": "Espalhe e respeite 10 yd",
+      "li": [
+        "Ranged e healers <span class=\"t\">~22 yd</span> atrás, <span class=\"t\">5 yd</span> separados",
+        "Cadeia de Raios no tank dele, <span class=\"t\">3</span> vezes",
+        "Salta para quem estiver a <span class=\"t\">10 yd</span>, mais forte a cada salto",
+        "Melee e o outro tank: <span class=\"t\">10+ yd</span> do tank dele",
+        "Um <b>Totem de Grounding</b> come um: shamans no grupo do tank revezam"
+      ]
+    },
+    {
+      "t": "Golpe Selvagem",
+      "sub": "Corra para fora de 15 jardas",
+      "short": "Saia das 15 jardas",
+      "li": [
+        "Ele salta em um jogador aleatório",
+        "Cast de <span class=\"t\">3 s</span>: <span class=\"t\">~3.350</span> e stun de <span class=\"t\">4 s</span> em 15 yd",
+        "Quem estiver perto do ponto corre para fora; melee, não persiga",
+        "Os tanks pegam ele de volta"
+      ]
+    },
+    {
+      "t": "Forma de Corvo do Medo",
+      "sub": "Troque tanks; remova o medo",
+      "short": "Troque tanks e remova medo",
+      "li": [
+        "Laceração Cruel: sangramento de <span class=\"t\">30 s</span>, metade da cura recebida",
+        "Troque tanks após cada um",
+        "Guincho <span class=\"t\">~16 s</span> dentro: teme até <span class=\"t\">5</span>",
+        "Dissipe (Magia) ou Totem de Tremor",
+        "Um espírito te perseguindo? Fique longe dele: um medo pode te jogar nele"
+      ]
+    },
+    {
+      "t": "Queda do Sonho",
+      "sub": "A luta inteira; resistência a Natureza",
+      "short": "Dano constante de Natureza",
+      "li": [
+        "De <span class=\"t\">85%</span> até o fim",
+        "<span class=\"t\">~110</span> de Natureza em todos a cada <span class=\"t\">2 s</span>",
+        "É o maior dano que você toma",
+        "Resistência a Natureza ajuda"
+      ]
+    },
+    {
+      "t": "Espíritos Selvagens",
+      "sub": "Kite através do boss; continue andando",
+      "short": "Kite pelo boss e continue andando",
+      "li": [
+        "Um a cada <span class=\"t\">8 s</span> perto da borda; fixa em um jogador aleatório",
+        "<span class=\"t\">~14.000</span> de vida: ranged mata na hora",
+        "Seu? <b>Kite através do boss</b> para o melee dar cleave, e continue andando",
+        "Melee: kite passando por ele, depois bata em um espírito do outro lado",
+        "Se alcançar você: <span class=\"t\">~3.400</span> de Natureza em 10 yd"
+      ]
+    },
+    {
+      "t": "Forma Selvagem",
+      "sub": "Tudo ao mesmo tempo; fora das poças",
+      "short": "Tudo junto; saia das poças",
+      "li": [
+        "Cast de <span class=\"t\">15 s</span>, depois até ele morrer:",
+        "Cadeia de Raios a cada <span class=\"t\">13 s</span>; Malignidade e Laceração cerca de a cada <span class=\"t\">20 s</span>",
+        "Poças de Assimilação a cada <span class=\"t\">10 s</span>: <span class=\"t\">~1.700</span> por golpe e cura ele",
+        "Espíritos e Queda do Sonho continuam"
+      ]
+    },
+    {
+      "t": "Resumo da luta",
+      "sub": "Stack, espalhe, troque, mate espíritos",
+      "short": "Stack, spread, swap, espíritos",
+      "li": [
+        "Um tank na frente, todos atrás",
+        "Aranha: empilhe, limpe, casulos",
+        "Lagarto: espalhe, 10 jardas do tank, corra do golpe",
+        "Corvo: troque tanks, remova o medo",
+        "Mate todo espírito; fique fora das poças"
+      ]
+    }
+  ],
+  "tips": {
+    "img/wildking/cosmic.jpg": {
+      "n": "Cosmic Wrath",
+      "rows": [
+        [
+          "2 sec cast",
+          "40 yd range"
+        ]
+      ],
+      "d": "Hurls a bolt of lightning at an enemy, inflicting Nature damage.",
+      "g": "Heal the tank; Grounding eats one"
+    },
+    "img/wildking/cosmic-face.png": {
+      "n": "Cosmic Wrath",
+      "rows": [
+        [
+          "2 sec cast",
+          "40 yd range"
+        ]
+      ],
+      "d": "Hurls a bolt of lightning at an enemy, inflicting Nature damage.",
+      "g": "Heal the tank; Grounding eats one"
+    },
+    "img/wildking/spider.jpg": {
+      "n": "Spider Form",
+      "rows": [
+        [
+          "3 sec cast",
+          ""
+        ]
+      ],
+      "d": "Assumes the form of a vicious spider Wild God, gaining its abilities for 30 sec.",
+      "au": [
+        {
+          "lb": "Buff",
+          "n": "Spider Form",
+          "d": "Assumed the form of a vicious spider.",
+          "rm": "30 seconds remaining"
+        }
+      ],
+      "g": "Stack, cleanse, break the cocoons"
+    },
+    "img/wildking/spider-face.png": {
+      "n": "Spider Form",
+      "rows": [
+        [
+          "3 sec cast",
+          ""
+        ]
+      ],
+      "d": "Assumes the form of a vicious spider Wild God, gaining its abilities for 30 sec.",
+      "au": [
+        {
+          "lb": "Buff",
+          "n": "Spider Form",
+          "d": "Assumed the form of a vicious spider.",
+          "rm": "30 seconds remaining"
+        }
+      ],
+      "g": "Stack, cleanse, break the cocoons"
+    },
+    "img/wildking/lizard.jpg": {
+      "n": "Thunder Lizard Form",
+      "rows": [
+        [
+          "3 sec cast",
+          ""
+        ]
+      ],
+      "d": "Assumes the form of a mighty thunder lizard for 30 sec.",
+      "au": [
+        {
+          "lb": "Buff",
+          "n": "Thunder Lizard Form",
+          "d": "Assumed the form of a mighty thunder lizard.",
+          "rm": "30 seconds remaining"
+        }
+      ],
+      "g": "Spread; 10 yards from his tank"
+    },
+    "img/wildking/lizard-face.png": {
+      "n": "Thunder Lizard Form",
+      "rows": [
+        [
+          "3 sec cast",
+          ""
+        ]
+      ],
+      "d": "Assumes the form of a mighty thunder lizard for 30 sec.",
+      "au": [
+        {
+          "lb": "Buff",
+          "n": "Thunder Lizard Form",
+          "d": "Assumed the form of a mighty thunder lizard.",
+          "rm": "30 seconds remaining"
+        }
+      ],
+      "g": "Spread; 10 yards from his tank"
+    },
+    "img/wildking/slam.jpg": {
+      "n": "Savage Slam",
+      "rows": [
+        [
+          "3 sec cast",
+          "200 yd range"
+        ]
+      ],
+      "d": "Deals about 3,350 Physical damage to all targets within 15 yds, stunning them for 4 sec.",
+      "au": [
+        {
+          "lb": "Debuff",
+          "n": "Savage Slam",
+          "d": "Stunned.",
+          "rm": "4 seconds remaining"
+        }
+      ],
+      "g": "Run out of 15 yards"
+    },
+    "img/wildking/slam-face.png": {
+      "n": "Savage Slam",
+      "rows": [
+        [
+          "3 sec cast",
+          "200 yd range"
+        ]
+      ],
+      "d": "Deals about 3,350 Physical damage to all targets within 15 yds, stunning them for 4 sec.",
+      "au": [
+        {
+          "lb": "Debuff",
+          "n": "Savage Slam",
+          "d": "Stunned.",
+          "rm": "4 seconds remaining"
+        }
+      ],
+      "g": "Run out of 15 yards"
+    },
+    "img/wildking/raven.jpg": {
+      "n": "Dread Raven Form",
+      "rows": [
+        [
+          "3 sec cast",
+          ""
+        ]
+      ],
+      "d": "Transforms into a Dread Raven, granting access to new abilities.",
+      "au": [
+        {
+          "lb": "Buff",
+          "n": "Dread Raven Form",
+          "d": "Assumed the form of a cunning dread raven.",
+          "rm": "30 seconds remaining"
+        }
+      ],
+      "g": "Swap tanks; remove the fear"
+    },
+    "img/wildking/raven-face.png": {
+      "n": "Dread Raven Form",
+      "rows": [
+        [
+          "3 sec cast",
+          ""
+        ]
+      ],
+      "d": "Transforms into a Dread Raven, granting access to new abilities.",
+      "au": [
+        {
+          "lb": "Buff",
+          "n": "Dread Raven Form",
+          "d": "Assumed the form of a cunning dread raven.",
+          "rm": "30 seconds remaining"
+        }
+      ],
+      "g": "Swap tanks; remove the fear"
+    },
+    "img/wildking/dreamfall.jpg": {
+      "n": "Dreamfall",
+      "rows": [
+        [
+          "Instant",
+          ""
+        ]
+      ],
+      "d": "Throws the Emerald Dream into turmoil, inflicting about 110 Nature damage to all players every 2 sec.",
+      "g": "All fight long; Nature resistance"
+    },
+    "img/wildking/dreamfall-face.png": {
+      "n": "Dreamfall",
+      "rows": [
+        [
+          "Instant",
+          ""
+        ]
+      ],
+      "d": "Throws the Emerald Dream into turmoil, inflicting about 110 Nature damage to all players every 2 sec.",
+      "g": "All fight long; Nature resistance"
+    },
+    "img/wildking/fixate.jpg": {
+      "n": "Convoke the Spirits",
+      "rows": [
+        [
+          "Instant",
+          ""
+        ]
+      ],
+      "d": "Summons a Wild Spirit every 8 sec. These spirits will close in on the Wild King's enemies and detonate.",
+      "au": [
+        {
+          "lb": "Debuff",
+          "n": "Fixate",
+          "d": "Fixated."
+        }
+      ],
+      "g": "Kite them through the boss; keep walking"
+    },
+    "img/wildking/fixate-face.png": {
+      "n": "Convoke the Spirits",
+      "rows": [
+        [
+          "Instant",
+          ""
+        ]
+      ],
+      "d": "Summons a Wild Spirit every 8 sec. These spirits will close in on the Wild King's enemies and detonate.",
+      "au": [
+        {
+          "lb": "Debuff",
+          "n": "Fixate",
+          "d": "Fixated."
+        }
+      ],
+      "g": "Kite them through the boss; keep walking"
+    },
+    "img/wildking/wild-face.png": {
+      "n": "Wild Form",
+      "rows": [
+        [
+          "15 sec cast",
+          ""
+        ]
+      ],
+      "d": "Overwhelmed by his own powers, the Wild King has assumed a horrific new form, granting access to the abilities of several Wild Gods.",
+      "g": "Everything at once; out of the pools"
+    },
+    "img/wildking/wild.jpg": {
+      "n": "Wild Form",
+      "rows": [
+        [
+          "15 sec cast",
+          ""
+        ]
+      ],
+      "d": "Overwhelmed by his own powers, the Wild King has assumed a horrific new form, granting access to the abilities of several Wild Gods.",
+      "g": "Everything at once; out of the pools"
+    }
+  },
+  "tim": [
+    {
+      "id": "intro",
+      "t0": 0.0,
+      "ph": [
+        [
+          0.85,
+          1.73,
+          "O Rei Selvagem muda de forma de besta a cada ~40 segundos, por 30 segundos, em ordem aleatória."
+        ],
+        [
+          2.34,
+          3.8,
+          "Aos 85% começa Queda do Sonho, aos 65% Espíritos Selvagens e aos 44% Forma Selvagem."
+        ],
+        [
+          6.55,
+          6.99,
+          "a spider,"
+        ],
+        [
+          6.99,
+          8.09,
+          "a thunder lizard,"
+        ],
+        [
+          8.09,
+          9.19,
+          "or a dread raven,"
+        ],
+        [
+          9.19,
+          10.13,
+          "in random order."
+        ],
+        [
+          10.69,
+          11.76,
+          "At 85 percent,"
+        ],
+        [
+          11.76,
+          12.96,
+          "Dreamfall starts."
+        ],
+        [
+          13.43,
+          14.58,
+          "At 65 percent,"
+        ],
+        [
+          14.81,
+          16.58,
+          "Espíritos Selvagens começam a caçar a raid."
+        ],
+        [
+          17.11,
+          18.2,
+          "At 44 percent,"
+        ],
+        [
+          18.44,
+          19.64,
+          "he takes his Wild Form."
+        ]
+      ],
+      "se": [
+        [
+          0.85,
+          1.73,
+          "O Rei Selvagem muda de forma de besta a cada ~40 segundos, por 30 segundos, em ordem aleatória."
+        ],
+        [
+          2.34,
+          10.13,
+          "Aos 85% começa Queda do Sonho, aos 65% Espíritos Selvagens e aos 44% Forma Selvagem."
+        ],
+        [
+          10.69,
+          12.96,
+          "At 85 percent, Dreamfall starts."
+        ],
+        [
+          13.43,
+          16.58,
+          "Aos 65 por cento, Espíritos Selvagens começam a caçar a raid."
+        ],
+        [
+          17.11,
+          19.64,
+          "At 44 percent, he takes his Wild Form."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "pos",
+      "t0": 20.62,
+      "ph": [
+        [
+          21.59,
+          22.17,
+          "Puxe ele do spawn para o meio."
+        ],
+        [
+          22.73,
+          23.96,
+          "Um tank segura, virado para longe da raid. O outro tank e melee nas costas. Healers ~12 jardas atrás, ranged ~18 jardas."
+        ],
+        [
+          25.69,
+          27.21,
+          "One tank holds him there,"
+        ],
+        [
+          31.89,
+          33.42,
+          "Os healers ficam a cerca de 12 metros atrás dele,"
+        ],
+        [
+          33.69,
+          34.89,
+          "ficava em torno de 18."
+        ]
+      ],
+      "se": [
+        [
+          21.59,
+          22.17,
+          "Puxe ele do spawn para o meio."
+        ],
+        [
+          22.73,
+          25.22,
+          "Um tank segura, virado para longe da raid. O outro tank e melee nas costas. Healers ~12 jardas atrás, ranged ~18 jardas."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "wrath",
+      "t0": 35.72,
+      "ph": [
+        [
+          36.54,
+          37.34,
+          "Ira Cósmica: casts de 2 segundos, em sequência, entre as formas."
+        ],
+        [
+          38.0,
+          39.1,
+          "Cerca de 6.400 de Natureza cada. Um Totem de Grounding no grupo do tank come um."
+        ],
+        [
+          39.1,
+          41.16,
+          "he chain-casts Cosmic Wrath at his tank,"
+        ],
+        [
+          41.41,
+          43.56,
+          "cerca de 6.400 Nature cada."
+        ]
+      ],
+      "se": [
+        [
+          36.54,
+          37.34,
+          "Ira Cósmica: casts de 2 segundos, em sequência, entre as formas."
+        ],
+        [
+          38.0,
+          43.56,
+          "Cerca de 6.400 de Natureza cada. Um Totem de Grounding no grupo do tank come um."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "spider",
+      "t0": 46.83,
+      "ph": [
+        [
+          47.52,
+          48.35,
+          "Forma de Aranha: todos a ~10 jardas dele."
+        ],
+        [
+          48.75,
+          49.56,
+          "Malignidade duas vezes: veneno em até 5; limpe na hora. Tumba de Seda ~18 segundos depois: 5 casulos com ~11.000 de vida cada."
+        ],
+        [
+          49.8,
+          51.44,
+          "Dinamite e cargas de sapador quebram mais rápido. Guarde sapador para uma forma de aranha após 65%."
+        ],
+        [
+          51.91,
+          52.36,
+          "Twice,"
+        ],
+        [
+          54.98,
+          56.2,
+          "Cleanse it at once."
+        ],
+        [
+          56.83,
+          58.1,
+          "Por volta dos 18 segundos,"
+        ],
+        [
+          58.36,
+          60.82,
+          "Silken Tomb wraps 5 players in cocoons,"
+        ],
+        [
+          61.01,
+          62.84,
+          "cerca de 11 mil pontos de vida cada."
+        ],
+        [
+          63.27,
+          63.77,
+          "Stacked,"
+        ],
+        [
+          64.08,
+          65.31,
+          "every cocoon is in reach."
+        ],
+        [
+          65.7,
+          66.82,
+          "Break them out fast:"
+        ],
+        [
+          67.12,
+          69.53,
+          "Dinamite e cargas de sapador os destroem mais rápido."
+        ],
+        [
+          70.03,
+          71.92,
+          "A sapper has a 5-minute cooldown,"
+        ],
+        [
+          75.33,
+          77.71,
+          "quando um espírito pode estar caçando alguém preso em um casulo."
+        ]
+      ],
+      "se": [
+        [
+          47.52,
+          48.35,
+          "Forma de Aranha: todos a ~10 jardas dele."
+        ],
+        [
+          48.75,
+          51.44,
+          "Malignidade duas vezes: veneno em até 5; limpe na hora. Tumba de Seda ~18 segundos depois: 5 casulos com ~11.000 de vida cada."
+        ],
+        [
+          51.91,
+          54.68,
+          "Dinamite e cargas de sapador quebram mais rápido. Guarde sapador para uma forma de aranha após 65%."
+        ],
+        [
+          54.98,
+          56.2,
+          "Cleanse it at once."
+        ],
+        [
+          63.27,
+          65.31,
+          "Stacked, every cocoon is in reach."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "lizard",
+      "t0": 78.46,
+      "ph": [
+        [
+          79.23,
+          80.55,
+          "Forma de Lagarto Trovão: ranged e healers ~22 jardas atrás, 5 jardas separados."
+        ],
+        [
+          80.83,
+          81.71,
+          "Cadeia de Raios no tank dele 3 vezes. Salta para quem estiver a 10 jardas, mais forte a cada salto."
+        ],
+        [
+          81.79,
+          84.35,
+          "Melee e o outro tank ficam 10+ jardas do tank dele. Um Totem de Grounding come um."
+        ],
+        [
+          84.47,
+          85.55,
+          "a 5 metros de distância."
+        ],
+        [
+          85.87,
+          86.59,
+          "Three times,"
+        ],
+        [
+          86.67,
+          88.59,
+          "he casts Chain Lightning at his tank."
+        ],
+        [
+          89.07,
+          91.23,
+          "It jumps to anyone within 10 yards,"
+        ],
+        [
+          91.35,
+          92.43,
+          "mais difícil a cada salto."
+        ],
+        [
+          95.15,
+          97.11,
+          "a pelo menos 10 metros do tank dele."
+        ],
+        [
+          97.39,
+          99.71,
+          "A Grounding Totem eats a Chain Lightning too,"
+        ]
+      ],
+      "se": [
+        [
+          79.23,
+          80.55,
+          "Forma de Lagarto Trovão: ranged e healers ~22 jardas atrás, 5 jardas separados."
+        ],
+        [
+          80.83,
+          85.55,
+          "Cadeia de Raios no tank dele 3 vezes. Salta para quem estiver a 10 jardas, mais forte a cada salto."
+        ],
+        [
+          85.87,
+          88.59,
+          "Melee e o outro tank ficam 10+ jardas do tank dele. Um Totem de Grounding come um."
+        ],
+        [
+          97.39,
+          99.71,
+          "A Grounding Totem eats a Chain Lightning too,"
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "slam",
+      "t0": 103.37,
+      "ph": [
+        [
+          104.2,
+          105.06,
+          "Golpe Selvagem: ele salta em um jogador aleatório."
+        ],
+        [
+          105.68,
+          106.81,
+          "Cast de 3 segundos: ~3.350 e stun de 4 segundos em 15 jardas. Quem estiver perto corre para fora; melee não persiga. Os tanks pegam ele de volta."
+        ],
+        [
+          106.81,
+          108.46,
+          "he leaps at a random player,"
+        ],
+        [
+          111.31,
+          113.47,
+          "Todos que estiverem a menos de 15 metros recebem cerca de 3.350,"
+        ],
+        [
+          113.47,
+          114.91,
+          "e um atordoamento de 4 segundos."
+        ],
+        [
+          116.85,
+          119.14,
+          "Melee,"
+        ],
+        [
+          119.68,
+          121.14,
+          "don't chase him."
+        ]
+      ],
+      "se": [
+        [
+          104.2,
+          105.06,
+          "Golpe Selvagem: ele salta em um jogador aleatório."
+        ],
+        [
+          105.68,
+          110.77,
+          "Cast de 3 segundos: ~3.350 e stun de 4 segundos em 15 jardas. Quem estiver perto corre para fora; melee não persiga. Os tanks pegam ele de volta."
+        ],
+        [
+          116.85,
+          121.14,
+          "Melee, não vá atrás dele."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "raven",
+      "t0": 123.73,
+      "ph": [
+        [
+          124.48,
+          125.68,
+          "Forma de Corvo do Medo: Laceração Cruel aplica sangramento de 30 segundos e reduz metade da cura recebida. Troque tanks após cada um."
+        ],
+        [
+          125.92,
+          127.0,
+          "Guincho ~16 segundos depois teme até 5. Dissipe (Magia) ou Totem de Tremor. Se um espírito te perseguir, fique longe dele."
+        ],
+        [
+          129.36,
+          130.48,
+          "a 30 second bleed,"
+        ],
+        [
+          130.52,
+          131.76,
+          "and half healing taken."
+        ],
+        [
+          134.4,
+          136.0,
+          "Por volta dos 16 segundos,"
+        ],
+        [
+          138.96,
+          140.16,
+          "Dispel it as Magic,"
+        ],
+        [
+          140.28,
+          141.92,
+          "or have a Tremor Totem down first."
+        ],
+        [
+          142.48,
+          143.84,
+          "If a spirit is hunting you,"
+        ]
+      ],
+      "se": [
+        [
+          124.48,
+          125.68,
+          "Forma de Corvo do Medo: Laceração Cruel aplica sangramento de 30 segundos e reduz metade da cura recebida. Troque tanks após cada um."
+        ],
+        [
+          125.92,
+          127.0,
+          "Guincho ~16 segundos depois teme até 5. Dissipe (Magia) ou Totem de Tremor. Se um espírito te perseguir, fique longe dele."
+        ],
+        [
+          138.96,
+          141.92,
+          "Dispel it as Magic, or have a Tremor Totem down first."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "dream",
+      "t0": 148.27,
+      "ph": [
+        [
+          149.06,
+          149.65,
+          "Dreamfall."
+        ],
+        [
+          155.13,
+          156.19,
+          "a cada 2 segundos"
+        ],
+        [
+          158.5,
+          159.7,
+          "Nature resistance helps."
+        ]
+      ],
+      "se": [
+        [
+          149.06,
+          149.65,
+          "Dreamfall."
+        ],
+        [
+          158.5,
+          159.7,
+          "Nature resistance helps."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "spirits",
+      "t0": 160.34,
+      "ph": [
+        [
+          161.24,
+          162.01,
+          "Um espírito a cada 8 segundos perto da borda; fixa em um jogador aleatório. ~14.000 de vida: ranged mata na hora."
+        ],
+        [
+          167.38,
+          169.34,
+          "Each one fixates a random player,"
+        ],
+        [
+          169.44,
+          170.82,
+          "e caminha lentamente em direção a elas."
+        ],
+        [
+          171.3,
+          172.99,
+          "It has about 14,000 health."
+        ],
+        [
+          173.55,
+          174.03,
+          "Ranged,"
+        ],
+        [
+          176.96,
+          177.57,
+          "If it's yours,"
+        ],
+        [
+          180.34,
+          181.14,
+          "Continue andando. "
+        ],
+        [
+          181.68,
+          182.7,
+          "If it reaches you,"
+        ],
+        [
+          182.77,
+          183.49,
+          "it detonates:"
+        ],
+        [
+          183.85,
+          187.41,
+          "cerca de 3.400 de Natureza para todos que estiverem a até 10 metros."
+        ],
+        [
+          187.98,
+          188.43,
+          "Melee,"
+        ],
+        [
+          193.57,
+          194.44,
+          "longe da sua."
+        ],
+        [
+          194.9,
+          195.46,
+          "That way,"
+        ]
+      ],
+      "se": [
+        [
+          161.24,
+          162.01,
+          "Um espírito a cada 8 segundos perto da borda; fixa em um jogador aleatório. ~14.000 de vida: ranged mata na hora."
+        ],
+        [
+          171.3,
+          172.99,
+          "It has about 14,000 health."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "wild",
+      "t0": 198.75,
+      "ph": [
+        [
+          199.97,
+          200.63,
+          "Forma Selvagem: cast de 15 segundos, depois até ele morrer."
+        ],
+        [
+          201.28,
+          202.66,
+          "Cadeia de Raios a cada 13 segundos; Malignidade e Laceração cerca de a cada 20 segundos."
+        ],
+        [
+          203.39,
+          204.71,
+          "Poças de Assimilação a cada 10 segundos: ~1.700 por golpe e cura ele. Espíritos e Queda do Sonho continuam."
+        ],
+        [
+          204.91,
+          207.32,
+          "he casts Wild Form for 15 seconds."
+        ],
+        [
+          209.67,
+          211.62,
+          "Relâmpago em Cadeia a cada 13 segundos,"
+        ],
+        [
+          216.75,
+          218.54,
+          "Spirits e Dreamfall continuam."
+        ],
+        [
+          219.17,
+          220.34,
+          "A cada 10 segundos,"
+        ],
+        [
+          220.37,
+          221.49,
+          "Assimilation pools appear."
+        ],
+        [
+          224.53,
+          225.56,
+          "and heals him."
+        ],
+        [
+          226.14,
+          227.37,
+          "Step out at once."
+        ]
+      ],
+      "se": [
+        [
+          199.97,
+          200.63,
+          "Forma Selvagem: cast de 15 segundos, depois até ele morrer."
+        ],
+        [
+          201.28,
+          202.66,
+          "Cadeia de Raios a cada 13 segundos; Malignidade e Laceração cerca de a cada 20 segundos."
+        ],
+        [
+          203.39,
+          207.32,
+          "Poças de Assimilação a cada 10 segundos: ~1.700 por golpe e cura ele. Espíritos e Queda do Sonho continuam."
+        ],
+        [
+          216.75,
+          218.54,
+          "Spirits e Dreamfall continuam."
+        ],
+        [
+          219.17,
+          221.49,
+          "A cada 10 segundos, aparecem grupos de Assimilação."
+        ],
+        [
+          226.14,
+          227.37,
+          "Step out at once."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "recap",
+      "t0": 228.8,
+      "ph": [
+        [
+          230.19,
+          230.71,
+          "Um tank na frente, todos atrás."
+        ],
+        [
+          231.31,
+          233.29,
+          "Aranha: empilhe, limpe, casulos. Lagarto: espalhe, 10 jardas do tank, corra do golpe."
+        ],
+        [
+          233.5,
+          234.45,
+          "Corvo: troque tanks, remova o medo. Mate todo espírito; fique fora das poças."
+        ],
+        [
+          234.96,
+          235.45,
+          "todos os outros ficam para trás."
+        ],
+        [
+          235.76,
+          236.19,
+          "Spider:"
+        ],
+        [
+          236.43,
+          237.2,
+          "stack,"
+        ],
+        [
+          237.2,
+          237.96,
+          "cleanse,"
+        ],
+        [
+          238.49,
+          238.89,
+          "break the cocoons."
+        ],
+        [
+          239.23,
+          239.73,
+          "Lizard:"
+        ],
+        [
+          239.94,
+          240.86,
+          "spread,"
+        ],
+        [
+          243.78,
+          244.59,
+          "Raven:"
+        ],
+        [
+          244.75,
+          245.5,
+          "swap tanks,"
+        ],
+        [
+          246.07,
+          247.22,
+          "remove the fear."
+        ],
+        [
+          247.39,
+          248.54,
+          "From 65 percent,"
+        ],
+        [
+          249.0,
+          249.52,
+          "matar todos os espíritos."
+        ],
+        [
+          249.52,
+          250.29,
+          "In Wild Form,"
+        ]
+      ],
+      "se": [
+        [
+          230.19,
+          230.71,
+          "Um tank na frente, todos atrás."
+        ],
+        [
+          231.31,
+          235.45,
+          "Aranha: empilhe, limpe, casulos. Lagarto: espalhe, 10 jardas do tank, corra do golpe."
+        ],
+        [
+          235.76,
+          238.89,
+          "Corvo: troque tanks, remova o medo. Mate todo espírito; fique fora das poças."
+        ],
+        [
+          243.78,
+          247.22,
+          "Raven: swap tanks, remove the fear."
+        ]
+      ],
+      "w": []
+    }
+  ]
+}

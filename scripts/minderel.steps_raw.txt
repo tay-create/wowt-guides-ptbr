@@ -1,0 +1,22 @@
+[
+   {id:'intro', t:'Elder Minderel', sub:'Hyjal Summit, Southern Peaks', img:'img/minderel/boss-face.png', rnd:1, short:'Huntresses, adds, then him',
+    li:[`Two <b>Huntresses</b> and waves of night elves first`, `<b>Ala'ro</b>, the friendly bear, needs healing all fight`, `Then Elder Minderel joins`]},
+   {id:'pos', t:'Positions', sub:'The pull', img:'img/role-tank.png', short:'A tank on each Huntress',
+    li:[`One tank on each Huntress, a little apart`, `Melee on <b>Sylandris</b> first; ranged and healers ${T('15–20 yd')} north`, `Healers: <b>heal Ala'ro</b> from the pull`]},
+   {id:'hunt', t:'The Huntresses', sub:'Sylandris, then Aelandra', img:'img/minderel/sylandris-face.png', rnd:1, short:'Kill order; spread for Glaives', c:'#ffb36a',
+    li:[`Kill <b>Sylandris</b> first, then <b>Aelandra</b>`, `<b>Glaives</b> bounce between nearby players: don't stack`, `<b>Lucent Beam</b>: ${T('~900')} on a player; ${T('3 s')} later the spot bursts, ${T('~1,600')}`, `<b>Step off the spot</b>, and don't stand next to anyone it hits`]},
+   {id:'rage', t:'Lunar Rage', sub:'At half health, once each', img:IMG('rage'), short:'Switch Huntresses on it', c:'#e0c2ff',
+    li:[`Each Huntress casts it once, at <b>half health</b>; then it keeps hitting everyone near her`, `Sylandris to half, then <b>switch to Aelandra</b>; back when Aelandra casts`, `Tanks leave too: with the melee, or just outside, picking up Sentinels`]},
+   {id:'adds', t:'The adds', sub:'From 0:24', img:'img/minderel/sentinel-face.png', rnd:1, short:'Gather Sentinels, kill Talons', c:'#ffb36a',
+    li:[`<b>Sentinels</b> from the east: main tank gathers, melee cleave`, `From ${T('~0:37')}, every ${T('30 s')}: <b>two Druids of the Talon</b> on the <b>icebergs</b>, north-west and north-east`, `They <b>Debilitate Ala'ro</b>: don't leave them up`, `Ranged: damage over time on both, or one at a time`, `Melee with nothing to hit: <b>Draught of Water Walking</b>, out over the water`]},
+   {id:'claws', t:'Druids of the Claw', sub:'One a minute, from ~1:07', img:'img/minderel/claw-face.png', rnd:1, short:'Kite them, one slow on each', c:'#ff655a',
+    li:[`One at a time, every minute; <b>Berserk</b>, and a couple of hits kill anyone`, `Don't rely on stuns: one miss and it's loose`, `<b>A hunter kites it</b>, one player keeps <b>Hamstring</b> or <b>Frost Trap</b> on it; the raid kills it`]},
+   {id:'elder', t:'Elder Minderel', sub:"Joins when Ala'ro is full", img:IMG('crys'), short:'Burn him while frozen', c:'#9fe3ff',
+    li:[`Heal Ala'ro <b>to full</b>, and he joins`, `<b>Crystallize</b>: frozen ${T('10 s')}, when he joins and every ${T('45 s')}`, `Frozen: ${T('+25%')} Fire damage taken. <b>Burn him</b>`]},
+   {id:'moon', t:'Moonfire and Cyclone', sub:'And Faerie Fire on his tank', img:IMG('cyclone'), short:'Heal, sidestep, swap tanks', c:'#cdeccf',
+    li:[`<b>Moonfire</b> on ${T('7')}, then ${T('12 s')} of burn: <b>heal them up</b>`, `<b>Cyclone</b> goes out and back: step aside, or ${T('6 s')} stunned`, `<b>Faerie Fire</b> cuts his tank's armor for ${T('25 s')}: <b>the other tank taunts</b>`]},
+   {id:'prism', t:'Prismatic Affliction', sub:'From ~3:40, every 47 s', img:IMG('prism'), short:'Cure, decurse, push through', c:'#9fd86b',
+    li:[`Three debuffs on ${T('4–5')} players each`, `<b>Bloom</b>: poison, cure it. <b>Enfeeble</b>: curse, remove within ${T('10 s')} or ${T('~3,700')}`, `<b>Wither</b>: ${T('30%')} slower`]},
+   {id:'recap', t:'Fight Summary', sub:'Summary', img:'img/minderel/boss-face.png', rnd:1, short:"Heal Ala'ro, switch, kite, burn",
+    li:[`Heal Ala'ro; switch Huntresses on Lunar Rage`, `Kill the Talons on the icebergs, gather Sentinels, kite every Claw`, `Burn him while frozen; swap tanks on Faerie Fire; heal through Moonfire`]}
+  ]

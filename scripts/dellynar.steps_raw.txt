@@ -1,0 +1,20 @@
+[
+   {id:'intro', t:"Del'lynar Songwood", sub:'Barrow Deeps', img:'img/dellynar/dellynar-face.png', rnd:1, short:'An arcane mage with four images',
+    li:[`A mage with <b>four Arcane Images</b> that can't be hurt`, `Block his <b>Orbs</b>, run from his <b>wall</b>`, `Get him to ${T('9%')}`]},
+   {id:'pos', t:'Positions', sub:'The pull', img:'img/role-tank.png', short:'Melee on one side, ranged on the other',
+    li:[`Two tanks; everyone else <b>stacks close</b> around him`, `<b>Melee</b> on one side, <b>ranged and healers</b> on the other`, `At least ${T('3')} on each side`, `Ranged just a few yards out, so a tank can run through them`]},
+   {id:'orb', t:'Arcane Orb', sub:'Two before each wall, about 21 s apart', img:IMG('orb'), short:'Four charges; each player in the way takes one', c:ARC,
+    li:[`At his tank: a ${T('3.5 s')} cast`, `Each player in the way: about ${T('900')}, and one charge off`, `At the tank it bursts on everyone, <b>once per charge left</b>`, `Three in the way: about ${T('1,300')}. Nobody: ${T('4×')} that`]},
+   {id:'block', t:'Block the Orb', sub:'Three in the way, then taunt', img:IMG('vuln'), short:'Tank runs through a group; the other tank taunts', c:VULN,
+    li:[`On the cast, the tank runs out about ${T('20 yd')}`, `<b>Tank 1</b> through the melee, <b>Tank 2</b> through the ranged`, `${T('3')} in the way is enough`, `Arcane Vulnerability, ${T('30 s')}: the next Orb hits <b>much harder</b>`, `The other tank <b>taunts after every Orb</b>`]},
+   {id:'images', t:'Arcane Images', sub:'About every 22 s', img:IMG('images'), short:'Step 8 yards away from them', c:IMGC,
+    li:[`They teleport onto players, a few seconds after each Orb`, `${T('2 s')} later: Arcane Cascade, every ${T('2 s')} within ${T('8 yd')}`, `Move ${T('8 yd')} away, and stay out`]},
+   {id:'tempest', t:'Runic Tempest', sub:'One player, one hit', img:IMG('tempest'), short:'One hit: stay put', c:TEMP,
+    li:[`A few seconds after an Orb`, `${T('1 s')} later: about ${T('400')} to them and anyone within ${T('5 yd')}`, `It hits <b>once</b>: stay where you are`]},
+   {id:'advance', t:'Inexorable Advance', sub:'About 0:47, then every 67 s', img:IMG('advance'), short:'Run to the far wall', c:ADV,
+    li:[`He teleports to the middle of one side; a wall of five forms`, `Three steps (${T('5')}, ${T('2.5')}, ${T('2.5')} s), each about ${T('3,100')} within ${T('10 yd')}`, `Pools for ${T('6 s')}; it stops one line short of the far wall`, `<b>Run to the far wall</b>, then pick him up`]},
+   {id:'timestop', t:'Time Stop', sub:'At 9% health', img:IMG('timestop'), short:'Get him to 9%', c:GOLD,
+    li:[`At ${T('9%')}: everyone stunned for ${T('12 s')}`, `Then he opens a portal and leaves: <b>the fight is won</b>`]},
+   {id:'recap', t:'Fight Summary', sub:'Block, swap, step out, run', img:'img/dellynar/boss-face.png', rnd:1, short:'Three in the way of every Orb',
+    li:[`Melee on one side, ranged on the other`, `Every Orb: through one group, three in the way, then taunt`, `Out of the images; stay put for the Tempest`, `Far wall on every Advance; get him to ${T('9%')}`]}
+  ]

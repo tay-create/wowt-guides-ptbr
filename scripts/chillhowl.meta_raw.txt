@@ -1,0 +1,1 @@
+{"name":"Chillhowl","tab":"","order":"One Squall loop","face":"img/chillhowl/boss-face.png","subtitle":"Barrow Deeps","gate_line":"The whole fight in one 51-second loop, step by step","end_title":"That's Chillhowl","end_line":"Spread, side-step, run out, clear the Smash, drag him off the ice.","foot":"","biome":["Snowy","Underground"],"av":"9aa202210a"}

@@ -1,0 +1,113 @@
+[
+  {
+    "i": 0,
+    "t": "Ravus and Darlissa",
+    "sub": "Two demons, one health bar",
+    "time": "0:00",
+    "li": [
+      "Two demons, <b>one shared health bar</b>",
+      "Keep them <b>apart</b>",
+      "Split your damage; break every <b>charm</b>"
+    ]
+  },
+  {
+    "i": 1,
+    "t": "Positions",
+    "sub": "Split the damage, healers in the middle",
+    "time": "0:11",
+    "li": [
+      "One tank per boss, each on <b>its own platform</b>",
+      "<b>Physical damage</b> on one boss, <b>casters</b> on the other",
+      "So each group's debuffs all go on one boss",
+      "Healers <b>mid-room, to the side</b>: out of both novas, in range of both tanks"
+    ]
+  },
+  {
+    "i": 2,
+    "t": "Love Crazed",
+    "sub": "Keep the bosses apart",
+    "time": "0:35",
+    "li": [
+      "Within about <span class=\"t\">15 yd</span> of each other: <b>both</b> go Love Crazed",
+      "<span class=\"t\">+300</span> damage on every hit, attacks <span class=\"t\">50%</span> faster",
+      "They start about <span class=\"t\">20 yd</span> apart: <b>pull them apart</b> at once",
+      "Keep them <span class=\"t\">40+ yd</span> apart, all fight"
+    ]
+  },
+  {
+    "i": 3,
+    "t": "Ravish",
+    "sub": "A big hit on each tank",
+    "time": "0:54",
+    "li": [
+      "Each boss, on <b>its own tank</b>",
+      "About <span class=\"t\">2,500</span> damage",
+      "The second one lands with the <b>first charms</b>",
+      "Top off both tanks before <span class=\"t\">0:25</span>",
+      "Save <b>tank cooldowns</b> for a charmed healer"
+    ]
+  },
+  {
+    "i": 4,
+    "t": "Passion Nova",
+    "sub": "AoE within 30 yards of each boss",
+    "time": "1:19",
+    "li": [
+      "About <span class=\"t\">950</span> to everyone within <span class=\"t\">30 yd</span>",
+      "Each group takes only <b>its own boss's</b> nova",
+      "Healers in the middle: neither",
+      "Bosses far apart",
+      "Too close to both: <b>both</b> hit you"
+    ]
+  },
+  {
+    "i": 5,
+    "t": "Out With a Bang",
+    "sub": "Pools at the edge, close together",
+    "time": "1:39",
+    "li": [
+      "Each boss marks one player for <span class=\"t\">6 s</span>",
+      "Then about <span class=\"t\">1,800</span> within <span class=\"t\">10 yd</span>, and a shadow pool",
+      "Pools stay for minutes: <b>edge of the room, close together</b>",
+      "Best: drop it <b>on an old pool</b>; overlaps don't hurt more"
+    ]
+  },
+  {
+    "i": 6,
+    "t": "Primal Attraction",
+    "sub": "Usually a far player walks to the boss",
+    "time": "2:17",
+    "li": [
+      "Each boss charms a player, <b>most often one far away</b> from it",
+      "Usually someone in the other group; healers in the middle are never the farthest",
+      "Two and a half times their health, healed to full",
+      "They walk about <span class=\"t\">2.5 yd</span> a second",
+      "Within <span class=\"t\">15 yd</span> of the boss: <b>Heartbreak</b>, instant death"
+    ]
+  },
+  {
+    "i": 7,
+    "t": "Break the charm",
+    "sub": "Bring them below half",
+    "time": "2:44",
+    "li": [
+      "Breaks below <b>half</b> of the charmed health: about <span class=\"t\">7,500</span> damage",
+      "Whoever is closest turns on them",
+      "<b>No DoTs</b>: they keep ticking after the charm ends",
+      "Slows, roots and stuns work on them",
+      "Tanks can move the boss away, but <b>stay in healer range</b>"
+    ]
+  },
+  {
+    "i": 8,
+    "t": "Resumo da luta",
+    "sub": "Split the damage, healers in the middle",
+    "time": "3:16",
+    "li": [
+      "Opposite platforms, <span class=\"t\">40+ yd</span> apart; tanks topped off at <span class=\"t\">0:25</span>",
+      "Physical on one boss, casters on the other; healers in the middle",
+      "Tank cooldowns for a charmed healer",
+      "Pools at the edge, together; break every charm, no DoTs"
+    ]
+  }
+]

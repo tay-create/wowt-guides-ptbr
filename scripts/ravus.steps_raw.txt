@@ -1,0 +1,20 @@
+[
+   {id:'intro', t:'Ravus and Darlissa', sub:'Barrow Deeps', img:'img/ravus/ravus-face.png', rnd:1, short:'Two demons, one health bar',
+    li:[`Two demons, <b>one shared health bar</b>`, `Keep them <b>apart</b>`, `Split your damage; break every <b>charm</b>`]},
+   {id:'pos', t:'Positions', sub:'The pull', img:'img/role-tank.png', short:'Split the damage, healers in the middle',
+    li:[`One tank per boss, each on <b>its own platform</b>`, `<b>Physical damage</b> on one boss, <b>casters</b> on the other`, `So each group's debuffs all go on one boss`, `Healers <b>mid-room, to the side</b>: out of both novas, in range of both tanks`]},
+   {id:'crazed', t:'Love Crazed', sub:'If the bosses get within about 15 yd', img:IMG('crazed'), short:'Keep the bosses apart', c:CRAZ,
+    li:[`Within about ${T('15 yd')} of each other: <b>both</b> go Love Crazed`, `${T('+300')} damage on every hit, attacks ${T('50%')} faster`, `They start about ${T('20 yd')} apart: <b>pull them apart</b> at once`, `Keep them ${T('40+ yd')} apart, all fight`]},
+   {id:'ravish', t:'Ravish', sub:'About every 13 s, a 2 s cast', img:IMG('ravish'), short:'A big hit on each tank', c:'#ff8a5a',
+    li:[`Each boss, on <b>its own tank</b>`, `About ${T('2,500')} damage`, `The second one lands with the <b>first charms</b>`, `Top off both tanks before ${T('0:25')}`, `Save <b>tank cooldowns</b> for a charmed healer`]},
+   {id:'nova', t:'Passion Nova', sub:'About every 20 s, a 2 s cast', img:IMG('nova'), short:'AoE within 30 yards of each boss', c:NOVA,
+    li:[`About ${T('950')} to everyone within ${T('30 yd')}`, `Each group takes only <b>its own boss's</b> nova`, `Healers in the middle: neither`, `Bosses far apart`, `Too close to both: <b>both</b> hit you`]},
+   {id:'bang', t:'Out With a Bang', sub:'0:15, then every 30 s', img:IMG('bang'), short:'Pools at the edge, close together', c:BANG,
+    li:[`Each boss marks one player for ${T('6 s')}`, `Then about ${T('1,800')} within ${T('10 yd')}, and a shadow pool`, `Pools stay for minutes: <b>edge of the room, close together</b>`, `Best: drop it <b>on an old pool</b>; overlaps don't hurt more`]},
+   {id:'charm', t:'Primal Attraction', sub:'0:25, then every 40 s', img:IMG('attraction'), short:'Usually a far player walks to the boss', c:PINK,
+    li:[`Each boss charms a player, <b>most often one far away</b> from it`, `Usually someone in the other group; healers in the middle are never the farthest`, `Two and a half times their health, healed to full`, `They walk about ${T('2.5 yd')} a second`, `Within ${T('15 yd')} of the boss: <b>Heartbreak</b>, instant death`]},
+   {id:'breakit', t:'Break the charm', sub:'Below half of the charmed health', img:IMG('heartbreak'), short:'Bring them below half', c:GOLD,
+    li:[`Breaks below <b>half</b> of the charmed health: about ${T('7,500')} damage`, `Whoever is closest turns on them`, `<b>No DoTs</b>: they keep ticking after the charm ends`, `Slows, roots and stuns work on them`, `Tanks can move the boss away, but <b>stay in healer range</b>`]},
+   {id:'recap', t:'Fight Summary', sub:'Two demons, one health bar', img:'img/ravus/boss-face.png', rnd:1, short:'Split the damage, healers in the middle',
+    li:[`Opposite platforms, ${T('40+ yd')} apart; tanks topped off at ${T('0:25')}`, `Physical on one boss, casters on the other; healers in the middle`, `Tank cooldowns for a charmed healer`, `Pools at the edge, together; break every charm, no DoTs`]}
+  ]

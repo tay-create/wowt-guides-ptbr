@@ -1,0 +1,18 @@
+[
+   {id:'intro', t:'Nythus the Dreambound', sub:'Hyjal Summit, Rootspire', img:'img/nythus/boss-face.png', rnd:1, short:'He never moves; ends at 10%',
+    li:[`He never moves; the fight ends at ${T('10%')}`, `<b>Rootbound Agony</b>: ${T('~140')} on everyone every ${T('2 s')}, all fight`, `Two tanks`]},
+   {id:'pos', t:'Positions', sub:'The pull', img:'img/role-tank.png', short:'Stack east; one or two ranged far out',
+    li:[`Two tanks south of him, ${T('~25 yd')} from his middle: his hitbox is huge`, `Everyone else, <b>healers too</b>, in one group at his east side, ${T('~20 yd')} out`, `Only <b>one or two ranged</b> far out, on their own`]},
+   {id:'lightning', t:'Emerald Lightning', sub:'About every 16 s', img:IMG('lightning'), short:'Only the far-out ranged get it', c:'#7ae0a8',
+    li:[`${T('2 s')} cast on one of the <b>farthest</b> players; chains to anyone within ${T('12 yd')}`, `Through a group it hits ${T('3–5')} at once`, `Far-out ranged ${T('13 yd')} from anyone: only they get it, ${T('~1,500')}`]},
+   {id:'breath', t:'Breath of Decay', sub:'Every 18 s, on the tank', img:IMG('breath'), short:'Taunt-swap on every Breath', c:'#b6e07a',
+    li:[`${T('3 s')} cast: ${T('~3,700')} Nature on the tank`, `Then ${T('60%')} more Nature damage taken for ${T('30 s')}`, `<b>Taunt-swap on every Breath</b>; nobody else in front of him`]},
+   {id:'bramble', t:'Crushing Brambles', sub:'0:30, then every 51 s', img:IMG('bramble'), short:'Break them fast, theirs too', c:'#cdaa72',
+    li:[`${T('5')} random players rooted, tanks too: ${T('~1,600')} every ${T('1.5 s')}`, `After ${T('25 s')}, <b>Crushing Embrace</b> kills them`, `Stacked, they're all in one place: <b>everyone breaks them</b>`, `On a far-out player: <b>ranged break it at once</b>`]},
+   {id:'dream', t:'Unstable Dream', sub:'About 0:51, once', img:IMG('dream'), short:'Healers refill mana', c:'#8fe36a',
+    li:[`${T('5 s')} cast, then ${T('30 s')} for everyone:`, `${T('15%')} haste and a huge boost to mana regen`, `But ${T('15%')} more damage taken; <b>healers, refill your mana</b>`]},
+   {id:'waking', t:'Dreamless Waking', sub:'About 1:26, once', img:IMG('waking'), short:'Every cooldown here', c:'#ffd27a',
+    li:[`He's <b>stunned ${T('10 s')}</b> and takes <b>double damage</b>`, `<b>Every cooldown and potion</b> goes here`, `Then Breath, Lightning and Brambles until ${T('10%')}`]},
+   {id:'recap', t:'Fight Summary', sub:'Summary', img:'img/nythus/boss-face.png', rnd:1, short:'Swap, stack, break, burn',
+    li:[`Taunt-swap on every Breath`, `Stack together; one or two ranged far out`, `Break every bramble fast, theirs too`, `Refill mana in the Dream; burn the Waking`]}
+  ]

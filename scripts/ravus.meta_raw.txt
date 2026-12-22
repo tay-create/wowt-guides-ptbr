@@ -1,0 +1,1 @@
+{"name":"Ravus and Darlissa","tab":"Ravus & Darlissa","order":"Two demons","face":"img/ravus/ravus-face.png","subtitle":"Barrow Deeps","gate_line":"Two demons, one health bar, step by step","end_title":"That's Ravus and Darlissa","end_line":"Opposite platforms, damage split between them, healers in the middle, break every charm.","foot":"","biome":"","av":"f807b3af7f"}

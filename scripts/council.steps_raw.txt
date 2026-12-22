@@ -1,0 +1,20 @@
+[
+   {id:'intro', t:'Council of Thorns', sub:'Hyjal Summit, Rootspire', img:FACE('sendariel'), rnd:1, short:'Four druids, one health pool',
+    li:[`<b>Baelin</b>, <b>Mave</b>, <b>Lady Starsong</b> and <b>Elder Sendariel</b>`, `One shared health pool: damage on any of them counts`, `Each one needs its own tank`]},
+   {id:'pos', t:'Positions', sub:'The pull', img:'img/role-tank.png', short:'Sendariel west, the rest east',
+    li:[`Four tanks, one per druid`, `<b>Sendariel</b> stays on the <b>west platform</b>, with his tank, ${T('2')} healers and ${T('1–2')} hunters or frost mages`, `Baelin, Mave and Starsong are dragged <b>east</b>, about ${T('60 yd')} away; the raid stands between them`]},
+   {id:'treants', t:'Force of Nature', sub:'From 0:16, every ~35 s', img:IMG('fon'), short:'His tank walks every Treant round the platform', c:'#cdaa72',
+    li:[`Sendariel brings out a pack of <b>Treants</b>`, `His tank picks them all up and <b>keeps walking</b> them round the platform; <b>Frost Trap</b> and <b>Frost Nova</b> slow them`, `Never kill them: more keep coming, and they pile up`]},
+   {id:'hurricane', t:'Hurricane', sub:'From 0:33, every 49 s', img:IMG('hurricane'), short:'Walk out at once', c:'#cdeccf',
+    li:[`A storm on players near Sendariel: ${T('~1,050')} every ${T('3 s')}, ${T('25%')} slow, ${T('30 s')}`, `<b>Walk out at once</b>`, `The raid stays far east, out of its way`]},
+   {id:'tranq', t:'Tranquility', sub:'From 0:21, about every 22 s', img:IMG('tranq'), short:'Kick every one', c:'#9fd86b',
+    li:[`Mave's <b>Tranquility</b>: a ${T('1.5 s')} cast`, `<b>Kick every one</b>: her tank, with rogues and shamans ready`, `One that finishes heals all four ${T('18,000')} every ${T('2 s')} for ${T('10 s')}: about ${T('350,000')}`]},
+   {id:'baelin', t:'Baelin', sub:'A 70 s loop', img:FACE('baelin'), rnd:1, short:'Cooldowns for bear form', c:'#ffcf7a',
+    li:[`<b>Cat form</b> ${T('30 s')}: Rake, Rip and Ferocious Bite on his tank`, `<b>Bear form</b> ${T('30 s')}: <b>Maul</b> every ${T('6 s')}, about four times his normal swing`, `Tank cooldowns go in bear form`]},
+   {id:'roar', t:'Empowering Roar', sub:'At the end of bear form', img:IMG('roar'), short:'+5% each time; then a stun', c:'#ff8a5c',
+    li:[`All four, and every Treant, deal ${T('5%')} more`, `It <b>stacks</b> for the rest of the fight`, `Then Baelin is <b>stunned</b> for ${T('10 s')}`]},
+   {id:'starsong', t:'Lady Starsong', sub:'Mass Insect Swarm from 0:47, every 47 s', img:FACE('starsong'), rnd:1, short:'Starsurge: behind the pillar; out of the circle; cure', c:'#c9e07a',
+    li:[`Tanked in melee beside the <b>south-east pillar</b>`, `<b>Starsurge</b> (${T('3 s')} cast): the tank steps <b>around the pillar</b>, out of her sight, so it fails`, `<b>Dispel Moonfire</b>; its ${T('3 yd')} purple circle: the tank <b>steps out</b>`, `<b>Mass Insect Swarm</b> on ${T('5')}, ${T('~1,100')} every ${T('3 s')}: <b>cure it at once</b>`]},
+   {id:'recap', t:'Fight Summary', sub:'Summary', img:FACE('sendariel'), rnd:1, short:'West, out, kick, cooldowns, cure',
+    li:[`Sendariel west with his tank, his healers and every Treant`, `Walk out of Hurricane; kick every Tranquility`, `Tank cooldowns for bear form; cure the Swarm`]}
+  ]

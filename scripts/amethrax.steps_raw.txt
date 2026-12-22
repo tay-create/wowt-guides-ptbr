@@ -1,0 +1,18 @@
+[
+   {id:'intro', t:'Amethrax', sub:'Barrow Deeps', img:'img/amethrax/boss-face.png', rnd:1, short:'A 61-second crystal loop',
+    li:[`One ${T('61 s')} loop, over and over`, `Each loop leaves <b>crystals</b> behind`, `The raid walks him along the wall`]},
+   {id:'pos', t:'Positions', sub:'The pull', img:'img/role-tank.png', short:'Tank A in front, everyone behind',
+    li:[`Two tanks: <b>A</b> holds him, back to the wall`, `Everyone else <b>behind</b> him`, `Ranged and healers ${T('25–40 yd')} back`, `With enough damage, one paladin can tank him alone`]},
+   {id:'geode', t:'Geode Pulse', sub:'0:06 and 0:18, on everyone', img:IMG('geode'), short:'The healing check', c:'#c39bff',
+    li:[`${T('~900')} Arcane on everyone, then ${T('~120')} a second`, `Twice a loop, ${T('12 s')} apart`, `${T('49%')} of all damage: the healing check`]},
+   {id:'attune', t:'Amethyst Attunement', sub:'0:30, a 3 s cast', img:IMG('attune'), short:'A crystal grows: walk him on', c:'#e0b3ff',
+    li:[`A big crystal grows beside him`, `<b>Unstable Amethyst</b>: ${T('~500')} a second near it`, `Move him ${T('~25 yd')} along the wall; everyone follows`]},
+   {id:'breaker', t:'Crystal Breaker', sub:'0:40, 0:50 and 1:00, on the tank in front', img:IMG('breaker'), short:'Tanks A, B, A: taunt each time', c:'#72b4ff',
+    li:[`${T('~3,900')} physical and a knockback, only the front`, `Tanks take turns: <b>A, B, A</b>; taunt after each`, `Priests: <b>shield</b> the tank before every one`, `Melee: stay behind him`]},
+   {id:'expulsion', t:'Amethyst Expulsion', sub:'1:01, a 3 s cast', img:IMG('expulsion'), short:'Another crystal: walk him on again', c:'#ff9de8',
+    li:[`A second crystal where he stands`, `Move him another ${T('30–40 yd')}`, `The same direction as before`]},
+   {id:'loop', t:'The loop', sub:'Every 61 s', img:IMG('unstable'), short:'Crystals stay: the room fills', c:'#b98cff',
+    li:[`Two Geode Pulses, a crystal, Breakers on A, B, A, then another crystal`, `Old crystals <b>stay</b>`, `Never stand near one`]},
+   {id:'recap', t:'Fight Summary', sub:'Before the crystals fill the room', img:'img/amethrax/boss-face.png', rnd:1, short:'Behind, heal, swap, walk',
+    li:[`Behind him, tank A's back to the wall`, `Heal through the Pulses; taunt-swap on every Breaker`, `Move him away from every crystal`]}
+  ]

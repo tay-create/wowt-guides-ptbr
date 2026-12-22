@@ -1,0 +1,727 @@
+{
+  "gid": "tangleclaw",
+  "meta": {
+    "name": "Ancião Garracardada",
+    "tab": "Garracardada",
+    "order": "Totens na ordem",
+    "face": "img/tangleclaw/boss-face.png",
+    "subtitle": "Profundezas do Barrow",
+    "gate_line": "Cadeia de Raios e quatro totens, passo a passo",
+    "end_title": "Esse é o Ancião Garracardada",
+    "end_line": "Espalhe, mate os totens na ordem, quebre toda bolha, todos os quatro de novo aos 30%.",
+    "foot": "",
+    "biome": [
+      "Floresta",
+      "Pântano",
+      "Subterrâneo"
+    ],
+    "av": "c352e08d12"
+  },
+  "steps": [
+    {
+      "t": "Ancião Garracardada",
+      "sub": "Profundezas do Barrow",
+      "short": "Um tank; mate os totens",
+      "li": [
+        "<b>Um tank</b> segura ele a luta inteira",
+        "Todo o resto mata os totens, na ordem",
+        "Dois totens por volta de 15 s, depois a cada 45 s; os quatro aos 30%"
+      ]
+    },
+    {
+      "t": "Posições",
+      "sub": "O pull",
+      "short": "Tank nele, melee junto, ranged espalhado",
+      "li": [
+        "Um tank segura ele onde ele está",
+        "Melee empilhado nele",
+        "Ranged e healers atrás, 5 yd de distância"
+      ]
+    },
+    {
+      "t": "Cadeia de Raios",
+      "sub": "0:06, depois a cada 14,5 s, cast de 3 s",
+      "short": "Salta entre jogadores próximos",
+      "li": [
+        "~1.700 de Natureza, salta para jogadores próximos (até 5)",
+        "Espalhem-se e acerta só 1",
+        "19% de todo o dano: fiquem 5 yd separados"
+      ]
+    },
+    {
+      "t": "Invocar Totem",
+      "sub": "Por volta de 0:15, depois a cada 45 s",
+      "short": "Dois totens aleatórios",
+      "li": [
+        "Dois totens aleatórios a 8 yd dele (quaisquer dois dos quatro)",
+        "<b>Só dano de alvo único</b>",
+        "Ordem: <b>Fogo → Água → Vento → Terra</b>"
+      ]
+    },
+    {
+      "t": "Totem de Fogo",
+      "sub": "Mate primeiro",
+      "short": "Nova de Chamas em todos",
+      "li": [
+        "Nova de Chamas: ~460 de Fogo em todos, +20% a cada pulso",
+        "35% de todo o dano",
+        "Mate <b>primeiro</b>: cada pulso bate mais forte"
+      ]
+    },
+    {
+      "t": "Totem de Água",
+      "sub": "Segundo",
+      "short": "Um jogador em uma bolha",
+      "li": [
+        "Águas Esmagadoras: não pode agir, ~500 a cada 1,5 s",
+        "Healer preso na bolha: ranged quebra, melee continua no totem",
+        "A bolha <b>fica</b> quando o totem morre; <b>Bênção de Proteção</b> libera"
+      ]
+    },
+    {
+      "t": "Totem de Vento",
+      "sub": "Terceiro",
+      "short": "Ele bate mais rápido",
+      "li": [
+        "Assalto Furioso: velocidade dos golpes dele +10% por acúmulo",
+        "Tank: cooldowns enquanto estiver ativo",
+        "Mate o totem e os acúmulos resetam"
+      ]
+    },
+    {
+      "t": "Totem de Terra",
+      "sub": "Quarto",
+      "short": "Rumblers no tank",
+      "li": [
+        "Chamado da Terra: 4 Rumblers, depois 1 a cada 5 s",
+        "O tank segura eles",
+        "Mate o totem: todo Rumbler some"
+      ]
+    },
+    {
+      "t": "Ressurgência Totêmica",
+      "sub": "Por volta de 30% de vida",
+      "short": "Todos os quatro totens de uma vez",
+      "li": [
+        "Todo totem que faltava volta; qualquer um ainda vivo cura para 100%",
+        "Perto de 30% com totens vivos: deixe-os, empurre o boss",
+        "Mesma ordem: Fogo → Água → Vento → Terra; cooldowns aqui"
+      ]
+    },
+    {
+      "t": "Resumo da luta",
+      "sub": "Totens até o fim",
+      "short": "Espalhe, ordem, bolhas, 30%",
+      "li": [
+        "Espalhe para a Cadeia de Raios",
+        "Fogo → Água → Vento → Terra, alvo único",
+        "Quebre toda bolha; os quatro de novo aos 30%"
+      ]
+    }
+  ],
+  "tips": {
+    "img/tangleclaw/chain.jpg": {
+      "n": "Chain Lightning",
+      "rows": [
+        [
+          "3 sec cast",
+          "60 yd range"
+        ]
+      ],
+      "d": "Elder Tangleclaw hurls a bolt of lightning at the target that inflicts about 1,700 Nature damage before leaping to nearby targets. Affects up to 5 targets.",
+      "g": "Jumps between close players"
+    },
+    "img/tangleclaw/summon.jpg": {
+      "n": "Summon Totem",
+      "rows": [
+        [
+          "Instant",
+          ""
+        ]
+      ],
+      "d": "Elder Tangleclaw summons forth 2 totems to assist him.",
+      "g": "Two random totems"
+    },
+    "img/tangleclaw/fire.jpg": {
+      "n": "Flame Nova",
+      "rows": [
+        [
+          "Instant",
+          ""
+        ]
+      ],
+      "d": "The totem bursts into flame, inflicting about 460 Fire damage to all players. In addition, the totem gains Kindling Flame.",
+      "g": "Flame Nova on everyone"
+    },
+    "img/tangleclaw/water.jpg": {
+      "n": "Crushing Waters",
+      "rows": [
+        [
+          "Instant",
+          ""
+        ]
+      ],
+      "d": "The totem encases the target in water, incapacitating them until the bubble is destroyed. While encased, the bubble inflicts about 500 Nature damage every 1.5 sec.",
+      "au": [
+        {
+          "lb": "Debuff",
+          "n": "Crushing Waters",
+          "d": "Incapacitated.\nAbout 500 Nature damage inflicted every 1.5 sec."
+        }
+      ],
+      "g": "A player in a bubble"
+    },
+    "img/tangleclaw/wind.jpg": {
+      "n": "Furious Assault",
+      "rows": [
+        [
+          "Instant",
+          ""
+        ]
+      ],
+      "d": "The totem wreathes Elder Tangleclaw's paws in wind causing each melee attack to increase their attack speed by 10%. This effect stacks.\n\nDestroying the totem resets this effect.",
+      "au": [
+        {
+          "lb": "Buff",
+          "n": "Furious Assault",
+          "d": "Melee haste increased by 10%."
+        }
+      ],
+      "g": "He swings faster"
+    },
+    "img/tangleclaw/earth.jpg": {
+      "n": "Call of the Earth",
+      "rows": [
+        [
+          "Instant",
+          ""
+        ]
+      ],
+      "d": "The Earth Totem summons forth 4 Earthen Rumblers to assist Elder Tangleclaw and then summons forth an additional Earthen Rumbler every 5 sec until the totem is destroyed.",
+      "g": "Rumblers on the tank"
+    },
+    "img/tangleclaw/resurgence.jpg": {
+      "n": "Totemic Resurgence",
+      "rows": [
+        [
+          "Instant",
+          ""
+        ]
+      ],
+      "d": "Upon reaching 30% health, Elder Tangleclaw summons forth a totem of each element that he currently does not have active. In addition, all active totems are fully healed.",
+      "g": "All four totems at once"
+    }
+  },
+  "tim": [
+    {
+      "id": "intro",
+      "t0": 0.0,
+      "ph": [
+        [
+          0.85,
+          2.92,
+          "O Ancião Garracardada é segurado por um único tank a luta inteira."
+        ],
+        [
+          3.35,
+          4.67,
+          "Todo o resto foca em matar os totens que ele invoca."
+        ],
+        [
+          4.81,
+          6.24,
+          "Dois totens aparecem por volta de 15 segundos, depois a cada 45 segundos, e todos os quatro voltam aos 30%."
+        ],
+        [
+          6.44,
+          7.43,
+          "in priority order."
+        ]
+      ],
+      "se": [
+        [
+          0.85,
+          2.92,
+          "O Ancião Garracardada é segurado por um único tank a luta inteira."
+        ],
+        [
+          3.35,
+          7.43,
+          "Todo o resto foca em matar os totens que ele invoca."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "pos",
+      "t0": 8.35,
+      "ph": [
+        [
+          9.28,
+          10.55,
+          "Um tank segura ele onde ele está."
+        ],
+        [
+          10.63,
+          11.86,
+          "Melee fica empilhado nele."
+        ],
+        [
+          12.31,
+          14.05,
+          "Ranged e healers ficam atrás, a 5 jardas de distância para evitar que a Cadeia de Raios salte."
+        ],
+        [
+          14.16,
+          14.94,
+          "a 5 metros de distância."
+        ]
+      ],
+      "se": [
+        [
+          9.28,
+          11.86,
+          "Um tank segura ele onde ele está."
+        ],
+        [
+          12.31,
+          14.94,
+          "Melee fica empilhado nele."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "chain",
+      "t0": 15.67,
+      "ph": [
+        [
+          16.37,
+          17.46,
+          "Cadeia de Raios começa por volta de 6 segundos e depois a cada 14,5 segundos."
+        ],
+        [
+          17.6,
+          19.28,
+          "É um cast de 3 segundos que causa cerca de 1.700 de dano de Natureza e salta para jogadores próximos, até 5 alvos."
+        ],
+        [
+          19.64,
+          24.57,
+          "Se a raid estiver espalhada, acerta só uma pessoa. São 19% de todo o dano da luta, então fiquem 5 jardas separados."
+        ],
+        [
+          26.54,
+          26.91,
+          "Spread out,"
+        ]
+      ],
+      "se": [
+        [
+          16.37,
+          26.48,
+          "Cadeia de Raios começa por volta de 6 segundos e depois a cada 14,5 segundos."
+        ],
+        [
+          26.54,
+          28.13,
+          "É um cast de 3 segundos que causa cerca de 1.700 de dano de Natureza e salta para jogadores próximos, até 5 alvos."
+        ],
+        [
+          28.6,
+          30.96,
+          "Se a raid estiver espalhada, acerta só uma pessoa. São 19% de todo o dano da luta, então fiquem 5 jardas separados."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "totems",
+      "t0": 31.69,
+      "ph": [
+        [
+          32.44,
+          33.77,
+          "Por volta de 15 segundos ele invoca dois totens aleatórios a 8 jardas dele — quaisquer dois dos quatro."
+        ],
+        [
+          33.91,
+          35.18,
+          "Eles só levam dano de alvo único."
+        ],
+        [
+          35.48,
+          37.53,
+          "A ordem de morte é sempre: Fogo, Água, Vento, depois Terra."
+        ],
+        [
+          39.99,
+          42.05,
+          "so cleave and AoE do nothing."
+        ],
+        [
+          42.63,
+          43.28,
+          "Kill priority:"
+        ],
+        [
+          43.62,
+          44.11,
+          "Fire,"
+        ],
+        [
+          44.29,
+          44.76,
+          "Water,"
+        ],
+        [
+          44.89,
+          45.3,
+          "Wind,"
+        ],
+        [
+          45.57,
+          45.85,
+          "Earth."
+        ]
+      ],
+      "se": [
+        [
+          32.44,
+          37.53,
+          "Por volta de 15 segundos ele invoca dois totens aleatórios a 8 jardas dele — quaisquer dois dos quatro."
+        ],
+        [
+          38.08,
+          42.05,
+          "Eles só levam dano de alvo único."
+        ],
+        [
+          42.63,
+          45.85,
+          "A ordem de morte é sempre: Fogo, Água, Vento, depois Terra."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "fire",
+      "t0": 46.6,
+      "ph": [
+        [
+          47.34,
+          49.92,
+          "O Totem de Fogo conjura Nova de Chamas: cerca de 460 de dano de Fogo em todos, e cada pulso aumenta 20%."
+        ],
+        [
+          50.1,
+          52.76,
+          "São 35% de todo o dano da luta."
+        ],
+        [
+          52.9,
+          54.5,
+          "Mate ele primeiro — cada pulso bate mais forte que o anterior."
+        ],
+        [
+          54.95,
+          55.69,
+          "Kill it first."
+        ]
+      ],
+      "se": [
+        [
+          47.34,
+          49.92,
+          "O Totem de Fogo conjura Nova de Chamas: cerca de 460 de dano de Fogo em todos, e cada pulso aumenta 20%."
+        ],
+        [
+          50.1,
+          54.5,
+          "São 35% de todo o dano da luta."
+        ],
+        [
+          54.95,
+          55.69,
+          "Mate ele primeiro — cada pulso bate mais forte que o anterior."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "water",
+      "t0": 56.4,
+      "ph": [
+        [
+          57.18,
+          59.23,
+          "O Totem de Água prende um jogador em Águas Esmagadoras: a pessoa não pode agir e leva cerca de 500 de dano a cada 1,5 segundo."
+        ],
+        [
+          60.55,
+          63.22,
+          "A bolha fica mesmo quando o totem morre. Bênção de Proteção também libera."
+        ],
+        [
+          65.91,
+          66.89,
+          "so break it too."
+        ],
+        [
+          67.47,
+          68.56,
+          "Se um healer ficar preso,"
+        ],
+        [
+          71.91,
+          73.98,
+          "A BoP frees them instantly."
+        ]
+      ],
+      "se": [
+        [
+          57.18,
+          63.22,
+          "O Totem de Água prende um jogador em Águas Esmagadoras: a pessoa não pode agir e leva cerca de 500 de dano a cada 1,5 segundo."
+        ],
+        [
+          67.47,
+          71.45,
+          "A bolha fica mesmo quando o totem morre. Bênção de Proteção também libera."
+        ],
+        [
+          71.91,
+          73.98,
+          "A BoP frees them instantly."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "wind",
+      "t0": 74.55,
+      "ph": [
+        [
+          75.22,
+          77.71,
+          "O Totem de Vento dá Assalto Furioso: cada acúmulo aumenta a velocidade dos golpes do Garracardada em 10%."
+        ],
+        [
+          77.93,
+          79.08,
+          "Tank, use cooldowns enquanto ele estiver ativo."
+        ],
+        [
+          79.42,
+          81.7,
+          "Matar o totem reseta os acúmulos."
+        ],
+        [
+          84.18,
+          84.46,
+          "Tank,"
+        ],
+        [
+          84.73,
+          86.06,
+          "Use os tempos de espera enquanto estiver ativo."
+        ]
+      ],
+      "se": [
+        [
+          75.22,
+          77.71,
+          "O Totem de Vento dá Assalto Furioso: cada acúmulo aumenta a velocidade dos golpes do Garracardada em 10%."
+        ],
+        [
+          77.93,
+          81.7,
+          "Tank, use cooldowns enquanto ele estiver ativo."
+        ],
+        [
+          82.22,
+          83.7,
+          "Matar o totem reseta os acúmulos."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "earth",
+      "t0": 86.79,
+      "ph": [
+        [
+          87.52,
+          89.65,
+          "O Totem de Terra conjura Chamado da Terra: 4 Rumblers no tank, depois mais 1 a cada 5 segundos."
+        ],
+        [
+          89.89,
+          90.69,
+          "O tank segura eles."
+        ],
+        [
+          90.75,
+          92.31,
+          "Quando o totem morre, todos os Rumblers somem."
+        ],
+        [
+          92.85,
+          95.04,
+          "Matar o totem faz com que todos os Rumblers desapareçam,"
+        ]
+      ],
+      "se": [
+        [
+          87.52,
+          92.31,
+          "O Totem de Terra conjura Chamado da Terra: 4 Rumblers no tank, depois mais 1 a cada 5 segundos."
+        ],
+        [
+          92.85,
+          95.04,
+          "O tank segura eles."
+        ],
+        [
+          95.17,
+          97.73,
+          "Quando o totem morre, todos os Rumblers somem."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "resurgence",
+      "t0": 98.45,
+      "ph": [
+        [
+          99.16,
+          100.06,
+          "Por volta de 30% de vida ele usa Ressurgência Totêmica."
+        ],
+        [
+          100.23,
+          103.07,
+          "Todo totem que faltava volta, e qualquer um que ainda esteja vivo cura para 100%."
+        ],
+        [
+          103.24,
+          105.3,
+          "Perto de 30%, se ainda houver totens vivos, deixe-os e empurre o boss."
+        ],
+        [
+          105.91,
+          108.74,
+          "Depois mate na mesma ordem: Fogo, Água, Vento, Terra. Guarde cooldowns para isso."
+        ],
+        [
+          109.02,
+          109.8,
+          "so if he's close,"
+        ],
+        [
+          114.69,
+          115.59,
+          "and use cooldowns."
+        ]
+      ],
+      "se": [
+        [
+          99.16,
+          103.07,
+          "Por volta de 30% de vida ele usa Ressurgência Totêmica."
+        ],
+        [
+          103.24,
+          105.3,
+          "Todo totem que faltava volta, e qualquer um que ainda esteja vivo cura para 100%."
+        ],
+        [
+          105.91,
+          108.74,
+          "Perto de 30%, se ainda houver totens vivos, deixe-os e empurre o boss."
+        ],
+        [
+          109.02,
+          111.99,
+          "Depois mate na mesma ordem: Fogo, Água, Vento, Terra. Guarde cooldowns para isso."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "recap",
+      "t0": 115.84,
+      "ph": [
+        [
+          118.84,
+          119.9,
+          "Espalhem-se para a Cadeia de Raios."
+        ],
+        [
+          120.29,
+          121.51,
+          "Mate os totens em alvo único na ordem: Fogo, Água, Vento, Terra."
+        ],
+        [
+          121.84,
+          122.32,
+          "Quebre toda bolha. Aos 30% os quatro voltam — repita a ordem."
+        ],
+        [
+          122.5,
+          122.98,
+          "Water,"
+        ],
+        [
+          123.14,
+          123.57,
+          "Wind,"
+        ],
+        [
+          123.85,
+          124.17,
+          "Earth."
+        ],
+        [
+          124.63,
+          125.77,
+          "Break every bubble."
+        ],
+        [
+          126.27,
+          127.09,
+          "At 30%,"
+        ],
+        [
+          127.34,
+          128.26,
+          "all four come back."
+        ]
+      ],
+      "se": [
+        [
+          118.84,
+          119.9,
+          "Espalhem-se para a Cadeia de Raios."
+        ],
+        [
+          120.29,
+          124.17,
+          "Mate os totens em alvo único na ordem: Fogo, Água, Vento, Terra."
+        ],
+        [
+          124.63,
+          125.77,
+          "Quebre toda bolha. Aos 30% os quatro voltam — repita a ordem."
+        ],
+        [
+          126.27,
+          128.26,
+          "At 30%, all four come back."
+        ]
+      ],
+      "w": []
+    }
+  ]
+}

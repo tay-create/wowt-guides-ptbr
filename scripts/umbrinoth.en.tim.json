@@ -1,0 +1,1862 @@
+{
+  "gid": "umbrinoth",
+  "dur": 446.72,
+  "tim": [
+    {
+      "id": "intro",
+      "t0": 0,
+      "ph": [
+        [
+          0.85,
+          1.41,
+          "Umbrinoth."
+        ],
+        [
+          2.01,
+          5.01,
+          "A pit lord who goes berserk at about eight and a half minutes."
+        ],
+        [
+          5.56,
+          6.42,
+          "At 80,"
+        ],
+        [
+          6.42,
+          7.68,
+          "60 and 40 percent,"
+        ],
+        [
+          8.0,
+          10.06,
+          "he opens a demon portal on one of the walls."
+        ],
+        [
+          10.53,
+          11.35,
+          "At 20 percent,"
+        ],
+        [
+          11.69,
+          13.22,
+          "all three open at once."
+        ]
+      ],
+      "se": [
+        [
+          0.85,
+          1.41,
+          "Umbrinoth."
+        ],
+        [
+          2.01,
+          5.01,
+          "A pit lord who goes berserk at about eight and a half minutes."
+        ],
+        [
+          5.56,
+          10.06,
+          "At 80, 60 and 40 percent, he opens a demon portal on one of the walls."
+        ],
+        [
+          10.53,
+          13.22,
+          "At 20 percent, all three open at once."
+        ]
+      ]
+    },
+    {
+      "id": "pos",
+      "t0": 14.57,
+      "ph": [
+        [
+          15.92,
+          16.5,
+          "Positions."
+        ],
+        [
+          17.11,
+          18.32,
+          "The portals never move:"
+        ],
+        [
+          18.82,
+          20.62,
+          "imps come from the center of the north wall,"
+        ],
+        [
+          20.95,
+          22.41,
+          "the Felguard from the east wall,"
+        ],
+        [
+          22.7,
+          24.24,
+          "and the Felhunters from the west wall."
+        ],
+        [
+          24.85,
+          27.28,
+          "Pull him to the north wall,"
+        ],
+        [
+          27.55,
+          28.95,
+          "right under the imp portal,"
+        ],
+        [
+          29.52,
+          30.41,
+          "and tank him facing the wall."
+        ],
+        [
+          30.41,
+          31.88,
+          "The portals open on the walls,"
+        ],
+        [
+          31.88,
+          33.86,
+          "so that's where the tank wants to be anyway,"
+        ],
+        [
+          34.45,
+          37.05,
+          "to pick up the adds."
+        ],
+        [
+          37.23,
+          38.14,
+          "Everyone else stands together behind and beside him,"
+        ],
+        [
+          38.66,
+          39.44,
+          "5 yards apart."
+        ],
+        [
+          39.44,
+          40.99,
+          "That way Doom comes off at once,"
+        ],
+        [
+          40.99,
+          42.22,
+          "and one Slash still covers you all."
+        ],
+        [
+          42.83,
+          44.29,
+          "Before each portal,"
+        ],
+        [
+          44.29,
+          45.04,
+          "right after a Slash,"
+        ],
+        [
+          45.33,
+          47.47,
+          "the tank slowly drags him to that wall,"
+        ],
+        [
+          47.47,
+          49.1,
+          "and the whole raid moves with him."
+        ]
+      ],
+      "se": [
+        [
+          15.92,
+          16.5,
+          "Positions."
+        ],
+        [
+          17.11,
+          24.24,
+          "The portals never move: imps come from the center of the north wall, the Felguard from the east wall, and the Felhunters from the west wall."
+        ],
+        [
+          24.85,
+          30.41,
+          "Pull him to the north wall, right under the imp portal, and tank him facing the wall."
+        ],
+        [
+          30.41,
+          37.05,
+          "The portals open on the walls, so that's where the tank wants to be anyway, to pick up the adds."
+        ],
+        [
+          37.23,
+          39.44,
+          "Everyone else stands together behind and beside him, 5 yards apart."
+        ],
+        [
+          39.44,
+          42.22,
+          "That way Doom comes off at once, and one Slash still covers you all."
+        ],
+        [
+          42.83,
+          49.1,
+          "Before each portal, right after a Slash, the tank slowly drags him to that wall, and the whole raid moves with him."
+        ]
+      ]
+    },
+    {
+      "id": "slash",
+      "t0": 50.26,
+      "ph": [
+        [
+          51.42,
+          52.46,
+          "Infernal Slash."
+        ],
+        [
+          53.05,
+          54.21,
+          "About every 20 seconds,"
+        ],
+        [
+          54.21,
+          56.43,
+          "he cleaves a narrow cone in front of him,"
+        ],
+        [
+          56.68,
+          58.37,
+          "and it reaches across the whole room."
+        ],
+        [
+          58.92,
+          61.04,
+          "It deals about 10,000 Fire damage,"
+        ],
+        [
+          61.21,
+          63.18,
+          "split evenly between everyone it hits,"
+        ],
+        [
+          63.5,
+          65.65,
+          "and Fire Resistance does nothing against it."
+        ],
+        [
+          66.29,
+          66.81,
+          "Taken alone,"
+        ],
+        [
+          66.81,
+          68.75,
+          "that's about 9,000 on the tank."
+        ],
+        [
+          69.12,
+          69.74,
+          "Split ten ways,"
+        ],
+        [
+          69.74,
+          71.43,
+          "it's about 1,000 each."
+        ],
+        [
+          72.02,
+          74.56,
+          "Each Slash also makes the next one hit harder,"
+        ],
+        [
+          74.81,
+          76.37,
+          "far more if it was taken alone."
+        ],
+        [
+          76.93,
+          78.47,
+          "So just before each Slash,"
+        ],
+        [
+          78.75,
+          80.6,
+          "the tank steps around and turns him to face the raid."
+        ],
+        [
+          80.6,
+          81.3,
+          "Nobody else moves,"
+        ],
+        [
+          81.86,
+          84.95,
+          "so the raid stays together for Chain Heal."
+        ],
+        [
+          85.5,
+          86.46,
+          "Everyone stands in it,"
+        ],
+        [
+          86.63,
+          87.83,
+          "never fewer than five."
+        ],
+        [
+          88.34,
+          90.1,
+          "Then the tank turns him back to the wall."
+        ]
+      ],
+      "se": [
+        [
+          51.42,
+          52.46,
+          "Infernal Slash."
+        ],
+        [
+          53.05,
+          58.37,
+          "About every 20 seconds, he cleaves a narrow cone in front of him, and it reaches across the whole room."
+        ],
+        [
+          58.92,
+          65.65,
+          "It deals about 10,000 Fire damage, split evenly between everyone it hits, and Fire Resistance does nothing against it."
+        ],
+        [
+          66.29,
+          68.75,
+          "Taken alone, that's about 9,000 on the tank."
+        ],
+        [
+          69.12,
+          71.43,
+          "Split ten ways, it's about 1,000 each."
+        ],
+        [
+          72.02,
+          76.37,
+          "Each Slash also makes the next one hit harder, far more if it was taken alone."
+        ],
+        [
+          76.93,
+          80.6,
+          "So just before each Slash, the tank steps around and turns him to face the raid."
+        ],
+        [
+          80.6,
+          84.95,
+          "Nobody else moves, so the raid stays together for Chain Heal."
+        ],
+        [
+          85.5,
+          87.83,
+          "Everyone stands in it, never fewer than five."
+        ],
+        [
+          88.34,
+          90.1,
+          "Then the tank turns him back to the wall."
+        ]
+      ]
+    },
+    {
+      "id": "rain",
+      "t0": 91.28,
+      "ph": [
+        [
+          92.46,
+          93.42,
+          "Rain of Chaos."
+        ],
+        [
+          94.01,
+          95.35,
+          "About every 30 seconds,"
+        ],
+        [
+          95.35,
+          98.14,
+          "fire rains on the whole raid for 6 seconds."
+        ],
+        [
+          98.61,
+          99.74,
+          "There's no moving out of it:"
+        ],
+        [
+          100.04,
+          101.39,
+          "about 5,600 per player,"
+        ],
+        [
+          101.39,
+          103.43,
+          "before resistances."
+        ],
+        [
+          103.98,
+          105.66,
+          "It's more than half the damage you take,"
+        ],
+        [
+          105.93,
+          107.95,
+          "so bring Fire Resistance Aura and Juju Ember,"
+        ],
+        [
+          107.95,
+          109.17,
+          "and heal through it."
+        ]
+      ],
+      "se": [
+        [
+          92.46,
+          93.42,
+          "Rain of Chaos."
+        ],
+        [
+          94.01,
+          98.14,
+          "About every 30 seconds, fire rains on the whole raid for 6 seconds."
+        ],
+        [
+          98.61,
+          103.43,
+          "There's no moving out of it: about 5,600 per player, before resistances."
+        ],
+        [
+          103.98,
+          109.17,
+          "It's more than half the damage you take, so bring Fire Resistance Aura and Juju Ember, and heal through it."
+        ]
+      ]
+    },
+    {
+      "id": "doom",
+      "t0": 110.33,
+      "ph": [
+        [
+          111.49,
+          112.32,
+          "Mark of Doom."
+        ],
+        [
+          112.93,
+          114.34,
+          "About every 40 seconds,"
+        ],
+        [
+          114.34,
+          115.98,
+          "he casts Marks of the Legion,"
+        ],
+        [
+          115.98,
+          117.18,
+          "and marks two players:"
+        ],
+        [
+          117.5,
+          118.57,
+          "one with Mark of Doom,"
+        ],
+        [
+          118.76,
+          120.01,
+          "one with Mark of Chaos."
+        ],
+        [
+          120.57,
+          122.42,
+          "Mark of Doom is a curse,"
+        ],
+        [
+          122.42,
+          123.32,
+          "and it often lands on the tank."
+        ],
+        [
+          123.88,
+          127.21,
+          "You're already 5 yards from everyone,"
+        ],
+        [
+          127.75,
+          128.71,
+          "so decurse it right away."
+        ],
+        [
+          128.71,
+          130.9,
+          "Removing it deals about 2,400 Shadow to you,"
+        ],
+        [
+          131.16,
+          132.79,
+          "and to anyone within 5 yards."
+        ],
+        [
+          133.33,
+          134.63,
+          "Left on for 10 seconds,"
+        ],
+        [
+          134.92,
+          136.71,
+          "it deals about 22,000,"
+        ],
+        [
+          136.93,
+          137.58,
+          "and kills you."
+        ]
+      ],
+      "se": [
+        [
+          111.49,
+          112.32,
+          "Mark of Doom."
+        ],
+        [
+          112.93,
+          120.01,
+          "About every 40 seconds, he casts Marks of the Legion, and marks two players: one with Mark of Doom, one with Mark of Chaos."
+        ],
+        [
+          120.57,
+          123.32,
+          "Mark of Doom is a curse, and it often lands on the tank."
+        ],
+        [
+          123.88,
+          128.71,
+          "You're already 5 yards from everyone, so decurse it right away."
+        ],
+        [
+          128.71,
+          132.79,
+          "Removing it deals about 2,400 Shadow to you, and to anyone within 5 yards."
+        ],
+        [
+          133.33,
+          137.58,
+          "Left on for 10 seconds, it deals about 22,000, and kills you."
+        ]
+      ]
+    },
+    {
+      "id": "chaos",
+      "t0": 138.74,
+      "ph": [
+        [
+          139.89,
+          140.88,
+          "Mark of Chaos."
+        ],
+        [
+          141.46,
+          142.81,
+          "The other mark is magic."
+        ],
+        [
+          143.29,
+          143.89,
+          "When it ends,"
+        ],
+        [
+          143.89,
+          144.86,
+          "dispelled or not,"
+        ],
+        [
+          145.2,
+          147.18,
+          "an Infernal lands right where you stand,"
+        ],
+        [
+          147.35,
+          150.19,
+          "and its Hellfire burns anyone within about 10 yards."
+        ],
+        [
+          150.61,
+          151.22,
+          "So run out first,"
+        ],
+        [
+          151.22,
+          152.67,
+          "then get dispelled."
+        ],
+        [
+          152.96,
+          154.88,
+          "You'll drop up to about 10 Infernals,"
+        ],
+        [
+          155.06,
+          157.15,
+          "so they go in one line around the walls,"
+        ],
+        [
+          157.32,
+          158.41,
+          "each next to the last."
+        ],
+        [
+          159.03,
+          159.83,
+          "Start on the north wall,"
+        ],
+        [
+          159.83,
+          160.82,
+          "east of the boss,"
+        ],
+        [
+          160.82,
+          162.57,
+          "and work round clockwise:"
+        ],
+        [
+          163.04,
+          163.89,
+          "down the east wall,"
+        ],
+        [
+          164.16,
+          166.04,
+          "across the south wall past the entrance,"
+        ],
+        [
+          166.31,
+          167.36,
+          "and up the west wall."
+        ],
+        [
+          167.98,
+          169.19,
+          "If you can't get there,"
+        ],
+        [
+          169.19,
+          170.38,
+          "drop it anywhere safe,"
+        ],
+        [
+          170.38,
+          171.38,
+          "and get back to damage."
+        ],
+        [
+          171.77,
+          173.38,
+          "Leave the Infernals alone."
+        ]
+      ],
+      "se": [
+        [
+          139.89,
+          140.88,
+          "Mark of Chaos."
+        ],
+        [
+          141.46,
+          142.81,
+          "The other mark is magic."
+        ],
+        [
+          143.29,
+          150.19,
+          "When it ends, dispelled or not, an Infernal lands right where you stand, and its Hellfire burns anyone within about 10 yards."
+        ],
+        [
+          150.61,
+          152.67,
+          "So run out first, then get dispelled."
+        ],
+        [
+          152.96,
+          158.41,
+          "You'll drop up to about 10 Infernals, so they go in one line around the walls, each next to the last."
+        ],
+        [
+          159.03,
+          167.36,
+          "Start on the north wall, east of the boss, and work round clockwise: down the east wall, across the south wall past the entrance, and up the west wall."
+        ],
+        [
+          167.98,
+          171.38,
+          "If you can't get there, drop it anywhere safe, and get back to damage."
+        ],
+        [
+          171.77,
+          173.38,
+          "Leave the Infernals alone."
+        ]
+      ]
+    },
+    {
+      "id": "trail",
+      "t0": 174.5,
+      "ph": [
+        [
+          175.6,
+          176.81,
+          "The tank's fire trail."
+        ],
+        [
+          177.44,
+          179.36,
+          "Whenever someone has Mark of Chaos,"
+        ],
+        [
+          179.36,
+          180.75,
+          "the tank carries a second one,"
+        ],
+        [
+          181.03,
+          183.24,
+          "and it leaves fire wherever the tank walks."
+        ],
+        [
+          183.73,
+          185.26,
+          "So the tank plays snake."
+        ],
+        [
+          185.85,
+          187.13,
+          "Stay in melee range,"
+        ],
+        [
+          187.13,
+          188.93,
+          "and walk a short zig-zag beside him:"
+        ],
+        [
+          189.33,
+          190.53,
+          "down his side up close,"
+        ],
+        [
+          190.79,
+          191.38,
+          "across,"
+        ],
+        [
+          191.67,
+          193.49,
+          "and back up at the edge of melee range."
+        ],
+        [
+          194.1,
+          196.32,
+          "Every patch lands on clean floor,"
+        ],
+        [
+          196.32,
+          197.01,
+          "away from the raid,"
+        ],
+        [
+          197.19,
+          198.36,
+          "and never under you."
+        ],
+        [
+          198.96,
+          201.25,
+          "The trail stops when that Mark of Chaos ends,"
+        ],
+        [
+          201.5,
+          203.86,
+          "so dispel it as soon as the carrier is in place."
+        ],
+        [
+          204.43,
+          207.67,
+          "Fire already down keeps burning for up to 15 seconds."
+        ]
+      ],
+      "se": [
+        [
+          175.6,
+          176.81,
+          "The tank's fire trail."
+        ],
+        [
+          177.44,
+          183.24,
+          "Whenever someone has Mark of Chaos, the tank carries a second one, and it leaves fire wherever the tank walks."
+        ],
+        [
+          183.73,
+          185.26,
+          "So the tank plays snake."
+        ],
+        [
+          185.85,
+          193.49,
+          "Stay in melee range, and walk a short zig-zag beside him: down his side up close, across, and back up at the edge of melee range."
+        ],
+        [
+          194.1,
+          198.36,
+          "Every patch lands on clean floor, away from the raid, and never under you."
+        ],
+        [
+          198.96,
+          203.86,
+          "The trail stops when that Mark of Chaos ends, so dispel it as soon as the carrier is in place."
+        ],
+        [
+          204.43,
+          207.67,
+          "Fire already down keeps burning for up to 15 seconds."
+        ]
+      ]
+    },
+    {
+      "id": "imps",
+      "t0": 208.65,
+      "ph": [
+        [
+          209.63,
+          210.27,
+          "Fel Imps."
+        ],
+        [
+          210.87,
+          211.8,
+          "At 80 percent,"
+        ],
+        [
+          211.8,
+          215.08,
+          "the portal in the center of the north wall opens right in front of the tank,"
+        ],
+        [
+          215.37,
+          216.96,
+          "and 12 Fel Imps pour out,"
+        ],
+        [
+          217.17,
+          218.44,
+          "in two waves of six."
+        ],
+        [
+          219.01,
+          220.39,
+          "The tank picks them all up."
+        ],
+        [
+          220.97,
+          223.36,
+          "Their Fel Blasts only hit whoever they're attacking,"
+        ],
+        [
+          223.72,
+          225.14,
+          "so while the tank holds them all,"
+        ],
+        [
+          225.3,
+          226.67,
+          "they're just extra tank damage."
+        ],
+        [
+          227.29,
+          229.4,
+          "Imps only turn dangerous when they're low."
+        ],
+        [
+          229.98,
+          233.65,
+          "A nearly dead imp blinks up to about 10 yards in a random direction,"
+        ],
+        [
+          233.97,
+          235.94,
+          "starts a 1.5 second cast,"
+        ],
+        [
+          236.2,
+          237.12,
+          "then explodes:"
+        ],
+        [
+          237.5,
+          240.62,
+          "about 3,000 Fire to everyone within 10 yards,"
+        ],
+        [
+          240.86,
+          241.91,
+          "before resistances."
+        ],
+        [
+          242.49,
+          242.77,
+          "So either kill them all fast,"
+        ],
+        [
+          242.95,
+          244.91,
+          "right there on the boss,"
+        ],
+        [
+          244.91,
+          245.58,
+          "with AoE:"
+        ],
+        [
+          245.58,
+          246.14,
+          "Consecration,"
+        ],
+        [
+          246.5,
+          247.51,
+          "Fire Nova,"
+        ],
+        [
+          247.51,
+          248.36,
+          "Magma Totems,"
+        ],
+        [
+          248.36,
+          249.76,
+          "dynamite."
+        ],
+        [
+          250.24,
+          251.57,
+          "Holy Wrath stuns them all for 2 seconds."
+        ],
+        [
+          251.57,
+          252.4,
+          "Or leave them on the tank,"
+        ],
+        [
+          252.87,
+          255.25,
+          "and burn the boss."
+        ],
+        [
+          255.67,
+          257.22,
+          "Just don't leave them half dead."
+        ],
+        [
+          257.69,
+          258.9,
+          "If one blinks next to you,"
+        ],
+        [
+          259.07,
+          259.76,
+          "step away."
+        ],
+        [
+          260.27,
+          260.66,
+          "Healers,"
+        ],
+        [
+          260.88,
+          262.79,
+          "stay more than 10 yards from the pack."
+        ]
+      ],
+      "se": [
+        [
+          209.63,
+          210.27,
+          "Fel Imps."
+        ],
+        [
+          210.87,
+          218.44,
+          "At 80 percent, the portal in the center of the north wall opens right in front of the tank, and 12 Fel Imps pour out, in two waves of six."
+        ],
+        [
+          219.01,
+          220.39,
+          "The tank picks them all up."
+        ],
+        [
+          220.97,
+          226.67,
+          "Their Fel Blasts only hit whoever they're attacking, so while the tank holds them all, they're just extra tank damage."
+        ],
+        [
+          227.29,
+          229.4,
+          "Imps only turn dangerous when they're low."
+        ],
+        [
+          229.98,
+          241.91,
+          "A nearly dead imp blinks up to about 10 yards in a random direction, starts a 1.5 second cast, then explodes: about 3,000 Fire to everyone within 10 yards, before resistances."
+        ],
+        [
+          242.49,
+          249.76,
+          "So either kill them all fast, right there on the boss, with AoE: Consecration, Fire Nova, Magma Totems, dynamite."
+        ],
+        [
+          250.24,
+          251.57,
+          "Holy Wrath stuns them all for 2 seconds."
+        ],
+        [
+          251.57,
+          255.25,
+          "Or leave them on the tank, and burn the boss."
+        ],
+        [
+          255.67,
+          257.22,
+          "Just don't leave them half dead."
+        ],
+        [
+          257.69,
+          259.76,
+          "If one blinks next to you, step away."
+        ],
+        [
+          260.27,
+          262.79,
+          "Healers, stay more than 10 yards from the pack."
+        ]
+      ]
+    },
+    {
+      "id": "felguard",
+      "t0": 263.75,
+      "ph": [
+        [
+          264.71,
+          265.87,
+          "Enraged Felguard."
+        ],
+        [
+          266.44,
+          267.62,
+          "At 65 percent,"
+        ],
+        [
+          267.79,
+          268.8,
+          "right after a Slash,"
+        ],
+        [
+          269.12,
+          271.56,
+          "the tank drags him slowly to the east wall,"
+        ],
+        [
+          271.72,
+          272.9,
+          "and the raid moves with him."
+        ],
+        [
+          273.49,
+          274.36,
+          "At 60 percent,"
+        ],
+        [
+          274.64,
+          276.46,
+          "a Felguard steps out of the portal there."
+        ],
+        [
+          276.89,
+          277.9,
+          "Don't tank it."
+        ],
+        [
+          278.39,
+          280.19,
+          "It swings for about 12,000 before armor,"
+        ],
+        [
+          280.19,
+          280.87,
+          "and every hit heals it."
+        ],
+        [
+          281.07,
+          282.48,
+          "One ranged player,"
+        ],
+        [
+          283.05,
+          284.79,
+          "like a warlock,"
+        ],
+        [
+          285.11,
+          286.53,
+          "hits it the moment it steps out,"
+        ],
+        [
+          286.7,
+          288.94,
+          "and keeps it following about 20 yards behind."
+        ],
+        [
+          289.46,
+          290.48,
+          "It walks slowly."
+        ],
+        [
+          290.97,
+          291.82,
+          "Lead it past the melee,"
+        ],
+        [
+          291.82,
+          292.89,
+          "who stun it,"
+        ],
+        [
+          293.16,
+          294.16,
+          "while the raid kills it."
+        ],
+        [
+          294.62,
+          296.18,
+          "It should never land a swing."
+        ]
+      ],
+      "se": [
+        [
+          264.71,
+          265.87,
+          "Enraged Felguard."
+        ],
+        [
+          266.44,
+          272.9,
+          "At 65 percent, right after a Slash, the tank drags him slowly to the east wall, and the raid moves with him."
+        ],
+        [
+          273.49,
+          276.46,
+          "At 60 percent, a Felguard steps out of the portal there."
+        ],
+        [
+          276.89,
+          277.9,
+          "Don't tank it."
+        ],
+        [
+          278.39,
+          280.87,
+          "It swings for about 12,000 before armor, and every hit heals it."
+        ],
+        [
+          281.07,
+          288.94,
+          "One ranged player, like a warlock, hits it the moment it steps out, and keeps it following about 20 yards behind."
+        ],
+        [
+          289.46,
+          290.48,
+          "It walks slowly."
+        ],
+        [
+          290.97,
+          294.16,
+          "Lead it past the melee, who stun it, while the raid kills it."
+        ],
+        [
+          294.62,
+          296.18,
+          "It should never land a swing."
+        ]
+      ]
+    },
+    {
+      "id": "felhunters",
+      "t0": 297.16,
+      "ph": [
+        [
+          298.11,
+          298.85,
+          "Felhunters."
+        ],
+        [
+          299.34,
+          300.28,
+          "At 45 percent,"
+        ],
+        [
+          300.28,
+          301.6,
+          "right after a Slash,"
+        ],
+        [
+          301.94,
+          304.06,
+          "the tank drags him across to the west wall."
+        ],
+        [
+          304.65,
+          306.61,
+          "He stays on that wall for the rest of the fight,"
+        ],
+        [
+          306.85,
+          308.68,
+          "unless you need more room for Infernals."
+        ],
+        [
+          308.92,
+          310.48,
+          "At 40 percent,"
+        ],
+        [
+          310.48,
+          311.88,
+          "four Felhunters come out,"
+        ],
+        [
+          311.88,
+          312.86,
+          "and each one links to him,"
+        ],
+        [
+          313.17,
+          315.78,
+          "healing him about 1,400 a second."
+        ],
+        [
+          316.21,
+          319.07,
+          "That's about 5,500 a second with all four."
+        ],
+        [
+          319.69,
+          320.88,
+          "As soon as the links show,"
+        ],
+        [
+          321.08,
+          321.18,
+          "hit all four at once with a stun:"
+        ],
+        [
+          321.36,
+          322.91,
+          "Holy Wrath,"
+        ],
+        [
+          323.26,
+          323.82,
+          "War Stomp,"
+        ],
+        [
+          324.0,
+          325.35,
+          "or a grenade."
+        ],
+        [
+          325.9,
+          327.69,
+          "A stun before the links show is wasted."
+        ],
+        [
+          327.69,
+          328.15,
+          "Once broken,"
+        ],
+        [
+          328.61,
+          330.58,
+          "the links don't come back."
+        ],
+        [
+          331.2,
+          332.56,
+          "Felhunters can't be taunted,"
+        ],
+        [
+          332.56,
+          334.81,
+          "so the tank picks them up with AoE threat."
+        ],
+        [
+          335.36,
+          336.09,
+          "On the tank,"
+        ],
+        [
+          336.09,
+          337.65,
+          "they do almost no damage."
+        ],
+        [
+          337.92,
+          338.84,
+          "Don't attack them."
+        ]
+      ],
+      "se": [
+        [
+          298.11,
+          298.85,
+          "Felhunters."
+        ],
+        [
+          299.34,
+          304.06,
+          "At 45 percent, right after a Slash, the tank drags him across to the west wall."
+        ],
+        [
+          304.65,
+          308.68,
+          "He stays on that wall for the rest of the fight, unless you need more room for Infernals."
+        ],
+        [
+          308.92,
+          315.78,
+          "At 40 percent, four Felhunters come out, and each one links to him, healing him about 1,400 a second."
+        ],
+        [
+          316.21,
+          319.07,
+          "That's about 5,500 a second with all four."
+        ],
+        [
+          319.69,
+          325.35,
+          "As soon as the links show, hit all four at once with a stun: Holy Wrath, War Stomp, or a grenade."
+        ],
+        [
+          325.9,
+          327.69,
+          "A stun before the links show is wasted."
+        ],
+        [
+          327.69,
+          330.58,
+          "Once broken, the links don't come back."
+        ],
+        [
+          331.2,
+          334.81,
+          "Felhunters can't be taunted, so the tank picks them up with AoE threat."
+        ],
+        [
+          335.36,
+          337.65,
+          "On the tank, they do almost no damage."
+        ],
+        [
+          337.92,
+          338.84,
+          "Don't attack them."
+        ]
+      ]
+    },
+    {
+      "id": "last",
+      "t0": 340.07,
+      "ph": [
+        [
+          341.31,
+          342.65,
+          "The last 20 percent."
+        ],
+        [
+          343.19,
+          344.07,
+          "At 20 percent,"
+        ],
+        [
+          344.29,
+          345.51,
+          "all three portals open at once,"
+        ],
+        [
+          345.51,
+          347.71,
+          "and he attacks 15 percent faster until he dies."
+        ],
+        [
+          347.71,
+          348.97,
+          "Stun the new Felhunters' links straight away,"
+        ],
+        [
+          349.52,
+          351.82,
+          "then the tank picks them up,"
+        ],
+        [
+          352.09,
+          354.74,
+          "along with the imps as they walk over from the north wall."
+        ],
+        [
+          354.74,
+          355.87,
+          "Don't attack the Felhunters."
+        ],
+        [
+          356.41,
+          358.01,
+          "The kiter picks up the new Felguard,"
+        ],
+        [
+          358.57,
+          360.45,
+          "and walks it around the room."
+        ],
+        [
+          360.45,
+          361.46,
+          "Nobody attacks it."
+        ],
+        [
+          361.8,
+          362.85,
+          "At about 14 percent,"
+        ],
+        [
+          363.4,
+          364.62,
+          "he casts Cave In:"
+        ],
+        [
+          364.78,
+          365.98,
+          "4 seconds,"
+        ],
+        [
+          366.37,
+          367.38,
+          "then the whole raid is stunned for 2."
+        ],
+        [
+          367.38,
+          369.02,
+          "Stun the Felguard while Cave In is casting,"
+        ],
+        [
+          369.6,
+          371.82,
+          "or your kiter gets stunned next to it,"
+        ],
+        [
+          371.82,
+          372.57,
+          "and smashed."
+        ],
+        [
+          372.57,
+          374.36,
+          "If an off-tank is holding it,"
+        ],
+        [
+          374.89,
+          375.43,
+          "pop a cooldown,"
+        ],
+        [
+          375.43,
+          376.08,
+          "and stun it back."
+        ],
+        [
+          376.33,
+          377.91,
+          "Loose adds will hit people."
+        ],
+        [
+          378.45,
+          380.02,
+          "Heal through it,"
+        ],
+        [
+          380.41,
+          382.02,
+          "and melee can pull stray imps off the healers."
+        ],
+        [
+          382.02,
+          383.48,
+          "Short on room for Infernals?"
+        ],
+        [
+          384.01,
+          385.29,
+          "The tank can bring him toward the middle."
+        ],
+        [
+          385.61,
+          387.06,
+          "Don't panic."
+        ],
+        [
+          387.6,
+          388.38,
+          "This phase is built to overwhelm you."
+        ],
+        [
+          388.79,
+          390.62,
+          "Not everyone will be topped up,"
+        ],
+        [
+          390.99,
+          392.55,
+          "and that's fine."
+        ],
+        [
+          392.55,
+          393.26,
+          "Stay together,"
+        ],
+        [
+          393.64,
+          395.19,
+          "and burn him."
+        ],
+        [
+          395.74,
+          396.4,
+          "And that's about it!"
+        ],
+        [
+          396.75,
+          397.79,
+          "Not much to worry about."
+        ]
+      ],
+      "se": [
+        [
+          341.31,
+          342.65,
+          "The last 20 percent."
+        ],
+        [
+          343.19,
+          347.71,
+          "At 20 percent, all three portals open at once, and he attacks 15 percent faster until he dies."
+        ],
+        [
+          347.71,
+          354.74,
+          "Stun the new Felhunters' links straight away, then the tank picks them up, along with the imps as they walk over from the north wall."
+        ],
+        [
+          354.74,
+          355.87,
+          "Don't attack the Felhunters."
+        ],
+        [
+          356.41,
+          360.45,
+          "The kiter picks up the new Felguard, and walks it around the room."
+        ],
+        [
+          360.45,
+          361.46,
+          "Nobody attacks it."
+        ],
+        [
+          361.8,
+          367.38,
+          "At about 14 percent, he casts Cave In: 4 seconds, then the whole raid is stunned for 2."
+        ],
+        [
+          367.38,
+          372.57,
+          "Stun the Felguard while Cave In is casting, or your kiter gets stunned next to it, and smashed."
+        ],
+        [
+          372.57,
+          376.08,
+          "If an off-tank is holding it, pop a cooldown, and stun it back."
+        ],
+        [
+          376.33,
+          377.91,
+          "Loose adds will hit people."
+        ],
+        [
+          378.45,
+          382.02,
+          "Heal through it, and melee can pull stray imps off the healers."
+        ],
+        [
+          382.02,
+          383.48,
+          "Short on room for Infernals?"
+        ],
+        [
+          384.01,
+          385.29,
+          "The tank can bring him toward the middle."
+        ],
+        [
+          385.61,
+          387.06,
+          "Don't panic."
+        ],
+        [
+          387.6,
+          388.38,
+          "This phase is built to overwhelm you."
+        ],
+        [
+          388.79,
+          392.55,
+          "Not everyone will be topped up, and that's fine."
+        ],
+        [
+          392.55,
+          395.19,
+          "Stay together, and burn him."
+        ],
+        [
+          395.74,
+          396.4,
+          "And that's about it!"
+        ],
+        [
+          396.75,
+          397.79,
+          "Not much to worry about."
+        ]
+      ]
+    },
+    {
+      "id": "recap",
+      "t0": 398.83,
+      "ph": [
+        [
+          399.88,
+          400.57,
+          "Fight Summary."
+        ],
+        [
+          401.12,
+          402.64,
+          "Tank him facing the wall,"
+        ],
+        [
+          402.64,
+          403.91,
+          "starting under the imp portal."
+        ],
+        [
+          404.45,
+          406.96,
+          "Everyone else together behind and beside him,"
+        ],
+        [
+          406.96,
+          407.77,
+          "5 yards apart."
+        ],
+        [
+          408.39,
+          409.45,
+          "Before each Slash,"
+        ],
+        [
+          409.62,
+          410.83,
+          "turn him to the raid,"
+        ],
+        [
+          410.83,
+          411.65,
+          "and everyone soaks it."
+        ],
+        [
+          412.14,
+          413.79,
+          "Decurse Doom right away."
+        ],
+        [
+          414.33,
+          416.9,
+          "Run Chaos out to the next spot in the Infernal line,"
+        ],
+        [
+          416.9,
+          417.76,
+          "then dispel it."
+        ],
+        [
+          418.31,
+          418.62,
+          "Tank,"
+        ],
+        [
+          418.86,
+          419.96,
+          "snake the fire trail."
+        ],
+        [
+          420.51,
+          422.02,
+          "The tank holds every imp:"
+        ],
+        [
+          422.38,
+          423.41,
+          "kill them fast,"
+        ],
+        [
+          423.41,
+          424.41,
+          "or leave them and burn."
+        ],
+        [
+          424.98,
+          426.1,
+          "At 65 percent,"
+        ],
+        [
+          426.1,
+          426.97,
+          "drag him east,"
+        ],
+        [
+          426.97,
+          428.74,
+          "then kite and kill the Felguard."
+        ],
+        [
+          429.27,
+          430.02,
+          "At 45 percent,"
+        ],
+        [
+          430.02,
+          431.44,
+          "drag him west,"
+        ],
+        [
+          431.62,
+          432.5,
+          "stun the Felhunters' links,"
+        ],
+        [
+          432.5,
+          434.16,
+          "and leave them on the tank."
+        ],
+        [
+          434.69,
+          435.53,
+          "At 20 percent:"
+        ],
+        [
+          435.79,
+          436.63,
+          "stun the links,"
+        ],
+        [
+          436.83,
+          438.08,
+          "the tank grabs the adds,"
+        ],
+        [
+          438.36,
+          440.19,
+          "kite the Felguard without attacking it,"
+        ],
+        [
+          440.48,
+          441.69,
+          "stun it during Cave In,"
+        ],
+        [
+          441.91,
+          442.88,
+          "stay together,"
+        ],
+        [
+          442.88,
+          443.71,
+          "and burn him."
+        ]
+      ],
+      "se": [
+        [
+          399.88,
+          400.57,
+          "Fight Summary."
+        ],
+        [
+          401.12,
+          403.91,
+          "Tank him facing the wall, starting under the imp portal."
+        ],
+        [
+          404.45,
+          407.77,
+          "Everyone else together behind and beside him, 5 yards apart."
+        ],
+        [
+          408.39,
+          411.65,
+          "Before each Slash, turn him to the raid, and everyone soaks it."
+        ],
+        [
+          412.14,
+          413.79,
+          "Decurse Doom right away."
+        ],
+        [
+          414.33,
+          417.76,
+          "Run Chaos out to the next spot in the Infernal line, then dispel it."
+        ],
+        [
+          418.31,
+          419.96,
+          "Tank, snake the fire trail."
+        ],
+        [
+          420.51,
+          424.41,
+          "The tank holds every imp: kill them fast, or leave them and burn."
+        ],
+        [
+          424.98,
+          428.74,
+          "At 65 percent, drag him east, then kite and kill the Felguard."
+        ],
+        [
+          429.27,
+          434.16,
+          "At 45 percent, drag him west, stun the Felhunters' links, and leave them on the tank."
+        ],
+        [
+          434.69,
+          443.71,
+          "At 20 percent: stun the links, the tank grabs the adds, kite the Felguard without attacking it, stun it during Cave In, stay together, and burn him."
+        ]
+      ]
+    }
+  ]
+}

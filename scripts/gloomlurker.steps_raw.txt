@@ -1,0 +1,20 @@
+[
+   {id:'intro', t:'Old Gloomlurker', sub:'Hyjal Summit, Undergrove', img:'img/gloomlurker/boss-face.png', rnd:1, short:'Foglurker, wails, Horrors, blow',
+    li:[`A <b>Foglurker</b> joins him early in the fight`, `<b>Gruesome Wail</b> on the raid`, `A <b>Horror</b> every ${T('44 s')}`, `<b>Mournful Blow</b> knocks his tank back`]},
+   {id:'pos', t:'Positions', sub:'The pull', img:'img/role-tank.png', short:'Main tank on a wall; raid stacked behind',
+    li:[`Main tank: a wall or mountainside at their back`, `He faces away from the raid`, `Everyone else stacks up behind him: the mist hides anything that isn't close`]},
+   {id:'fog_add', t:'The Foglurker', sub:'Early in the fight', img:'img/role-tank.png', short:'An off-tank holds it all fight', c:'#9fb8d8',
+    li:[`It appears early in the fight`, `An <b>off-tank</b> picks it up and tanks it for the rest of the fight`, `The off-tank can search for the Horrors, with it in tow`, `<b>Don't attack it</b>: save your damage for the Horrors`]},
+   {id:'wail', t:'Gruesome Wail', sub:'~0:18, then every ~18 s', img:IMG('wail'), short:'Hits everyone within 30 yd', c:'#ff655a',
+    li:[`${T('~1,000')} to everyone within ${T('30 yd')}`, `It hits the whole raid`, `Healers: top everyone off between wails`]},
+   {id:'horror', t:'Beseech the Mists', sub:'0:33, then every 44 s', img:IMG('beseech'), short:'Off-tank finds and marks it; kill it', c:'#e8a35c',
+    li:[`A <b>Horror</b> at a random spot; it never moves; <b>Writhing Agony</b> every ${T('3 s')}`, `The <b>off-tank</b> goes looking for it and <b>marks it</b> (raid marker or ping): everyone switches`, `Keep the main tank marked too`, `<b>Two healers</b> stay with the main tank; everyone else kills it`]},
+   {id:'fog', t:'Renewing Fog', sub:'Horror within 30 yd of him', img:IMG('fog'), short:'Drag him away from it', c:'#78dca2',
+    li:[`Heals the Horror ${T('~5,600')} a second`, `A Horror that close takes far longer to kill`, `Tank drags him out of range first`]},
+   {id:'blow', t:'Mournful Blow', sub:'0:35, then every 35 s', img:IMG('blow'), short:'Knockback: tank on a wall', c:'#72b4ff',
+    li:[`Knocks the tank back, up to ${T('40 yd')} in the open`, `Wall at their back: they barely move`, `No threat drop for now: <b>no taunt</b>`]},
+   {id:'loop', t:'The loop', sub:'No enrage', img:IMG('beseech'), short:'Horrors at 1:17, 2:01, 2:44', c:'#e8a35c',
+    li:[`Horrors at ${T('1:17')}, ${T('2:01')}, ${T('2:44')}`, `Wail every ${T('~18 s')}, Blow every ${T('35 s')}`, `No enrage`]},
+   {id:'recap', t:'Fight Summary', sub:'Summary', img:'img/gloomlurker/boss-face.png', rnd:1, short:'Wall, Foglurker, wails, mark, Horrors',
+    li:[`Tank him against a wall`, `An off-tank holds the Foglurker and searches for each Horror`, `Mark the main tank and each Horror`, `Two healers stay; the rest kill each Horror`, `Drag him off a close Horror`]}
+  ]

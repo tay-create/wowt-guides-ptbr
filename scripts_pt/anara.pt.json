@@ -1,0 +1,918 @@
+{
+  "gid": "anara",
+  "meta": {
+    "name": "Anara Ventofrio",
+    "tab": "Anara",
+    "order": "Ciclo lunar",
+    "face": "img/anara/boss-face.png",
+    "subtitle": "Cume Hyjal, Picos do Sul",
+    "gate_line": "Lunar, Umbral, Singularidade, passo a passo",
+    "end_title": "Essa é Anara Ventofrio",
+    "end_line": "Fique perto; continue girando no sentido horário pela plataforma. Marcas: perto uma da outra na borda, não em cima; dissipe lá, nunca cedo; Fogo para fora, troque, dissipe rápido. Mova quando Starfall terminar, todos no mesmo sentido. Cascade: empilhe no lado Umbral dela; buracos negros em linha. Singularidade: cooldowns, tank longe, fique fora.",
+    "foot": "",
+    "biome": [
+      "Nevado",
+      "Montanha"
+    ],
+    "av": "a16f823b7a"
+  },
+  "steps": [
+    {
+      "t": "Anara Ventofrio",
+      "sub": "Cume Hyjal, Picos do Sul",
+      "short": "Lunar, Umbral, Singularidade",
+      "li": [
+        "Uma sacerdotisa da lua em uma plataforma congelada",
+        "Um ciclo lunar: <b>Lunar</b>, depois <b>Umbral</b>, depois <b>Singularidade</b>",
+        "Dois tanks"
+      ]
+    },
+    {
+      "t": "Posições",
+      "sub": "O pull",
+      "short": "Perto dela; continue girando no sentido horário",
+      "li": [
+        "Dois tanks; todo o resto <b>perto ao redor dela</b>",
+        "A raid continua se movendo <b>no sentido horário</b> pela plataforma com ela",
+        "O que ela deixa para trás fica para trás"
+      ]
+    },
+    {
+      "t": "Marca Lunar",
+      "sub": "0:14, 0:36, 1:00, em 3",
+      "short": "Direto para a borda; dissipe lá",
+      "li": [
+        "~700 por segundo até ser dissipada",
+        "Cada dispel deixa uma <b>Estrela Colapsando</b> que fica",
+        "Jogadores marcados vão para a borda <b>na hora</b> e ficam <b>perto uns dos outros, não em cima</b>",
+        "<b>Dispellers designados</b>: só quando estiverem na borda; nunca cedo",
+        "Depois saia; nunca toque em uma estrela"
+      ]
+    },
+    {
+      "t": "Fogo Lunar",
+      "sub": "0:10, 0:42, no tank",
+      "short": "Saia, troque, dissipe",
+      "li": [
+        "A cada 4 s que fica: ~1.200 na raid",
+        "Dissipado: explode ~2.400 ao redor do tank",
+        "Tank <b>sai de perto da raid</b>, off-tank provoca; dissipe lá fora em ~4 s"
+      ]
+    },
+    {
+      "t": "Chuva Estelar",
+      "sub": "Em 0:21, 0:40 e 0:58",
+      "short": "Mova no mesmo sentido quando o cast terminar",
+      "li": [
+        "Quando o cast termina, uma estrela trava no ponto de cada jogador",
+        "3 s depois cai ali: ~2.500",
+        "Não espere ver: quando o cast terminar, <b>todos se movem no mesmo sentido</b>, horário",
+        "Assim ninguém pisa na estrela de outro"
+      ]
+    },
+    {
+      "t": "Cascata Lunar",
+      "sub": "Por volta de 1:03",
+      "short": "Empilhe no lado Umbral dela",
+      "li": [
+        "<b>Baluarte Astral</b> não a protege: <b>empilhe em um lado dela</b> e continue batendo",
+        "<b>Cascata Lunar</b>: 3 golpes na raid, cada um te empurra <b>para longe dela</b>",
+        "Fique no lado onde vai lutar no Umbral: a raid pousa junta lá, no alcance dos healers",
+        "Depois o tank traz ela"
+      ]
+    },
+    {
+      "t": "Umbral",
+      "sub": "1:24, 1:55; Fogo 1:33, 2:05",
+      "short": "Mesmas funções, mais difícil",
+      "li": [
+        "<b>Marca Umbral</b> em 3: ~1.200 a cada 3 s; borda, depois dissipe",
+        "Um <b>buraco negro</b> se forma ali: <b>puxa você</b> e acerta ~3.000; fique bem longe",
+        "Buracos negros <b>em linha</b> pela borda, não em monte: empilhados, prendem você no lugar",
+        "<b>Fogo Umbral</b>: saia, troque, dissipe; explode ~2.200"
+      ]
+    },
+    {
+      "t": "Singularidade",
+      "sub": "Por volta de 2:20",
+      "short": "Cooldowns; tank longe",
+      "li": [
+        "Ela pula para o meio: puxa todos por 15 s e acerta a raid inteira",
+        "<b>Healers: cooldowns agora</b>; tank leve ela para longe, todos fiquem fora",
+        "Fogo Lunar perto do fim: <b>dissipe depois do puxão</b>"
+      ]
+    },
+    {
+      "t": "Resumo da luta",
+      "sub": "Resumo",
+      "short": "Borda, troque, mova, empilhe",
+      "li": [
+        "Fique perto; continue girando no sentido horário pela plataforma",
+        "Marcas: perto uma da outra na borda, não em cima; dissipe lá, nunca cedo; Fogo para fora, troque, dissipe rápido",
+        "Mova quando Starfall terminar, todos no mesmo sentido",
+        "Cascade: empilhe no lado Umbral dela; buracos negros em linha",
+        "Singularidade: cooldowns, tank longe, fique fora"
+      ]
+    }
+  ],
+  "tips": {
+    "img/anara/lmark.jpg": {
+      "n": "Lunar Mark",
+      "rows": [
+        [
+          "1.5 sec cast",
+          ""
+        ]
+      ],
+      "d": null,
+      "au": [
+        {
+          "lb": "Debuff",
+          "n": "Lunar Mark",
+          "d": "About 700 Arcane damage inflicted every 1 sec.\n\nUpon removal, a collapsing star forms. Enemies within the star suffer about 500 Arcane damage every 2 sec and have their movement speed reduced by 10%.",
+          "ty": "Magic"
+        }
+      ],
+      "g": "Straight to the edge; dispel there"
+    },
+    "img/anara/lfire.jpg": {
+      "n": "Lunar Fire",
+      "rows": [
+        [
+          "1.5 sec cast",
+          "100 yd range"
+        ]
+      ],
+      "d": "Inflicts about 2,100 Arcane damage to an enemy, then an additional 1,200 damage every 4 sec.\nUpon expiration, inflicts about 2,400 Arcane damage to players within 20 yds.",
+      "au": [
+        {
+          "lb": "Debuff",
+          "n": "Lunar Fire",
+          "d": "About 1,200 Arcane damage inflicted every 4 sec.\nUpon expiration, inflicts about 2,400 Arcane damage to players within 20 yds.",
+          "ty": "Magic",
+          "rm": "20 seconds remaining"
+        }
+      ],
+      "g": "Walk out, swap, dispel"
+    },
+    "img/anara/starfall.jpg": {
+      "n": "Starfall",
+      "rows": [
+        [
+          "2.5 sec cast",
+          ""
+        ]
+      ],
+      "d": "Anara calls down stars at random players' locations. Each star inflicts about 2,500 Arcane damage to all players within 3 yds of the impact.",
+      "g": "Move the same way as the cast ends"
+    },
+    "img/anara/cascade.jpg": {
+      "n": "Lunar Cascade",
+      "rows": [
+        [
+          "1 sec cast",
+          ""
+        ]
+      ],
+      "d": "Calls forth three powerful stars to impact Anara's location, inflicting about 1,500 Arcane damage to all players within 100 yds and knocking them back.",
+      "g": "Stack on her Umbral side"
+    },
+    "img/anara/umark.jpg": {
+      "n": "Umbral Mark",
+      "rows": [
+        [
+          "1.5 sec cast",
+          ""
+        ]
+      ],
+      "d": null,
+      "au": [
+        {
+          "lb": "Debuff",
+          "n": "Umbral Mark",
+          "d": "About 1,200 Shadow damage inflicted every 3 sec. Upon removal, an Umbral Void forms. Enemies within 20 yds suffer about 500 Shadow damage every 2 sec, have their movement speed reduced by 15% and are slowly pulled toward the void. Any player that touches the Void is instantly killed.",
+          "ty": "Magic"
+        }
+      ],
+      "g": "Same jobs, harder"
+    },
+    "img/anara/sing.jpg": {
+      "n": "Singularity",
+      "rows": [
+        [
+          "2 sec cast",
+          "100 yd range"
+        ]
+      ],
+      "d": null,
+      "g": "Cooldowns; tank her away"
+    },
+    "img/anara/bulwark.jpg": {
+      "n": "Astral Bulwark",
+      "rows": [
+        [
+          "2 sec cast",
+          ""
+        ]
+      ],
+      "d": null,
+      "au": [
+        {
+          "lb": "Buff",
+          "n": "Astral Bulwark",
+          "d": "Absorbs physical damage, draining mana instead.",
+          "rm": "60 seconds remaining"
+        }
+      ],
+      "g": "Stack on one side of her and keep hitting"
+    },
+    "img/anara/ufire.jpg": {
+      "n": "Umbral Fire",
+      "rows": [
+        [
+          "1.5 sec cast",
+          "100 yd range"
+        ]
+      ],
+      "d": "Inflicts about 2,800 Shadow damage to an enemy, then an additional 2,200 Shadow damage every 4 sec.\nUpon expiration, inflicts about 2,100 Shadow damage to players within 20 yds.",
+      "au": [
+        {
+          "lb": "Debuff",
+          "n": "Umbral Fire",
+          "d": "About 2,200 Shadow damage inflicted every 4 sec.\nUpon expiration, inflicts about 2,100 Shadow damage to players within 20 yds.",
+          "ty": "Magic",
+          "rm": "20 seconds remaining"
+        }
+      ],
+      "g": "Walk out, swap, dispel"
+    }
+  },
+  "tim": [
+    {
+      "id": "intro",
+      "t0": 0.0,
+      "ph": [
+        [
+          0.85,
+          3.59,
+          "Anara Ventofrio é uma sacerdotisa da lua em uma plataforma congelada."
+        ],
+        [
+          3.71,
+          4.59,
+          "Ela segue um ciclo lunar: Lunar, depois Umbral, depois Singularidade."
+        ],
+        [
+          4.71,
+          5.54,
+          "then Umbral,"
+        ],
+        [
+          5.66,
+          6.74,
+          "then Singularity,"
+        ],
+        [
+          6.86,
+          7.72,
+          "e depois Lunar de novo."
+        ]
+      ],
+      "se": [
+        [
+          0.85,
+          3.59,
+          "Anara Ventofrio é uma sacerdotisa da lua em uma plataforma congelada."
+        ],
+        [
+          3.71,
+          5.54,
+          "Ela segue um ciclo lunar: Lunar, depois Umbral, depois Singularidade."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "pos",
+      "t0": 8.66,
+      "ph": [
+        [
+          9.52,
+          9.94,
+          "Dois tanks; todo o resto fica perto ao redor dela."
+        ],
+        [
+          10.82,
+          12.48,
+          "A raid continua se movendo no sentido horário pela plataforma com ela. O que ela deixa para trás fica para trás."
+        ],
+        [
+          16.5,
+          18.84,
+          "para que o que ela deixar para trás fique para trás."
+        ]
+      ],
+      "se": [
+        [
+          9.52,
+          9.94,
+          "Dois tanks; todo o resto fica perto ao redor dela."
+        ],
+        [
+          10.82,
+          12.48,
+          "A raid continua se movendo no sentido horário pela plataforma com ela. O que ela deixa para trás fica para trás."
+        ],
+        [
+          16.5,
+          18.84,
+          "para que o que ela deixar para trás fique para trás."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "lmark",
+      "t0": 19.65,
+      "ph": [
+        [
+          20.26,
+          21.52,
+          "Marca Lunar causa ~700 por segundo até ser dissipada. Cada dispel deixa uma Estrela Colapsando que fica."
+        ],
+        [
+          21.65,
+          23.36,
+          "Jogadores marcados vão para a borda na hora e ficam perto uns dos outros, não em cima."
+        ],
+        [
+          23.77,
+          25.63,
+          "Dispellers designados: só quando estiverem na borda; nunca cedo. Depois saia; nunca toque em uma estrela."
+        ],
+        [
+          37.95,
+          38.89,
+          "Assign dispellers,"
+        ],
+        [
+          39.03,
+          40.36,
+          "e não se dissipe cedo demais:"
+        ],
+        [
+          40.68,
+          41.96,
+          "somente quando estiverem no limite."
+        ],
+        [
+          42.41,
+          43.48,
+          "Então, saia."
+        ],
+        [
+          43.86,
+          45.3,
+          "Never touch a star."
+        ]
+      ],
+      "se": [
+        [
+          20.26,
+          28.29,
+          "Marca Lunar causa ~700 por segundo até ser dissipada. Cada dispel deixa uma Estrela Colapsando que fica."
+        ],
+        [
+          28.94,
+          32.71,
+          "Jogadores marcados vão para a borda na hora e ficam perto uns dos outros, não em cima."
+        ],
+        [
+          32.76,
+          37.36,
+          "Dispellers designados: só quando estiverem na borda; nunca cedo. Depois saia; nunca toque em uma estrela."
+        ],
+        [
+          42.41,
+          43.48,
+          "Então, saia."
+        ],
+        [
+          43.86,
+          45.3,
+          "Never touch a star."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "lfire",
+      "t0": 45.61,
+      "ph": [
+        [
+          46.31,
+          47.93,
+          "Fogo Lunar: a cada 4 segundos que fica, causa ~1.200 na raid."
+        ],
+        [
+          48.1,
+          50.15,
+          "Quando dissipado, explode ~2.400 ao redor do tank. O tank sai de perto da raid, off-tank provoca; dissipe lá fora em ~4 segundos."
+        ],
+        [
+          53.77,
+          55.53,
+          "cerca de 1.200 por dose,"
+        ],
+        [
+          55.87,
+          56.8,
+          "e quando ela se dissipa,"
+        ],
+        [
+          65.63,
+          66.9,
+          "dentro de cerca de 3 segundos."
+        ]
+      ],
+      "se": [
+        [
+          46.31,
+          50.15,
+          "Fogo Lunar: a cada 4 segundos que fica, causa ~1.200 na raid."
+        ],
+        [
+          50.67,
+          59.89,
+          "Quando dissipado, explode ~2.400 ao redor do tank. O tank sai de perto da raid, off-tank provoca; dissipe lá fora em ~4 segundos."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "starfall",
+      "t0": 67.59,
+      "ph": [
+        [
+          68.35,
+          69.51,
+          "Quando o cast termina, uma estrela trava no ponto de cada jogador. 3 segundos depois cai ali por ~2.500."
+        ],
+        [
+          69.61,
+          70.99,
+          "Não espere ver: quando o cast terminar, todos se movem no mesmo sentido, horário. Assim ninguém pisa na estrela de outro."
+        ],
+        [
+          71.26,
+          72.56,
+          "she casts Starfall."
+        ],
+        [
+          73.12,
+          74.1,
+          "Quando o elenco termina,"
+        ],
+        [
+          74.21,
+          76.22,
+          "uma estrela se fixa no lugar de cada jogador,"
+        ],
+        [
+          76.48,
+          77.93,
+          "e pousa 3 segundos depois:"
+        ],
+        [
+          78.24,
+          79.68,
+          "about 2,500."
+        ],
+        [
+          81.78,
+          82.73,
+          "Quando o elenco termina,"
+        ],
+        [
+          82.92,
+          85.11,
+          "todos se movem alguns metros da mesma forma,"
+        ],
+        [
+          85.35,
+          86.0,
+          "clockwise,"
+        ],
+        [
+          86.23,
+          88.29,
+          "para que ninguém pise na estrela de outra pessoa."
+        ],
+        [
+          88.79,
+          89.49,
+          "Fique parado."
+        ]
+      ],
+      "se": [
+        [
+          68.35,
+          72.56,
+          "Quando o cast termina, uma estrela trava no ponto de cada jogador. 3 segundos depois cai ali por ~2.500."
+        ],
+        [
+          73.12,
+          79.68,
+          "Não espere ver: quando o cast terminar, todos se movem no mesmo sentido, horário. Assim ninguém pisa na estrela de outro."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "cascade",
+      "t0": 91.31,
+      "ph": [
+        [
+          92.03,
+          92.61,
+          "Baluarte Astral não a protege: empilhe em um lado dela e continue batendo."
+        ],
+        [
+          93.29,
+          94.67,
+          "Cascata Lunar: 3 golpes na raid, cada um te empurra para longe dela."
+        ],
+        [
+          94.67,
+          95.69,
+          "Fique no lado onde vai lutar no Umbral: a raid pousa junta lá, no alcance dos healers. Depois o tank traz ela."
+        ],
+        [
+          96.37,
+          97.19,
+          "It doesn't shield her:"
+        ],
+        [
+          98.83,
+          99.57,
+          "e continuar batendo."
+        ],
+        [
+          100.42,
+          102.73,
+          "A Cascata Lunar então atinge todos 3 vezes,"
+        ],
+        [
+          108.07,
+          109.39,
+          "Todo o grupo de ataque chega lá junto,"
+        ],
+        [
+          109.91,
+          110.79,
+          "in reach of the healers."
+        ]
+      ],
+      "se": [
+        [
+          92.03,
+          95.69,
+          "Baluarte Astral não a protege: empilhe em um lado dela e continue batendo."
+        ],
+        [
+          96.37,
+          99.57,
+          "Cascata Lunar: 3 golpes na raid, cada um te empurra para longe dela."
+        ],
+        [
+          100.42,
+          102.73,
+          "Fique no lado onde vai lutar no Umbral: a raid pousa junta lá, no alcance dos healers. Depois o tank traz ela."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "umbral",
+      "t0": 113.43,
+      "ph": [
+        [
+          114.19,
+          116.12,
+          "Marca Umbral em 3: ~1.200 a cada 3 segundos; borda, depois dissipe."
+        ],
+        [
+          116.47,
+          118.38,
+          "Um buraco negro se forma ali: puxa você e acerta ~3.000; fique bem longe."
+        ],
+        [
+          118.66,
+          121.21,
+          "Buracos negros em linha pela borda, não em monte: empilhados, prendem você no lugar. Fogo Umbral: saia, troque, dissipe; explode ~2.200."
+        ],
+        [
+          121.78,
+          123.51,
+          "It works like the Lunar Mark:"
+        ],
+        [
+          125.06,
+          125.96,
+          "e depois se dissipam,"
+        ],
+        [
+          126.22,
+          128.23,
+          "e um buraco negro se forma lá."
+        ],
+        [
+          128.3,
+          129.59,
+          "It pulls in anyone near it,"
+        ],
+        [
+          133.57,
+          135.16,
+          "Espalhe-se ao longo da borda em uma linha,"
+        ],
+        [
+          135.26,
+          136.13,
+          "not in a clump:"
+        ],
+        [
+          136.55,
+          138.92,
+          "Buracos negros empilhados podem prender você no lugar."
+        ],
+        [
+          143.83,
+          144.8,
+          "same as Lunar Fire:"
+        ],
+        [
+          145.15,
+          145.61,
+          "walk out,"
+        ],
+        [
+          145.82,
+          146.23,
+          "swap,"
+        ],
+        [
+          146.48,
+          146.88,
+          "dispel."
+        ],
+        [
+          147.43,
+          148.47,
+          "Its vents hit harder,"
+        ],
+        [
+          148.7,
+          150.43,
+          "about 2,200."
+        ]
+      ],
+      "se": [
+        [
+          114.19,
+          121.21,
+          "Marca Umbral em 3: ~1.200 a cada 3 segundos; borda, depois dissipe."
+        ],
+        [
+          121.78,
+          128.23,
+          "Um buraco negro se forma ali: puxa você e acerta ~3.000; fique bem longe."
+        ],
+        [
+          128.3,
+          133.5,
+          "Buracos negros em linha pela borda, não em monte: empilhados, prendem você no lugar. Fogo Umbral: saia, troque, dissipe; explode ~2.200."
+        ],
+        [
+          147.43,
+          150.43,
+          "Suas aberturas atingem com mais força, cerca de 2.200."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "sing",
+      "t0": 151.07,
+      "ph": [
+        [
+          151.79,
+          152.84,
+          "Ela pula para o meio: puxa todos por 15 segundos e acerta a raid inteira."
+        ],
+        [
+          152.92,
+          153.92,
+          "Healers: cooldowns agora; tank leve ela para longe, todos fiquem fora. Fogo Lunar perto do fim: dissipe depois do puxão."
+        ],
+        [
+          153.96,
+          155.8,
+          "and leaves a Singularity there."
+        ],
+        [
+          155.92,
+          156.96,
+          "For 15 seconds,"
+        ],
+        [
+          157.0,
+          158.17,
+          "it pulls everyone in,"
+        ],
+        [
+          160.16,
+          160.84,
+          "healers,"
+        ],
+        [
+          160.92,
+          162.36,
+          "use your cooldowns."
+        ],
+        [
+          163.48,
+          165.08,
+          "e todos ficam cientes:"
+        ],
+        [
+          165.24,
+          166.2,
+          "near it as it ends,"
+        ],
+        [
+          172.44,
+          174.49,
+          "Lunar Marks follow at 2 minutos e 37 segundos."
+        ]
+      ],
+      "se": [
+        [
+          151.79,
+          153.92,
+          "Ela pula para o meio: puxa todos por 15 segundos e acerta a raid inteira."
+        ],
+        [
+          153.96,
+          155.8,
+          "Healers: cooldowns agora; tank leve ela para longe, todos fiquem fora. Fogo Lunar perto do fim: dissipe depois do puxão."
+        ],
+        [
+          160.16,
+          162.36,
+          "healers, use your cooldowns."
+        ],
+        [
+          172.44,
+          174.49,
+          "Lunar Marks follow at 2 minutos e 37 segundos."
+        ]
+      ],
+      "w": []
+    },
+    {
+      "id": "recap",
+      "t0": 175.57,
+      "ph": [
+        [
+          175.9,
+          176.39,
+          "Fique perto; continue girando no sentido horário pela plataforma."
+        ],
+        [
+          176.71,
+          178.63,
+          "Marcas: perto uma da outra na borda, não em cima; dissipe lá, nunca cedo; Fogo para fora, troque, dissipe rápido."
+        ],
+        [
+          179.58,
+          179.77,
+          "Mova quando Starfall terminar, todos no mesmo sentido. Cascade: empilhe no lado Umbral dela; buracos negros em linha."
+        ],
+        [
+          180.45,
+          181.51,
+          "Singularidade: cooldowns, tank longe, fique fora."
+        ],
+        [
+          183.36,
+          184.09,
+          "and dispel there,"
+        ],
+        [
+          184.57,
+          185.19,
+          "never early."
+        ],
+        [
+          187.5,
+          187.91,
+          "walk out,"
+        ],
+        [
+          188.25,
+          188.47,
+          "swap,"
+        ],
+        [
+          188.93,
+          189.65,
+          "dispel fast."
+        ],
+        [
+          190.44,
+          191.63,
+          "Move as Starfall ends,"
+        ],
+        [
+          192.07,
+          192.79,
+          "all the same way."
+        ],
+        [
+          193.85,
+          193.93,
+          "Cascade:"
+        ],
+        [
+          194.84,
+          196.07,
+          "stack on her Umbral side,"
+        ],
+        [
+          196.24,
+          196.85,
+          "e continuar batendo."
+        ],
+        [
+          197.49,
+          198.53,
+          "Black holes in a line,"
+        ],
+        [
+          198.86,
+          199.51,
+          "not a clump."
+        ],
+        [
+          200.48,
+          200.85,
+          "Singularity:"
+        ],
+        [
+          201.57,
+          202.13,
+          "Leve-a embora,"
+        ],
+        [
+          202.67,
+          203.51,
+          "healing cooldowns,"
+        ],
+        [
+          203.6,
+          204.27,
+          "and stay clear."
+        ]
+      ],
+      "se": [
+        [
+          175.9,
+          178.63,
+          "Fique perto; continue girando no sentido horário pela plataforma."
+        ],
+        [
+          179.58,
+          181.51,
+          "Marcas: perto uma da outra na borda, não em cima; dissipe lá, nunca cedo; Fogo para fora, troque, dissipe rápido."
+        ],
+        [
+          181.89,
+          185.19,
+          "Mova quando Starfall terminar, todos no mesmo sentido. Cascade: empilhe no lado Umbral dela; buracos negros em linha."
+        ],
+        [
+          186.3,
+          189.65,
+          "Singularidade: cooldowns, tank longe, fique fora."
+        ],
+        [
+          197.49,
+          199.51,
+          "Buracos negros alinhados, não agrupados."
+        ]
+      ],
+      "w": []
+    }
+  ]
+}

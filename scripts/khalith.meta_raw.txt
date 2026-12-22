@@ -1,0 +1,1 @@
+{"name":"Khalith the Dreadspinner","tab":"Khalith","order":"Two spiders","face":"img/khalith/khalith-face.png","subtitle":"Barrow Deeps","gate_line":"Two spiders, one kill, step by step","end_title":"That's Khalith","end_line":"Tank Arrax in place, kite Khalith through the melee, keep her slowed, cleanse the Blight.","foot":"","biome":["Marsh","Underground"],"av":"805fc7ccca"}
