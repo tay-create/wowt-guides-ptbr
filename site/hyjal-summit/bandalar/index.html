@@ -132,6 +132,15 @@ a{color:inherit}
 .card.lo{top:auto;bottom:104px}
 .card h4{display:flex;justify-content:space-between;gap:8px;margin:0 0 9px;font:700 15.5px/1.2 var(--body);color:var(--text)}
 .card h4 em{font-style:normal;color:var(--frost);font-weight:500;font-size:14px}
+.card.c-link{width:min(380px,calc(100% - 32px));padding:14px 16px 13px;border-radius:12px;background:rgba(31,31,31,.94);box-shadow:0 10px 30px rgba(0,0,0,.6)}
+.card.c-link.on{pointer-events:auto}
+.card.c-link .k{display:flex;align-items:center;gap:9px;color:var(--muted);font-size:15px}
+.card.c-link .k img{width:26px;height:26px;border-radius:50%;border:1px solid var(--ink)}
+.card.c-link h2{margin:6px 0 4px;font:400 24px/1.1 var(--display);color:var(--gold)}
+.card.c-link p{margin:0 0 6px}.card.c-link .flow{color:var(--muted);font-size:15px}
+.card.c-link .paste{margin:8px 0 4px;font-size:13.5px;font-weight:700;color:var(--gold)}
+.card.c-link .way{display:inline-flex;align-items:center;gap:10px;min-height:36px;padding:0 12px;border-radius:8px;background:#2b2b2b;border:1px solid var(--line);color:var(--text);font-weight:500;text-decoration:none}
+.card.c-link .way small{color:var(--muted);font-size:13.5px}.card.c-link .way:hover,.card.c-link .way:focus-visible{border-color:var(--gold)}
 .c-bars .dmg .r{position:relative;display:flex;align-items:center;justify-content:space-between;gap:8px;height:24px;margin:4px 0;padding:0 8px;font:500 14.5px/1 var(--body);color:var(--text);text-shadow:var(--ol)}
 .c-bars .dmg .r .b{position:absolute;inset:0;background:var(--well);border:1px solid var(--ink);overflow:hidden}
 .c-bars .dmg .r .b i{position:absolute;left:0;top:0;bottom:0;width:0;background:#333333;transition:width .9s cubic-bezier(.2,.7,.2,1)}
@@ -576,7 +585,7 @@ body.mapmode .stage.dragging{cursor:grabbing}
 <dialog class="fbd" id="fbd" aria-labelledby="fbt" data-ep="/api/feedback"><form id="fbf" novalidate><h2 id="fbt">Enviar feedback</h2><p class="fbs" id="fbs"></p><label class="vh" for="fbm">Seu feedback</label><textarea id="fbm" name="message" maxlength="1000" rows="6" aria-describedby="fbe" placeholder="O que ficou confuso, errado ou faltando?"></textarea><input class="hp" type="text" name="website" id="fbh" tabindex="-1" autocomplete="off" aria-hidden="true"><div class="fbl"><span>Enviado para a equipe WoWT Guides. Por favor, não inclua informações pessoais.</span><span class="num" id="fbn">0 / 1,000</span></div><p class="fbe" id="fbe" role="status" aria-live="polite"></p><div class="row"><button class="go" id="fbgo" type="submit">Enviar</button><button class="ghost" id="fbx" type="button">Cancelar</button></div></form></dialog>
 
 
-<script src="/hyjal-summit/i18n.js?v=9117c663d7"></script>
+<script src="/hyjal-summit/i18n.js?v=c86b372f99"></script>
 <script src="vendor/three.min.js"></script>
 <script>
 {
@@ -4538,17 +4547,18 @@ function choreo(){
 
 return {TIM,DUR,BOSS,choreo,TIPS};
 }},
-{id:"council",meta:{"name":"Council of Thorns","tab":"Council","order":"Four druids, one health pool","face":"img/council/sendariel-face.png","subtitle":"Hyjal Summit, Rootspire","gate_line":"Treants, Hurricane, Tranquility and Baelin's forms, step by step","end_title":"That's the Council of Thorns","end_line":"Sendariel west with every Treant, out of Hurricane, kick every Tranquility, cooldowns for bear form.","foot":"","biome":["Forest","Mountain"],"av":"45353b1b7d"},make:()=>{
-const TIM=(OV&&OV.tim)||[{"id":"intro","t0":0.0,"ph":[[0.85,4.22,"The Council of Thorns is four druids who share one health pool:"],[4.71,5.18,"Baelin,"],[5.4,5.83,"Mave,"],[6.12,8.16,"Lady Starsong and Elder Sendariel."],[8.78,10.42,"Damage on any of them counts,"],[10.42,12.38,"and each one needs its own tank."]],"se":[[0.85,8.16,"The Council of Thorns is four druids who share one health pool: Baelin, Mave, Lady Starsong and Elder Sendariel."],[8.78,12.38,"Damage on any of them counts, and each one needs its own tank."]],"w":[[0.0,0.88,"The"],[0.88,1.1,"Council"],[1.1,1.36,"of"],[1.36,1.64,"Thorns"],[1.64,1.94,"is"],[1.94,2.26,"four"],[2.26,2.76,"druids"],[2.76,2.9,"who"],[2.9,3.12,"share"],[3.12,3.52,"one"],[3.52,3.82,"health"],[3.82,4.06,"pool."],[4.7,5.06,"Baelin,"],[5.44,5.8,"Maeve,"],[6.3,6.3,"Lady"],[6.3,6.54,"Star"],[6.54,6.8,"Song,"],[7.16,7.2,"and"],[7.2,7.94,"Eldersondario."],[8.62,9.0,"Damage"],[9.0,9.22,"on"],[9.22,9.52,"any"],[9.52,9.74,"of"],[9.74,9.86,"them"],[9.86,10.16,"counts,"],[10.56,10.58,"and"],[10.58,10.84,"each"],[10.84,11.14,"one"],[11.14,11.4,"needs"],[11.4,11.58,"its"],[11.58,11.9,"own"],[11.9,12.16,"tank."]]},{"id":"pos","t0":13.75,"ph":[[14.84,15.71,"Positions."],[16.3,16.9,"Four tanks."],[17.66,19.71,"Elder Sendariel stays on the west platform,"],[19.84,20.54,"with his tank,"],[20.8,21.42,"two healers,"],[21.62,23.49,"and one or two hunters or frost mages."],[24.0,25.37,"Todos os outros goes east,"],[25.4,26.65,"about 60 yards away."],[27.08,27.57,"Baelin,"],[27.57,29.77,"Mave and Lady Starsong are tanked there,"],[30.06,31.63,"and the raid stands in the middle of them."]],"se":[[15.12,15.71,"Positions."],[16.18,16.9,"Four tanks."],[17.53,23.49,"Elder Sendariel stays on the west platform, with his tank, two healers, and one or two hunters or frost mages."],[24.12,26.65,"Todos os outros goes east, about 60 yards away."],[27.27,31.63,"Baelin, Mave and Lady Starsong are tanked there, and the raid stands in the middle of them."]],"w":[[14.84,15.42,"Positions."],[16.3,16.36,"Four"],[16.36,16.58,"tanks."],[17.66,18.1,"Eldersondario"],[18.1,18.46,"stays"],[18.46,18.68,"on"],[18.68,18.76,"the"],[18.76,19.0,"West"],[19.0,19.36,"platform,"],[19.84,19.96,"with"],[19.96,20.12,"his"],[20.12,20.36,"tank,"],[20.8,20.92,"two"],[20.92,21.3,"healers,"],[21.62,21.72,"and"],[21.72,21.92,"one"],[21.92,22.02,"or"],[22.02,22.22,"two"],[22.22,22.42,"hunters"],[22.42,22.74,"or"],[22.74,22.96,"frost"],[22.96,23.16,"mages."],[24.0,24.28,"Everyone"],[24.28,24.5,"else"],[24.5,24.72,"goes"],[24.72,25.08,"east,"],[25.4,25.6,"about"],[25.6,25.98,"60"],[25.98,26.2,"yards"],[26.2,26.52,"away."],[27.08,27.64,"Baelin,"],[27.86,28.16,"Maeve,"],[28.32,28.32,"and"],[28.32,28.48,"Lady"],[28.48,28.76,"Star"],[28.76,29.04,"Song"],[29.04,29.2,"are"],[29.2,29.56,"tanked"],[29.56,29.68,"there,"],[30.06,30.08,"and"],[30.08,30.16,"the"],[30.16,30.34,"raid"],[30.34,30.66,"stands"],[30.66,30.94,"in"],[30.94,31.0,"the"],[31.0,31.28,"middle"],[31.28,31.44,"of"],[31.44,31.58,"them."]]},{"id":"treants","t0":32.83,"ph":[[33.6,34.63,"Force of Nature."],[35.23,36.51,"From 16 seconds,"],[36.57,38.6,"and about every 35 seconds after,"],[38.93,40.91,"Sendariel brings out a pack of Treants."],[41.41,42.83,"His tank picks every one up,"],[43.08,44.91,"and keeps walking them round the platform,"],[45.19,45.78,"all fight,"],[46.03,47.15,"with Sendariel following."],[47.75,49.36,"Hunters keep Frost Trap under them,"],[49.5,50.55,"and mages freeze them."],[51.0,51.82,"Don't kill them:"],[52.18,53.09,"more keep coming,"],[53.15,54.6,"and they pile up."],[54.65,55.18,"Let them loose,"],[55.4,56.88,"and they tear through the raid."]],"se":[[33.6,34.63,"Force of Nature."],[35.23,40.91,"From 16 seconds, and about every 35 seconds after, Sendariel brings out a pack of Treants."],[41.41,47.15,"His tank picks every one up, and keeps walking them round the platform, all fight, with Sendariel following."],[47.75,50.55,"Hunters keep Frost Trap under them, and mages freeze them."],[51.0,54.6,"Don't kill them: more keep coming, and they pile up."],[54.65,56.88,"Let them loose, and they tear through the raid."]],"w":[[33.6,33.92,"Force"],[34.0,34.08,"of"],[34.16,34.64,"Nature."],[35.2,35.36,"From"],[35.44,35.84,"16"],[35.92,36.48,"seconds,"],[36.56,36.64,"and"],[36.76,36.88,"about"],[36.96,37.12,"every"],[37.28,37.68,"35"],[37.76,38.08,"seconds"],[38.24,38.88,"after,"],[38.96,39.52,"Sendariel"],[39.56,39.76,"brings"],[39.8,39.84,"out"],[39.92,40.0,"a"],[40.08,40.16,"pack"],[40.24,40.32,"of"],[40.4,41.36,"Treants."],[41.44,41.52,"His"],[41.6,41.84,"tank"],[41.88,42.16,"picks"],[42.24,42.48,"every"],[42.56,42.64,"one"],[42.72,43.04,"up,"],[43.12,43.2,"and"],[43.24,43.52,"keeps"],[43.6,43.84,"walking"],[43.92,44.0,"them"],[44.12,44.24,"round"],[44.28,44.32,"the"],[44.4,45.12,"platform,"],[45.24,45.36,"all"],[45.52,46.0,"fight,"],[46.04,46.08,"with"],[46.16,46.72,"Sendariel"],[46.92,47.68,"following."],[47.72,48.08,"Hunters"],[48.16,48.24,"keep"],[48.32,48.56,"Frost"],[48.68,48.8,"Trap"],[48.88,49.12,"under"],[49.2,49.44,"them,"],[49.52,49.6,"and"],[49.68,50.0,"mages"],[50.08,50.32,"freeze"],[50.4,51.04,"them."],[51.12,51.36,"Don't"],[51.44,51.6,"kill"],[51.68,52.16,"them:"],[52.24,52.48,"more"],[52.6,52.72,"keep"],[52.88,53.12,"coming,"],[53.16,53.2,"and"],[53.32,53.44,"they"],[53.6,53.76,"pile"],[53.84,54.48,"up."],[54.52,54.56,"Let"],[54.64,54.8,"them"],[54.84,55.36,"loose,"],[55.4,55.44,"and"],[55.56,55.68,"they"],[55.76,56.0,"tear"],[56.08,56.16,"through"],[56.24,56.28,"the"],[56.32,56.88,"raid."]]},{"id":"hurricane","t0":57.71,"ph":[[58.6,59.13,"Hurricane."],[59.75,61.0,"At 33 seconds,"],[61.1,62.43,"then every 49,"],[62.73,65.13,"Sendariel drops a Hurricane on players near him:"],[65.53,68.0,"about 1,050 every 3 seconds,"],[68.25,69.78,"and a 25% slow,"],[69.88,70.83,"for 30 seconds."],[71.32,72.73,"Walk out of it at once."],[73.23,74.04,"His group takes it,"],[74.24,75.28,"and the raid,"],[75.36,75.69,"far to the east,"],[75.81,76.76,"stays out of its way."],[77.26,78.13,"Stand closer,"],[78.32,80.12,"and it catches several at once."]],"se":[[58.6,59.13,"Hurricane."],[59.75,70.83,"At 33 seconds, then every 49, Sendariel drops a Hurricane on players near him: about 1,050 every 3 seconds, and a 25% slow, for 30 seconds."],[71.32,72.73,"Walk out of it at once."],[73.23,76.76,"His group takes it, and the raid, far to the east, stays out of its way."],[77.26,80.12,"Stand closer, and it catches several at once."]],"w":[[58.6,59.72,"Hurricane."],[59.8,59.88,"At"],[59.96,60.36,"33"],[60.44,61.08,"seconds,"],[61.16,61.4,"then"],[61.48,61.64,"every"],[61.8,62.68,"49,"],[62.76,63.24,"Sendariel"],[63.4,63.56,"drops"],[63.6,63.64,"a"],[63.72,64.12,"Hurricane"],[64.2,64.28,"on"],[64.36,64.68,"players"],[64.76,64.84,"near"],[64.92,65.48,"him:"],[65.64,65.8,"about"],[65.88,66.36,"1,050"],[66.52,67.24,"every"],[67.32,67.48,"3"],[67.56,68.2,"seconds,"],[68.24,68.28,"and"],[68.36,68.44,"a"],[68.56,68.92,"25%"],[69.0,69.8,"slow,"],[69.92,70.04,"for"],[70.12,70.28,"30"],[70.36,71.32,"seconds."],[71.4,71.64,"Walk"],[71.72,71.8,"out"],[71.84,71.88,"of"],[71.96,72.04,"it"],[72.16,72.28,"at"],[72.36,73.16,"once."],[73.24,73.32,"His"],[73.4,73.56,"group"],[73.64,73.88,"takes"],[73.96,74.2,"it,"],[74.24,74.28,"and"],[74.36,74.4,"the"],[74.44,74.92,"raid,"],[75.0,75.08,"far"],[75.12,75.16,"to"],[75.24,75.32,"the"],[75.4,75.8,"east,"],[75.88,76.12,"stays"],[76.16,76.2,"out"],[76.24,76.28,"of"],[76.36,76.44,"its"],[76.52,77.24,"way."],[77.4,77.56,"Stand"],[77.64,78.28,"closer,"],[78.32,78.36,"and"],[78.4,78.44,"it"],[78.52,78.92,"catches"],[79.0,79.32,"several"],[79.36,79.4,"at"],[79.48,80.12,"once."]]},{"id":"tranq","t0":80.86,"ph":[[81.73,82.53,"Tranquility."],[83.11,84.41,"At 21 seconds,"],[84.33,85.73,"then about every 22,"],[86.04,87.46,"Mave starts Tranquility,"],[87.69,89.33,"a 1.5-second cast."],[89.77,90.97,"Kick every one:"],[91.31,92.94,"her tank takes most of them,"],[92.67,94.48,"with rogues and shamans ready for the rest."],[94.91,99.04,"One that finishes heals all four for 18,000 every 2 seconds,"],[98.87,100.1,"for 10 seconds:"],[100.37,102.39,"about 350,000 back."]],"se":[[81.86,82.53,"Tranquility."],[83.1,89.33,"At 21 seconds, then about every 22, Mave starts Tranquility, a 1.5-second cast."],[89.87,94.48,"Kick every one: her tank takes most of them, with rogues and shamans ready for the rest."],[95.01,102.39,"One that finishes heals all four for 18,000 every 2 seconds, for 10 seconds: about 350,000 back."]],"w":[[81.73,82.29,"Tranquility."],[83.11,83.17,"At"],[83.17,83.45,"21"],[83.45,83.93,"seconds,"],[84.33,84.49,"then"],[84.49,84.77,"about"],[84.77,84.97,"every"],[84.97,85.39,"22,"],[85.97,86.35,"Maeve"],[86.35,86.61,"starts"],[86.61,87.27,"Tranquility,"],[87.69,87.71,"a"],[87.71,87.97,"1"],[87.97,88.57,".5"],[88.57,88.85,"second"],[88.85,89.11,"cast."],[89.77,89.99,"Kick"],[89.99,90.41,"everyone."],[91.31,91.39,"Her"],[91.39,91.59,"tank"],[91.59,91.91,"takes"],[91.91,92.13,"most"],[92.13,92.35,"of"],[92.35,92.49,"them,"],[92.67,92.79,"with"],[92.79,93.15,"rogues"],[93.15,93.21,"and"],[93.21,93.57,"shamans"],[93.57,93.81,"ready"],[93.81,94.01,"for"],[94.01,94.13,"the"],[94.13,94.29,"rest."],[94.91,95.13,"One"],[95.13,95.27,"that"],[95.27,95.57,"finishes"],[95.57,95.89,"heals"],[95.89,96.37,"all"],[96.37,96.63,"4"],[96.63,96.89,"for"],[96.89,97.25,"18"],[97.25,97.93,",000"],[97.93,98.31,"every"],[98.31,98.53,"2"],[98.53,98.87,"seconds"],[98.87,99.23,"for"],[99.23,99.51,"10"],[99.51,99.89,"seconds,"],[100.37,100.53,"about"],[100.53,100.97,"350"],[100.97,102.03,",000"],[102.03,102.25,"back."]]},{"id":"baelin","t0":103.35,"ph":[[104.31,104.75,"Baelin."],[105.19,107.14,"He loops every 70 seconds."],[107.59,108.34,"First cat form,"],[108.05,109.44,"for 30 seconds:"],[109.77,110.13,"Rake,"],[110.29,112.18,"Rip and Ferocious Bite on his tank."],[112.95,113.7,"Then bear form,"],[113.7,114.56,"for 30 seconds:"],[114.92,116.4,"Maul every 6 seconds,"],[116.57,118.8,"about four times as hard as his normal swings."],[119.29,120.87,"Tank cooldowns go in bear form,"],[121.01,122.16,"or his tank dies."]],"se":[[104.31,104.75,"Baelin."],[105.34,107.14,"He loops every 70 seconds."],[107.63,112.18,"First cat form, for 30 seconds: Rake, Rip and Ferocious Bite on his tank."],[112.76,118.8,"Then bear form, for 30 seconds: Maul every 6 seconds, about four times as hard as his normal swings."],[119.33,122.16,"Tank cooldowns go in bear form, or his tank dies."]],"w":[[104.13,104.69,"Balen."],[105.19,105.41,"He"],[105.41,105.63,"loops"],[105.63,105.97,"every"],[105.97,106.57,"70"],[106.57,106.91,"seconds."],[107.59,107.79,"First"],[107.79,108.05,"cat"],[108.05,108.31,"form"],[108.31,108.63,"for"],[108.63,108.85,"30"],[108.85,109.25,"seconds,"],[109.77,109.95,"rake,"],[110.29,110.47,"rip,"],[110.81,110.83,"and"],[110.83,111.09,"ferocious"],[111.09,111.55,"bite"],[111.55,111.77,"on"],[111.77,111.87,"his"],[111.87,112.03,"tank."],[112.95,112.95,"Then"],[112.95,113.19,"bear"],[113.19,113.49,"form"],[113.49,113.75,"for"],[113.75,113.97,"30"],[113.97,114.37,"seconds."],[115.03,115.09,"Mall"],[115.09,115.43,"every"],[115.43,115.87,"6"],[115.87,116.21,"seconds,"],[116.57,116.73,"about"],[116.73,117.07,"4"],[117.07,117.31,"times"],[117.31,117.51,"as"],[117.51,117.71,"hard"],[117.71,117.89,"as"],[117.89,117.99,"his"],[117.99,118.21,"normal"],[118.21,118.55,"swings."],[119.29,119.45,"Tank"],[119.45,120.01,"cooldowns"],[120.01,120.11,"go"],[120.11,120.25,"in"],[120.25,120.43,"bear"],[120.43,120.73,"form,"],[121.01,121.11,"or"],[121.11,121.21,"his"],[121.21,121.45,"tank"],[121.45,121.85,"dies."]]},{"id":"roar","t0":123.18,"ph":[[124.2,125.49,"Empowering Roar."],[126.12,127.26,"As bear form ends,"],[127.47,128.55,"Baelin roars:"],[129.04,129.68,"all four,"],[129.76,130.86,"and every Treant,"],[130.99,132.75,"deal 5% more damage,"],[133.0,134.97,"and it stacks for the rest of the fight."],[135.6,137.83,"Then Baelin is stunned for 10 seconds,"],[138.05,139.4,"and his tank gets a breather."]],"se":[[124.2,125.49,"Empowering Roar."],[126.12,134.97,"As bear form ends, Baelin roars: all four, and every Treant, deal 5% more damage, and it stacks for the rest of the fight."],[135.6,139.4,"Then Baelin is stunned for 10 seconds, and his tank gets a breather."]],"w":[[124.2,124.92,"Empowering"],[125.08,125.56,"Roar."],[126.12,126.28,"As"],[126.36,126.52,"bear"],[126.6,126.84,"form"],[126.92,127.48,"ends,"],[127.56,127.88,"Baelin"],[128.04,128.6,"roars:"],[129.08,129.24,"all"],[129.32,129.72,"four,"],[129.8,129.88,"and"],[130.12,130.36,"every"],[130.44,131.0,"Treant,"],[131.12,131.24,"deal"],[131.4,131.56,"5%"],[131.64,132.28,"more"],[132.36,133.0,"damage,"],[133.12,133.24,"and"],[133.32,133.4,"it"],[133.56,133.92,"stacks"],[133.96,134.04,"for"],[134.08,134.12,"the"],[134.28,134.44,"rest"],[134.52,134.56,"of"],[134.6,134.68,"the"],[134.76,135.08,"fight."],[135.64,135.88,"Then"],[136.12,136.36,"Baelin"],[136.44,136.52,"is"],[136.6,136.92,"stunned"],[137.0,137.08,"for"],[137.16,137.32,"10"],[137.4,138.04,"seconds,"],[138.08,138.12,"and"],[138.2,138.28,"his"],[138.4,138.52,"tank"],[138.6,138.68,"gets"],[138.76,138.8,"a"],[138.84,139.4,"breather."]]},{"id":"starsong","t0":140.19,"ph":[[140.89,141.77,"Lady Starsong."],[142.3,143.38,"She's tanked in melee,"],[143.53,145.35,"beside the pillar in the south-east corner."],[145.88,147.55,"Each time she starts Starsurge,"],[147.69,148.7,"a 3-second cast,"],[149.08,150.74,"her tank steps around the pillar,"],[150.9,151.58,"out of her sight:"],[152.03,152.88,"the cast fails,"],[153.06,154.79,"and she walks after them."],[154.85,156.35,"Dispel Moonfire off her tank."],[156.85,159.23,"It leaves a 3-yard purple circle on the ground:"],[159.65,160.67,"the tank steps out of it,"],[160.91,162.45,"or takes more Arcane damage."],[163.0,164.29,"At 47 seconds,"],[164.49,165.74,"then every 47,"],[166.09,168.63,"Mass Insect Swarm poisons 5 players,"],[168.84,171.65,"for about 1,100 every 3 seconds."],[172.13,173.45,"Cure it at once."]],"se":[[140.89,141.77,"Lady Starsong."],[142.3,145.35,"She's tanked in melee, beside the pillar in the south-east corner."],[145.88,154.79,"Each time she starts Starsurge, a 3-second cast, her tank steps around the pillar, out of her sight: the cast fails, and she walks after them."],[154.85,156.35,"Dispel Moonfire off her tank."],[156.85,162.45,"It leaves a 3-yard purple circle on the ground: the tank steps out of it, or takes more Arcane damage."],[163.0,171.65,"At 47 seconds, then every 47, Mass Insect Swarm poisons 5 players, for about 1,100 every 3 seconds."],[172.13,173.45,"Cure it at once."]],"w":[[140.89,141.05,"Lady"],[141.21,141.85,"Starsong."],[142.33,142.57,"She's"],[142.65,142.81,"tanked"],[142.89,142.97,"in"],[143.05,143.53,"melee,"],[143.61,143.77,"beside"],[143.85,143.93,"the"],[144.01,144.25,"pillar"],[144.29,144.33,"in"],[144.41,144.49,"the"],[144.61,144.97,"south-east"],[145.05,145.85,"corner."],[145.97,146.09,"Each"],[146.17,146.33,"time"],[146.41,146.49,"she"],[146.57,146.81,"starts"],[146.89,147.69,"Starsurge,"],[147.73,147.77,"a"],[147.85,148.25,"3-second"],[148.33,149.05,"cast,"],[149.13,149.21,"her"],[149.33,149.45,"tank"],[149.61,149.93,"steps"],[150.09,150.25,"around"],[150.33,150.41,"the"],[150.57,150.89,"pillar,"],[150.97,151.05,"out"],[151.09,151.13,"of"],[151.21,151.29,"her"],[151.37,152.01,"sight:"],[152.05,152.09,"the"],[152.17,152.41,"cast"],[152.49,153.05,"fails,"],[153.09,153.13,"and"],[153.21,153.29,"she"],[153.37,153.57,"walks"],[153.61,153.85,"after"],[153.93,154.57,"them."],[154.69,155.05,"Dispel"],[155.13,155.69,"Moonfire"],[155.77,155.85,"off"],[155.93,156.01,"her"],[156.09,156.81,"tank."],[156.89,156.97,"It"],[157.01,157.13,"leaves"],[157.21,157.37,"a"],[157.49,157.93,"3-yard"],[158.01,158.25,"purple"],[158.41,158.65,"circle"],[158.73,158.81,"on"],[158.85,158.89,"the"],[159.05,159.61,"ground:"],[159.69,159.77,"the"],[159.89,160.01,"tank"],[160.17,160.33,"steps"],[160.41,160.49,"out"],[160.53,160.57,"of"],[160.73,160.99,"it,"],[161.1,161.21,"or"],[161.33,161.45,"takes"],[161.53,161.69,"more"],[161.77,162.09,"Arcane"],[162.29,162.97,"damage."],[163.09,163.21,"At"],[163.33,163.77,"47"],[163.85,164.49,"seconds,"],[164.57,164.81,"then"],[164.89,165.13,"every"],[165.21,166.09,"47,"],[166.17,166.41,"Mass"],[166.57,166.89,"Insect"],[166.97,167.29,"Swarm"],[167.37,167.85,"poisons"],[167.93,168.17,"5"],[168.25,168.81,"players,"],[168.85,168.89,"for"],[168.97,169.29,"about"],[169.33,169.77,"1,100"],[169.93,170.89,"every"],[170.97,171.13,"3"],[171.21,172.09,"seconds."],[172.17,172.33,"Cure"],[172.41,172.49,"it"],[172.57,172.65,"at"],[172.81,173.45,"once."]]},{"id":"recap","t0":173.63,"ph":[[174.69,175.08,"The fight."],[175.39,176.43,"Sendariel west,"],[176.13,177.26,"with his tank,"],[177.51,178.32,"his healers,"],[178.21,179.22,"and every Treant."],[179.83,180.75,"Walk out of Hurricane."],[181.37,182.61,"Kick every Tranquility."],[183.27,184.46,"Tank cooldowns for bear form."],[184.67,186.05,"And cure the Swarm."]],"se":[[174.63,175.08,"The fight."],[175.36,179.22,"Sendariel west, with his tank, his healers, and every Treant."],[179.74,180.75,"Walk out of Hurricane."],[181.25,182.61,"Kick every Tranquility."],[183.12,184.46,"Tank cooldowns for bear form."],[184.8,186.05,"And cure the Swarm."]],"w":[[174.69,174.71,"The"],[174.71,174.95,"fight."],[175.39,175.95,"Sendariel"],[175.95,176.13,"West"],[176.13,176.67,"with"],[176.67,176.81,"his"],[176.81,177.05,"tank,"],[177.51,177.55,"his"],[177.55,177.99,"healers,"],[178.21,178.29,"and"],[178.29,178.71,"every"],[178.71,179.07,"triant."],[179.83,179.87,"Walk"],[179.87,180.13,"out"],[180.13,180.23,"of"],[180.23,180.39,"Hurricane."],[181.37,181.37,"Kick"],[181.37,181.83,"every"],[181.83,182.35,"Tranquility."],[183.27,183.27,"Tank"],[183.27,183.81,"cooldowns"],[183.81,183.89,"for"],[183.89,184.05,"bear"],[184.05,184.29,"form,"],[184.67,184.95,"and"],[184.95,185.25,"Cure"],[185.25,185.41,"the"],[185.41,185.61,"Swarm."]]}];
-const DUR=(OV&&OV.dur)||189.05;
-const TIPS=(OV&&OV.tips)||{"img/council/fon.jpg":{"n":"Force of Nature","rows":[["Instant",""]],"d":"Places a magical seed that blooms after 5 sec. Treants are created every 0.5 sec.","g":"His tank walks every Treant round the platform"},"img/council/fon.jpg":{"n":"Force of Nature","rows":[["Instant",""]],"d":"Places a magical seed that blooms after 5 sec. Treants are created every 0.5 sec.","g":"His tank walks every Treant round the platform"},"img/council/hurricane.jpg":{"n":"Hurricane","rows":[["3 sec cast","40 yd range"]],"d":"The caster calls down a hurricane that lasts for 30 sec that inflicts about 1,050 Nature damage every 3 sec to all enemies in the area and reduces their movement speed by 25%.","au":[{"lb":"Debuff","n":"Hurricane","d":"About 1,050 Nature damage inflicted every 3 sec.\n25% reduced movement speed."}],"g":"Walk out at once"},"img/council/hurricane.jpg":{"n":"Hurricane","rows":[["3 sec cast","40 yd range"]],"d":"The caster calls down a hurricane that lasts for 30 sec that inflicts about 1,050 Nature damage every 3 sec to all enemies in the area and reduces their movement speed by 25%.","au":[{"lb":"Debuff","n":"Hurricane","d":"About 1,050 Nature damage inflicted every 3 sec.\n25% reduced movement speed."}],"g":"Walk out at once"},"img/council/tranq.jpg":{"n":"Tranquility","rows":[["1.5 sec cast",""]],"d":"Heals all nearby allies for 18,000 every 2 sec over 10 sec.","au":[{"lb":"Buff","n":"Tranquility","d":"Heals nearby party members for 18,000 every 2 sec.","rm":"10 seconds remaining"}],"g":"Kick every one"},"img/council/tranq.jpg":{"n":"Tranquility","rows":[["1.5 sec cast",""]],"d":"Heals all nearby allies for 18,000 every 2 sec over 10 sec.","au":[{"lb":"Buff","n":"Tranquility","d":"Heals nearby party members for 18,000 every 2 sec.","rm":"10 seconds remaining"}],"g":"Kick every one"},"img/council/roar.jpg":{"n":"Empowering Roar","rows":[["Instant",""]],"d":"Increases nearby allies' damage by 5%.","g":"+5% each time; then a stun"},"img/council/roar.jpg":{"n":"Empowering Roar","rows":[["Instant",""]],"d":"Increases nearby allies' damage by 5%.","g":"+5% each time; then a stun"},"img/council/surge.jpg":{"n":"Starsurge","rows":[["3 sec cast","100 yd range"]],"d":"Deals about 3,400 Arcane damage to the current target.","g":"Behind the pillar, out of her sight"},"img/council/surge.jpg":{"n":"Starsurge","rows":[["3 sec cast","100 yd range"]],"d":"Deals about 3,400 Arcane damage to the current target.","g":"Behind the pillar, out of her sight"}};
+{id:"council",meta:{"name":"Council of Thorns","tab":"Council","order":"Four druids, one health pool","face":"img/council/sendariel-face.png","subtitle":"Hyjal Summit, Rootspire","gate_line":"Treants, Hurricane, Tranquility and Starsong, step by step","end_title":"That's the Council of Thorns","end_line":"Sendariel south with every Treant, Baelin and Mave north, a warlock on Starsong, kick every Tranquility.","foot":"","biome":["Forest","Mountain"],"av":"councilnew2"},make:(OV)=>{
+const TIM=(OV&&OV.tim)||[{"id":"intro","t0":0.0,"ph":[[0.1,3.375,"The Council of Thorns is four druids who share one health pool:"],[3.575,4.013,"Baelin,"],[4.2,4.562,"Mave,"],[4.8,7.138,"Lady Starsong and Elder Sendariel."],[8.0,9.575,"Damage on any of them counts,"],[9.8,11.625,"and each one needs its own tank."]],"se":[[0.1,7.138,"The Council of Thorns is four druids who share one health pool: Baelin, Mave, Lady Starsong and Elder Sendariel."],[8.0,11.625,"Damage on any of them counts, and each one needs its own tank."]],"w":[[0.1,0.25,"The"],[0.263,0.675,"Council"],[0.688,0.775,"of"],[0.787,1.2,"Thorns"],[1.212,1.362,"is"],[1.375,1.65,"four"],[1.663,2.075,"druids"],[2.087,2.2,"who"],[2.212,2.512,"share"],[2.525,2.725,"one"],[2.737,3.0,"health"],[3.013,3.375,"pool:"],[3.575,4.013,"Baelin,"],[4.2,4.562,"Mave,"],[4.8,5.1,"Lady"],[5.112,5.837,"Starsong"],[5.912,6.087,"and"],[6.1,6.375,"Elder"],[6.388,7.138,"Sendariel."],[8.0,8.463,"Damage"],[8.475,8.65,"on"],[8.662,8.875,"any"],[8.887,8.962,"of"],[8.975,9.125,"them"],[9.137,9.575,"counts,"],[9.8,9.95,"and"],[9.963,10.213,"each"],[10.225,10.5,"one"],[10.512,10.725,"needs"],[10.738,10.888,"its"],[10.9,11.125,"own"],[11.137,11.625,"tank."]]},{"id":"pos","t0":12.854,"ph":[[12.954,13.791,"Positions."],[14.654,15.716,"Split the platform,"],[15.904,16.804,"north and south."],[17.679,18.316,"In the south:"],[18.479,19.454,"Elder Sendariel,"],[19.642,20.767,"with a paladin tank,"],[20.991,21.704,"two healers,"],[21.866,22.779,"and two hunters,"],[22.954,24.729,"or a hunter and a frost mage."],[25.604,27.704,"The healers and hunters stand spread out,"],[27.929,29.017,"away from the paladin,"],[29.354,31.442,"so Hurricanes don't land on the kite."],[32.304,33.004,"In the north:"],[33.267,35.479,"two tanks hold Baelin and Mave side by side,"],[35.492,37.679,"and the rest of the raid cleaves them both."],[37.691,40.591,"Lady Starsong's tank is a warlock,"],[40.604,41.754,"out to the north-east,"],[41.767,43.254,"holding her from range."],[43.267,47.154,"Keep the two groups more than 40 yards apart,"],[47.554,50.466,"and only the south group ever has to deal with Hurricane."]],"se":[[12.954,13.791,"Positions."],[14.654,16.804,"Split the platform, north and south."],[17.679,20.767,"In the south: Elder Sendariel, with a paladin tank,"],[20.991,24.729,"two healers, and two hunters, or a hunter and a frost mage."],[25.604,27.704,"The healers and hunters stand spread out,"],[27.929,31.442,"away from the paladin, so Hurricanes don't land on the kite."],[32.304,35.479,"In the north: two tanks hold Baelin and Mave side by side,"],[35.492,37.679,"and the rest of the raid cleaves them both."],[37.691,43.254,"Lady Starsong's tank is a warlock, out to the north-east, holding her from range."],[43.267,47.154,"Keep the two groups more than 40 yards apart,"],[47.554,50.466,"and only the south group ever has to deal with Hurricane."]],"w":[[12.954,13.791,"Positions."],[14.654,15.041,"Split"],[15.054,15.141,"the"],[15.154,15.716,"platform,"],[15.904,16.142,"north"],[16.154,16.291,"and"],[16.304,16.804,"south."],[17.679,17.841,"In"],[17.854,17.941,"the"],[17.954,18.316,"south:"],[18.479,18.754,"Elder"],[18.767,19.454,"Sendariel,"],[19.642,19.779,"with"],[19.791,19.854,"a"],[19.866,20.341,"paladin"],[20.354,20.767,"tank,"],[20.991,21.179,"two"],[21.191,21.704,"healers,"],[21.866,22.041,"and"],[22.054,22.254,"two"],[22.267,22.779,"hunters,"],[22.954,23.129,"or"],[23.142,23.179,"a"],[23.191,23.642,"hunter"],[23.654,23.742,"and"],[23.754,23.804,"a"],[23.816,24.179,"frost"],[24.191,24.729,"mage."],[25.604,25.741,"The"],[25.754,26.204,"healers"],[26.216,26.304,"and"],[26.316,26.742,"hunters"],[26.754,27.104,"stand"],[27.116,27.416,"spread"],[27.429,27.704,"out,"],[27.929,28.166,"away"],[28.179,28.341,"from"],[28.354,28.429,"the"],[28.441,29.017,"paladin,"],[29.354,29.504,"so"],[29.517,30.179,"Hurricanes"],[30.191,30.441,"don't"],[30.454,30.767,"land"],[30.779,30.866,"on"],[30.879,30.954,"the"],[30.966,31.442,"kite."],[32.304,32.492,"In"],[32.504,32.591,"the"],[32.604,33.004,"north:"],[33.267,33.492,"two"],[31.474,31.474,"tanks"],[33.504,33.867,"hold"],[33.879,34.154,"Baelin"],[34.166,34.604,"and"],[34.617,34.754,"Mave"],[34.767,35.004,"side"],[35.017,35.317,"by"],[35.329,35.479,"side,"],[35.492,35.929,"and"],[36.154,36.279,"the"],[36.291,36.379,"rest"],[36.392,36.704,"of"],[36.716,36.779,"the"],[36.791,36.892,"raid"],[36.904,37.179,"cleaves"],[37.191,37.516,"them"],[37.529,37.679,"both."],[37.691,38.166,"Lady"],[39.041,39.416,"Starsong's"],[39.429,40.066,"tank"],[40.079,40.392,"is"],[40.404,40.504,"a"],[40.517,40.591,"warlock,"],[40.604,41.142,"out"],[41.404,41.554,"to"],[41.566,41.641,"the"],[41.654,41.754,"north-east,"],[41.767,42.404,"holding"],[42.591,42.892,"her"],[42.904,43.067,"from"],[43.079,43.254,"range."],[43.267,43.804,"Keep"],[44.666,44.929,"the"],[44.941,45.054,"two"],[45.066,45.267,"groups"],[45.279,45.654,"more"],[45.666,45.892,"than"],[45.904,46.029,"40"],[46.041,46.716,"yards"],[46.729,47.154,"apart,"],[47.554,47.704,"and"],[47.716,47.979,"only"],[47.992,48.117,"the"],[48.129,48.416,"south"],[48.429,48.729,"group"],[48.742,48.979,"ever"],[48.992,49.242,"has"],[49.254,49.354,"to"],[49.367,49.642,"deal"],[49.654,49.766,"with"],[49.779,50.466,"Hurricane."]]},{"id":"starsong","t0":51.7,"ph":[[51.8,52.963,"Lady Starsong."],[53.838,54.85,"She doesn't melee:"],[55.1,56.875,"she stands and casts at her tank."],[57.738,59.125,"Within 20 yards of her,"],[59.475,63.388,"an aura strips 75% of your Arcane and Nature resistance."],[64.25,65.488,"So stay out of it."],[66.362,68.363,"Her tank is a warlock if you have one,"],[68.662,71.088,"holding her from about 25 yards,"],[71.1,72.0,"out in the north-east."],[72.863,75.85,"The warlock wears all the Arcane resistance gear they have,"],[76.088,77.288,"specs into Soul Link,"],[77.562,78.8,"keeps the Felhunter out,"],[79.05,81.025,"and drinks a Magic Resistance Potion."],[81.9,83.888,"Soul Link sends part of every hit to the Felhunter,"],[83.9,85.65,"so heal the pet too."],[85.662,88.213,"From 16 seconds,"],[88.4,89.55,"then every 23,"],[89.763,91.013,"she casts Starsurge,"],[91.2,92.338,"a 3-second cast:"],[92.5,94.875,"about 3,300 on a warlock."],[95.738,96.6,"Heal through it."],[97.463,98.838,"Dispel Moonfire off her tank:"],[98.85,101.338,"the Felhunter's Devour Magic does it."],[101.35,104.575,"It leaves a 3-yard purple circle on the ground:"],[104.588,105.775,"step out of it,"],[105.787,107.325,"or take more Arcane damage."],[107.338,110.062,"At 46 seconds,"],[110.275,110.725,"then every 46,"],[110.738,113.662,"Mass Insect Swarm poisons 5 players,"],[113.675,117.288,"for about 1,100 every 3 seconds."],[118.15,119.188,"Cure it at once."]],"se":[[51.8,52.963,"Lady Starsong."],[53.838,56.875,"She doesn't melee: she stands and casts at her tank."],[57.738,63.388,"Within 20 yards of her, an aura strips 75% of your Arcane and Nature resistance."],[64.25,65.488,"So stay out of it."],[66.362,68.363,"Her tank is a warlock if you have one,"],[68.662,72.0,"holding her from about 25 yards, out in the north-east."],[72.863,77.288,"The warlock wears all the Arcane resistance gear they have, specs into Soul Link,"],[77.562,81.025,"keeps the Felhunter out, and drinks a Magic Resistance Potion."],[81.9,85.65,"Soul Link sends part of every hit to the Felhunter, so heal the pet too."],[85.662,92.338,"From 16 seconds, then every 23, she casts Starsurge, a 3-second cast:"],[92.5,94.875,"about 3,300 on a warlock."],[95.738,96.6,"Heal through it."],[97.463,101.338,"Dispel Moonfire off her tank: the Felhunter's Devour Magic does it."],[101.35,104.575,"It leaves a 3-yard purple circle on the ground:"],[104.588,107.325,"step out of it, or take more Arcane damage."],[107.338,113.662,"At 46 seconds, then every 46, Mass Insect Swarm poisons 5 players,"],[113.675,117.288,"for about 1,100 every 3 seconds."],[118.15,119.188,"Cure it at once."]],"w":[[51.8,52.2,"Lady"],[52.213,52.963,"Starsong."],[53.838,54.062,"She"],[54.075,54.388,"doesn't"],[54.4,54.85,"melee:"],[55.1,55.25,"she"],[55.263,55.638,"stands"],[55.65,55.75,"and"],[55.763,56.175,"casts"],[56.188,56.25,"at"],[56.263,56.375,"her"],[56.388,56.875,"tank."],[57.738,58.125,"Within"],[58.138,58.788,"20"],[58.8,58.875,"yards"],[58.888,59.125,"of"],[58.407,58.407,"her,"],[59.475,59.638,"an"],[59.65,59.913,"aura"],[59.925,60.288,"strips"],[60.3,61.413,"75%"],[61.425,61.488,"of"],[61.5,61.65,"your"],[61.663,62.138,"Arcane"],[62.15,62.25,"and"],[62.263,62.6,"Nature"],[62.613,63.388,"resistance."],[64.25,64.562,"So"],[64.575,64.875,"stay"],[64.888,65.088,"out"],[65.1,65.175,"of"],[65.188,65.488,"it."],[66.362,66.538,"Her"],[66.55,66.862,"tank"],[66.875,66.975,"is"],[66.987,67.062,"a"],[67.075,67.562,"warlock"],[67.575,67.675,"if"],[67.688,67.788,"you"],[67.8,68.05,"have"],[68.062,68.363,"one,"],[68.662,68.975,"holding"],[68.988,69.15,"her"],[69.162,69.3,"from"],[69.312,69.6,"about"],[69.613,70.663,"25"],[70.912,71.088,"yards,"],[71.1,71.175,"out"],[71.82,71.82,"in"],[71.188,71.25,"the"],[71.263,72.0,"north-east."],[72.863,73.038,"The"],[73.05,73.538,"warlock"],[73.55,73.8,"wears"],[73.812,74.025,"all"],[74.037,74.15,"the"],[74.162,74.588,"Arcane"],[74.6,75.138,"resistance"],[75.15,75.362,"gear"],[75.375,75.475,"they"],[75.488,75.85,"have,"],[76.088,76.45,"specs"],[76.463,76.65,"into"],[76.662,76.925,"Soul"],[76.938,77.288,"Link,"],[77.562,77.825,"keeps"],[77.838,77.963,"the"],[77.975,78.5,"Felhunter"],[78.513,78.8,"out,"],[79.05,79.175,"and"],[79.188,79.5,"drinks"],[79.513,79.575,"a"],[79.588,79.95,"Magic"],[79.963,80.487,"Resistance"],[80.5,81.025,"Potion."],[81.9,82.275,"Soul"],[82.287,82.537,"Link"],[82.55,82.875,"sends"],[82.888,83.125,"part"],[83.138,83.225,"of"],[85.234,85.234,"every"],[83.238,83.488,"hit"],[83.5,83.688,"to"],[83.7,83.775,"the"],[83.787,83.888,"Felhunter,"],[83.9,84.55,"so"],[84.825,84.975,"heal"],[84.988,85.275,"the"],[85.287,85.388,"pet"],[85.4,85.65,"too."],[85.662,86.062,"From"],[86.938,87.175,"16"],[87.188,88.213,"seconds,"],[88.4,88.588,"then"],[88.6,88.838,"every"],[88.85,89.55,"23,"],[89.763,89.9,"she"],[89.912,90.325,"casts"],[90.338,91.013,"Starsurge,"],[91.2,91.25,"a"],[91.263,91.888,"3-second"],[91.9,92.338,"cast:"],[92.5,92.775,"about"],[92.787,94.025,"3,300"],[94.037,94.15,"on"],[94.162,94.225,"a"],[94.238,94.875,"warlock."],[95.738,96.013,"Heal"],[96.025,96.263,"through"],[96.275,96.6,"it."],[97.463,97.938,"Dispel"],[97.95,98.525,"Moonfire"],[98.648,98.648,"off"],[98.537,98.713,"her"],[98.725,98.838,"tank:"],[98.85,99.275,"the"],[99.525,99.638,"Felhunter's"],[99.65,100.25,"Devour"],[100.263,100.688,"Magic"],[100.7,101.113,"does"],[101.125,101.338,"it."],[101.35,101.65,"It"],[102.525,102.713,"leaves"],[102.725,103.0,"a"],[103.013,103.075,"3-yard"],[103.088,103.675,"purple"],[103.688,104.0,"circle"],[104.013,104.388,"on"],[104.4,104.5,"the"],[104.513,104.575,"ground:"],[104.588,104.963,"step"],[105.2,105.488,"out"],[105.5,105.675,"of"],[105.688,105.775,"it,"],[105.787,105.975,"or"],[106.225,106.363,"take"],[106.375,106.625,"more"],[106.638,106.875,"Arcane"],[106.888,107.325,"damage."],[107.338,107.925,"At"],[108.787,109.013,"46"],[109.025,110.062,"seconds,"],[110.275,110.463,"then"],[110.475,110.725,"every"],[112.061,112.061,"46,"],[110.738,111.5,"Mass"],[111.688,112.013,"Insect"],[112.025,112.513,"Swarm"],[112.525,112.863,"poisons"],[112.875,113.362,"5"],[113.375,113.662,"players,"],[113.675,114.175,"for"],[114.475,114.65,"about"],[114.662,114.912,"1,100"],[114.925,116.138,"every"],[116.15,116.4,"3"],[116.413,117.288,"seconds."],[118.15,118.425,"Cure"],[118.438,118.513,"it"],[118.525,118.638,"at"],[118.65,119.188,"once."]]},{"id":"treants","t0":120.402,"ph":[[120.502,121.552,"Force of Nature."],[122.415,124.052,"From 16 seconds,"],[124.064,127.24,"and about every 35 seconds after,"],[127.252,128.04,"Sendariel plants a seed:"],[128.052,130.714,"a green circle on the ground."],[130.727,132.777,"About 5 seconds later,"],[132.79,134.927,"Treants pour out of it."],[134.94,137.402,"The paladin drops Consecration on the circle,"],[137.415,140.19,"and picks every one up as it spawns."],[140.202,142.44,"Then he walks them round the south alcove,"],[142.452,143.202,"all fight,"],[143.214,145.727,"with Sendariel following."],[145.739,147.402,"Hunters keep Frost Trap under them,"],[147.415,149.739,"and the mage freezes them."],[149.752,150.577,"Don't kill them:"],[150.589,151.239,"more keep coming,"],[151.402,152.377,"and they pile up."],[153.239,154.077,"Let them loose,"],[154.239,155.852,"and they tear through the south group."]],"se":[[120.502,121.552,"Force of Nature."],[122.415,128.04,"From 16 seconds, and about every 35 seconds after, Sendariel plants a seed:"],[128.052,130.714,"a green circle on the ground."],[130.727,134.927,"About 5 seconds later, Treants pour out of it."],[134.94,140.19,"The paladin drops Consecration on the circle, and picks every one up as it spawns."],[140.202,145.727,"Then he walks them round the south alcove, all fight, with Sendariel following."],[145.739,149.739,"Hunters keep Frost Trap under them, and the mage freezes them."],[149.752,152.377,"Don't kill them: more keep coming, and they pile up."],[153.239,155.852,"Let them loose, and they tear through the south group."]],"w":[[120.502,120.889,"Force"],[120.902,120.977,"of"],[120.99,121.552,"Nature."],[122.415,122.652,"From"],[122.665,123.727,"16"],[123.915,124.052,"seconds,"],[124.064,124.365,"and"],[124.377,124.602,"about"],[124.615,125.615,"every"],[125.627,126.027,"35"],[126.314,126.889,"seconds"],[126.902,127.24,"after,"],[127.252,127.327,"Sendariel"],[127.34,127.727,"plants"],[125.916,125.916,"a"],[127.977,128.04,"seed:"],[128.052,128.364,"a"],[128.377,128.752,"green"],[128.764,128.877,"circle"],[128.889,128.952,"on"],[128.964,129.514,"the"],[130.377,130.714,"ground."],[130.727,131.452,"About"],[131.464,131.839,"5"],[132.027,132.514,"seconds"],[132.527,132.777,"later,"],[132.79,132.952,"Treants"],[132.964,133.052,"pour"],[133.065,133.377,"out"],[134.252,134.415,"of"],[134.427,134.927,"it."],[134.94,135.29,"The"],[135.302,136.052,"paladin"],[136.065,136.165,"drops"],[136.177,136.252,"Consecration"],[136.264,136.702,"on"],[136.915,137.027,"the"],[137.04,137.402,"circle,"],[137.415,137.69,"and"],[137.702,137.915,"picks"],[137.927,138.089,"every"],[138.102,138.214,"one"],[138.227,138.352,"up"],[138.364,139.04,"as"],[139.902,140.19,"it"],[138.127,138.127,"spawns."],[140.202,140.339,"Then"],[140.352,140.677,"he"],[140.69,140.864,"walks"],[140.877,141.152,"them"],[141.165,141.239,"round"],[141.252,141.54,"the"],[141.552,142.065,"south"],[142.252,142.44,"alcove,"],[142.452,142.827,"all"],[143.065,143.202,"fight,"],[143.214,143.79,"with"],[143.802,144.364,"Sendariel"],[145.239,145.727,"following."],[145.739,145.977,"Hunters"],[145.989,146.352,"keep"],[146.364,146.652,"Frost"],[146.665,146.852,"Trap"],[146.864,147.077,"under"],[147.315,147.402,"them,"],[147.415,147.502,"and"],[147.514,147.864,"the"],[147.877,148.264,"mage"],[148.277,148.565,"freezes"],[149.427,149.739,"them."],[149.752,149.977,"Don't"],[149.989,150.177,"kill"],[150.389,150.577,"them:"],[150.589,150.827,"more"],[149.55,149.55,"keep"],[150.839,151.239,"coming,"],[151.402,151.502,"and"],[151.514,151.627,"they"],[151.639,152.002,"pile"],[152.014,152.377,"up."],[153.239,153.514,"Let"],[153.527,153.677,"them"],[153.69,154.077,"loose,"],[154.239,154.377,"and"],[154.389,154.514,"they"],[154.527,154.827,"tear"],[154.839,155.002,"through"],[155.014,155.127,"the"],[155.139,155.415,"south"],[155.427,155.852,"group."]]},{"id":"hurricane","t0":157.064,"ph":[[157.164,157.927,"Hurricane."],[158.776,160.451,"At 33 seconds,"],[160.464,162.276,"then every 49,"],[162.289,164.239,"Sendariel drops a Hurricane on players near him:"],[164.514,167.276,"about 1,050 every 3 seconds,"],[167.289,169.139,"and a 25% slow,"],[169.151,171.076,"for 30 seconds."],[171.089,172.064,"In the south,"],[172.076,174.114,"walk out of it at once."],[174.126,175.714,"The north group is out of its reach,"],[175.914,177.526,"so the raid never moves for it."]],"se":[[157.164,157.927,"Hurricane."],[158.776,171.076,"At 33 seconds, then every 49, Sendariel drops a Hurricane on players near him: about 1,050 every 3 seconds, and a 25% slow, for 30 seconds."],[171.089,174.114,"In the south, walk out of it at once."],[174.126,177.526,"The north group is out of its reach, so the raid never moves for it."]],"w":[[157.164,157.927,"Hurricane."],[158.776,159.001,"At"],[159.014,160.039,"33"],[160.251,160.451,"seconds,"],[160.464,160.714,"then"],[160.726,161.401,"every"],[161.651,162.276,"49,"],[162.289,162.601,"Sendariel"],[160.274,160.274,"drops"],[162.614,162.677,"a"],[162.689,163.226,"Hurricane"],[163.239,163.364,"on"],[163.376,163.776,"players"],[163.789,164.001,"near"],[164.014,164.239,"him:"],[164.514,164.764,"about"],[164.776,165.802,"1,050"],[165.814,166.076,"every"],[166.089,166.889,"3"],[167.139,167.276,"seconds,"],[167.289,167.339,"and"],[167.351,168.351,"a"],[168.364,168.739,"25%"],[168.939,169.139,"slow,"],[169.151,170.052,"for"],[167.095,167.095,"30"],[170.914,171.076,"seconds."],[171.089,171.177,"In"],[171.189,171.614,"the"],[171.764,172.064,"south,"],[172.076,172.251,"walk"],[172.264,172.339,"out"],[172.351,172.439,"of"],[172.451,172.552,"it"],[172.564,173.076,"at"],[173.939,174.114,"once."],[174.126,174.389,"The"],[174.401,174.651,"north"],[174.664,174.814,"group"],[174.826,175.001,"is"],[175.014,175.089,"out"],[175.101,175.276,"of"],[173.915,173.915,"its"],[175.289,175.714,"reach,"],[175.914,176.026,"so"],[176.039,176.151,"the"],[176.164,176.439,"raid"],[176.451,176.714,"never"],[176.726,177.039,"moves"],[177.052,177.239,"for"],[177.251,177.526,"it."]]},{"id":"tranq","t0":178.75,"ph":[[178.85,179.787,"Tranquility."],[180.65,182.3,"At 21 seconds,"],[182.312,183.963,"then about every 22,"],[183.975,185.062,"Mave starts Tranquility,"],[185.25,187.05,"a 1.5-second cast."],[187.925,188.825,"Kick every one:"],[189.15,190.463,"her tank takes most of them,"],[190.713,192.412,"with rogues and shamans ready for the rest."],[192.425,197.062,"One that finishes heals all four for 18,000 every 2 seconds,"],[197.075,199.037,"for 10 seconds:"],[199.312,201.363,"about 350,000 back."]],"se":[[178.85,179.787,"Tranquility."],[180.65,187.05,"At 21 seconds, then about every 22, Mave starts Tranquility, a 1.5-second cast."],[187.925,192.412,"Kick every one: her tank takes most of them, with rogues and shamans ready for the rest."],[192.425,201.363,"One that finishes heals all four for 18,000 every 2 seconds, for 10 seconds: about 350,000 back."]],"w":[[178.85,179.787,"Tranquility."],[180.65,180.863,"At"],[180.875,181.95,"21"],[182.162,182.3,"seconds,"],[182.312,182.575,"then"],[182.588,182.812,"about"],[182.825,183.475,"every"],[183.738,183.963,"22,"],[182.519,182.519,"Mave"],[183.975,184.325,"starts"],[184.338,185.062,"Tranquility,"],[185.25,185.312,"a"],[185.325,186.5,"1.5-second"],[186.512,187.05,"cast."],[187.925,188.213,"Kick"],[188.225,188.475,"every"],[188.488,188.825,"one:"],[189.15,189.262,"her"],[189.275,189.588,"tank"],[189.6,189.875,"takes"],[189.887,190.175,"most"],[190.188,190.262,"of"],[190.275,190.463,"them,"],[189.585,189.585,"with"],[190.713,190.9,"rogues"],[190.912,191.287,"and"],[191.3,191.4,"shamans"],[191.412,191.912,"ready"],[191.925,192.162,"for"],[192.175,192.3,"the"],[192.312,192.412,"rest."],[192.425,192.912,"One"],[193.775,194.062,"that"],[194.075,194.225,"finishes"],[194.238,194.738,"heals"],[194.75,195.075,"all"],[195.088,195.287,"four"],[195.3,195.65,"for"],[195.662,195.887,"18,000"],[195.9,196.787,"every"],[197.594,197.594,"2"],[196.8,197.062,"seconds,"],[197.075,197.8,"for"],[198.037,198.238,"10"],[198.25,199.037,"seconds:"],[199.312,199.6,"about"],[199.613,200.925,"350,000"],[200.938,201.363,"back."]]},{"id":"baelin","t0":202.596,"ph":[[202.696,203.309,"Baelin."],[204.159,207.258,"He loops every 70 seconds."],[207.271,207.946,"First cat form,"],[208.108,209.696,"for 30 seconds:"],[209.971,210.209,"Rake,"],[210.284,212.059,"Rip and Ferocious Bite on his tank."],[212.921,213.896,"Then bear form,"],[214.071,215.659,"for 30 seconds:"],[215.671,217.521,"Maul every 6 seconds,"],[217.534,220.684,"about four times as hard as his normal swings."],[220.696,222.159,"Tank cooldowns go in bear form,"],[222.383,223.496,"or his tank dies."]],"se":[[202.696,203.309,"Baelin."],[204.159,207.258,"He loops every 70 seconds."],[207.271,212.059,"First cat form, for 30 seconds: Rake, Rip and Ferocious Bite on his tank."],[212.921,220.684,"Then bear form, for 30 seconds: Maul every 6 seconds, about four times as hard as his normal swings."],[220.696,223.496,"Tank cooldowns go in bear form, or his tank dies."]],"w":[[202.696,203.309,"Baelin."],[204.159,204.321,"He"],[204.334,204.684,"loops"],[204.696,204.971,"every"],[204.983,206.008,"70"],[206.883,207.258,"seconds."],[205.155,205.155,"First"],[207.271,207.534,"cat"],[207.546,207.946,"form,"],[208.108,208.309,"for"],[208.321,209.133,"30"],[209.383,209.696,"seconds:"],[209.971,210.209,"Rake,"],[210.284,210.371,"Rip"],[210.383,210.971,"and"],[210.983,211.271,"Ferocious"],[211.284,211.396,"Bite"],[211.409,211.571,"on"],[210.274,210.274,"his"],[211.584,212.059,"tank."],[212.921,213.221,"Then"],[213.233,213.471,"bear"],[213.483,213.896,"form,"],[214.071,214.233,"for"],[214.246,215.071,"30"],[215.334,215.659,"seconds:"],[215.671,215.921,"Maul"],[215.934,216.721,"every"],[216.983,217.271,"6"],[217.284,217.521,"seconds,"],[215.392,215.392,"about"],[217.534,217.909,"four"],[217.921,218.021,"times"],[218.034,218.309,"as"],[218.321,218.409,"hard"],[218.421,218.571,"as"],[218.584,218.921,"his"],[218.934,219.521,"normal"],[220.383,220.684,"swings."],[220.696,221.233,"Tank"],[221.246,221.409,"cooldowns"],[221.421,221.546,"go"],[220.51,220.51,"in"],[221.559,221.796,"bear"],[221.809,222.159,"form,"],[222.383,222.483,"or"],[222.496,222.659,"his"],[222.671,222.959,"tank"],[222.971,223.496,"dies."]]},{"id":"roar","t0":224.714,"ph":[[224.814,225.964,"Empowering Roar."],[226.839,228.026,"As bear form ends,"],[228.226,229.077,"Baelin roars:"],[229.264,229.901,"all four,"],[230.077,231.026,"and every Treant,"],[231.276,232.901,"deal 5% more damage,"],[233.101,234.489,"and it stacks for the rest of the fight."],[234.501,238.001,"Then Baelin is stunned for 10 seconds,"],[238.202,239.639,"and his tank gets a breather."]],"se":[[224.814,225.964,"Empowering Roar."],[226.839,234.489,"As bear form ends, Baelin roars: all four, and every Treant, deal 5% more damage, and it stacks for the rest of the fight."],[234.501,239.639,"Then Baelin is stunned for 10 seconds, and his tank gets a breather."]],"w":[[224.814,225.489,"Empowering"],[225.501,225.964,"Roar."],[226.839,227.077,"As"],[227.089,227.339,"bear"],[227.351,227.626,"form"],[227.639,228.026,"ends,"],[228.226,228.626,"Baelin"],[228.639,229.077,"roars:"],[229.264,229.476,"all"],[229.489,229.901,"four,"],[230.077,230.239,"and"],[230.251,230.514,"every"],[230.526,231.026,"Treant,"],[231.276,231.526,"deal"],[231.539,232.202,"5%"],[232.214,232.401,"more"],[232.414,232.901,"damage,"],[233.101,233.226,"and"],[233.239,233.339,"it"],[231.985,231.985,"stacks"],[233.351,233.839,"for"],[233.851,233.952,"the"],[233.964,234.052,"rest"],[234.064,234.327,"of"],[234.339,234.389,"the"],[234.401,234.489,"fight."],[234.501,234.964,"Then"],[235.827,236.139,"Baelin"],[236.151,236.577,"is"],[236.589,236.702,"stunned"],[236.714,237.039,"for"],[237.052,237.189,"10"],[237.202,238.001,"seconds,"],[238.202,238.314,"and"],[238.327,238.489,"his"],[238.501,238.839,"tank"],[238.851,239.064,"gets"],[239.077,239.139,"a"],[239.151,239.639,"breather."]]},{"id":"recap","t0":240.856,"ph":[[240.956,241.643,"The fight."],[242.506,243.618,"Sendariel south,"],[243.806,244.618,"with the paladin,"],[244.768,246.393,"his group and every Treant."],[247.256,248.594,"Baelin and Mave north,"],[248.806,249.906,"cleaved by the raid."],[250.768,253.319,"A warlock holds Starsong from the north-east."],[254.181,255.518,"Walk out of Hurricane."],[256.394,257.793,"Kick every Tranquility."],[258.668,260.431,"Tank cooldowns for bear form."],[261.293,262.506,"And cure the Swarm."]],"se":[[240.956,241.643,"The fight."],[242.506,246.393,"Sendariel south, with the paladin, his group and every Treant."],[247.256,249.906,"Baelin and Mave north, cleaved by the raid."],[250.768,253.319,"A warlock holds Starsong from the north-east."],[254.181,255.518,"Walk out of Hurricane."],[256.394,257.793,"Kick every Tranquility."],[258.668,260.431,"Tank cooldowns for bear form."],[261.293,262.506,"And cure the Swarm."]],"w":[[240.956,241.131,"The"],[241.143,241.643,"fight."],[242.506,243.194,"Sendariel"],[243.206,243.618,"south,"],[243.806,243.956,"with"],[243.969,244.056,"the"],[244.069,244.618,"paladin,"],[244.768,244.931,"his"],[244.944,245.268,"group"],[245.368,245.518,"and"],[245.531,245.768,"every"],[245.781,246.393,"Treant."],[247.256,247.768,"Baelin"],[247.781,247.906,"and"],[247.918,248.156,"Mave"],[248.168,248.594,"north,"],[248.806,249.168,"cleaved"],[249.181,249.331,"by"],[249.344,249.456,"the"],[249.469,249.906,"raid."],[250.768,250.918,"A"],[250.931,251.418,"warlock"],[251.431,251.719,"holds"],[251.731,252.306,"Starsong"],[252.319,252.469,"from"],[252.481,252.543,"the"],[252.556,253.319,"north-east."],[254.181,254.531,"Walk"],[254.543,254.706,"out"],[254.719,254.793,"of"],[254.806,255.518,"Hurricane."],[256.394,256.693,"Kick"],[256.706,256.956,"every"],[256.969,257.793,"Tranquility."],[258.668,258.969,"Tank"],[258.981,259.543,"cooldowns"],[259.556,259.693,"for"],[259.706,259.943,"bear"],[259.956,260.431,"form."],[261.293,261.506,"And"],[261.519,261.831,"cure"],[261.844,261.943,"the"],[261.956,262.506,"Swarm."]]}];
+const DUR=(OV&&OV.dur)||263.368;
+const TIPS=(OV&&OV.tips)||{"img/council/fon.jpg":{"n":"Force of Nature","rows":[["Instant",""]],"d":"Places a magical seed that blooms after 5 sec. Treants are created every 0.5 sec.","g":"His tank walks every Treant round the platform"},"img/council/fon-face.png":{"n":"Force of Nature","rows":[["Instant",""]],"d":"Places a magical seed that blooms after 5 sec. Treants are created every 0.5 sec.","g":"His tank walks every Treant round the platform"},"img/council/hurricane.jpg":{"n":"Hurricane","rows":[["3 sec cast","40 yd range"]],"d":"The caster calls down a hurricane that lasts for 30 sec that inflicts about 1,050 Nature damage every 3 sec to all enemies in the area and reduces their movement speed by 25%.","au":[{"lb":"Debuff","n":"Hurricane","d":"About 1,050 Nature damage inflicted every 3 sec.\n25% reduced movement speed."}],"g":"Walk out at once"},"img/council/hurricane-face.png":{"n":"Hurricane","rows":[["3 sec cast","40 yd range"]],"d":"The caster calls down a hurricane that lasts for 30 sec that inflicts about 1,050 Nature damage every 3 sec to all enemies in the area and reduces their movement speed by 25%.","au":[{"lb":"Debuff","n":"Hurricane","d":"About 1,050 Nature damage inflicted every 3 sec.\n25% reduced movement speed."}],"g":"Walk out at once"},"img/council/tranq.jpg":{"n":"Tranquility","rows":[["1.5 sec cast",""]],"d":"Heals all nearby allies for 18,000 every 2 sec over 10 sec.","au":[{"lb":"Buff","n":"Tranquility","d":"Heals nearby party members for 18,000 every 2 sec.","rm":"10 seconds remaining"}],"g":"Kick every one"},"img/council/tranq-face.png":{"n":"Tranquility","rows":[["1.5 sec cast",""]],"d":"Heals all nearby allies for 18,000 every 2 sec over 10 sec.","au":[{"lb":"Buff","n":"Tranquility","d":"Heals nearby party members for 18,000 every 2 sec.","rm":"10 seconds remaining"}],"g":"Kick every one"},"img/council/roar.jpg":{"n":"Empowering Roar","rows":[["Instant",""]],"d":"Increases nearby allies' damage by 5%.","g":"+5% each time; then a stun"},"img/council/roar-face.png":{"n":"Empowering Roar","rows":[["Instant",""]],"d":"Increases nearby allies' damage by 5%.","g":"+5% each time; then a stun"},"img/council/surge.jpg":{"n":"Starsurge","rows":[["3 sec cast","100 yd range"]],"d":"Deals about 3,400 Arcane damage to the current target.","g":"Behind the pillar, out of her sight"},"img/council/surge-face.png":{"n":"Starsurge","rows":[["3 sec cast","100 yd range"]],"d":"Deals about 3,400 Arcane damage to the current target.","g":"Behind the pillar, out of her sight"}};
 /* =====================================================================
-   Boss file: the Council of Thorns (Hyjal Summit, Rootspire).
-   Four druids share one health pool. They are pulled together on the west
-   platform; Baelin, Mave and Lady Starsong are dragged east, about 60 yards,
-   and the raid stands between them. Elder Sendariel stays west with his tank,
-   two healers and a hunter and a frost mage; his tank picks up every Treant
-   and walks them round the platform all fight.
+   Boss file: the Council of Thorns (Hyjal Summit, Rootspire), split north and south.
+   South: Elder Sendariel with a paladin tank, a healer and two hunters (or a
+   hunter and a frost mage); the paladin holds every Treant and walks them
+   round the south end with Sendariel following.
+   North: two tanks hold Baelin and Mave side by side; the raid cleaves both.
+   North-east: a warlock holds Lady Starsong from about 25 yards.
+   The two groups stay more than 40 yards apart, out of Hurricane's reach.
    Positions are yards from the middle of the room: [east, south].
    ===================================================================== */
 const IMG=n=>`img/council/${n}.jpg`;
@@ -4556,31 +4566,38 @@ const FACE=n=>`img/council/${n}-face.png`;
 const T=s=>`<span class="t">${s}</span>`;
 const pol=(deg,r,o=[0,0])=>[o[0]+r*Math.cos(deg*Math.PI/180), o[1]+r*Math.sin(deg*Math.PI/180)];
 const away=(from,to,d)=>{ const dx=to[0]-from[0], dz=to[1]-from[1], L=Math.hypot(dx,dz)||1; return [to[0]+dx/L*d, to[1]+dz/L*d]; };
-// pull spots (all four on the west platform) and where they are tanked
+// pull spots (all four on the west platform)
 const P0={baelin:[-28,2], mave:[-27,-9], star:[-28,16], send:[-23,3]};
-const PC=[40.8,22], PR=6.2;   // the stone pillar in the south-east corner (its octagon, in this frame)
-const SEC=[-26,3], BAp=[40,-4], MAp=[29,-11], STp=[41.55,13.43];
-const TBp=[42.5,-1.5], TMp=[27,-14], TSp=[37.25,14.39];   // both hug the pillar's north-west side
+// north: Baelin and Mave side by side, their tanks on the north side of them
+const BAn=[-36,-31], MAn=[-29,-33], TBn=[-37.5,-36.5], TMn=[-28.5,-38.5];
+// south: Sendariel's loop
+const SEC=[-28.5,35.5];   // the mouth of the south alcove, just north of the fallen tree
+// north-east: the warlock, and Starsong about 25 yards from them
+const TSn=[-10,-21], STn=[-13,3];   // the warlock stands west of the north-east pillar, in sight of the north healers
 const DRU=['baelin','mave','star','send'];
-const MEL=['m1','m2','m3','m4','m5'], RNG=['r1','r2','r3','r4'], HEAL=['h1','h2','h3'], WEST=['h4','h5','w1','w2'];
-const TANKS=['tb','tm','ts','tw'];
-const ALL=TANKS.concat(MEL,RNG,HEAL,WEST);
+const MEL=['m1','m2','m3','m4','m5'], RNG=['r1','r2','r3','r4'], HEAL=['h1','h2'], SOUTHG=['h3','h4','w1','w2'];
+const TANKS=['tb','tm','tw'];
+const ALL=TANKS.concat(['ts'],MEL,RNG,HEAL,SOUTHG);
 const TRS=['tr1','tr2','tr3','tr4','tr5','tr6','tr7','tr8','tr9','tr10'];
 // melee stand behind the druid they hit (the side away from its tank)
 const behind=(boss,tank,d,deg)=>{ const b=away(tank,boss,d), a=Math.atan2(b[1]-boss[1],b[0]-boss[0])*180/Math.PI+deg; return pol(a,d,boss); };
-const EAST={tb:TBp, tm:TMp, ts:TSp,
-  m1:behind(BAp,TBp,3,-35), m2:behind(BAp,TBp,3.2,10), m3:behind(BAp,TBp,3.4,50), m4:behind(MAp,TMp,3,0), m5:behind(STp,TSp,3,0),
-  r1:[31,1], r2:[28,6], r3:[34,10], r4:[26,-2], h1:[30,9], h2:[33,5], h3:[27,3]};
-const WSPOT={h4:[-6,6], h5:[-8,-8], w1:[-9,11], w2:[-12,-10]};
+const NORTH={tb:TBn, tm:TMn,
+  m1:behind(BAn,TBn,3,-40), m2:behind(BAn,TBn,3.2,10), m3:[-32.5,-27.6], m4:behind(MAn,TMn,3,-10), m5:behind(MAn,TMn,3.2,40),
+  r1:[-20,-32], r2:[-16,-26], r3:[-21,-28], r4:[-15,-36], h1:[-25,-28], h2:[-19,-38]};
+// south: two healers and two hunters spread out, well off the kite, so Hurricane lands away from the Treants
+const SOUTH={h3:[-42,25], h4:[-20,22], w1:[-46,38], w2:[-13,33]};
+const SGC=[-30,32], SGR=18;   // the south group's area
+const NC=[-26,-31];   // middle of the north group
 const ENTRY=Object.fromEntries(ALL.map((id,i)=>[id,[-4+(i%5)*2.6, -5+Math.floor(i/5)*2.8+(i%2)*0.8]]));
-const LAYOUT=Object.assign({}, EAST, WSPOT);
-// the kite: Sendariel's tank walks a loop round the platform, Sendariel and the Treants trail behind
-const KR=11, KW=0.4, PH0=0.9;
+const LAYOUT=Object.assign({ts:TSn}, NORTH, SOUTH);
+// the kite: the paladin walks a loop round the south end, Sendariel and the Treants trail behind
+const KR=6, KW=0.6, PH0=0.9;
 const kp=(phi,r=KR)=>[SEC[0]+r*Math.cos(phi), SEC[1]+r*Math.sin(phi)];
-const TLAG=[0.55,0.75,0.95,1.15,1.35,1.55,0.65,0.85,1.05,1.25], TRAD=[-2.2,2.0,-0.6,2.4,-2.4,0.8,1.2,-1.6,2.6,-0.2];
+const TLAG=[0.55,0.75,0.95,1.15,1.35,1.55,0.65,0.85,1.05,1.25], TRAD=[-2.0,1.8,-0.6,2.2,-2.2,0.8,1.2,-1.5,2.4,-0.2];
+
 const BOSS={
   name:'Council of Thorns',
-  D3:{dir:'3d/council/', bytes:540000, drape:true, walk:22, origin:[0,0], floor:0, markY:0.35, mk:116, R:58, base:-30, edgeTop:0x1f2b22,
+  D3:{dir:'3d/council/', bytes:620000, drape:true, walk:22, origin:[0,0], floor:0, markY:0.35, mk:170, R:84, base:-30, edgeTop:0x1f2b22,
     boss:{file:'sendariel.json', scale:1.8, h:4.2, r:1, turn:true},
     add:{file:'treant2.json', scale:1.2, h:4, r:1.4},
     models:{
@@ -4589,35 +4606,36 @@ const BOSS={
       star:{file:'starsong.json', scale:1.8, h:4.2, r:1, turn:true},
       send:{file:'sendariel.json', scale:1.8, h:4.2, r:1, turn:true}}},
   actors:DRU.map(id=>({id, model:id, kind:'boss'})).concat(TRS.map(id=>({id, model:'add', kind:'add'}))),
-  raid:Object.fromEntries(ALL.map(id=>[id, TANKS.includes(id)?'tank':{m:'melee',h:'healer',r:'ranged',w:'ranged'}[id[0]]])),
-  tankNo:{tb:1, tm:2, ts:3, tw:4},
-  weather:{kind:'motes', color:0xa8e6b0, base:0.12, rise:true, speed:0.2, center:'h3'},
+  raid:Object.fromEntries(ALL.map(id=>[id, TANKS.includes(id)?'tank':id==='ts'?'ranged':{m:'melee',h:'healer',r:'ranged',w:'ranged'}[id[0]]])),
+  tankNo:{tb:1, tm:2, tw:3},
+  weather:{kind:'motes', color:0xa8e6b0, base:0.12, rise:true, speed:0.2, center:'h1'},
   fx:{spike:0x8fd88a, spikeGlow:0x1f4a2a},
   formations:{ENTRY, LAYOUT},
-  steps:(OV&&OV.steps)||[
+    steps:(OV&&OV.steps)||[
    {id:'intro', t:'Council of Thorns', sub:'Hyjal Summit, Rootspire', img:FACE('sendariel'), rnd:1, short:'Four druids, one health pool',
     li:[`<b>Baelin</b>, <b>Mave</b>, <b>Lady Starsong</b> and <b>Elder Sendariel</b>`, `One shared health pool: damage on any of them counts`, `Each one needs its own tank`]},
-   {id:'pos', t:'Positions', sub:'The pull', img:'img/role-tank.png', short:'Sendariel west, the rest east',
-    li:[`Four tanks, one per druid`, `<b>Sendariel</b> stays on the <b>west platform</b>, with his tank, ${T('2')} healers and ${T('1–2')} hunters or frost mages`, `Baelin, Mave and Starsong are dragged <b>east</b>, about ${T('60 yd')} away; the raid stands between them`]},
-   {id:'treants', t:'Force of Nature', sub:'From 0:16, every ~35 s', img:IMG('fon'), short:'His tank walks every Treant round the platform', c:'#cdaa72',
-    li:[`Sendariel brings out a pack of <b>Treants</b>`, `His tank picks them all up and <b>keeps walking</b> them round the platform; <b>Frost Trap</b> and <b>Frost Nova</b> slow them`, `Never kill them: more keep coming, and they pile up`]},
-   {id:'hurricane', t:'Hurricane', sub:'From 0:33, every 49 s', img:IMG('hurricane'), short:'Walk out at once', c:'#cdeccf',
-    li:[`A storm on players near Sendariel: ${T('~1,050')} every ${T('3 s')}, ${T('25%')} slow, ${T('30 s')}`, `<b>Walk out at once</b>`, `The raid stays far east, out of its way`]},
+   {id:'pos', t:'Positions', sub:'North and south', img:'img/role-tank.png', short:'Sendariel south, Baelin and Mave north',
+    li:[`<b>South:</b> Sendariel, a paladin tank, two healers, and two hunters or a hunter and a frost mage`, `Healers and hunters spread out, away from the paladin, so Hurricane stays off the kite`, `<b>North:</b> two tanks and two healers; Baelin and Mave side by side, the raid cleaves both`, `<b>North-east:</b> a warlock holds Starsong from range`, `Keep the groups more than ${T('40 yd')} apart`]},
+   {id:'starsong', t:'Lady Starsong', sub:'Starsurge every 23 s', img:FACE('starsong'), rnd:1, short:'Out of her aura; a warlock from range', c:'#c9e07a',
+    li:[`Her <b>aura</b>: within ${T('20 yd')}, ${T('75%')} less Arcane and Nature resistance; <b>stay out of it</b>`, `A <b>warlock</b> tank, about ${T('25 yd')} from her: all the <b>Arcane resistance gear</b> they have, <b>Soul Link</b>, Felhunter out, and a <b>Magic Resistance Potion</b>`, `<b>Heal the Felhunter</b> too: Soul Link sends part of every hit to it`, `<b>Starsurge</b> (${T('3 s')} cast, from ${T('0:16')}): ${T('~3,300')} on a warlock; heal through it`, `<b>Dispel Moonfire</b> (the Felhunter's Devour Magic does it); its ${T('3 yd')} purple circle: <b>step out</b>`, `<b>Mass Insect Swarm</b> from ${T('0:46')}, every ${T('46 s')}: ${T('5')} players, ${T('~1,100')} every ${T('3 s')}; <b>cure it at once</b>`]},
+   {id:'treants', t:'Force of Nature', sub:'From 0:16, every ~35 s', img:IMG('fon'), short:'Consecration on the seed; walk them round', c:'#cdaa72',
+    li:[`A seed: a <b>green circle</b> on the ground; the <b>Treants</b> pour out about ${T('5 s')} later`, `The paladin drops <b>Consecration</b> on the circle and picks each one up as it spawns, then walks them round, just north of the fallen tree`, `<b>Frost Trap</b> (${T('10 yd')}) under them; the mage freezes them; never kill them`]},
+   {id:'hurricane', t:'Hurricane', sub:'From 0:33, every 49 s', img:IMG('hurricane'), short:'South group: walk out at once', c:'#cdeccf',
+    li:[`A storm on players near Sendariel: ${T('~1,050')} every ${T('3 s')}, ${T('25%')} slow, ${T('30 s')}`, `The south group stands spread out and <b>walks out at once</b>`, `The north group is out of its reach`]},
    {id:'tranq', t:'Tranquility', sub:'From 0:21, about every 22 s', img:IMG('tranq'), short:'Kick every one', c:'#9fd86b',
     li:[`Mave's <b>Tranquility</b>: a ${T('1.5 s')} cast`, `<b>Kick every one</b>: her tank, with rogues and shamans ready`, `One that finishes heals all four ${T('18,000')} every ${T('2 s')} for ${T('10 s')}: about ${T('350,000')}`]},
    {id:'baelin', t:'Baelin', sub:'A 70 s loop', img:FACE('baelin'), rnd:1, short:'Cooldowns for bear form', c:'#ffcf7a',
     li:[`<b>Cat form</b> ${T('30 s')}: Rake, Rip and Ferocious Bite on his tank`, `<b>Bear form</b> ${T('30 s')}: <b>Maul</b> every ${T('6 s')}, about four times his normal swing`, `Tank cooldowns go in bear form`]},
    {id:'roar', t:'Empowering Roar', sub:'At the end of bear form', img:IMG('roar'), short:'+5% each time; then a stun', c:'#ff8a5c',
     li:[`All four, and every Treant, deal ${T('5%')} more`, `It <b>stacks</b> for the rest of the fight`, `Then Baelin is <b>stunned</b> for ${T('10 s')}`]},
-   {id:'starsong', t:'Lady Starsong', sub:'Mass Insect Swarm from 0:47, every 47 s', img:FACE('starsong'), rnd:1, short:'Starsurge: behind the pillar; out of the circle; cure', c:'#c9e07a',
-    li:[`Tanked in melee beside the <b>south-east pillar</b>`, `<b>Starsurge</b> (${T('3 s')} cast): the tank steps <b>around the pillar</b>, out of her sight, so it fails`, `<b>Dispel Moonfire</b>; its ${T('3 yd')} purple circle: the tank <b>steps out</b>`, `<b>Mass Insect Swarm</b> on ${T('5')}, ${T('~1,100')} every ${T('3 s')}: <b>cure it at once</b>`]},
-   {id:'recap', t:'Fight Summary', sub:'Summary', img:FACE('sendariel'), rnd:1, short:'West, out, kick, cooldowns, cure',
-    li:[`Sendariel west with his tank, his healers and every Treant`, `Walk out of Hurricane; kick every Tranquility`, `Tank cooldowns for bear form; cure the Swarm`]}
+   {id:'recap', t:'Fight Summary', sub:'Summary', img:FACE('sendariel'), rnd:1, short:'South, north, warlock, out, kick, cure',
+    li:[`Sendariel south with the paladin, his group and every Treant`, `Baelin and Mave north, cleaved; a warlock on Starsong`, `Walk out of Hurricane; kick every Tranquility; cure the Swarm`]}
   ],
-  cards:[
+  cards:(OV&&OV.cards)||[
     {id:'hp', type:'meter', title:'Council of Thorns', max:100, marks:[], valueLabel:'Health, all four', value:t=>HPF(t), label:(t,v)=>Math.round(v)+'%'},
     {id:'trn', type:'meter', title:'Treants up', max:30, marks:[], valueLabel:'Treants', value:t=>TRF(t), label:(t,v)=>Math.round(v)},
     {id:'loop', type:'timeline', title:"Baelin's loop, every 70 s", max:70, bars:[[0,30,'Cat form','#ffcf7a'],[30,30,'Bear form','#c9a77a'],[60,10,'Stunned','#9fd8ff']], ticks:[[0,'0:06'],[30,'0:36'],[56,'Roar'],[70,'1:16']]},
+    {id:'talents', type:'link', title:'Warlock talents', icon:'img/council/soul-link.png', head:'Soul Link Demonology', text:'2 / 31 / 18: Soul Link, Master Demonologist and Demonic Pact, with the Felhunter out.', paste:'Wowhead talent calculator', button:'Copy link to talents', small:'Opens Wowhead', copied:'Link copied', href:'https://www.wowhead.com/forever/talent-calc/warlock/vgakgd2-0053203201221001351-005500503_t0'},
     {id:'roar', type:'meter', title:'Empowering Roar', max:20, marks:[[5,'1'],[10,'2'],[15,'3'],[20,'4']], valueLabel:'More damage', value:t=>RRF(t), label:(t,v)=>'+'+Math.round(v)+'%'}
   ]
 };
@@ -4631,16 +4649,13 @@ function choreo(){
   const bv=(id,t,a,d=0.5)=>{ show(id,t,VA[id]??0); show(id,t+d,a); VA[id]=a; };
   const rise=(id,t)=>{ bv(id,t,1,0.4); anim(id,'rise',t,1.2); burst(t+0.1,id,0xcdaa72,1.2,2); };
   const heal=(t,a,b,col)=>{ const p=posOf(a,t), q=posOf(b,t); arrow(toward(p,q,1.3),toward(q,p,1.8),col||'#8fe3a8',1,{w:0.26,dash:0.8,head:1.0}); };
-  const shoot=(t,a,b,col,al)=>{ const p=posOf(a,t), q=typeof b==='string'?posOf(b,t):b; arrow(toward(p,q,1.4),toward(q,p,2.4),col,al,{w:0.24,dash:0.8,head:1.0}); };
-  // the east end sits 8 to 15 yards higher than the platform: aim the camera at the raised floor
-  const camH=(t,d,az,el,zoom,tx,tz,h)=>{ const k=h/Math.tan(el*Math.PI/180), a=az*Math.PI/180; cam(t,d,az,el,zoom,tx-Math.sin(a)*k,tz-Math.cos(a)*k); };
   const taunt=(t,a,b,t0,col='#ffd27a')=>{ const p=posOf(a,t), q=posOf(b,t); arrow(toward(p,q,1.2),toward(q,p,2.4),col,env(t,t0,t0+1.3,0.1,0.4),{w:0.5,head:1.4,prog:clamp((t-t0)/0.3)}); };
 
   /* ---- the kite, laid down once for the whole guide ---- */
-  const TS1=P('treants',3)+0.2, TP=P('treants',4)+0.2, TK=P('treants',5), TS2=P('treants',11)+0.1;
-  const TL=P('treants',13), TLE=E('treants');
+  const TS1=P('treants',6)+0.1, TP=P('treants',8)+0.2, TK=P('treants',9), TS2=P('treants',15)+0.1;
+  const TL=P('treants',17), TLE=E('treants');
   const phi=t=>PH0+KW*(t-TK);
-  const tankK=t=>kp(phi(t)), sendK=t=>kp(phi(t)-0.24,KR-1.6), trK=j=>t=>kp(phi(t)-TLAG[j],KR+TRAD[j]);
+  const tankK=t=>kp(phi(t)), sendK=t=>kp(phi(t)-0.26,KR-1.6), trK=j=>t=>kp(phi(t)-TLAG[j],KR+TRAD[j]);
   const SP=kp(PH0+0.5), SP2=kp(PH0+2.9);
 
   /* ---- starting state ---- */
@@ -4660,141 +4675,245 @@ function choreo(){
   DRU.forEach((id,i)=>{ const tt=P('intro',4)+0.25+i*0.4; hit(tt,id,'#ffffff',1); });
 
   /* ---------------- 2. Positions ---------------- */
-  const s1=S('pos'), FT=P('pos',1), WS=P('pos',2), WT=P('pos',3), WH=P('pos',4), WR=P('pos',5), EG=P('pos',6), YD=P('pos',7), NM=P('pos',8), RD=P('pos',10);
+  const s1=S('pos'), SPL=P('pos',1), SO=P('pos',3), SS=P('pos',4), SPAL=P('pos',5), SHE=P('pos',6), SHU=P('pos',7), SPR=P('pos',9), AWY=P('pos',10), KCL=P('pos',11),
+        NO=P('pos',12), NT=P('pos',13), CLV=P('pos',14), WL=P('pos',15), NE=P('pos',16), RNGE=P('pos',17), GAP=P('pos',18), ONLY=P('pos',19);
   ALL.forEach(id=>{ show(id,s1+0.05,0); show(id,s1+0.9,1); });
-  cam(s1-0.3,2.6,0,52,26,-12,3);
-  // four tanks, one to each druid
-  [['tb','baelin'],['tm','mave'],['ts','star'],['tw','send']].forEach(([tk,dr],i)=>{ go(tk,FT-0.3+i*0.15,FT+1.6+i*0.15,pol(i===3?0:0,3.2,P0[dr])); face(dr,FT+0.6+i*0.15,tk); });
-  // Sendariel steps back onto the middle of the platform; his group takes its spots
-  go('send',WS,WS+1.6,SEC); go('tw',WS+0.1,WS+1.7,kp(PH0-0.4)); face('send',WS+0.2,'tw');
-  ['h4','h5'].forEach((id,i)=>go(id,WH-0.2+i*0.1,WH+1.8+i*0.1,WSPOT[id])); ['w1','w2'].forEach((id,i)=>go(id,WR-0.1+i*0.1,WR+1.9+i*0.1,WSPOT[id]));
-  // everyone else goes east; the three tanks drag Baelin, Mave and Starsong with them
-  cam(EG-0.4,3.2,0,56,40,8,3);
-  [['tb','baelin',BAp],['tm','mave',MAp],['ts','star',STp]].forEach(([tk,dr,to],i)=>{ go(tk,EG+i*0.15,EG+4.2+i*0.15,EAST[tk],[],{lin:true}); go(dr,EG+0.5+i*0.15,EG+4.6+i*0.15,to,[],{lin:true}); face(dr,EG+4.8+i*0.15,tk); });
-  MEL.concat(RNG,HEAL).forEach((id,i)=>go(id,EG+0.2+i*0.05,EG+4.4+i*0.05,EAST[id],[],{lin:true}));
-  lab(FT+0.2,WS,'Four tanks',[-20,4],0,-40,'#b9d8ff');
-  lab(WS+0.3,WT,'Sendariel stays on the west platform','send',0,-12,'#cdaa72');
-  lab(WT+0.1,WH,'His tank','tw',0,-34,'#b9d8ff');
-  lab(WH+0.1,WR,'Two healers','h4',0,-34,'#8fe3a8');
-  lab(WR+0.1,EG,'A hunter and a frost mage','w1',0,-34,'#dcc8ff');
-  lab(YD+0.1,NM,'About 60 yards',[4,-2],0,0,'#ffe1a6');
-  lab(NM+0.2,RD,'Baelin','baelin',0,-12,'#ffcf7a'); lab(NM+0.6,RD,'Mave','mave',0,-12,'#9fd86b'); lab(NM+1.2,RD,'Starsong','star',0,-12,'#c9a4ff');
-  lab(RD+0.2,E('pos')+0.2,'The raid, in the middle of them',[30,4],0,38,'#dcc8ff');
-  clockOn(s1+0.5,E('pos')); ck('pos',[[s1,0],[FT,0],[EG,4],[E('pos'),14]]);
+  cam(s1-0.3,2.6,0,70,57,-28,11);
+  // south: the paladin takes Sendariel down to the south end; the healer and the hunters follow
+  go('tw',SO-0.3,SO+0.9,pol(0,3.2,P0.send)); face('send',SO+0.3,'tw');
+  go('tw',SS+0.1,SS+4.4,kp(PH0-0.4),[[-27,16],[-29,34]]); go('send',SS+0.5,SS+4.8,kp(PH0-0.66,KR-1.6),[[-28,15],[-30,33]]); face('send',SS+4.8,'tw');
+  go('h4',SS+0.3,SS+4.0,SOUTH.h4,[[-16,14]]); go('h3',SS+0.4,SS+4.3,SOUTH.h3,[[-20,12]]);
+  go('w1',SS+0.5,SS+4.4,SOUTH.w1,[[-18,12],[-36,30]]); go('w2',SS+0.6,SS+4.0,SOUTH.w2,[[-14,18]]);
+  cam(SPR-0.4,2.2,0,66,32,-30,31);
+  // north: two tanks take Baelin and Mave up to the north side; the raid follows
+  cam(NO-0.5,2.6,0,68,40,-24,-10);
+  [['tb','baelin',BAn],['tm','mave',MAn]].forEach(([tk,dr,to],i)=>{ go(tk,NO-0.3+i*0.15,NO+0.9+i*0.15,pol(0,3.2,P0[dr])); face(dr,NO+0.4+i*0.15,tk);
+    go(tk,NT+i*0.15,NT+3.6+i*0.15,NORTH[tk],[],{lin:true}); go(dr,NT+0.5+i*0.15,NT+4.0+i*0.15,to,[],{lin:true}); face(dr,NT+4.2+i*0.15,tk); });
+  MEL.concat(RNG,HEAL).forEach((id,i)=>go(id,NT+0.3+i*0.05,NT+4.2+i*0.05,NORTH[id],[[-12,-14]]));
+  // north-east: the warlock walks out and Starsong follows to about 25 yards
+  cam(WL-0.4,2.4,0,68,42,-20,-10);
+  go('ts',WL,WL+2.4,TSn); go('star',WL+0.6,WL+3.0,STn); face('star',WL+3.0,'ts');
+  cam(GAP-0.4,2.6,0,70,57,-28,11);
+  lab(SPL+0.1,SO,'North and south',[-30,-4],0,0,'#ffe1a6');
+  lab(SS+0.1,SPAL,'Sendariel goes south','send',0,-12,'#cdaa72');
+  lab(SPAL+0.1,SHE,'A paladin tank','tw',0,-34,'#b9d8ff');
+  lab(SHE+0.1,SHU,'Two healers','h4',0,-34,'#8fe3a8'); lab(SHE+0.1,SHU,'Two healers','h3',0,-34,'#8fe3a8');
+  lab(SHU+0.1,SPR,'Two hunters, or a hunter and a frost mage','w1',0,-34,'#dcc8ff');
+  ['h3','h4','w1','w2'].forEach(id=>lab(SPR+0.1,KCL,'Spread out',id,0,-34,'#8fe3a8'));
+  lab(KCL+0.1,NO,'Hurricanes stay off the kite',SEC,0,44,'#8fe3a8');
+  lab(NT+0.3,CLV,'Two tanks: Baelin and Mave, side by side','tb',0,-34,'#b9d8ff');
+  lab(CLV+0.1,WL,'The raid cleaves both',NC,0,40,'#dcc8ff');
+  lab(WL+0.2,NE,'A warlock tank','ts',0,-34,'#c9a4ff');
+  lab(NE+0.1,RNGE,'Out to the north-east','ts',0,-34,'#c9a4ff');
+  lab(RNGE+0.1,GAP,'Holding her from range','star',0,-12,'#c9a4ff');
+  lab(GAP+0.1,ONLY,'More than 40 yards apart',[-29,4],0,0,'#ffe1a6');
+  lab(ONLY+0.1,E('pos')+0.2,'Hurricane: only the south group','tw',0,-34,'#8fe3a8');
+  clockOn(s1+0.5,E('pos')); ck('pos',[[s1,0],[SS,0],[NT,4],[E('pos'),14]]);
   draw(t=>{
-    const w=env(t,WS-0.1,EG+0.4,0.3,0.4); if(w>0) ring(SEC,16,'#cdaa72',w*0.8,{w:0.35,dash:1.2,sp:0.3,fill:0.04});
-    const d=env(t,EG,YD+0.6,0.3,0.4); if(d>0) [['tb',BAp],['tm',MAp],['ts',STp]].forEach(([tk,to],i)=>arrow(P0[['baelin','mave','star'][i]],to,'#ffe1a6',d*0.7,{w:0.4,dash:1.2,head:1.6,prog:clamp((t-EG)/1.4)}));
-    const y=env(t,YD-0.1,NM+0.4,0.2,0.4); if(y>0) arrow(toward(SEC,[30,3],3),toward([30,3],SEC,3),'#ffe1a6',y,{w:0.45,head:1.6,prog:clamp((t-YD)/0.8)});
-    const r=env(t,RD-0.1,E('pos')+0.3,0.3,0.4); if(r>0) ring([30,4],8,'#dcc8ff',r*0.8,{w:0.3,dash:1,sp:0.4,fill:0.05});
+    const sp=env(t,SPL-0.1,SO+0.6,0.3,0.4); if(sp>0){ arrow([-58,-4],[-6,-4],'#ffe1a6',sp,{w:0.5,dash:1.4,head:0}); ring(SGC,SGR,'#e0a040',sp,{w:0.55,dash:1.2,sp:0.3,fill:0.08}); ring(NC,14,'#a77cff',sp,{w:0.55,dash:1.2,sp:0.3,fill:0.08}); }
+    const so=env(t,SO,NO,0.3,0.4); if(so>0) ring(SGC,SGR,'#e0a040',so,{w:0.55,dash:1.2,sp:0.3,fill:0.08});
+    const spr=env(t,SPR,NO,0.25,0.4); if(spr>0) ['h3','h4','w1','w2'].forEach(id=>ring(posOf(id,t),2.2,'#8fe3a8',spr,{w:0.35,dash:0.6,sp:0.6}));
+    const kc=env(t,KCL,NO+0.2,0.25,0.4); if(kc>0) ring(SEC,KR+2,'#2fbf6a',kc,{w:0.55,fill:0.14});
+    const no=env(t,NO,WL,0.3,0.4); if(no>0) ring(NC,14,'#a77cff',no,{w:0.55,dash:1.2,sp:0.3,fill:0.08});
+    const cl=env(t,CLV,WL,0.2,0.3); if(cl>0) MEL.forEach(id=>{ const p=posOf(id,t); arrow(toward(p,BAn,0.8),toward(BAn,p,1.6),'#ffd27a',cl*0.5,{w:0.2,dash:0.5,head:0.8}); arrow(toward(p,MAn,0.8),toward(MAn,p,1.6),'#ffd27a',cl*0.5,{w:0.2,dash:0.5,head:0.8}); });
+    const wl=env(t,WL+2.6,GAP+0.2,0.3,0.4); if(wl>0){ const a=posOf('star',t), b=posOf('ts',t); arrow(toward(a,b,1.3),toward(b,a,1.3),'#c9a4ff',wl*0.85,{w:0.28,dash:0.7,head:0}); }
+    const g=env(t,GAP-0.1,E('pos')+0.3,0.3,0.4); if(g>0){ arrow(toward([-31,35],[-27,-26],1),toward([-27,-26],[-31,35],1),'#ffe1a6',g,{w:0.5,head:1.6,prog:clamp((t-GAP)/0.8)}); arrow(toward([-27,-26],[-31,35],1),toward([-31,35],[-27,-26],1),'#ffe1a6',g,{w:0.5,head:1.6,prog:clamp((t-GAP)/0.8)}); }
+    const o=env(t,ONLY,E('pos')+0.3,0.3,0.4); if(o>0) ring(SGC,SGR,'#2fbf6a',o,{w:0.55,dash:1,sp:0.5,fill:0.1});
   });
 
-  /* ---------------- 3. Force of Nature ---------------- */
-  const s2=S('treants'), FN=P('treants',1)+0.3, FTR=P('treants',8), FNV=P('treants',9), DK=P('treants',10), PILE=P('treants',12);
-  cam(s2-0.3,2.4,20,50,19,-24,4);
-  // Force of Nature: a seed, then the pack comes out
-  anim('send','throw',FN-0.6,0.9); proj(FN,FN+0.8,'send',SP,{r:0.35,col:'#cdaa72',arc:2,h0:2.4}); burst(FN+0.8,SP,0xcdaa72,1.2,2);
+  /* ---------------- 3. Lady Starsong ---------------- */
+  // She casts at her tank from where she stands. Her aura reaches 20 yards; the warlock holds her from about 25, out to the north-east.
+  const s7=S('starsong'), NOM=P('starsong',1), CASTS=P('starsong',2), AUR=P('starsong',3), STRIP=P('starsong',4), STAY=P('starsong',5), WLK=P('starsong',6),
+        YD25=P('starsong',7), NEA=P('starsong',8), GEAR=P('starsong',9), STACK=GEAR, SL=P('starsong',10), FHO=P('starsong',11), POT=P('starsong',12),
+        PET=P('starsong',13), PHL=P('starsong',14), SS0=P('starsong',17), SHIT=P('starsong',19)+0.3, HTI=P('starsong',20);
+  const MF0=P('starsong',21), DEV=P('starsong',22), CIRC=P('starsong',23), STEP=P('starsong',24), MORE=P('starsong',25), MIS=P('starsong',28)+0.1, TK3=P('starsong',29), CURE=P('starsong',30);
+  const DISP=Math.min(DEV+0.4,CIRC-0.2), SSE=Math.min(SS0+3,SHIT-0.6);
+  const WELL=TSn, OUTS=[-5,-24.5], AR=20;
+  const SWD=['r1','h1','m3','w2','h4'];
+  cam(s7-0.3,2.4,0,62,27,-12,-8);
+  // Arcane Wrath at the warlock, over and over
+  for(let tt=NOM;tt<SS0-0.4;tt+=1.55){ anim('star','throw',tt-0.3,0.7); proj(tt,tt+0.6,'star','ts',{r:0.22,col:'#c9a4ff',arc:0.6,h0:2.4}); hit(tt+0.6,'ts','#c9a4ff',0.7); }
+  face('star',NOM,'ts');
+  // green 'of Arcane Protection' gear pops out of the warlock, one piece at a time
+  [['Band of Arcane Protection'],['Ring of Arcane Protection'],['Pendant of Arcane Protection']].forEach(([nm],i)=>{
+    const tt=GEAR+0.35+i*0.7; flt(tt,'ts',nm,'g'); hit(tt,'ts','#1eff00',0.8); burst(tt,'ts',0x1eff00,0.8,1.2); });
+  // the talents: a card to copy the calculator link, from Soul Link to the end of the step
+  card('talents',SL-0.1,E('starsong')+0.2,{lo:1});
+  // Soul Link: a hit on the warlock, a share of it on the Felhunter
+  hit(PET+0.2,'ts','#c9a4ff',0.9); 
+  // the potion
+  hit(POT+0.2,'ts','#ff8ad8',1.2); flt(POT+0.25,'ts','Potion','y'); orb(POT+0.2,SS0,'ts',{col:'#ff8ad8',r:1.5,op:0.35});
+  // Starsurge: a 3-second cast, then the hit
+  cam(SS0-0.5,2.2,0,60,22,-11,-9);
+  anim('star','chan',SS0,SSE-SS0); channel(SS0,SSE,'Starsurge',IMG('surge'),3);
+  proj(SSE,SSE+0.5,'star','ts',{r:0.4,col:'#e0c8ff',arc:0.8,h0:2.6}); hit(SSE+0.5,'ts','#c9a4ff',1.6); flt(SSE+0.55,'ts','−3,300','r'); shake(SSE+0.5,0.1,0.3);
+  // Moonfire; the Felhunter dispels it; its circle; the warlock steps out
+  anim('star','throw',MF0-0.1,0.9); hit(MF0+0.5,'ts','#b48cff',1.3); orb(MF0+0.5,DISP,'ts',{col:'#b48cff',r:1.4,op:0.45});
+  hit(DISP,'ts','#8fe3a8',1.0); flt(DISP+0.05,'ts','Dispelled','g');
+  go('ts',STEP+0.1,STEP+1.1,OUTS); face('star',STEP+0.2,'ts');
+  go('ts',E('starsong')-0.4,E('starsong')+0.8,TSn);
+  // Mass Insect Swarm on five, north and south
+  cam(MIS-0.4,2.6,0,70,57,-28,11);
+  anim('star','throw',MIS-0.5,0.9);
+  SWD.forEach((id,i)=>{ proj(MIS,MIS+0.9+i*0.05,'star',id,{r:0.22,col:'#c9e07a',arc:1.4,h0:2.4}); hit(MIS+0.9+i*0.05,id,'#c9e07a',1); });
+  [TK3+0.2,TK3+1.4].forEach(tt=>['r1','m3','h4'].forEach((id,i)=>{ hit(tt+i*0.08,id,'#c9e07a',0.7); flt(tt+0.05+i*0.1,id,'−1,100','r'); }));
+  SWD.forEach((id,i)=>{ const tt=CURE+0.2+i*0.12; hit(tt,id,'#8fe3a8',0.9); if(i%2===0) flt(tt+0.05,id,'Cured','g'); });
+  ck('starsong',[[s7,44],[MIS,46.2],[TK3,49],[CURE,52]]); clockOn(MIS-0.4,E('starsong'));
+  lab(NOM+0.1,CASTS,"She doesn't melee",'star',0,-12,'#c9a4ff');
+  lab(CASTS+0.1,AUR,'She casts at her tank','ts',0,-34,'#c9a4ff');
+  lab(AUR+0.1,STRIP,'Her aura: 20 yards','star',0,-12,'#a77cff');
+  lab(STRIP+0.1,STAY,'75% less Arcane and Nature resistance',[-13,-17.5],0,0,'#ff9a90');
+  lab(STAY+0.1,WLK,'Stay out of it',[-13,-17.5],0,0,'#ffe1a6');
+  lab(WLK+0.1,YD25,'A warlock tank','ts',0,-34,'#c9a4ff');
+  lab(YD25+0.1,NEA,'About 25 yards',[-8.5,-9],0,0,'#ffe1a6');
+  lab(NEA+0.1,GEAR,'Out in the north-east','ts',0,-34,'#c9a4ff');
+  lab(GEAR+0.1,SL,'All the Arcane resistance gear they have','ts',0,-34,'#ffe1a6');
+  lab(SL+0.1,FHO,'Soul Link','ts',0,-34,'#d8c2ff');
+  lab(FHO+0.1,POT,'Felhunter out: less magic damage','ts',0,-34,'#d8c2ff');
+  lab(POT+0.1,PET,'And a Magic Resistance Potion','ts',0,-34,'#ff8ad8');
+  lab(PET+0.1,SS0,'Soul Link: the Felhunter takes part of every hit',[-4,-24],0,0,'#d8c2ff');
+  lab(PHL+0.1,SS0,'Heal the pet too',[-12,-14.5],0,0,'#8fe3a8');
+  cam(PET-0.4,2.0,0,64,25,-16,-21);
+  lab(SS0+0.1,SHIT,'Starsurge: a 3-second cast','star',0,-12,'#c9a4ff');
+  lab(SHIT,HTI,'About 3,300 on a warlock','ts',0,-34,'#ff9a90');
+  lab(HTI+0.1,MF0,'Heal through it','h2',0,-34,'#8fe3a8');
+  lab(MF0+0.2,DEV,'Moonfire: dispel it','ts',0,-34,'#8fe3a8');
+  lab(DEV+0.1,CIRC,"The Felhunter's Devour Magic",'ts',0,-34,'#8fe3a8');
+  lab(CIRC,STEP,'A 3-yard purple circle',WELL,0,34,'#d8c2ff');
+  lab(STEP,MORE,'Step out','ts',0,-34,'#ffe1a6');
+  lab(MORE,MIS-0.3,'Stand in it: more Arcane damage taken',WELL,0,34,'#ff9a90');
+  lab(MIS+0.2,CURE+0.4,'Mass Insect Swarm: 5 players','star',0,-12,'#c9e07a');
+  lab(TK3+0.2,CURE,'1,100 every 3 seconds','r2',0,-34,'#ff9a90');
+  lab(CURE+0.3,E('starsong')+0.2,'Cure it at once','h2',0,-34,'#8fe3a8');
+  const fhp=t=>{ const q=posOf('ts',t); return [q[0]-2.2,q[1]+1.8]; };
+  draw(t=>{
+    // her aura: bright while it is named, then faint for the rest of the step
+    const au=env(t,AUR-0.1,WLK+0.4,0.4,0.5), au2=env(t,WLK,MIS-0.4,0.4,0.4)*0.65, A=Math.max(au,au2);
+    if(A>0){ const c=posOf('star',t); ring(c,AR,'#a77cff',A*(0.8+0.2*Math.sin(t*3)),{w:0.55,dash:1.2,sp:0.25,fill:0.06}); }
+    const fh=env(t,s7+0.2,MIS-0.4,0.3,0.4); if(fh>0) ring(fhp(t),0.9,'#a77cff',fh,{w:0.3,fill:0.45});
+    const sl=Math.max(env(t,SL-0.1,FHO+1.2,0.2,0.3),env(t,PET-0.1,SS0,0.2,0.3)); if(sl>0){ const q=posOf('ts',t), f=fhp(t); arrow(toward(q,f,1.0),toward(f,q,1.0),'#a77cff',sl,{w:0.26,dash:0.4,head:0}); }
+    const rs=env(t,GEAR-0.1,SS0,0.3,0.3); if(rs>0){ const q=posOf('ts',t); ring(q,1.9,'#3fdc4a',rs*(0.6+0.3*Math.sin(t*5)),{w:0.26,dash:0.5,sp:0.8}); }
+    const d=env(t,YD25-0.1,NEA+0.6,0.3,0.4); if(d>0){ const a=posOf('star',t), b=posOf('ts',t); arrow(toward(a,b,1.3),toward(b,a,1.3),'#ffe1a6',d,{w:0.32,dash:0.8,head:1.1}); arrow(toward(b,a,1.3),toward(a,b,1.3),'#ffe1a6',d,{w:0.32,dash:0.8,head:1.1}); }
+    const ca=env(t,SS0,SSE+0.4,0.15,0.4); if(ca>0){ const sp=posOf('star',t), k=clamp((t-SS0)/(SSE-SS0)); ring(sp,2.1,'#3a2a5a',ca*0.5,{w:0.3}); if(k>0.01) ring(sp,2.1,'#c9a4ff',ca,{w:0.34,a0:-Math.PI/2,a1:-Math.PI/2+k*2*Math.PI,glow:0.3}); }
+    const hl=env(t,HTI-0.2,MF0,0.2,0.3); if(hl>0){ heal(t,'h2','ts'); heal(t,'h1','ts'); }
+    // Soul Link: part of each hit lands on the Felhunter, so the healers top it up too
+    const ph=env(t,PHL-0.2,SS0,0.2,0.3); if(ph>0){ const f=fhp(t); ['h1','h2'].forEach(id=>{ const p=posOf(id,t); arrow(toward(p,f,1.3),toward(f,p,1.1),'#8fe3a8',ph,{w:0.26,dash:0.8,head:1.0}); }); ring(f,1.4,'#8fe3a8',ph,{w:0.3}); }
+    const dp=env(t,DISP-0.6,DISP+0.5,0.2,0.3); if(dp>0){ const b=posOf('ts',t), a=fhp(t); arrow(a,toward(b,a,0.9),'#8fe3a8',dp,{w:0.32,head:0.9}); ring(a,1.3,'#8fe3a8',dp,{w:0.3}); }
+    const w=env(t,DISP,MIS+0.4,0.25,0.6); if(w>0){ const k=eout(clamp((t-DISP)/0.5)); patch(WELL,3*k,'#7a4fd8',0.55*w); ring(WELL,3*k,'#c9a4ff',w,{w:0.28}); }
+    const o=env(t,STEP,MORE+0.3,0.2,0.3); if(o>0) arrow(toward(WELL,OUTS,1.2),toward(OUTS,WELL,1.0),'#ffe1a6',o,{w:0.36,dash:0.9,head:1.3,prog:clamp((t-STEP)/0.6)});
+    const r=env(t,MORE-0.1,MIS-0.3,0.2,0.3); if(r>0) ring(WELL,3.4,'#ff655a',r*(0.6+0.4*Math.sin(t*7)),{w:0.3,dash:0.6,sp:0.5});
+    const p=env(t,MIS+0.9,CURE+0.4,0.2,0.3); if(p>0) SWD.forEach(id=>ring(posOf(id,t),1.5,'#c9e07a',p,{w:0.3,dash:0.4,sp:1}));
+    const c=env(t,CURE-0.1,E('starsong'),0.1,0.3); if(c>0){ heal(t,'h1','r1'); heal(t,'h2','m3'); heal(t,'h3','w2'); heal(t,'h4','h4'); }
+  });
+
+  /* ---------------- 4. Force of Nature ---------------- */
+  // A seed: a green circle on the ground; about 5 s later the Treants pour out of it. The paladin stands on it with Consecration down,
+  // so every Treant hits him as it spawns; then he walks them round the south alcove with Sendariel following.
+  const s2=S('treants'), FN=P('treants',3)+0.1, CIR=P('treants',4), LATER=P('treants',5), CONS=P('treants',7)+0.2,
+        FTR=P('treants',12), FNV=P('treants',13), DK=P('treants',14), PILE=P('treants',16);
+  const SEED=SP, TR_R=10, NOVA_R=10;
+  cam(s2-0.3,2.4,0,68,24,-29,32);
+  anim('send','throw',FN-0.4,0.9); proj(FN,FN+0.8,'send',SEED,{r:0.35,col:'#7fe07a',arc:2,h0:2.4}); burst(FN+0.8,SEED,0x7fe07a,1.2,2);
   channel(FN-0.2,FN+0.6,'Force of Nature',IMG('fon'),1);
-  TRS.slice(0,6).forEach((id,j)=>rise(id,TS1+j*0.12));
-  // his tank runs to them and picks every one up, then starts walking the loop
-  go('tw',TP-0.4,TP+0.8,kp(PH0));
-  TRS.slice(0,6).forEach((id,j)=>{ go(id,TP+0.2,TK,trK(j)(TK)); face(id,TP+0.2,'tw'); });
+  // the paladin goes and stands on the seed
+  go('tw',CIR+0.3,CIR+1.6,toward(SEED,kp(PH0-0.4),0.4));
+  TRS.slice(0,6).forEach((id,j)=>rise(id,TS1+j*0.4));
+  for(let tt=CONS+0.4;tt<TK;tt+=0.7) hit(tt,'tw','#cdaa72',0.6);
+  TRS.slice(0,6).forEach((id,j)=>{ const tt=Math.max(TS1+j*0.4+0.5,TP); hit(tt,id,'#ffd27a',0.9); go(id,tt,TK,trK(j)(TK)); face(id,TS1+j*0.4+0.3,'tw'); });
+  go('tw',TK-0.6,TK,tankK(TK));
   go('send',TP,TK,sendK(TK)); face('send',TP+0.2,'tw');
   path('tw',TK,DUR,tankK); path('send',TK,DUR,sendK);
-  // the second pack joins
   TRS.slice(6).forEach((id,j)=>{ rise(id,TS2+j*0.15); go(id,TS2+0.6+j*0.1,TS2+2.6+j*0.1,trK(6+j)(TS2+2.6+j*0.1)); face(id,TS2+0.6,'tw'); });
-  // let them loose (what-if): four break off and go for his group
-  const LOOSE=[['tr1','h4'],['tr2','h4'],['tr3','w1'],['tr4','h5']];
+  // let them loose (what-if): four break off and go for the south group
+  const LOOSE=[['tr1','h4'],['tr2','h4'],['tr3','w1'],['tr4','w2']];
   TRS.forEach((id,j)=>{
     const t0=j<6?TK:TS2+2.6+(j-6)*0.1;
-    if(j<4){ path(id,t0,TL,trK(j)); const v=LOOSE[j][1]; go(id,TL+0.1,TL+1.6,toward(WSPOT[v],posOf(id,TL),1.4)); face(id,TL+0.3,v); go(id,TLE+0.05,TLE+1.0,trK(j)(TLE+1.0),[],{lin:true}); path(id,TLE+1.0,DUR,trK(j)); }
+    if(j<4){ path(id,t0,TL,trK(j)); const v=LOOSE[j][1]; go(id,TL+0.1,TL+1.6,toward(SOUTH[v],posOf(id,TL),1.4)); face(id,TL+0.3,v); go(id,TLE+0.05,TLE+1.0,trK(j)(TLE+1.0),[],{lin:true}); path(id,TLE+1.0,DUR,trK(j)); }
     else path(id,t0,DUR,trK(j));
   });
-  [[TL+1.7,'h4','−550'],[TL+2.0,'w1','−550'],[TL+2.3,'h4','−600'],[TL+2.5,'h5','−550'],[TL+2.8,'h4','−600'],[TL+3.1,'w1','−550']].forEach(([tt,id,s],k)=>{ hit(tt,id,'#ff655a',1.2); if(k<4) flt(tt+0.05,id,s,'r'); });
+  [[TL+1.7,'h4','−550'],[TL+2.0,'w1','−550'],[TL+2.3,'h4','−600'],[TL+2.5,'w2','−550'],[TL+2.8,'h4','−600'],[TL+3.1,'w1','−550']].forEach(([tt,id,s],k)=>{ hit(tt,id,'#ff655a',1.2); if(k<4) flt(tt+0.05,id,s,'r'); });
   ['tr1','tr2','tr3','tr4'].forEach((id,k)=>{ for(let tt=TL+1.8+k*0.2;tt<TLE-0.3;tt+=1.1) anim(id,'lunge',tt-0.3,0.6); });
   flt(TLE-0.9,'h4','Dead','r'); show('h4',TLE-0.9,1); show('h4',TLE-0.5,0.25); show('h4',TLE+0.3,0.25); show('h4',TLE+0.8,1);
-  // the tank's threat: Consecration under him, and the pack on him
-  for(let tt=TP+1.2;tt<FTR;tt+=0.8) hit(tt,'tw','#cdaa72',0.6);
-  // Frost Trap ahead of the pack; Frost Nova from the mage
+  // Frost Trap (10 yards) ahead of the pack; the mage freezes them
   const TRAP=kp(phi(FTR+1.4)-0.9), NOVA=FNV+0.5;
-  go('w1',FTR-0.4,FTR+0.4,toward(WSPOT.w1,TRAP,3)); go('w1',FTR+1.6,FTR+2.6,WSPOT.w1);
-  anim('w1','throw',FTR-0.2,0.6);
-  go('w2',FNV-1.2,FNV+0.2,toward(WSPOT.w2,kp(phi(NOVA)-0.9),5));
-  go('w2',DK+0.6,DK+2.0,WSPOT.w2);
+  // the hunter walks in, drops the trap at his feet, and walks back out
+  go('w1',FTR-1.9,FTR+0.2,toward(TRAP,SOUTH.w1,1.2)); go('w1',FTR+0.9,FTR+2.6,SOUTH.w1);
+  anim('w1','throw',FTR+0.05,0.5);
+  go('w2',FNV-1.6,FNV+0.2,toward(kp(phi(NOVA)-0.9),SOUTH.w2,8));
+  go('w2',DK+0.6,DK+2.0,SOUTH.w2);
   ['tr2','tr4','tr5'].forEach((id,k)=>{ hit(FTR+1.2+k*0.3,id,'#7fd4ff',1); if(k<2) flt(FTR+1.25+k*0.3,id,'Slowed','w'); });
   TRS.slice(0,6).forEach((id,k)=>{ orb(NOVA+k*0.03,NOVA+2.2,id,{col:'#9fd8ff',r:1.8,op:0.45}); });
   flt(NOVA+0.1,'tr3','Frozen','w');
-  TRF=keyf([[0,0],[TS1,0],[TS1+0.8,6],[TS2,6],[TS2+0.8,10]]);
+  TRF=keyf([[0,0],[TS1,0],[TS1+2.4,6],[TS2,6],[TS2+0.8,10]]);
   card('trn',TS1-0.2,TL-0.2);
-  ck('treants',[[s2,14],[FN,15.8],[TS1,22],[TK,26],[FTR,40],[TS2,51],[PILE,57]]);
+  ck('treants',[[s2,14],[FN,15.8],[LATER,18],[TS1,21],[TK,26],[FTR,40],[TS2,51],[PILE,57]]);
   clockOn(s2,TL-0.2);
-  cam(TK-0.3,2.4,25,54,22,-22,4);
-  cam(PILE-0.2,2.2,25,54,24,-20,4);
-  cam(TL-0.2,1.8,25,54,22,-18,4);
-  lab(FN+0.2,TS1,'Force of Nature','send',0,-12,'#cdaa72');
-  lab(TS1+0.3,TP,'A pack of Treants',SP,0,30,'#cdaa72');
-  lab(TP+0.4,TK,'His tank picks every one up','tw',0,-34,'#b9d8ff');
-  lab(TK+0.2,P('treants',7),'Round the platform, all fight','tw',0,-34,'#ffe1a6');
-  lab(P('treants',7),FTR,'Sendariel follows','send',0,-12,'#cdaa72');
-  lab(FTR+0.2,FNV,'Frost Trap under them',TRAP,0,30,'#7fd4ff');
-  lab(FNV+0.2,DK,'Frost Nova','w2',0,-34,'#9fd8ff');
-  lab(DK+0.1,P('treants',11),"Don't kill them",[-26,3],0,0,'#ff9a90');
-  lab(P('treants',11)+0.1,PILE,'More keep coming',SP2,0,30,'#cdaa72');
-  lab(TL+0.2,TLE,'Loose, they tear through the raid','h4',0,-34,'#ff9a90');
+  cam(TK-0.3,2.4,10,68,26,-29,32);
+  cam(TL-0.2,1.8,10,66,26,-28,30);
+  lab(FN+0.2,CIR,'Force of Nature: a seed','send',0,-12,'#7fe07a');
+  lab(CIR+0.1,LATER,'A green circle on the ground',SEED,0,34,'#7fe07a');
+  lab(LATER+0.1,TS1,'About 5 seconds later',SEED,0,34,'#7fe07a');
+  lab(TS1+0.2,CONS,'Treants pour out of it',SEED,0,34,'#cdaa72');
+  lab(CONS,TP,'Consecration on the circle','tw',0,-34,'#ffd27a');
+  lab(TP+0.1,TK,'Every one picked up as it spawns','tw',0,-34,'#b9d8ff');
+  lab(TK+0.2,P('treants',11),'Round and round, all fight','tw',0,-34,'#ffe1a6');
+  lab(P('treants',11),FTR,'Sendariel follows','send',0,-12,'#cdaa72');
+  lab(FTR+0.2,FNV,'Frost Trap: everything within 10 yards slowed',TRAP,0,30,'#7fd4ff');
+  lab(FNV+0.2,DK,'The mage freezes them','w2',0,-34,'#9fd8ff');
+  lab(DK+0.1,P('treants',15),"Don't kill them",SEC,0,40,'#ff9a90');
+  lab(P('treants',15)+0.1,PILE,'More keep coming',SP2,0,30,'#cdaa72');
+  lab(TL+0.2,TLE,'Loose, they tear through the south group','h4',0,-34,'#ff9a90');
   draw(t=>{
-    const lp=env(t,TK-0.3,TL,0.4,0.4); if(lp>0){ ring(SEC,KR,'#ffe1a6',lp*0.55,{w:0.3,dash:1.4,sp:0.6}); const p=tankK(t), q=kp(phi(t)+0.5); arrow(p,q,'#ffe1a6',lp*0.8,{w:0.4,head:1.4}); }
-    const c=env(t,TP+0.8,TL,0.3,0.4); if(c>0) ring(posOf('tw',t),4,'#ffd27a',c*0.5,{w:0.25,fill:0.12});
-    const tp=env(t,FTR+0.4,DK+1.5,0.2,0.5); if(tp>0){ patch(TRAP,3.2*eout(clamp((t-FTR-0.4)/0.5)),'#7fd4ff',tp*0.85); ring(TRAP,3.4,'#bfe6ff',tp*0.7,{w:0.2,dash:0.5,sp:0.4}); }
-    const nv=t-NOVA; if(nv>=0&&nv<1.2){ wave(posOf('w2',t),1+eout(nv/0.6)*10,1.4,'#9fd8ff',(1-nv/1.2)*0.9,0.1); }
-    const k=env(t,DK-0.1,P('treants',11),0.2,0.3); if(k>0) TRS.slice(0,6).forEach(id=>ring(posOf(id,t),1.6,'#ff655a',k*0.8,{w:0.25,dash:0.4,sp:-0.5}));
-    const ls=env(t,TL+0.1,TLE,0.2,0.3); if(ls>0) LOOSE.forEach(([tr,v])=>{ const p=posOf(tr,t), q=WSPOT[v]; if(Math.hypot(p[0]-q[0],p[1]-q[1])>2.2) arrow(p,toward(p,q,Math.hypot(p[0]-q[0],p[1]-q[1])-1.6),'#ff655a',ls*0.9,{w:0.35,head:1.2}); });
+    // the seed's green circle until the Treants are out
+    const sd=env(t,CIR-0.2,TS1+2.6,0.3,0.6); if(sd>0){ patch(SEED,3.2,'#3fae4a',0.45*sd); ring(SEED,3.4,'#7fe07a',sd,{w:0.4,dash:0.6,sp:0.8}); }
+    const cd=env(t,LATER,TS1,0.2,0.2); if(cd>0){ const k=clamp((t-LATER)/Math.max(0.5,TS1-LATER)); ring(SEED,4.2,'#7fe07a',cd,{w:0.3,a0:-Math.PI/2,a1:-Math.PI/2+k*2*Math.PI}); }
+    // Consecration under the paladin on the circle
+    const cs=env(t,CONS,TK+0.8,0.25,0.5); if(cs>0){ patch(SEED,4.6*eout(clamp((t-CONS)/0.4)),'#ffcf5a',0.55*cs); ring(SEED,4.8,'#ffe1a6',cs*0.9,{w:0.3,dash:0.5,sp:0.5}); }
+    const lp=env(t,TK-0.3,TL,0.4,0.4); if(lp>0){ ring(SEC,KR,'#ffe1a6',lp*0.6,{w:0.35,dash:1.4,sp:0.6}); const p=tankK(t), q=kp(phi(t)+0.5); arrow(p,q,'#ffe1a6',lp*0.85,{w:0.4,head:1.4}); }
+    const c=env(t,TK,TL,0.3,0.4); if(c>0) ring(posOf('tw',t),4,'#ffd27a',c*0.5,{w:0.25,fill:0.12});
+    const tp=env(t,FTR+0.4,DK+1.5,0.2,0.5); if(tp>0){ patch(TRAP,TR_R*eout(clamp((t-FTR-0.4)/0.6)),'#7fd4ff',tp*0.6); ring(TRAP,TR_R+0.2,'#bfe6ff',tp*0.9,{w:0.35,dash:0.8,sp:0.3}); }
+    const nv=t-NOVA; if(nv>=0&&nv<1.2){ wave(posOf('w2',t),1+eout(nv/0.6)*NOVA_R,1.4,'#9fd8ff',(1-nv/1.2)*0.9,0.1); }
+    const k=env(t,DK-0.1,P('treants',15),0.2,0.3); if(k>0) TRS.slice(0,6).forEach(id=>ring(posOf(id,t),1.6,'#ff655a',k*0.8,{w:0.25,dash:0.4,sp:-0.5}));
+    const ls=env(t,TL+0.1,TLE,0.2,0.3); if(ls>0) LOOSE.forEach(([tr,v])=>{ const p=posOf(tr,t), q=SOUTH[v]; if(Math.hypot(p[0]-q[0],p[1]-q[1])>2.2) arrow(p,toward(p,q,Math.hypot(p[0]-q[0],p[1]-q[1])-1.6),'#ff655a',ls*0.9,{w:0.35,head:1.2}); });
   });
-  proj(FTR-0.2,FTR+0.4,'w1',TRAP,{r:0.25,col:'#7fd4ff',arc:1.6,h0:2});
+  proj(FTR+0.15,FTR+0.4,'w1',TRAP,{r:0.25,col:'#7fd4ff',arc:0.4,h0:1});
 
-  /* ---------------- 4. Hurricane ---------------- */
-  const s3=S('hurricane'), HC=P('hurricane',3), HL=HC+2.4, TICK=P('hurricane',4), SLW=P('hurricane',5), OUT=P('hurricane',7), GRP=P('hurricane',8), RAID=P('hurricane',9), CL=P('hurricane',12), HL2=P('hurricane',13)+0.2;
-  const HZ=WSPOT.h4.slice(), HR=8, CLZ=[-3,1];
-  cam(s3-0.3,2.4,15,55,20,-14,5);
+  /* ---------------- 5. Hurricane ---------------- */
+  const s3=S('hurricane'), HC=P('hurricane',3), HL=HC+2.4, TICK=P('hurricane',4), SLW=P('hurricane',5), SOU=P('hurricane',7), OUT=P('hurricane',8), NRT=P('hurricane',9), NEV=P('hurricane',10);
+  const HZ=[-19.5,22.5], HR=8, OUTH4=[-30,14];
+  cam(s3-0.3,2.4,10,64,26,-26,27);
   channel(HC,HL,'Hurricane',IMG('hurricane'),3); anim('send','chan',HC,HL-HC);
   shake(HL+0.05,0.15,0.4);
   const HT=[HL+0.1,TICK+1.2,SLW+0.9];
-  HT.forEach((tt,k)=>{ ['h4','w1'].forEach((id,j)=>{ hit(tt+j*0.05,id,'#cdeccf',1.2); if(k<3) flt(tt+0.05+j*0.1,id,'−1,050','r'); }); });
-  flt(SLW+0.2,'w1','25% slow','w');
-  go('h4',OUT+0.1,OUT+2.6,[3,5]); go('w1',OUT+0.2,OUT+2.8,[-12,18]);
-  flt(OUT+2.0,'h4','Out','g'); flt(OUT+2.3,'w1','Out','g');
-  cam(RAID-0.4,2.4,0,56,40,4,4);
-  // stand closer (what-if): four from the raid come within reach, and the next one lands on all of them
-  const CLOSE={r1:[-5,-1],r2:[-2,3],h1:[-1,-2],h2:[-4,4]};
-  Object.entries(CLOSE).forEach(([id,p],i)=>go(id,CL-0.2+i*0.08,CL+1.4+i*0.08,p));
-  cam(CL-0.2,1.8,10,54,22,-8,4);
-  Object.keys(CLOSE).concat(['h4']).forEach((id,i)=>{ hit(HL2+i*0.06,id,'#ff655a',1.4); if(i<4) flt(HL2+0.05+i*0.12,id,'−1,050','r'); });
-  Object.keys(CLOSE).forEach((id,i)=>go(id,E('hurricane')-0.4+i*0.05,E('hurricane')+1.4+i*0.05,EAST[id]));
-  go('h4',E('hurricane')-0.2,E('hurricane')+1.2,WSPOT.h4); go('w1',E('hurricane')-0.2,E('hurricane')+1.2,WSPOT.w1);
-  ck('hurricane',[[s3,30],[HC,30.3],[HL,33.3],[TICK,34],[OUT,40],[RAID,44]]); clockOn(s3,CL-0.2);
+  HT.forEach((tt,k)=>{ ['h4'].forEach((id,j)=>{ hit(tt+j*0.05,id,'#cdeccf',1.2); flt(tt+0.05+j*0.1,id,'−1,050','r'); }); });
+  flt(SLW+0.2,'h4','25% slow','w');
+  go('h4',OUT+0.1,OUT+2.4,OUTH4);
+  flt(OUT+2.0,'h4','Out','g');
+  cam(NRT-0.4,2.6,0,70,58,-28,11);
+  go('h4',E('hurricane')-0.4,E('hurricane')+1.2,SOUTH.h4);
+  ck('hurricane',[[s3,30],[HC,30.3],[HL,33.3],[TICK,34],[OUT,40],[NRT,44]]); clockOn(s3,E('hurricane'));
   lab(HC+0.2,HL,'3-second cast','send',0,-12,'#cdeccf');
-  lab(HL+0.2,TICK,'On players near him',HZ,0,40,'#cdeccf');
-  lab(TICK+0.2,SLW,'1,050 every 3 seconds','w1',0,-34,'#ff9a90');
-  lab(SLW+0.2,OUT,'25% slow, 30 seconds','h4',0,-34,'#cdeccf');
-  lab(OUT+0.2,GRP,'Walk out at once','h4',0,-34,'#8fe3a8');
-  lab(GRP+0.2,RAID,'His group takes it','w2',0,-34,'#cdaa72');
-  lab(RAID+0.3,CL,'The raid: far out of its way',[30,4],0,38,'#dcc8ff');
-  lab(HL2+0.3,E('hurricane')+0.2,'Closer, it catches several','r2',0,-34,'#ff9a90');
+  lab(HL+0.2,TICK,'On players near him',HZ,0,40,'#8fe3a8');
+  lab(TICK+0.2,SLW,'1,050 every 3 seconds','h4',0,-34,'#ff9a90');
+  lab(SLW+0.2,SOU,'25% slow, 30 seconds','h4',0,-34,'#8fe3a8');
+  lab(OUT+0.1,NRT,'Walk out at once','h4',0,-34,'#8fe3a8');
+  lab(NRT+0.2,NEV,'Its reach: 40 yards from Sendariel','send',0,-12,'#8fe3a8');
+  lab(NEV+0.1,E('hurricane')+0.2,'The raid never moves for it',NC,0,40,'#dcc8ff');
   draw(t=>{
-    const h=env(t,HL-0.1,CL-0.4,0.3,0.6); if(h>0){ vort(HZ,HR,'#cdeccf',h*0.65,2.6); ring(HZ,HR,'#e8fff0',h*0.8,{w:0.3,dash:0.8,sp:1.2,fill:0.06}); }
-    const h2=env(t,HL2-0.1,E('hurricane'),0.2,0.4); if(h2>0){ vort(CLZ,HR,'#ff9a90',h2*0.6,2.6); ring(CLZ,HR,'#ffcfc8',h2*0.8,{w:0.3,dash:0.8,sp:1.2,fill:0.06}); }
-    const o=env(t,OUT,GRP+0.4,0.2,0.3); if(o>0){ arrow(HZ,[3,5],'#8fe3a8',o*0.9,{w:0.35,head:1.2,prog:clamp((t-OUT)/0.8)}); arrow(WSPOT.w1,[-12,18],'#8fe3a8',o*0.9,{w:0.35,head:1.2,prog:clamp((t-OUT)/0.8)}); }
-    const r=env(t,RAID,CL,0.3,0.3); if(r>0){ ring([30,4],8,'#dcc8ff',r*0.8,{w:0.3,dash:1,sp:0.4,fill:0.05}); arrow(toward(SEC,[30,3],4),toward([30,3],SEC,9),'#dcc8ff',r*0.7,{w:0.35,dash:1.2,head:0}); }
+    const h=env(t,HL-0.1,NRT+0.6,0.3,0.6); if(h>0){ vort(HZ,HR,'#3ad17a',h*0.8,2.6); ring(HZ,HR,'#2fbf6a',h,{w:0.5,dash:0.8,sp:1.2,fill:0.12}); }
+    const o=env(t,OUT,NRT,0.2,0.3); if(o>0){ arrow(SOUTH.h4,OUTH4,'#8fe3a8',o*0.9,{w:0.35,head:1.2,prog:clamp((t-OUT)/0.8)}); }
+    const r=env(t,NRT-0.1,E('hurricane')+0.3,0.3,0.4); if(r>0){ ring(posOf('send',t),40,'#2fbf6a',r,{w:0.7,dash:1.6,sp:0.3,fill:0.05}); ring(NC,14,'#a77cff',r,{w:0.55,dash:1.2,sp:0.3,fill:0.08}); }
   });
 
-  /* ---------------- 5. Tranquility ---------------- */
+  /* ---------------- 6. Tranquility ---------------- */
   const s4=S('tranq'), TC=P('tranq',3), KICK=P('tranq',5)+0.1, MOST=P('tranq',6), REST=P('tranq',7), FIN=P('tranq',8), TEN=P('tranq',9), BACK=P('tranq',10);
-  camH(s4-0.3,2.4,15,50,17,29,-5,8);
+  cam(s4-0.3,2.4,15,54,17,-30,-33);
   channel(TC,KICK+0.15,'Tranquility',IMG('tranq'),1.5,{k1:0.8}); anim('mave','chan',TC,KICK+0.15-TC);
   hit(KICK+0.1,'mave','#ffffff',1.4); flt(KICK+0.15,'mave','Kicked','w'); burst(KICK+0.1,'mave',0xffffff,1.2,1.5);
-  // the second and third: a rogue and a shaman cover
   channel(REST-0.6,REST+0.4,'Tranquility',IMG('tranq'),1.5,{k1:0.6}); anim('mave','chan',REST-0.6,1.0);
   hit(REST+0.4,'mave','#ffffff',1.2); flt(REST+0.45,'m4','Kick','w');
   // what-if: one gets through and heals all four
-  cam(FIN-0.3,2.4,0,56,40,8,2);
+  cam(FIN-0.3,2.4,0,70,57,-28,11);
   channel(FIN-1.2,FIN+0.2,'Tranquility',IMG('tranq'),1.5); anim('mave','chan',FIN-1.2,BACK+1.4-FIN+1.2);
   channel(FIN+0.3,BACK+1.4,'Tranquility',IMG('tranq'),10);
   DRU.forEach((id,i)=>{ orb(FIN+0.3,BACK+1.4,id,{col:'#9fd86b',r:2.2,op:0.35}); for(let k=0;k<5;k++){ const tt=FIN+0.5+k*((BACK+1.2-FIN-0.5)/5)+i*0.1; hit(tt,id,'#9fd86b',0.8); if(k%2===0) flt(tt+0.05,id,'+18,000','g'); } });
@@ -4807,25 +4926,24 @@ function choreo(){
   lab(REST+0.1,FIN,'A rogue or a shaman takes the rest','m4',0,-34,'#ffd27a');
   lab(FIN+0.4,TEN,'18,000 to each, every 2 seconds','mave',0,-12,'#9fd86b');
   lab(TEN+0.1,BACK,'For 10 seconds','send',0,-12,'#9fd86b');
-  lab(BACK+0.1,E('tranq')+0.2,'About 350,000 back',[6,-6],0,0,'#ffe1a6');
+  lab(BACK+0.1,E('tranq')+0.2,'About 350,000 back',[-20,-2],0,0,'#ffe1a6');
   draw(t=>{
     const c=env(t,TC,KICK+0.2,0.1,0.2); if(c>0) vort(posOf('mave',t),3,'#9fd86b',c*0.6,3);
     const k=env(t,KICK-0.1,KICK+1.2,0.05,0.3); if(k>0) taunt(t,'tm','mave',KICK-0.1);
     const k2=env(t,REST-0.1,REST+1.2,0.05,0.3); if(k2>0) taunt(t,'m4','mave',REST-0.1,'#ffffff');
     const w=env(t,FIN+0.3,BACK+1.4,0.3,0.4); if(w>0) DRU.forEach(id=>wave(posOf(id,t),1+((t*0.9)%1)*5,0.8,'#9fd86b',w*0.7*(1-((t*0.9)%1)),0.08));
-    const l=env(t,FIN+0.3,BACK+1.4,0.3,0.4); if(l>0) DRU.slice(0,3).forEach(id=>{ const p=posOf('mave',t), q=posOf(id,t); if(id!=='mave') arrow(toward(p,q,1.4),toward(q,p,1.8),'#9fd86b',l*0.6,{w:0.25,dash:0.8,head:1}); });
+    const l=env(t,FIN+0.3,BACK+1.4,0.3,0.4); if(l>0) ['baelin','star','send'].forEach(id=>{ const p=posOf('mave',t), q=posOf(id,t); arrow(toward(p,q,1.4),toward(q,p,1.8),'#9fd86b',l*0.6,{w:0.25,dash:0.8,head:1}); });
   });
 
-  /* ---------------- 6. Baelin ---------------- */
-  const s5=S('baelin'), CAT=P('baelin',2), RK=P('baelin',4), RP=P('baelin',5), BEAR=P('baelin',6), MAUL=P('baelin',8), X4=P('baelin',9), CD=P('baelin',10), DIE=P('baelin',11);
-  camH(s5-0.3,2.4,25,46,13,40,-3,12);
-  card('loop',P('baelin',1),E('baelin')+0.2,{marks:[P('baelin',1)+0.2,BEAR,DIE]});
+  /* ---------------- 7. Baelin ---------------- */
+  const s5=S('baelin'), CAT=P('baelin',2), RK=P('baelin',4), RP=P('baelin',5), BEAR=P('baelin',6), MAUL=P('baelin',8), X4=P('baelin',9), CD=P('baelin',10);
+  cam(s5-0.3,2.4,25,50,13,-36,-33);
+  card('loop',P('baelin',1),E('baelin')+0.2,{marks:[P('baelin',1)+0.2,BEAR,P('baelin',11)]});
   orb(CAT,BEAR-0.1,'baelin',{col:'#ffcf7a',r:1.8,op:0.4});
   orb(BEAR,E('baelin'),'baelin',{col:'#c9a77a',r:2.4,op:0.45});
-  [CAT+0.4,RK,RP+0.2,RP+0.9].forEach((tt,k)=>{ anim('baelin','lunge',tt-0.25,0.6); hit(tt,'tb','#ff655a',1); });
+  [CAT+0.4,RK,RP+0.2,RP+0.9].forEach(tt=>{ anim('baelin','lunge',tt-0.25,0.6); hit(tt,'tb','#ff655a',1); });
   flt(RK+0.05,'tb','Rake','w'); flt(RP+0.25,'tb','Rip','w');
-  const SWG=[MAUL+0.2,MAUL+1.0,X4+0.2,X4+1.0,X4+1.8];
-  SWG.forEach((tt,k)=>{ const m=(k===0||k===3); anim('baelin','lunge',tt-0.25,m?0.8:0.6); hit(tt,'tb',m?'#ff655a':'#ffffff',m?1.6:0.8); if(m) flt(tt+0.05,'tb','−3,500','r'); if(m) shake(tt,0.15,0.3); });
+  [MAUL+0.2,MAUL+1.0,X4+0.2,X4+1.0,X4+1.8].forEach((tt,k)=>{ const m=(k===0||k===3); anim('baelin','lunge',tt-0.25,m?0.8:0.6); hit(tt,'tb',m?'#ff655a':'#ffffff',m?1.6:0.8); if(m) flt(tt+0.05,'tb','−3,500','r'); if(m) shake(tt,0.15,0.3); });
   orb(CD,E('baelin'),'tb',{col:'#ffd27a',r:1.6,op:0.45}); flt(CD+0.1,'tb','Cooldown','y');
   ck('baelin',[[s5,6],[CAT,6],[RK,10.8],[RP,17],[BEAR,36],[MAUL,40],[CD,48]]); clockOn(s5,E('baelin'));
   lab(CAT+0.1,RK,'Cat form, 30 seconds','baelin',0,-12,'#ffcf7a');
@@ -4838,9 +4956,9 @@ function choreo(){
     const b=env(t,RK,BEAR,0.2,0.3); if(b>0) ring(posOf('tb',t),1.4,'#ff655a',b,{w:0.3,dash:0.5,sp:-0.8});
   });
 
-  /* ---------------- 7. Empowering Roar ---------------- */
+  /* ---------------- 8. Empowering Roar ---------------- */
   const s6=S('roar'), RO=P('roar',2)+0.1, FOUR=P('roar',3), TRT=P('roar',4), STKT=P('roar',6), STN=P('roar',7)+0.2, BR=P('roar',8);
-  cam(s6-0.3,2.4,0,56,40,6,3);
+  cam(s6-0.3,2.4,0,70,57,-28,11);
   orb(s6-0.3,RO,'baelin',{col:'#c9a77a',r:2.4,op:0.45});
   anim('baelin','roar',RO,1.2); shake(RO+0.1,0.3,0.6); burst(RO,'baelin',0xff8a5c,2.4,3);
   DRU.forEach((id,i)=>{ hit(FOUR+i*0.12,id,'#ff8a5c',1.2); flt(FOUR+0.05+i*0.12,id,'+5%','y'); });
@@ -4848,92 +4966,30 @@ function choreo(){
   RRF=keyf([[0,0],[RO,0],[RO+0.4,5],[STKT,5],[STKT+0.6,10],[STKT+1.2,15],[STKT+1.8,20]]);
   card('roar',RO+0.3,STN-0.2);
   orb(STN,E('roar'),'baelin',{col:'#9fd8ff',r:2,op:0.4}); flt(STN+0.1,'baelin','Stunned','w');
-  go('tb',BR,BR+1.0,pol(30,5,BAp)); go('tb',E('roar')-0.2,E('roar')+0.8,TBp);
-  camH(STN-0.2,2.2,25,46,14,40,-3,12);
+  go('tb',BR,BR+1.0,pol(200,4,BAn)); go('tb',E('roar')-0.2,E('roar')+0.8,TBn);
+  cam(STN-0.2,2.2,25,50,14,-36,-33);
   ck('roar',[[s6,60],[RO,61.9],[STKT,64],[STN,66],[BR,70]]); clockOn(s6,STKT-0.1); clockOn(STN-0.1,E('roar'));
   lab(RO+0.2,FOUR,'Baelin roars','baelin',0,-12,'#ff8a5c');
-  lab(FOUR+0.1,TRT,'All four: 5% more damage',[6,-8],0,0,'#ff8a5c');
+  lab(FOUR+0.1,TRT,'All four: 5% more damage',[-30,-2],0,0,'#ff8a5c');
   lab(TRT+0.1,STKT,'Every Treant too',SEC,0,40,'#ff8a5c');
-  lab(STKT+0.1,STN,'It stacks, all fight',[6,-8],0,0,'#ffe1a6');
-  lab(STN+0.2,BR,'Atordoado por 10 segundos','baelin',0,-12,'#9fd8ff');
+  lab(STKT+0.1,STN,'It stacks, all fight',[-30,-2],0,0,'#ffe1a6');
+  lab(STN+0.2,BR,'Stunned for 10 seconds','baelin',0,-12,'#9fd8ff');
   lab(BR+0.1,E('roar')+0.2,'A breather for his tank','tb',0,-34,'#8fe3a8');
   draw(t=>{
-    const u=t-RO; if(u>=0&&u<2.4){ wave(BAp,3+eout(clamp(u/2))*80,3,'#ff8a5c',(1-u/2.4)*0.8,0.04); }
+    const u=t-RO; if(u>=0&&u<2.4){ wave(BAn,3+eout(clamp(u/2))*80,3,'#ff8a5c',(1-u/2.4)*0.8,0.04); }
     const s=env(t,STN,E('roar'),0.2,0.3); if(s>0) vort(posOf('baelin',t),2.2,'#9fd8ff',s*0.7,4);
-  });
-
-  /* ---------------- 8. Lady Starsong ---------------- */
-  // Melee-tanked beside the pillar. Each Starsurge (3 s cast): the tank steps round the pillar out of her sight, the cast fails, she walks after them.
-  // Then Moonfire: dispelled at once; it leaves a 3 yd purple circle (Arcane Weakness while standing in it), so the tank steps out.
-  const s7=S('starsong'), MEL1=P('starsong',1), SE_=P('starsong',2), SS0=P('starsong',3), CST=P('starsong',4), RUN=P('starsong',5), SIGHT=P('starsong',6), FAIL=P('starsong',7), WALK=P('starsong',8);
-  const MF0=P('starsong',9), CIRC=P('starsong',10), STEP=P('starsong',11), MORE=P('starsong',12), MIS=P('starsong',15)+0.1, TK3=P('starsong',16), CURE=P('starsong',17), DISP=Math.min(MF0+1.5,CIRC-0.2);
-  const T2=pol(160,8.4,PC), S2=pol(190,8.6,PC), WELL=T2, OUTS=[28,24], S3=toward(OUTS,S2,3.8);
-  const SWD=['r1','r3','h1','m4','m5'];
-  const SURGE=0.42;   // she gets about this far into the cast before it fails
-  camH(s7-0.3,2.4,262,72,19,37.5,19.5,3);
-  [MEL1+0.3,SE_+0.5,SE_+1.3].forEach((tt,k)=>{ anim('star','lunge',tt-0.25,0.6); hit(tt,'ts','#ffffff',0.8); if(k===1) flt(tt+0.05,'ts','−1,600','w'); });
-  face('star',SS0-0.3,'ts'); anim('star','chan',SS0,FAIL-SS0); channel(SS0,FAIL,'Starsurge',IMG('surge'),3,{k0:0,k1:SURGE});
-  go('ts',RUN,RUN+1.6,T2,[pol(225,8.8,PC),pol(200,9,PC),pol(178,8.8,PC)]);
-  face('star',RUN+0.4,'ts');
-  hit(FAIL,'star','#ff655a',1.1); flt(FAIL+0.05,'star','Cast failed','r');
-  go('star',WALK,WALK+1.55,S2,[pol(250,9.2,PC),pol(220,9.4,PC)]); face('star',WALK+1.5,'ts');
-  go('m5',WALK+0.2,WALK+2.0,behind(S2,T2,3,0),[pol(240,12,PC),pol(210,12,PC)]);
-  anim('star','throw',MF0-0.1,0.9); hit(MF0+0.5,'ts','#b48cff',1.3); flt(MF0+0.55,'ts','−1,900','r'); orb(MF0+0.5,DISP,'ts',{col:'#b48cff',r:1.4,op:0.45});
-  hit(DISP,'ts','#8fe3a8',1.0); flt(DISP+0.05,'ts','Dispelled','g');
-  go('ts',STEP+0.1,STEP+1.1,OUTS); go('star',STEP+0.6,STEP+1.5,S3); face('star',STEP+1.5,'ts'); go('m5',STEP+0.8,STEP+1.9,behind(S3,OUTS,3,0));
-  camH(MF0-0.6,2.2,262,60,16,30.5,22.5,3);
-  camH(MIS-0.4,2.4,10,54,22,33,6,5);
-  anim('star','throw',MIS-0.5,0.9);
-  SWD.forEach((id,i)=>{ proj(MIS,MIS+0.6+i*0.04,'star',id,{r:0.22,col:'#c9e07a',arc:1.4,h0:2.4}); hit(MIS+0.6+i*0.04,id,'#c9e07a',1); });
-  [TK3+0.2,TK3+1.4].forEach(tt=>['r3','h1','m4'].forEach((id,i)=>{ hit(tt+i*0.08,id,'#c9e07a',0.7); flt(tt+0.05+i*0.1,id,'−1,100','r'); }));
-  SWD.forEach((id,i)=>{ const tt=CURE+0.2+i*0.12; hit(tt,id,'#8fe3a8',0.9); if(i%3===0) flt(tt+0.05,id,'Cured','g'); });
-  ck('starsong',[[s7,44],[MIS,47.3],[TK3,50],[CURE,53]]); clockOn(MIS-0.4,E('starsong'));   // Starsurge and Moonfire happen any time: clock hidden until the Swarm
-  lab(MEL1+0.2,SE_,'Tanked in melee','ts',0,-34,'#b9d8ff');
-  lab(SE_+0.1,SS0,'The pillar',PC,0,-70,'#e6d3a3');
-  lab(SS0+0.1,RUN,'Starsurge: a 3-second cast','star',0,-12,'#c9a4ff');
-  lab(RUN,SIGHT,'Step around the pillar','ts',0,-34,'#ffe1a6');
-  lab(SIGHT,WALK,'Out of her sight: the cast fails',PC,0,-70,'#ff9a90');
-  lab(WALK,MF0-0.1,'She walks after them','star',0,-12,'#c9a4ff');
-  lab(MF0+0.2,CIRC,'Moonfire: dispel it','h1',0,-34,'#8fe3a8');
-  lab(CIRC,STEP,'A 3-yard purple circle',WELL,0,34,'#d8c2ff');
-  lab(STEP,MORE,'The tank steps out','ts',0,-34,'#ffe1a6');
-  lab(MORE,MIS-0.3,'Stand in it: more Arcane damage taken',WELL,0,34,'#ff9a90');
-  lab(MIS+0.2,CURE+0.4,'Mass Insect Swarm: 5 players','star',0,-12,'#c9e07a');
-  lab(TK3+0.2,CURE,'1,100 every 3 seconds','r3',0,-34,'#ff9a90');
-  lab(CURE+0.3,E('starsong')+0.2,'Cure it at once','h2',0,-34,'#8fe3a8');
-  // where the line from a to b first enters the pillar, or null if it misses
-  const cut=(a,b)=>{ const dx=b[0]-a[0], dz=b[1]-a[1], fx=a[0]-PC[0], fz=a[1]-PC[1], A=dx*dx+dz*dz, B=2*(fx*dx+fz*dz), C=fx*fx+fz*fz-PR*PR, D=B*B-4*A*C;
-    if(D<0||A<1e-6) return null; const k=(-B-Math.sqrt(D))/(2*A); return (k>0&&k<1)?[a[0]+dx*k,a[1]+dz*k]:null; };
-  draw(t=>{
-    const pl=env(t,SE_,SS0+0.4,0.3,0.4)+env(t,SIGHT-0.1,WALK+0.4,0.2,0.4); if(pl>0) ring(PC,PR+0.4,'#e6d3a3',Math.min(1,pl)*0.8,{w:0.22,dash:0.7,sp:0.4});
-    // her cast: a purple arc filling round her, broken off red when the tank is out of sight
-    const ca=env(t,SS0,FAIL+0.7,0.15,0.5); if(ca>0){ const sp=posOf('star',t), k=SURGE*clamp((t-SS0)/(FAIL-SS0)), bad=t>=FAIL;
-      ring(sp,2.1,'#3a2a5a',ca*0.5,{w:0.3});
-      if(k>0.01) ring(sp,2.1,bad?'#ff655a':'#c9a4ff',ca,{w:0.34,a0:-Math.PI/2,a1:-Math.PI/2+k*2*Math.PI,glow:bad?0.6:0.3}); }
-    // her line of sight to the tank: gold while she can see them, red and stopped at the pillar once they're behind it
-    const ls=env(t,SS0+0.2,FAIL+0.5,0.2,0.4); if(ls>0){ const a=posOf('star',t), b=posOf('ts',t), c=cut(a,b);
-      if(c){ arrow(toward(a,b,1.2),c,'#ff655a',ls,{w:0.32,dash:0.6,head:0}); arrow(c,toward(b,a,1.2),'#ff9a90',ls*0.55,{w:0.2,dash:0.35,head:0}); ring(c,0.8,'#ff655a',ls,{w:0.32,fill:0.35}); }
-      else arrow(toward(a,b,1.2),toward(b,a,1.2),'#ffe1a6',ls,{w:0.26,dash:0.6,head:0.9}); }
-    const rn=env(t,RUN-0.1,SIGHT+0.4,0.2,0.3); if(rn>0){ const q=[pol(240,9.8,PC),pol(212,10,PC),pol(185,10,PC),pol(163,9.8,PC)];
-      for(let i=0;i<3;i++) arrow(q[i],q[i+1],'#ffe1a6',rn*clamp((t-RUN)/0.5-i*0.35+0.3),{w:0.34,dash:0.8,head:i===2?1.2:0}); }
-    const wk=env(t,WALK-0.1,WALK+1.9,0.2,0.3); if(wk>0){ const q=[pol(270,10.8,PC),pol(245,11,PC),pol(218,11,PC),pol(194,10.8,PC)];
-      for(let i=0;i<3;i++) arrow(q[i],q[i+1],'#c9a4ff',wk*0.85*clamp((t-WALK)/0.5-i*0.35+0.3),{w:0.3,dash:0.8,head:i===2?1.1:0}); }
-    const p=env(t,MIS+0.6,CURE+0.4,0.2,0.3); if(p>0) SWD.forEach(id=>ring(posOf(id,t),1.5,'#c9e07a',p,{w:0.3,dash:0.4,sp:1}));
-    const dp=env(t,DISP-0.6,DISP+0.5,0.2,0.3); if(dp>0){ const a=posOf('h1',t), b=posOf('ts',t); arrow(toward(a,b,1.3),toward(b,a,1.6),'#8fe3a8',dp,{w:0.3,dash:0.8,head:1.1}); }
-    const w=env(t,DISP,MIS+0.4,0.25,0.6); if(w>0){ const k=eout(clamp((t-DISP)/0.5)); patch(WELL,3*k,'#7a4fd8',0.55*w); ring(WELL,3*k,'#c9a4ff',w,{w:0.28}); }
-    const o=env(t,STEP,MORE+0.3,0.2,0.3); if(o>0) arrow(toward(WELL,OUTS,1.2),toward(OUTS,WELL,1.0),'#ffe1a6',o,{w:0.36,dash:0.9,head:1.3,prog:clamp((t-STEP)/0.6)});
-    const r=env(t,MORE-0.1,MIS-0.3,0.2,0.3); if(r>0) ring(WELL,3.4,'#ff655a',r*(0.6+0.4*Math.sin(t*7)),{w:0.3,dash:0.6,sp:0.5});
-    const c=env(t,CURE-0.1,E('starsong'),0.1,0.3); if(c>0){ heal(t,'h1','r3'); heal(t,'h2','r1'); heal(t,'h3','m4'); heal(t,'h1','h1'); heal(t,'h2','m5'); }
   });
 
   /* ---------------- 9. The fight ---------------- */
   const s8=S('recap');
-  cam(s8-0.3,3,0,56,40,6,3);
-  cam(s8+2.8,12,60,50,40,6,3);
-  recapSlate({t0:s8, titleAt:s8+0.1, items:[[IMG('fon'),'Sendariel west, with his tank, his healers and every Treant',P('recap',1)],[IMG('hurricane'),'Walk out of Hurricane',P('recap',5)],
-    [IMG('tranq'),'Kick every Tranquility',P('recap',6)],[IMG('bear'),'Tank cooldowns for bear form',P('recap',7)],[IMG('swarm'),'Cure the Swarm',P('recap',8)]]});
+  cam(s8-0.3,3,0,70,57,-28,11);
+  cam(s8+2.8,12,60,62,58,-28,11);
+  recapSlate({t0:s8, titleAt:s8+0.1, items:[[IMG('fon'),'Sendariel south, with the paladin, his group and every Treant',P('recap',1)],[FACE('baelin'),'Baelin and Mave north, cleaved by the raid',P('recap',4)],
+    [FACE('starsong'),'A warlock holds Starsong from the north-east',P('recap',6)],[IMG('hurricane'),'Walk out of Hurricane',P('recap',7)],
+    [IMG('tranq'),'Kick every Tranquility',P('recap',8)],[IMG('bear'),'Tank cooldowns for bear form',P('recap',9)],[IMG('swarm'),'Cure the Swarm',P('recap',10)]]});
   ck('recap',[[s8,258]]);
 }
+
 return {TIM,DUR,BOSS,choreo,TIPS};
 }},
 {id:"nythus",meta:{"name":"Nythus the Dreambound","tab":"Nythus","order":"Stack, swap, break, burn","face":"img/nythus/boss-face.png","subtitle":"Hyjal Summit, Rootspire","gate_line":"Lightning, Breath, Brambles and the Waking, step by step","end_title":"That's Nythus the Dreambound","end_line":"Troque on every Breath, stack with one or two ranged far out, break every bramble, refill mana in the Dream, burn the Waking.","foot":"","biome":["Forest","Mountain"],"av":"b407cd5921"},make:()=>{
@@ -6418,7 +6474,30 @@ void main(){
       const source = (tr.source!=null ? tr.source : cd.source);
       const rows = (Array.isArray(tr.rows) && Array.isArray(cd.rows) && tr.rows.length===cd.rows.length) ? cd.rows.map((r,i)=>[r[0], tr.rows[i], r[2], r[3]]) : (cd.rows||[]);
       const items = (Array.isArray(tr.items) && Array.isArray(cd.items) && tr.items.length===cd.items.length) ? cd.items.map((it,i)=>[it[0], tr.items[i]]) : (cd.items||[]);
-      const el=document.createElement('div'); el.className='card c-'+cd.type; el.id='card-'+cd.id; el.setAttribute('aria-hidden','true'); let h=`<h4>${esc(title)}${note?`<em>${esc(note)}</em>`:''}</h4>`;
+      const el=document.createElement('div'); el.className='card c-'+cd.type; el.id='card-'+cd.id; if(cd.type==='link'){ el.setAttribute('role','group'); el.setAttribute('aria-label', title||cd.head||'Link'); } else { el.setAttribute('aria-hidden','true'); }
+      let h=cd.type==='link' ? '' : `<h4>${esc(title)}${note?`<em>${esc(note)}</em>`:''}</h4>`;
+      if(cd.type==='link'){
+        const icon=cd.icon?`<img src="${esc(cd.icon)}" alt="">`:'';
+        const head=tr.head!=null?tr.head:(cd.head||title||'');
+        const text=tr.text!=null?tr.text:(cd.text||'');
+        const paste=tr.paste!=null?tr.paste:(cd.paste||'');
+        const button=tr.button!=null?tr.button:(cd.button||'Open');
+        const small=tr.small!=null?tr.small:(cd.small||'');
+        const copied=tr.copied!=null?tr.copied:(cd.copied||'Link copied');
+        h+=`<div class="k">${icon}<span>${esc(title||'')}</span></div><h2>${esc(head||'')}</h2>${text?`<p class="flow">${esc(text)}</p>`:''}${paste?`<p class="paste">${esc(paste)}</p>`:''}<a class="way" href="${esc(cd.href||'#')}" target="_blank" rel="noopener">${esc(button)} <small>${esc(small)}</small></a>`;
+        el.innerHTML=h;
+        const way=el.querySelector('.way'); const sm=el.querySelector('.way small');
+        if(way){
+          way.addEventListener('click',(ev)=>{
+            if(ev.metaKey||ev.ctrlKey||ev.shiftKey||ev.altKey) return;
+            ev.preventDefault();
+            const url=cd.href||way.href;
+            const done=()=>{ if(sm){ sm.textContent=copied; setTimeout(()=>{ sm.textContent=small; }, 1600); } window.open(url,'_blank','noopener'); };
+            const fail=()=>{ try{ const ta=document.createElement('textarea'); ta.value=url; ta.style.position='fixed'; ta.style.opacity='0'; document.body.appendChild(ta); ta.select(); document.execCommand('copy'); ta.remove(); done(); }catch(err){ window.open(url,'_blank','noopener'); } };
+            try{ (navigator.clipboard?navigator.clipboard.writeText(url):Promise.reject()).then(done,fail); }catch(err){ fail(); }
+          });
+        }
+      }
       if(cd.type==='bars'){ const mx=Math.max(1, ...rows.map(r=>r[2]));
         h+=`<div class="dmg">${rows.map(r=>`<div class="r" data-k="${r[0]}"${r[3]?` style="--hc:${r[3]}"`:''}><span>${esc(r[1])}</span><span class="b"><i style="--w:${Math.max(1.5,r[2]/mx*100)}%"></i></span><em>${r[2]}${cd.unit==null?'%':cd.unit}</em></div>`).join('')}</div>${source?`<div class="src">${esc(source)}</div>`:''}`; }
       if(cd.type==='timeline'){ const pc=s=>(s/cd.max*100).toFixed(2)+'%';
