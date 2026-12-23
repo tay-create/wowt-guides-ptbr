@@ -102,6 +102,8 @@ a{color:inherit}
 .tok .stk.hot img{box-shadow:0 0 0 1px var(--ember)}.tok .stk.hot b{color:var(--ember)}
 @keyframes pop{0%{transform:scale(1.55)}100%{transform:scale(1)}}
 .lab{white-space:nowrap;font:700 14.5px/1.1 var(--body);color:var(--text);text-shadow:var(--ol)}
+.loot{position:absolute;left:0;top:0;display:flex;align-items:center;gap:7px;padding:3px 9px 3px 3px;background:rgba(13,13,13,.88);border:1px solid var(--q,#1eff00);border-radius:6px;white-space:nowrap;pointer-events:none;font:700 14px/1 var(--body);color:var(--q,#1eff00);box-shadow:0 0 14px color-mix(in srgb,var(--q,#1eff00) 35%,transparent);will-change:transform,opacity}
+.loot img{width:30px;height:30px;border:1px solid #000;border-radius:3px}
 .flt{font:700 21px/1 var(--body);color:#66b3ff;white-space:nowrap;font-variant-numeric:tabular-nums;text-shadow:var(--ol2)}
 .flt.r{color:#ff6666}.flt.g{color:#66ffb2}.flt.w{color:#ffffff}.flt.y{color:#e0c28a}
 
@@ -4735,10 +4737,11 @@ function choreo(){
   for(let tt=NOM;tt<SS0-0.4;tt+=1.55){ anim('star','throw',tt-0.3,0.7); proj(tt,tt+0.6,'star','ts',{r:0.22,col:'#c9a4ff',arc:0.6,h0:2.4}); hit(tt+0.6,'ts','#c9a4ff',0.7); }
   face('star',NOM,'ts');
   // green 'of Arcane Protection' gear pops out of the warlock, one piece at a time
-  [['Band of Arcane Protection'],['Ring of Arcane Protection'],['Pendant of Arcane Protection']].forEach(([nm],i)=>{
-    const tt=GEAR+0.35+i*0.7; flt(tt,'ts',nm,'g'); hit(tt,'ts','#1eff00',0.8); burst(tt,'ts',0x1eff00,0.8,1.2); });
+  [['img/council/gear-ring-gold.png','Band of Arcane Protection',-150,34],['img/council/gear-ring-blue.png','Ring of Arcane Protection',0,74],['img/council/gear-pendant.png','Pendant of Arcane Protection',150,34]].forEach(([img,nm,dx,dy],i)=>{
+    const tt=GEAR+0.35+i*0.7; loot(tt,'ts',img,nm,{dx,dy,dur:Math.max(2.2,PET-tt)}); hit(tt,'ts','#1eff00',0.8); burst(tt,'ts',0x1eff00,0.8,1.2); });
   // the talents: a card to copy the calculator link, from Soul Link to the end of the step
   card('talents',SL-0.1,E('starsong')+0.2,{lo:1});
+  flt(SL+0.1,'ts','Soul Link','g');
   // Soul Link: a hit on the warlock, a share of it on the Felhunter
   hit(PET+0.2,'ts','#c9a4ff',0.9); 
   // the potion
@@ -5834,7 +5837,7 @@ let RWT={}; function rw(id,t){ RWT[id]=t; }
 const stepAt=t=>{ let i=0; while(i+1<TIM.length&&TIM[i+1].t0<=t) i++; return i; };
 function resetChoreoState(){
   TR={}; RIDE.length=0; for(const k in ALT) delete ALT[k];
-  VIS={}; FACE={}; BA.length=0; FL.length=0; HIT.length=0;
+  VIS={}; FACE={}; BA.length=0; FL.length=0; LOOT.length=0; HIT.length=0;
   for(const k in STK) delete STK[k];
   SPK.length=0; PROJ.length=0; BUR.length=0; SHK.length=0; ORB.length=0; LB.length=0;
   CAMK.length=0; for(const k in CK) delete CK[k]; for(const k in RWT) delete RWT[k];
@@ -5889,6 +5892,7 @@ let VIS={};            // id -> [[t,alpha],...]   (raid tokens and actors)
 let FACE={};           // actor id -> [[t,target]]  target: token/actor id or [e,s]
 let BA=[];             // actor animations {id,k,t,d}
 let FL=[];             // floating text {t,id,txt,cls}
+let LOOT=[];           // loot pops {t,id,img,txt,dur,dx,dy,col}
 let HIT=[];            // ring flashes {t,id,col,s}
 let STK={};            // id -> [[t,n]]  stack counter badge
 let SPK=[];            // ground spikes {t,id|at}
@@ -5922,6 +5926,7 @@ const dark=(t0,t1,o={})=>DK.push(Object.assign({at:[0,0],r:7,a:0.96,fi:0.8,fo:0.
 const cam=(t,d,az,el,zoom,tx,tz)=>CAMK.push({t,d,az,el,zoom,tx,tz});
 const hit=(t,id,col='#66b3ff',s=1)=>HIT.push({t,id,col,s});
 const flt=(t,id,txt,cls='')=>FL.push({t,id,txt,cls});
+const loot=(t,id,img,txt,o={})=>LOOT.push({t,id,img,txt,dur:o.dur||3,dx:o.dx||0,dy:o.dy==null?-70:o.dy,col:o.col||'#1eff00'});
 const stk=(id,t,n)=>{ (STK[id]=STK[id]||[[0,0]]).push([t,n]); };
 const ck=(id,keys)=>{ CK[id]=keys.sort((a,b)=>a[0]-b[0]); };
 const clockOn=(t0,t1)=>CKON.push([t0,t1]);
@@ -6438,6 +6443,8 @@ void main(){
   });
   const DKE=document.createElement('div'); DKE.className='dk'; ov.appendChild(DKE);   // dark(): over the tokens, under labels and numbers
   const LBE=LB.map(l=>{ const s=document.createElement('span'); s.className='lab'; s.textContent=(typeof labText==='function'?labText(l.txt):l.txt); if(l.col) s.style.color=l.col; s.style.opacity=0; ov.appendChild(s); return s; });
+
+  let LOOTE=LOOT.map(l=>{ const s=document.createElement('span'); s.className='loot'; s.style.setProperty('--q',l.col||'#1eff00'); s.innerHTML=`<img src="${l.img}" alt=""><b></b>`; s.lastChild.textContent=(typeof labText==='function'?labText(l.txt):l.txt); s.style.opacity=0; ov.appendChild(s); return s; });
   const FLE=Array.from({length:28},()=>{ const s=document.createElement('span'); s.className='flt'; s.style.opacity=0; ov.appendChild(s); return s; });
   const ACTS={}; ACTORS.forEach(id=>ACTS[id]={_s:[0,0]});
 
@@ -6659,6 +6666,15 @@ void main(){
       const s=scrOf(l.at), lw=el._w||(el._w=el.offsetWidth||80);
       const px=clamp(s[0]+l.dx,lw/2+6,Wd-lw/2-6), py=clamp(s[1]+l.dy,14,Hd-14);
       el.style.opacity=a.toFixed(3); el.style.transform=`translate(${px.toFixed(1)}px,${py.toFixed(1)}px) translate(-50%,-50%)`; });
+    // loot pops (item icon + name)
+    if(LOOTE.length!==LOOT.length){
+      LOOTE.forEach(el=>el.remove());
+      LOOTE=LOOT.map(l=>{ const s=document.createElement('span'); s.className='loot'; s.style.setProperty('--q',l.col||'#1eff00'); s.innerHTML=`<img src=\"${l.img}\" alt=\"\"><b></b>`; s.lastChild.textContent=(typeof labText==='function'?labText(l.txt):l.txt); s.style.opacity=0; ov.appendChild(s); return s; });
+    }
+    LOOT.forEach((l,i)=>{ const el=LOOTE[i]; if(!el) return; const u=t-l.t; if(u<0||u>l.dur){ if(el.style.opacity!=='0') el.style.opacity=0; return; }
+      const p=(TOK[l.id]||ACTS[l.id]||{})._s||[0,0], k=eout(clamp(u/0.55,0,1)), pop=u<0.18?0.25+0.95*(u/0.18):(u<0.34?1.2-0.2*((u-0.18)/0.16):1);
+      const fade=Math.min(1,u/0.08)*clamp((l.dur-u)/0.45,0,1);
+      el.style.opacity=fade.toFixed(3); el.style.transform=`translate(${(p[0]+(l.dx||0)*k).toFixed(1)}px,${(p[1]-isz*0.4+(l.dy||-70)*k).toFixed(1)}px) translate(-50%,-50%) scale(${pop.toFixed(3)})`; });
     // floating text
     let fi=0;
     for(const f of FL){ const u=t-f.t; if(u<0||u>1.35||fi>=FLE.length) continue; const el=FLE[fi++], p=(TOK[f.id]||ACTS[f.id]||{})._s||[0,0], k=u/1.35;
