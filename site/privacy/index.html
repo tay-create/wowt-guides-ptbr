@@ -3,182 +3,58 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacy Policy | WoWT Guides</title>
-<meta name="description" content="What WoWT Guides collects, how Google ads use cookies, and how to opt out.">
+<title>Política de Privacidade | WoWF Guides</title>
+<meta name="description" content="O que o WoWF Guides coleta, como anúncios do Google usam cookies e como controlar a personalização.">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="canonical" href="https://wowtguides.com/privacy/">
-<meta property="og:type" content="website"><meta property="og:site_name" content="WoWT Guides">
-<meta property="og:title" content="Privacy Policy | WoWT Guides"><meta property="og:description" content="What WoWT Guides collects, how Google ads use cookies, and how to opt out.">
-<meta property="og:url" content="https://wowtguides.com/privacy/"><meta property="og:image" content="https://wowtguides.com/og.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://wowfguides.com/privacy/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="WoWF Guides">
+<meta property="og:title" content="Política de Privacidade | WoWF Guides"><meta property="og:description" content="O que o WoWF Guides coleta, como anúncios do Google usam cookies e como controlar a personalização.">
+<meta property="og:url" content="https://wowfguides.com/privacy/"><meta property="og:image" content="https://wowfguides.com/og.jpg"><meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/inter-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-@font-face{font-family:"Inter";font-style:normal;font-weight:100 900;font-display:swap;src:url(/fonts/inter-latin-wght-normal.woff2) format("woff2")}
-@font-face{font-family:"WFG Display";font-style:normal;font-weight:100 900;font-display:swap;src:url(/fonts/inter-latin-500-normal.woff2) format("woff2")}
-:root{color-scheme:dark;--bg:#1a1a1a;--panel:#1f1f1f;--raise:#333333;--line:#333333;--well:#141414;--ink:#000000;--text:#f2f2f2;--muted:#b3b3b3;--faint:#999999;
-  --frost:#e0c28a;--grove:#66ffb2;--ember:#e0c28a;--display:"WFG Display","Inter",system-ui,-apple-system,"Segoe UI",sans-serif;--body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif}
-*{box-sizing:border-box;min-width:0}
-html,body{margin:0}
-body{background:var(--bg);color:var(--text);font:400 17px/1.55 var(--body);-webkit-font-smoothing:antialiased;overflow-x:clip}
-a{color:inherit}
-img{max-width:100%;display:block}
-:focus-visible{outline:2px solid var(--frost);outline-offset:3px}
-.site-bar{display:flex;align-items:stretch;gap:16px;min-height:52px;padding:0 max(16px,3vw);background:var(--well);border-bottom:1px solid var(--ink)}
-.site-bar .home{display:flex;align-items:center;gap:10px;flex:none;text-decoration:none;font:900 22px/1 var(--body);white-space:nowrap}
-.site-bar .home svg,.site-bar .home img{width:26px;height:26px;display:block}
-.credit{flex:none;align-self:center;margin-left:auto;color:var(--faint);font:500 11px/1 var(--body);letter-spacing:.02em;white-space:nowrap}
-.raids{display:flex;align-items:stretch;gap:2px;padding-left:14px;border-left:1px solid var(--line);overflow-x:auto;scrollbar-width:none}
-.raids::-webkit-scrollbar{display:none}
-.raids>*{position:relative;display:flex;align-items:center;gap:8px;padding:0 14px;flex:none;color:var(--muted);text-decoration:none;white-space:nowrap;font:700 16px/1 var(--body)}
-.raids a:hover{color:var(--text)}
-.raids a:hover::after{content:"";position:absolute;left:14px;right:14px;bottom:0;height:2px;background:var(--frost)}
-.raids .soon{color:var(--faint);cursor:default}
-.raids .soon svg{width:14px;height:14px}
-.raids .soon small{font:500 13px/1 var(--body);padding:3px 6px;border:1px solid var(--line)}
-
-.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);background:var(--panel);border-bottom:1px solid var(--ink)}
-.copy{align-self:center;padding:clamp(32px,5vw,72px) clamp(20px,4vw,56px) clamp(32px,5vw,72px) max(16px,5vw)}
-.hero h1{margin:0 0 18px;font:400 clamp(40px,4.6vw,64px)/1.03 var(--display)}
-.lede{margin:0 0 28px;max-width:34em;color:#cccccc;font-size:19px}
-.btn{display:inline-flex;align-items:center;gap:12px;min-height:52px;padding:14px 24px 14px 20px;border-radius:2px;background:var(--frost);color:#1a1a1a;font:700 18px/1 var(--body);text-decoration:none}
-.btn:hover{background:#e7d1a6}
-.btn svg{width:15px;height:15px}
-.note{margin:14px 0 0;color:var(--muted);font-size:15px}
-.shot{margin:0;position:relative;min-height:340px;background:#141414;border-left:1px solid var(--ink)}
-.shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:40% 50%}
-
-main{max-width:1240px;margin:0 auto;padding:clamp(36px,5vw,64px) max(16px,3vw) 24px;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,3vw,44px);align-items:start}
-.raid h2{margin:0;font:400 34px/1.05 var(--display)}
-.raid .rh{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:6px}
-.st{font:700 15px/1 var(--body);padding:5px 8px;border:1px solid currentColor}
-.open .st{color:var(--frost)}
-.raid p{margin:0 0 18px;color:var(--muted)}
-.bosses{list-style:none;margin:0;padding:0;display:grid;gap:6px}
-.bosses a{position:relative;display:grid;grid-template-columns:44px minmax(0,1fr) auto;align-items:center;gap:14px;padding:8px 14px 8px 8px;text-decoration:none;background:var(--well);border:1px solid var(--ink);box-shadow:0 0 0 1px var(--line)}
-.bosses a::before{content:"";position:absolute;left:0;top:0;bottom:0;width:var(--w);background:rgba(255,255,255,.10);pointer-events:none}
-.bosses a:hover{box-shadow:0 0 0 1px var(--frost)}
-.bosses a:hover::before{background:rgba(255,255,255,.16)}
-.bosses img{width:44px;height:44px;object-fit:cover;object-position:50% 20%;border:1px solid var(--ink)}
-.nm b{display:block;font:700 18px/1.2 var(--body)}
-.nm small{display:block;color:var(--muted);font-size:15px}
-.ln{position:relative;font:700 17px/1 var(--body);font-variant-numeric:tabular-nums}
-.next{margin:14px 0 0!important;font-size:15px}
-.locked{display:grid;gap:16px}
-.soon-raid{padding:22px 22px 24px;background:var(--panel);border:1px solid var(--ink);box-shadow:0 0 0 1px var(--line)}
-.soon-raid .rh h2{color:#b3b3b3}
-.soon-raid .st{display:inline-flex;align-items:center;gap:7px;color:var(--c)}
-.soon-raid .st svg{width:13px;height:13px}
-.soon-raid p{margin:8px 0 0}
-.hyjal{--c:var(--grove)}.onyxia{--c:var(--ember)}
-footer{max-width:1240px;margin:0 auto;padding:28px max(16px,3vw) 40px;color:var(--faint);font-size:14px;border-top:1px solid var(--line)}
-footer p{margin:0 0 6px;max-width:70em}
-@media (max-width:860px){
-  .hero{grid-template-columns:1fr}
-  .shot{order:-1;aspect-ratio:4/3;min-height:0;border-left:0;border-bottom:1px solid var(--ink)}
-  main{grid-template-columns:1fr}
-  .site-bar{gap:10px}
-  .site-bar .home span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-  .raids{padding-left:10px}
-  .raids>*{padding:0 10px;font-size:15px}
-  .raids .soon small{display:none}
-}
-@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
-
-.raids a{gap:0}.raids .w2{white-space:pre}
-@media (max-width:560px){.raids .w2{display:none}}
-.legal-links{display:flex;flex-wrap:wrap;gap:6px 22px;margin:0 0 10px}.legal-links a{color:var(--muted);text-decoration:none;font-weight:500}.legal-links a:hover{color:var(--text);text-decoration:underline;text-underline-offset:3px}
+@font-face{font-family:"Inter";font-style:normal;font-weight:400 700;font-display:swap;src:url(/fonts/inter-latin-wght-normal.woff2) format("woff2-variations");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Inter";font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/inter-latin-500-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+:root{color-scheme:dark;--bg:#131a12;--panel:#1a2218;--ink:#ede7d4;--muted:#bdb59d;--dim:#8d8775;--line:rgba(255,240,200,.13);--gold:#d4a43a;--gold-soft:#e8c86a;--r:8px}
+*,*::before,*::after{box-sizing:border-box}html,body{margin:0;min-height:100%}body{background:var(--bg);color:var(--ink);font:16px/1.7 "Inter",ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--gold-soft);text-decoration:none}a:hover{text-decoration:underline}
+.wn{position:sticky;top:0;z-index:40;display:flex;align-items:center;gap:28px;padding:0 max(20px,calc(50% - 620px));min-height:56px;background:linear-gradient(180deg,#1f1710,#17120c);border-bottom:1px solid rgba(212,164,58,.22);box-shadow:0 10px 28px rgba(0,0,0,.35)}
+.wn-mark{display:inline-flex;align-items:center;gap:11px;color:#f2e7cf;font:700 17px/1 "Inter",ui-sans-serif,system-ui,sans-serif;letter-spacing:.01em;text-decoration:none;white-space:nowrap;flex-shrink:0;padding:10px 0}.wn-mark:hover{text-decoration:none;color:#fff6dc}.wn-mark img{width:26px;height:26px;display:block;flex-shrink:0;filter:drop-shadow(0 6px 10px rgba(0,0,0,.55))}
+.wn-tabs{display:flex;align-items:stretch;gap:2px;align-self:stretch;min-width:0}.wn-tabs a{display:inline-flex;align-items:center;padding:8px 13px;color:#cfc29f;font:600 13px/1.2 "Inter",ui-sans-serif,system-ui,sans-serif;text-decoration:none;white-space:nowrap;border-bottom:2px solid transparent;margin-bottom:-1px;transition:color .15s,background-color .15s}.wn-tabs a:hover{color:#f3e8cd;background:rgba(255,236,190,.05);text-decoration:none}
+.wn-r{display:flex;align-items:center;gap:14px;margin-left:auto;flex-shrink:0}
+.wrap{max-width:860px;margin:0 auto;padding:34px 20px 64px}
+h1{margin:0 0 14px;font:700 clamp(28px,4vw,40px)/1.15 "Inter",ui-sans-serif,system-ui,sans-serif;color:#f3e8cd}
+p,li{color:#ddd4bc} h2{margin:28px 0 10px;font:700 20px/1.2 "Inter",ui-sans-serif,system-ui,sans-serif;color:#f3e8cd}
+.card{background:rgba(255,244,214,.03);border:1px solid var(--line);border-radius:var(--r);padding:20px 22px}
+.ft{max-width:860px;margin:0 auto;padding:0 20px 40px;color:#a89f87;font:13px/1.7 "Inter",ui-sans-serif,system-ui,sans-serif}
+.ft a{color:#d8cda8}
+.ft .legal-links{display:flex;flex-wrap:wrap;gap:8px 14px;margin:0 0 10px}
+.ft .legal-links a{color:#d8cda8}
+.ft p{margin:6px 0}
+@media (max-width:700px){.wn{gap:14px;padding:0 14px}.wn-tabs{overflow:auto}}
 </style>
-<style>
-.doc{max-width:800px;margin:0 auto;padding:clamp(36px,6vw,72px) max(18px,4vw) 48px}
-.doc h1{margin:0 0 8px;font:400 clamp(36px,4.4vw,52px)/1.05 var(--display)}
-.doc .eff{margin:0 0 32px;color:var(--faint);font-size:15px}
-.doc h2{margin:36px 0 10px;font:400 25px/1.2 var(--display)}
-.doc p,.doc li{color:#cccccc}
-.doc p{margin:0 0 14px}
-.doc ul{margin:0 0 14px;padding-left:1.2em}
-.doc li{margin:0 0 8px}
-.doc li::marker{color:var(--frost)}
-.doc a{color:var(--frost);text-underline-offset:2px}
-.doc b{color:var(--text)}
-.doc .lead{font-size:19px;color:var(--text)}
-.doc .choices{margin:18px 0 0;display:none}
-.doc .gpc{padding:12px 16px;border:1px solid var(--line);border-left:3px solid var(--frost);background:var(--raise)}
-.doc .choices button{min-height:44px;padding:10px 18px;border:1px solid var(--line);border-radius:2px;background:var(--raise);color:var(--text);font:700 16px/1 var(--body);cursor:pointer}
-.doc .choices button:hover{border-color:var(--frost)}
-body>footer{max-width:800px;padding-left:max(18px,4vw);padding-right:max(18px,4vw)}
-.legal-links{display:flex;flex-wrap:wrap;gap:6px 22px;margin:0 0 10px}
-.legal-links a{color:var(--muted);text-decoration:none;font-weight:500}.legal-links .ct{color:var(--faint);font:500 13.5px/1.3 var(--body)}
-.legal-links a:hover,.legal-links a[aria-current]{color:var(--text);text-decoration:underline;text-underline-offset:3px}
-</style>
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2178931688679341" crossorigin="anonymous"></script>
-<style id="wn-css">.wn{grid-column:1/-1;position:relative;z-index:20;box-sizing:border-box;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:40px;min-height:calc(72px + env(safe-area-inset-top));margin:0;padding:env(safe-area-inset-top) clamp(20px,4.2vw,64px) 0;background:linear-gradient(180deg,rgba(13,13,13,.92),rgba(13,13,13,.72));border-bottom:1px solid rgba(242,242,242,.08);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);font-family:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif}.wn *,.wn-menu *{box-sizing:border-box}.wn-mark{justify-self:start;display:flex;align-items:center;gap:10px;color:#f2f2f2;opacity:.92;text-decoration:none;font:900 19px/1 "Inter",system-ui,-apple-system,"Segoe UI",sans-serif;white-space:nowrap}.wn-mark img{display:block;width:26px;height:26px;flex:none}.wn-tabs{display:flex;align-items:stretch;align-self:stretch;gap:36px}.wn-tabs a{position:relative;display:flex;align-items:center;color:#b3b3b3;text-decoration:none;font:600 15px/1 "Inter",system-ui,-apple-system,"Segoe UI",sans-serif;white-space:nowrap;transition:color .25s ease}.wn-tabs a:hover,.wn-tabs a[aria-current]{color:#f2f2f2}.wn-tabs a::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;background:#e0c28a;transform:scaleX(0);transform-origin:left;transition:transform .35s ease}.wn-tabs a[aria-current]::after{transform:none}.wn a:focus-visible,.wn button:focus-visible,.wn-menu a:focus-visible,.wn-menu button:focus-visible{outline:2px solid #e0c28a;outline-offset:2px}.wn-tabs a:focus-visible{outline-offset:-2px}.wn-r{justify-self:end;display:flex;align-items:center;gap:8px}.wn-soon{display:flex;align-items:center;gap:4px;color:#808080;font:600 15px/1 "Inter",system-ui,-apple-system,"Segoe UI",sans-serif;white-space:nowrap;cursor:default}.wn-soon svg{display:block;width:13px;height:13px;flex:none}.wn-pill{margin:0 0 0 1px;align-self:center;position:relative;top:-7px;color:#e0c28a;font:700 10px/1 "Inter",system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:.01em;white-space:nowrap}.wn-mr .wn-soon-m{display:flex;flex-wrap:wrap;align-items:center;gap:10px 12px;color:rgba(242,242,242,.32);font:500 32px/1.05 "Inter",system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:-.02em;cursor:default}.wn-sw{display:inline-flex;align-items:center;gap:7px;white-space:nowrap}.wn-soon-m svg{display:block;width:22px;height:22px;flex:none}.wn-soon-m .wn-pill{align-self:flex-start;top:2px;font-size:13px}.wn-dc{display:inline-flex;align-items:center;gap:8px;min-height:36px;margin-left:14px;padding:0 14px;border:1px solid rgba(255,255,255,.35);border-radius:2px;color:#f2f2f2;text-decoration:none;font:700 14px/1 "Inter",system-ui,-apple-system,"Segoe UI",sans-serif;white-space:nowrap;transition:border-color .2s ease,background-color .2s ease}.wn-dc svg{display:block;width:18px;height:18px;flex:none}.wn-dc:hover{border-color:#e0c28a;background:rgba(255,255,255,.06)}.wn-pn{color:#b3b3b3;text-decoration:none;font:600 15px/1 "Inter",system-ui,-apple-system,"Segoe UI",sans-serif;white-space:nowrap}.wn-pn:hover{color:#f2f2f2}.wn-mb,.wn-mx{appearance:none;display:none;place-items:center;width:44px;height:44px;margin:0;padding:0;background:none;border:0;color:#f2f2f2;cursor:pointer}.wn-mb svg,.wn-mx svg{display:block;width:24px;height:24px}.wn-mb:hover,.wn-mx:hover{color:#e0c28a}.wn-menu{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:max(12px,env(safe-area-inset-top)) 8px max(28px,env(safe-area-inset-bottom)) clamp(20px,4.2vw,64px);background:#0d0d0d;color:#f2f2f2;border:0;font-family:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif}.wn-menu[open]{display:flex;flex-direction:column}.wn-menu::backdrop{background:rgba(0,0,0,.6)}.wn-mhd{display:flex;align-items:center;justify-content:space-between}.wn-menu .wn-mx{display:grid}.wn-mr{list-style:none;display:grid;justify-items:start;gap:22px;margin:clamp(32px,8vh,72px) 12px 0 0;padding:0}.wn-mr a{position:relative;color:rgba(242,242,242,.6);text-decoration:none;font:500 40px/1.05 "Inter",system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:-.02em}.wn-mr a:hover,.wn-mr a[aria-current]{color:#f2f2f2}.wn-mr a[aria-current]::after{content:"";position:absolute;left:2px;right:2px;bottom:-6px;height:3px;background:#e0c28a}.wn-mpn{display:flex;align-items:center;gap:8px;margin:36px 12px 0 0;padding:24px 0 0;border-top:1px solid rgba(255,255,255,.16);color:#b3b3b3;text-decoration:none;font:600 15px/1 "Inter",system-ui,-apple-system,"Segoe UI",sans-serif}.wn-mpn svg{width:16px;height:16px;flex:none}.wn-mpn:hover{color:#f2f2f2}.wn-mdc{margin-top:22px;padding-top:0;border-top:0}@media (max-width:1500px){.wn-tabs{gap:28px}}@media (max-width:1140px){.wn{grid-template-columns:1fr auto}.wn-tabs{display:none}.wn-mb{display:grid;margin-right:-10px}.wn-dc{margin-left:0;min-height:34px;padding:0 12px}}@media (max-width:430px){.wn-dcx{display:none}}.wn-dcw{display:flex;flex-direction:row;align-items:center;gap:14px;margin-left:14px}.wn-dcw .wn-dc{margin-left:0}.wn-dce{color:rgba(242,242,242,.6);font:500 14px/1 "Inter",system-ui,-apple-system,"Segoe UI",sans-serif;white-space:nowrap}@media (max-width:1140px){.wn-dcw{margin-left:0}}@media (max-width:720px){.wn-dce{display:none}}.wn-mdt{display:flex;flex-direction:column;gap:6px}.wn-mds{color:rgba(242,242,242,.6);font-weight:500;font-size:12.5px}@media (max-width:720px){.wn{min-height:calc(60px + env(safe-area-inset-top));padding-top:max(8px,env(safe-area-inset-top));padding-bottom:8px}}@media (prefers-reduced-motion:reduce){.wn-tabs a,.wn-tabs a::after{transition:none}}</style>
 </head>
 <body>
-<!--wn--><header class="wn"><a class="wn-mark" href="/" aria-label="WoWT Guides home"><img src="/img/logo.svg" width="26" height="26" alt="">WoWT Guides</a><nav class="wn-tabs" aria-label="Raids"><a href="/">Hyjal Summit</a><a href="/#barrow-deeps">Barrow Deeps</a><a href="/#onyxias-lair">Covil da Onyxia</a></span></nav><div class="wn-r"><button class="wn-mb" type="button" aria-label="Menu" aria-haspopup="dialog" aria-controls="wn-menu" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div></header><dialog class="wn-menu" id="wn-menu" aria-label="Menu"><div class="wn-mhd"><a class="wn-mark" href="/" aria-label="WoWT Guides home"><img src="/img/logo.svg" width="26" height="26" alt="">WoWT Guides</a><button class="wn-mx" type="button" aria-label="Fechar menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div><ul class="wn-mr" aria-label="Raids"><li><a href="/">Hyjal Summit</a></li><li><a href="/#barrow-deeps">Barrow Deeps</a></li><li><a href="/#onyxias-lair">Covil da Onyxia</a></li><li></li></ul><a class="wn-mpn" href="/#patch-notes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M14 3v5h5M9 13h6M9 17h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Notas da atualização</a></dialog><script>(()=>{const m=document.getElementById('wn-menu'),b=document.querySelector('.wn-mb');if(!m||!b||!m.showModal)return;b.addEventListener('click',()=>{m.showModal();b.setAttribute('aria-expanded','true');});m.addEventListener('close',()=>b.setAttribute('aria-expanded','false'));m.querySelector('.wn-mx').addEventListener('click',()=>m.close());m.addEventListener('click',e=>{if(e.target.closest('a'))m.close();});matchMedia('(min-width:1141px)').addEventListener('change',e=>{if(e.matches&&m.open)m.close();});})();</script><!--/wn-->
-<main class="doc" style="display:block">
-<h1>Privacy Policy</h1>
-<p class="eff">Effective December 20, 2026</p>
-<p class="lead">WoWT Guides (wowtguides.com) is a fan site of narrated guides to World of Warcraft Forever raid bosses, with a raid sheets tool for raid leaders. The guides are free. This page covers what the site collects, what the ads on it collect, and the choices you have.</p>
-
-<h2>In short</h2>
-<ul>
-<li>You don't need an account to watch the guides or to open a raid sheet someone shared. Raid leaders who make sheets sign in with Patreon, or, for members of one invited guild, with Discord. There are no mailing lists, and we never ask for your email.</li>
-<li>Raid sheets store the character names, classes and specs typed into them, and anyone with a sheet's link can see it.</li>
-<li>Ads on the guides come from Google, which uses cookies. You can turn off personalized ads. Raid sheets have no ads, and we never give sign-in details to advertisers.</li>
-<li>Feedback you send is kept without your name or IP address.</li>
-</ul>
-
-<h2>What the site collects</h2>
-<p><b>Feedback.</b> The Enviar feedback box at the end of a guide sends us your message, the guide and page you were on, whether you were on a phone or a computer, and the time. It does not send your name, email or IP address. Please leave personal details out of it. We use feedback to fix and improve the guides, and we never sell it.</p>
-<p><b>Player settings.</b> The guide player remembers your volume and playback speed in your browser's local storage. That stays on your device and isn't sent to us. Clearing this site's data in your browser removes it.</p>
-<p id="sheets"><b>Raid sheets.</b> When you share a raid sheet, we store what's in it: the character names, classes, specs and roles typed into it, the jobs and choices on the sheet, and when it was made and last changed. Anyone with the sheet's link can open it, so use in-game character names and leave out real names and other personal details. The sheet's private edit link is stored only as a one-way scrambled code (a hash). Your browser also keeps your unsaved roster, the edit links of sheets you made, and any templates and saved raider lists you make, in its local storage on your device. Clearing your browser's site data removes them.</p>
-<p id="patreon"><b>Signing in with Patreon.</b> Making and editing raid sheets needs a Patreon sign-in (or the Discord sign-in below). When you sign in, Patreon tells us your Patreon user ID, the name on your Patreon profile, and your memberships, including whether you're an active member of the WoWT Guides Patreon and at what pledge amount. We keep only your Patreon user ID, your first name, your WoWT Guides membership and pledge amount, and when you signed in; we ignore other creators you support. Sheets you make are linked to your Patreon user ID. We use this only to decide who can make and edit sheets and to show your first name at the top of the page. We don't receive your email address, password or payment details, and we don't keep the access key Patreon gives us after you sign in. Patreon handles payments under <a href="https://privacy.patreon.com/policies" rel="noopener">Patreon's privacy policy</a>. You can remove this site's access in your Patreon settings, under Apps.</p>
-<p id="discord"><b>Signing in with Discord.</b> Members of one invited guild can sign in with Discord instead, from a page we share with that guild. Discord tells us your Discord user ID, your names on Discord and in the guild's server, and which roles you have in that one server. We keep only your Discord user ID, your first name, a note that you signed in as a guild member, and when you signed in. Your roles are checked once at sign-in to decide whether you can make sheets, and aren't stored. Sheets you make are linked to your Discord user ID. We don't receive your email address or password, we don't see your other servers or messages, and we don't keep the access key Discord gives us. You can remove this site's access in Discord, under User Settings, Authorized Apps.</p>
-<p id="signin-cookies"><b>Sign-in cookies.</b> Signing in sets two cookies of our own, used only by raid sheets: <code>wfg_s</code> keeps you signed in for 7 days (Log out removes it), and <code>wfg_st</code> protects the sign-in step and expires after 10 minutes. They aren't used for ads or tracking.</p>
-<p><b>Hosting.</b> The site runs on Cloudflare. To deliver pages and keep the site safe from attacks, Cloudflare processes technical details such as your IP address, browser and the pages you request, and may give us traffic totals (visits per page, countries). Raid sheets and sign-in records are stored in Cloudflare's database service. We don't add tracking scripts of our own. See <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">Cloudflare's privacy policy</a>.</p>
-
-<h2 id="ads">Ads and cookies</h2>
-<p>The site shows ads served by Google AdSense, which helps pay for hosting and narration.</p>
-<ul>
-<li>Google and other ad companies it works with may place and read cookies in your browser, and use web beacons or your IP address, to show ads and measure them.</li>
-<li>These cookies let Google and its partners show you ads based on your visits to this site and to other sites.</li>
-<li>You can turn off personalized ads from Google in <a href="https://adssettings.google.com/" rel="noopener">Google's Ads Settings</a>.</li>
-<li>You can opt out of personalized ads from many other ad companies at <a href="https://optout.aboutads.info/" rel="noopener">aboutads.info</a> (US) or <a href="https://www.youronlinechoices.eu/" rel="noopener">youronlinechoices.eu</a> (Europe).</li>
-<li>Google explains how it uses data from sites that show its ads in <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">How Google uses information from sites or apps that use our services</a>.</li>
-</ul>
-<p>Ads are never placed over the guide video, and they load only after the guide has loaded.</p>
-<p>Raid sheets don't show ads. The guide pages don't know whether you're signed in, and we never pass Patreon sign-in details or what's in your raid sheets to Google or other advertisers.</p>
-
-<h2 id="choices">Your choices</h2>
-<p>If you visit from the European Economic Area, the UK or Switzerland, Google asks for your consent before using cookies for personalized ads. In US states with privacy laws that give you the right to opt out, Google shows a "Do Not Sell or Share My Personal Information" link. You can also block or delete cookies in your browser settings; ads will still show, but they won't be personalized.</p>
-<p class="choices" id="fc"><button type="button">Change my ad consent</button></p>
-<p><b>Global Privacy Control.</b> If your browser or a browser extension sends a Global Privacy Control signal, we treat it as a request to opt out of the sale or sharing of your personal information for advertising, and we ask Google to show you ads without personalizing them. You don't need to do anything else.</p>
-<p class="gpc" id="gpc" role="status" hidden><b>Opt-out preference signal honored.</b> Your browser is sending Global Privacy Control, so the ads on this site are shown to you without personalization.</p>
-<p>The site doesn't change what it does when a browser sends a Do Not Track signal. Use the choices above instead.</p>
-
-<h2>Your rights</h2>
-<p>Depending on where you live, you may have the right to ask what personal information we hold about you, to have it corrected or deleted, and to opt out of its sale or sharing for advertising. We hold little that identifies anyone: feedback is anonymous unless you write your details into it, and raid sheets hold game character names plus, for raid leaders who sign in, the Patreon details described above. For data collected through ads, use the choices above or Google's own tools. To make a request, email .</p>
-
-<h2 id="keeping">Keeping and deleting data</h2>
-<p>We keep a raid sheet until you ask us to delete it, and we may delete sheets that haven't been changed in more than a year. We keep your sign-in record while you use raid sheets. To have a sheet or your sign-in record deleted, email  with the sheet's link or your Patreon name. Feedback is kept as long as it helps us improve the guides.</p>
-
-<h2>Children</h2>
-<p>The site is for World of Warcraft players and isn't aimed at children under 13. We don't knowingly collect personal information from them. If you think a child has sent us personal information in feedback, email us and we'll delete it.</p>
-
-<h2>Other sites</h2>
-<p>The site links to other sites, such as Discord and Patreon. Their own privacy policies apply there.</p>
-
-<h2>Changes</h2>
-<p>If we change this policy, we'll post the new version here and update the date at the top.</p>
-
-<h2>Contact</h2>
-<p>Questions about privacy: .</p>
-<script>if(navigator.globalPrivacyControl===true)document.getElementById('gpc').hidden=false;</script>
-<script>(function(){var b=document.getElementById('fc');window.googlefc=window.googlefc||{};googlefc.callbackQueue=googlefc.callbackQueue||[];
-googlefc.callbackQueue.push({CONSENT_DATA_READY:function(){if(typeof googlefc.showRevocationMessage==='function'){b.style.display='block';b.querySelector('button').onclick=function(){googlefc.showRevocationMessage();};}}});})();</script>
+<header class="wn"><a class="wn-mark" href="/" aria-label="WoWF Guides home"><img src="/img/logo.svg" width="26" height="26" alt="">WoWF Guides</a><nav class="wn-tabs" aria-label="Raids"><a href="/">Hyjal Summit</a><a href="/#barrow-deeps">Barrow Deeps</a><a href="/#onyxias-lair">Covil da Onyxia</a></nav><div class="wn-r"></div></header>
+<main class="wrap">
+  <h1>Política de Privacidade</h1>
+  <div class="card">
+    <p><strong>Em resumo:</strong> o WoWF Guides coleta o mínimo necessário para o site funcionar. Anúncios de terceiros (Google) podem usar cookies para medir e exibir anúncios.</p>
+    <h2>O que o site coleta</h2>
+    <p>O site em si não exige cadastro para ler os guias. Se você entrar em contato por e-mail ou formulário externo no futuro, as informações enviadas serão usadas apenas para responder ao contato.</p>
+    <h2>Anúncios e cookies</h2>
+    <p>O site pode exibir anúncios fornecidos pelo Google AdSense. O Google e seus parceiros podem usar cookies para exibir anúncios, medir desempenho e, quando permitido, personalizar anúncios com base em visitas a este e a outros sites.</p>
+    <p>Você pode desativar anúncios personalizados do Google em <a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">Configurações de anúncios do Google</a> e consultar mais opções em <a href="https://www.aboutads.info/choices/" target="_blank" rel="noopener noreferrer">aboutads.info/choices</a>.</p>
+    <p>Para entender como o Google usa dados de sites que utilizam seus serviços, veja: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">Como o Google usa informações de sites ou apps que usam nossos serviços</a>.</p>
+    <h2>Suas escolhas</h2>
+    <p>Você pode bloquear cookies no navegador. Isso pode afetar algumas funcionalidades, mas os guias continuarão acessíveis.</p>
+    <h2>Alterações nesta política</h2>
+    <p>Se esta política mudar, a nova versão será publicada nesta página com a data atualizada.</p>
+    <p><em>Vigente a partir de 20 de dezembro de 2026.</em></p>
+  </div>
 </main>
-<footer><nav class="legal-links" aria-label="Site policies"><a href="/about/">About</a><a href="/privacy/" aria-current="page">Privacy</a><a href="/terms/">Terms</a><a href="/accessibility/">Accessibility</a></nav><p>WoWT Guides is a fan site. It is not affiliated with or endorsed by Blizzard Entertainment. World of Warcraft is a trademark of Blizzard Entertainment, Inc.</p><p>&copy; 2026 WoWT Guides</p><p class="mk">Made by WoWT</p></footer>
+<footer class="ft"><nav class="legal-links" aria-label="Site policies"><a href="/about/" aria-current="page">About</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/accessibility/">Accessibility</a><a href="mailto:howler@wowfguides.com">howler@wowfguides.com</a></nav><p>WoWF Guides is a fan site. It is not affiliated with or endorsed by Blizzard Entertainment. World of Warcraft is a trademark of Blizzard Entertainment, Inc.</p><p>&copy; 2026 WoWF Guides</p><p class="mk">Made by Howler &lt;who&gt;</p></footer>
 </body>
 </html>

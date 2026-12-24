@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>WoWT Guides: narrated 3D raid guides for WoW Forever</title>
-<meta name="description" content="Narrated 3D walkthroughs of WoW Forever raid bosses. Pick a boss and watch the fight play out in its own room. Every open boss in Hyjal Summit, Barrow Deeps and Onyxia&#x27;s Lair is up now.">
+<title>WoWF Guides: guias de raid narrados em 3D para WoW Forever</title>
+<meta name="description" content="Guias narrados em 3D dos chefes de raid do WoW Forever. Escolha um chefe e veja a luta acontecer na sala dele. Todos os chefes abertos de Hyjal Summit, Barrow Deeps e Covil da Onyxia já estão disponíveis.">
 <meta name="theme-color" content="#0d0d0d">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="canonical" href="https://wowfguides.com/">
-<meta property="og:type" content="website"><meta property="og:site_name" content="WoWT Guides">
-<meta property="og:title" content="WoWT Guides: narrated 3D raid guides for WoW Forever"><meta property="og:description" content="Pick a boss and watch the fight play out in its own room, narrated step by step.">
+<meta property="og:type" content="website"><meta property="og:site_name" content="WoWF Guides">
+<meta property="og:title" content="WoWF Guides: guias de raid narrados em 3D para WoW Forever"><meta property="og:description" content="Escolha um chefe e veja a luta acontecer na sala dele, narrada passo a passo.">
 <meta property="og:url" content="https://wowfguides.com/"><meta property="og:image" content="https://wowfguides.com/og.jpg"><meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/inter-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -28,7 +28,7 @@ a{color:inherit;text-decoration:none}
 img{display:block}
 :focus-visible{outline:2px solid var(--frost);outline-offset:4px}
 
-/* the room behind everything: one render per boss, the hovered boss's fades in */
+/* the room behind everything: one render per chefe, the hovered chefe's fades in */
 .room{position:fixed;inset:0;z-index:0;overflow:hidden;background:var(--night)}
 .room img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 42%;opacity:0;filter:brightness(.6) saturate(.88);transition:opacity .6s ease}
 .room img.on{opacity:1}
@@ -107,7 +107,7 @@ main{align-self:end;padding-bottom:clamp(20px,4vh,44px)}
   .pf{margin-top:16px;flex-direction:column;align-items:flex-start}
   .tm{text-align:left}
 }
-/* Hyjal: 13 bosses, so a seven-wide grid; bosses without a guide yet are greyed, locked and not links */
+/* Hyjal: 13 chefes, so a seven-wide grid; chefes without a guide yet are greyed, locked and not links */
 .pick.many{grid-template-columns:repeat(7,minmax(0,clamp(104px,8.2vw,168px)));row-gap:clamp(14px,2.4vh,26px)}
 .pick.many .face{width:clamp(72px,4.6vw,96px);height:clamp(72px,4.6vw,96px)}
 .pick.many .nm{font-size:18px}
@@ -240,8 +240,8 @@ main{align-self:end;padding-bottom:clamp(20px,4vh,44px)}
      crossorigin="anonymous"></script>
 </head>
 <body>
-<!--ads:home--><aside class="homead" aria-label="Advertisement"><span class="adl">Advertisement</span><ins class="adsbygoogle adslot-home" data-ad-client="ca-pub-2178931688679341" data-ad-slot="4582548610"></ins><script>(function(){var i=document.currentScript&&document.currentScript.previousElementSibling;if(i&&navigator.globalPrivacyControl===true)i.setAttribute("data-restrict-data-processing","1");})();addEventListener("load",function(){setTimeout(function(){try{(window.adsbygoogle=window.adsbygoogle||[]).push({});}catch(x){}},300);});</script></aside><!--/ads:home-->
-<a class="skip" href="#main">Skip to the guides</a>
+<!--ads:home--><aside class="homead" aria-label="Publicidade"><span class="adl">Publicidade</span><ins class="adsbygoogle adslot-home" data-ad-client="ca-pub-2178931688679341" data-ad-slot="4582548610"></ins><script>(function(){var i=document.currentScript&&document.currentScript.previousElementSibling;if(i&&navigator.globalPrivacyControl===true)i.setAttribute("data-restrict-data-processing","1");})();addEventListener("load",function(){setTimeout(function(){try{(window.adsbygoogle=window.adsbygoogle||[]).push({});}catch(x){}},300);});</script></aside><!--/ads:home-->
+<a class="skip" href="#main">Pular para os guias</a>
 <div class="room" aria-hidden="true">
   <img data-b="map-barrow" data-srcset="/img/bg/map-barrow-900.jpg 900w, /img/bg/map-barrow-1600.jpg 1600w" sizes="100vw" alt="">
   <img data-b="map-hyjal" data-srcset="/img/bg/map-hyjal-900.jpg 900w, /img/bg/map-hyjal-1600.jpg 1600w" sizes="100vw" alt="">
@@ -271,17 +271,17 @@ main{align-self:end;padding-bottom:clamp(20px,4vh,44px)}
   <img data-b="quest-sleeping-bag" data-srcset="/img/bg/quest-sleeping-bag-900.jpg 900w, /img/bg/quest-sleeping-bag-1600.jpg 1600w" sizes="100vw" alt="">
 </div>
 <div class="page">
-  <header class="top"><a class="mark" href="/" aria-label="WoWT Guides home"><img class="logo" src="/img/logo.svg" width="26" height="26" alt="">WoWT Guides</a><div class="cn"><div class="raids" role="tablist" aria-label="Guides">
+  <header class="top"><a class="mark" href="/" aria-label="WoWF Guides home"><img class="logo" src="/img/logo.svg" width="26" height="26" alt="">WoWF Guides</a><div class="cn"><div class="raids" role="tablist" aria-label="Guias">
       <button class="raid" type="button" role="tab" id="tab-hyjal-summit" aria-controls="list-hyjal-summit" aria-selected="true" data-raid="hyjal-summit" aria-label="Hyjal Summit">Hyjal Summit</button>
       <button class="raid" type="button" role="tab" id="tab-barrow-deeps" aria-controls="list-barrow-deeps" aria-selected="false" tabindex="-1" data-raid="barrow-deeps">Barrow Deeps</button>
-      <button class="raid" type="button" role="tab" id="tab-onyxias-lair" aria-controls="list-onyxias-lair" aria-selected="false" tabindex="-1" data-raid="onyxias-lair" aria-label="Onyxia&#x27;s Lair">Covil da Onyxia</button>
+      <button class="raid" type="button" role="tab" id="tab-onyxias-lair" aria-controls="list-onyxias-lair" aria-selected="false" tabindex="-1" data-raid="onyxias-lair" aria-label="Covil da Onyxia">Covil da Onyxia</button>
       
-    </div><span class="soon" aria-disabled="true" title="Coming soon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2" fill="currentColor"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5" fill="none" stroke="currentColor" stroke-width="2"/></svg>Assigns<span class="pill">Soon&#8482;</span></span></div><div class="tr"><div class="dcw"><span class="dce" id="dce"></span></div><button class="mb" type="button" aria-label="Menu" aria-haspopup="dialog" aria-controls="menu" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div></header>
+    </div><span class="soon" aria-disabled="true" title="Em breve"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2" fill="currentColor"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5" fill="none" stroke="currentColor" stroke-width="2"/></svg>Assigns<span class="pill">Em breve&#8482;</span></span></div><div class="tr"><div class="dcw"><span class="dce" id="dce"></span></div><button class="mb" type="button" aria-label="Menu" aria-haspopup="dialog" aria-controls="menu" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div></header>
   <main id="main" tabindex="-1">
-    <h1 class="sr">Narrated 3D raid guides and quest maps for WoW Forever</h1>
-    <div class="hero"><h2 class="rt" id="rt">Hyjal Summit</h2><p class="ri"><span class="rc">13 bosses</span><a class="rm" href="/hyjal-summit/#map"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6.2 8.6 4l6.8 2.4L21 4.2v13.6L15.4 20l-6.8-2.4L3 19.8z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8.6 4v13.6M15.4 6.4V20" fill="none" stroke="currentColor" stroke-width="2"/></svg>Raid map</a></p></div>
-    <div class="panels"><div class="panel" id="list-hyjal-summit" role="tabpanel" aria-labelledby="tab-hyjal-summit" data-raid="hyjal-summit" data-title="Hyjal Summit" data-count="13 bosses" data-map="/hyjal-summit/#map" data-bg="bandalar"><ol class="pick many">
-      <li class="maptile"><a href="/hyjal-summit/#map" data-b="map-hyjal"><span class="face"><img src="/img/map-hyjal.jpg" width="96" height="96" alt=""></span><span class="nm">Raid map</span><span class="go"><svg viewBox="0 0 24 24" aria-hidden="true" class="mg"><path d="M3 6.2 8.6 4l6.8 2.4L21 4.2v13.6L15.4 20l-6.8-2.4L3 19.8z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8.6 4v13.6M15.4 6.4V20" fill="none" stroke="currentColor" stroke-width="2"/></svg>The whole raid</span></a></li>
+    <h1 class="sr">Guias de raid narrados em 3D e mapas de missões para WoW Forever</h1>
+    <div class="hero"><h2 class="rt" id="rt">Hyjal Summit</h2><p class="ri"><span class="rc">13 chefes</span><a class="rm" href="/hyjal-summit/#map"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6.2 8.6 4l6.8 2.4L21 4.2v13.6L15.4 20l-6.8-2.4L3 19.8z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8.6 4v13.6M15.4 6.4V20" fill="none" stroke="currentColor" stroke-width="2"/></svg>Mapaa da raid</a></p></div>
+    <div class="panels"><div class="panel" id="list-hyjal-summit" role="tabpanel" aria-labelledby="tab-hyjal-summit" data-raid="hyjal-summit" data-title="Hyjal Summit" data-count="13 chefes" data-map="/hyjal-summit/#map" data-bg="bandalar"><ol class="pick many">
+      <li class="maptile"><a href="/hyjal-summit/#map" data-b="map-hyjal"><span class="face"><img src="/img/map-hyjal.jpg" width="96" height="96" alt=""></span><span class="nm">Mapaa da raid</span><span class="go"><svg viewBox="0 0 24 24" aria-hidden="true" class="mg"><path d="M3 6.2 8.6 4l6.8 2.4L21 4.2v13.6L15.4 20l-6.8-2.4L3 19.8z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8.6 4v13.6M15.4 6.4V20" fill="none" stroke="currentColor" stroke-width="2"/></svg>A raid inteira</span></a></li>
       <li><a href="/hyjal-summit/bandalar/" data-b="bandalar"><span class="face"><img src="/hyjal-summit/img/bandalar/boss-face.png" width="96" height="96" alt="" loading="lazy"></span><span class="nm">Bandalar</span><span class="go"><svg viewBox="0 0 9 10" aria-hidden="true"><path d="M0 0v10l9-5z" fill="currentColor"/></svg>2:32</span></a></li>
       <li><a href="/hyjal-summit/ancientofdecay/" data-b="ancientofdecay"><span class="face"><img src="/hyjal-summit/img/ancientofdecay/boss-face.png" width="96" height="96" alt="" loading="lazy"></span><span class="nm">Ancient of Decay</span><span class="go"><svg viewBox="0 0 9 10" aria-hidden="true"><path d="M0 0v10l9-5z" fill="currentColor"/></svg>2:56</span></a></li>
       <li><a href="/hyjal-summit/gloomlurker/" data-b="gloomlurker"><span class="face"><img src="/hyjal-summit/img/gloomlurker/boss-face.png" width="96" height="96" alt="" loading="lazy"></span><span class="nm">Gloomlurker</span><span class="go"><svg viewBox="0 0 9 10" aria-hidden="true"><path d="M0 0v10l9-5z" fill="currentColor"/></svg>2:29</span></a></li>
@@ -296,8 +296,8 @@ main{align-self:end;padding-bottom:clamp(20px,4vh,44px)}
       <li><a href="/hyjal-summit/nythus/" data-b="nythus"><span class="face"><img src="/hyjal-summit/img/nythus/boss-face.png" width="96" height="96" alt="" loading="lazy"></span><span class="nm">Nythus</span><span class="go"><svg viewBox="0 0 9 10" aria-hidden="true"><path d="M0 0v10l9-5z" fill="currentColor"/></svg>2:18</span></a></li>
       <li><a href="/hyjal-summit/wildking/" data-b="wildking"><span class="face"><img src="/hyjal-summit/img/wildking/boss-face.png" width="96" height="96" alt="" loading="lazy"></span><span class="nm">Wild King</span><span class="go"><svg viewBox="0 0 9 10" aria-hidden="true"><path d="M0 0v10l9-5z" fill="currentColor"/></svg>4:14</span></a></li>
     </ol></div>
-    <div class="panel" id="list-barrow-deeps" role="tabpanel" aria-labelledby="tab-barrow-deeps" data-raid="barrow-deeps" data-title="Barrow Deeps" data-count="9 bosses" data-map="/barrow-deeps/#map" data-bg="amethrax" hidden><ol class="pick">
-      <li class="maptile"><a href="/barrow-deeps/#map" data-b="map-barrow"><span class="face"><img src="/img/map-barrow.jpg" width="96" height="96" alt=""></span><span class="nm">Raid map</span><span class="go"><svg viewBox="0 0 24 24" aria-hidden="true" class="mg"><path d="M3 6.2 8.6 4l6.8 2.4L21 4.2v13.6L15.4 20l-6.8-2.4L3 19.8z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8.6 4v13.6M15.4 6.4V20" fill="none" stroke="currentColor" stroke-width="2"/></svg>The whole raid</span></a></li>
+    <div class="panel" id="list-barrow-deeps" role="tabpanel" aria-labelledby="tab-barrow-deeps" data-raid="barrow-deeps" data-title="Barrow Deeps" data-count="9 chefes" data-map="/barrow-deeps/#map" data-bg="amethrax" hidden><ol class="pick">
+      <li class="maptile"><a href="/barrow-deeps/#map" data-b="map-barrow"><span class="face"><img src="/img/map-barrow.jpg" width="96" height="96" alt=""></span><span class="nm">Mapaa da raid</span><span class="go"><svg viewBox="0 0 24 24" aria-hidden="true" class="mg"><path d="M3 6.2 8.6 4l6.8 2.4L21 4.2v13.6L15.4 20l-6.8-2.4L3 19.8z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8.6 4v13.6M15.4 6.4V20" fill="none" stroke="currentColor" stroke-width="2"/></svg>A raid inteira</span></a></li>
       <li><a href="/barrow-deeps/chillhowl/" data-b="chillhowl"><span class="face"><img src="/barrow-deeps/img/chillhowl/boss-face.png" width="96" height="96" alt=""></span><span class="nm">Chillhowl</span><span class="go"><svg viewBox="0 0 9 10" aria-hidden="true"><path d="M0 0v10l9-5z" fill="currentColor"/></svg>2:26</span></a></li>
       <li><a href="/barrow-deeps/tangleclaw/" data-b="tangleclaw"><span class="face"><img src="/barrow-deeps/img/tangleclaw/boss-face.png" width="96" height="96" alt=""></span><span class="nm">Tangleclaw</span><span class="go"><svg viewBox="0 0 9 10" aria-hidden="true"><path d="M0 0v10l9-5z" fill="currentColor"/></svg>2:11</span></a></li>
       <li><a href="/barrow-deeps/amethrax/" data-b="amethrax"><span class="face"><img src="/barrow-deeps/img/amethrax/boss-face.png" width="96" height="96" alt=""></span><span class="nm">Amethrax</span><span class="go"><svg viewBox="0 0 9 10" aria-hidden="true"><path d="M0 0v10l9-5z" fill="currentColor"/></svg>1:49</span></a></li>
@@ -308,7 +308,7 @@ main{align-self:end;padding-bottom:clamp(20px,4vh,44px)}
       <li><a href="/barrow-deeps/sonya/" data-b="sonya"><span class="face"><img src="/barrow-deeps/img/sonya/sonya-face.png" width="96" height="96" alt=""></span><span class="nm">Sonya</span><span class="go"><svg viewBox="0 0 9 10" aria-hidden="true"><path d="M0 0v10l9-5z" fill="currentColor"/></svg>4:59</span></a></li>
       <li><a href="/barrow-deeps/umbrinoth/" data-b="umbrinoth"><span class="face"><img src="/barrow-deeps/img/umbrinoth/umbrinoth-face.png" width="96" height="96" alt=""></span><span class="nm">Umbrinoth</span><span class="go"><svg viewBox="0 0 9 10" aria-hidden="true"><path d="M0 0v10l9-5z" fill="currentColor"/></svg>7:26</span></a></li>
     </ol></div>
-    <div class="panel" id="list-onyxias-lair" role="tabpanel" aria-labelledby="tab-onyxias-lair" data-raid="onyxias-lair" data-title="Onyxia&#x27;s Lair" data-count="1 boss" data-map="" data-bg="onyxia" hidden><ol class="pick">
+    <div class="panel" id="list-onyxias-lair" role="tabpanel" aria-labelledby="tab-onyxias-lair" data-raid="onyxias-lair" data-title="Covil da Onyxia" data-count="1 chefe" data-map="" data-bg="onyxia" hidden><ol class="pick">
       <li><a href="/onyxias-lair/" data-b="onyxia"><span class="face"><img src="/onyxias-lair/img/onyxia/boss-face.png" width="96" height="96" alt="" loading="lazy"></span><span class="nm">Onyxia</span><span class="go"><svg viewBox="0 0 9 10" aria-hidden="true"><path d="M0 0v10l9-5z" fill="currentColor"/></svg>3:53</span></a></li>
     </ol></div>
     </main>
@@ -317,70 +317,70 @@ main{align-self:end;padding-bottom:clamp(20px,4vh,44px)}
     <div class="credit"><p></p></div>
   </div>
 </div>
-<footer class="sitefoot"><nav class="legal-links" aria-label="Site policies"><a href="/about/">About</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/accessibility/">Accessibility</a></nav><p>World of Warcraft® and Blizzard Entertainment® are trademarks or registered trademarks of Blizzard Entertainment, Inc. Fan site, not affiliated with Blizzard.</p><p>&copy; 2026 WoWT Guides</p><p class="mk">Made by WoWT</p></footer>
+<footer class="sitefoot"><nav class="legal-links" aria-label="Site policies"><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/accessibility/">Accessibility</a><a href="mailto:howler@wowfguides.com">howler@wowfguides.com</a></nav><p>World of Warcraft® and Blizzard Entertainment® are trademarks or registered trademarks of Blizzard Entertainment, Inc. Fan site, not affiliated with Blizzard.</p><p>&copy; 2026 WoWF Guides</p><p class="mk">Made by Howler &lt;who&gt;</p></footer>
 <dialog class="menu" id="menu" aria-label="Menu">
-  <div class="mhd"><a class="mark" href="/" aria-label="WoWT Guides home"><img class="logo" src="/img/logo.svg" width="26" height="26" alt="">WoWT Guides</a><button class="mx" type="button" aria-label="Fechar menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div>
-  <ul class="mr" aria-label="Raids"><li><button type="button" data-raid="hyjal-summit" aria-current="true">Hyjal Summit</button></li><li><button type="button" data-raid="barrow-deeps">Barrow Deeps</button></li><li><button type="button" data-raid="onyxias-lair">Covil da Onyxia</button></li><li></li><li><span class="soon-m" aria-disabled="true"><span class="sw"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2" fill="currentColor"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5" fill="none" stroke="currentColor" stroke-width="2"/></svg>Assigns</span><span class="pill">Soon&#8482;</span></span></li></ul>
+  <div class="mhd"><a class="mark" href="/" aria-label="WoWF Guides home"><img class="logo" src="/img/logo.svg" width="26" height="26" alt="">WoWF Guides</a><button class="mx" type="button" aria-label="Fechar menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div>
+  <ul class="mr" aria-label="Raids"><li><button type="button" data-raid="hyjal-summit" aria-current="true">Hyjal Summit</button></li><li><button type="button" data-raid="barrow-deeps">Barrow Deeps</button></li><li><button type="button" data-raid="onyxias-lair">Covil da Onyxia</button></li><li></li><li><span class="soon-m" aria-disabled="true"><span class="sw"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2" fill="currentColor"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5" fill="none" stroke="currentColor" stroke-width="2"/></svg>Assigns</span><span class="pill">Em breve&#8482;</span></span></li></ul>
   <button class="mpn" type="button" aria-haspopup="dialog" aria-controls="notes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M14 3v5h5M9 13h6M9 17h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Notas da atualização</button>
   
 </dialog>
 <dialog class="notes" id="notes" aria-labelledby="notes-h">
   <div class="hd"><h2 id="notes-h">Notas da atualização</h2><button class="x" type="button" aria-label="Close">&times;</button></div>
   <div class="bd" tabindex="0" role="region" aria-labelledby="notes-h">
-    <h3>Dec 19</h3>
+    <h3>19 de dez</h3>
     <ul>
-      <li><b>Umbrinoth</b> has a new guide: tanked facing the wall under each portal, the tank&#x27;s fire trail, and every portal and the last 20% in more detail.</li>
-      <li><b>New: Quests.</b> The first one is the Cozy Sleeping Bag chain, a narrated map of every stop with the fastest route for Alliance and Horde.</li>
-      <li><b>Spell tooltips:</b> point at a spell&#x27;s name in a guide to see its tooltip.</li>
-      <li><b>New look</b> across the whole site, and new About and Contact pages.</li>
-      <li><b>Home page:</b> the raids and quests are in the bar at the top. On phones they&#x27;re under the menu button, with the patch notes.</li>
+      <li><b>Umbrinoth</b> tem um novo guia: tanked facing the wall under each portal, the tank&#x27;s fire trail, and every portal and the last 20% in more detail.</li>
+      <li><b>New: Quests.</b> The first one is the Cozy Sleeping Bag chain, a narrated map of every stop com a rota mais rápida para Aliança e Horda.</li>
+      <li><b>Tooltips de habilidades:</b> passe o mouse sobre o nome de uma habilidade no guia para ver o tooltip.</li>
+      <li><b>Novo visual</b> em todo o site, além das novas páginas Sobre e Contato.</li>
+      <li><b>Página inicial:</b> as raids e as missões ficam na barra do topo. No celular, elas ficam no botão de menu, junto com as notas da atualização.</li>
     </ul>
-    <h3>Dec 18</h3>
+    <h3>18 de dez</h3>
     <ul>
-      <li><b>New guide:</b> Umbrinoth (Barrow Deeps). All nine Barrow bosses are up, and he's on the raid map.</li>
-      <li><b>Links:</b> every boss has its own address, like wowfguides.com/hyjal-summit/gharalis/. Old links still open the right boss.</li>
+      <li><b>Novo guia:</b> Umbrinoth (Barrow Deeps). Todos os nove chefes de Barrow Deeps já estão disponíveis, e ele está no mapa da raid.</li>
+      <li><b>Links:</b> cada chefe agora tem o próprio endereço, como wowfguides.com/hyjal-summit/gharalis/. Links antigos continuam abrindo o chefe certo.</li>
     </ul>
-    <h3>Dec 17</h3>
+    <h3>17 de dez</h3>
     <ul>
-      <li><b>Sonya:</b> only two ranged stand out, and they take Fan of Knives. Everyone else stands in melee range.</li>
-      <li><b>Sonya:</b> the Avatar can be stunned. Save one for right after the Avatar tank taunts Sonya and holds both.</li>
-      <li><b>Gharalis:</b> melee spread out evenly behind him, and ranged and healers spread along his inland side.</li>
-      <li><b>Battalion:</b> Metamorphosis is usually over in a few seconds. Spread loosely and it's an easy heal.</li>
-      <li><b>Stillwind:</b> the intro now covers what matters most: Multi-Shot cones, his traps, the bleeds, and the Wind.</li>
-      <li><b>Nythus:</b> the one or two players far out for Emerald Lightning can be any ranged.</li>
-      <li><b>Kathris:</b> tank her in the middle where she stands. During Soul Tether, melee stand at max melee range, outside her fear ring, then go kill the souls when they rise. Each wave of ripped players goes to a new spot behind the raid.</li>
-      <li><b>Narration:</b> fixed clipped and doubled words where updated lines were spliced in.</li>
+      <li><b>Sonya:</b> apenas dois ranged ficam afastados e recebem Fan of Knives. Todo o resto fica no alcance melee.</li>
+      <li><b>Sonya:</b> o Avatar pode ser atordoado. Guarde um para logo depois que o tank do Avatar provocar a Sonya e segurar os dois.</li>
+      <li><b>Gharalis:</b> melee se espalham de forma uniforme atrás dele, e ranged/healers se espalham pelo lado interno.</li>
+      <li><b>Battalion:</b> Metamorphosis normalmente acaba em poucos segundos. Espalhem-se de leve e a cura fica tranquila.</li>
+      <li><b>Stillwind:</b> a introdução agora cobre o que mais importa: cones de Multi-Shot, as armadilhas dele, os sangramentos e o Vento.</li>
+      <li><b>Nythus:</b> o um ou dois jogadores mais afastados para Emerald Lightning podem ser qualquer ranged.</li>
+      <li><b>Kathris:</b> tanque ela no meio, onde ela fica. Durante Soul Tether, melee ficam no alcance melee máximo, fora do anel de medo, e depois vão matar as almas quando elas subirem. Cada onda de jogadores arrancados vai para um novo ponto atrás da raid.</li>
+      <li><b>Narração:</b> corrigidas palavras cortadas e duplicadas onde linhas atualizadas foram emendadas.</li>
     </ul>
-    <h3>Dec 16</h3>
+    <h3>16 de dez</h3>
     <ul>
-      <li><b>Boss nerfs:</b> every Hyjal and Barrow guide now matches today's hotfix: health, damage, timers and fight clocks. Narration re-recorded wherever a line changed.</li>
-      <li><b>Kathris:</b> one tank holds her the whole fight. Shrouding Bolt wears off before the next one, so no swap.</li>
-      <li><b>Del&#x27;lynar:</b> Runic Tempest hits once, so stay where you are. Walls come about every 67 seconds.</li>
+      <li><b>Nerfs nos chefes:</b> every Hyjal and Barrow guide now matches today's hotfix: health, damage, timers and fight clocks. Narration re-recorded wherever a line changed.</li>
+      <li><b>Kathris:</b> um tank segura ela a luta inteira. Shrouding Bolt acaba antes do próximo, então não há troca.</li>
+      <li><b>Del&#x27;lynar:</b> Runic Tempest bate uma vez, então fique onde está. As paredes vêm a cada 67 segundos, aproximadamente.</li>
       <li><b>Minderel:</b> his changes aren't in the game yet, so his guide stays as it was.</li>
-      <li><b>Guides:</b> "Read the script" under the steps shows the whole narration as text.</li>
-      <li><b>Guides:</b> captions sit on a dark band, so they stay readable on bright floors.</li>
-      <li><b>Raid maps:</b> a button to stop the route light.</li>
-      <li><b>Home:</b> raid names are easier to read, and they stay in place when you switch raids.</li>
+      <li><b>Guias:</b> "Ler o roteiro" abaixo dos passos mostra a narração inteira em texto.</li>
+      <li><b>Guias:</b> captions sit on a dark band, so they stay readable on bright floors.</li>
+      <li><b>Mapaa da raids:</b> a button to stop the route light.</li>
+      <li><b>Home:</b> os nomes das raids estão mais fáceis de ler e ficam no lugar ao trocar de raid.</li>
       <li>Keyboard and screen reader fixes across the site, and new Privacy, Terms and Accessibility pages at the bottom of every page.</li>
     </ul>
-    <h3>Dec 15</h3>
+    <h3>15 de dez</h3>
     <ul>
       <li><b>Sonya:</b> Enveloping Shadows now shows how little you can see, and the run to the tank. Traps cover the whole room, the raid moves out along the wall, and the Avatar is her size. New note on running the beam out when Shadows is close.</li>
       <li><b>Sonya:</b> fixed the timing. Enveloping Shadows comes at 75%, 50% and 25% health, and the Avatar shortly after the last one. One tank now holds both Sonya and the Avatar.</li>
       <li><b>Navigation:</b> picking a raid at the top opens its map.</li>
-      <li><b>Maps:</b> a glowing line shows the route most fast clears take, and the bosses are numbered in that order.</li>
-      <li><b>Home page:</b> each raid now starts with a Raid map tile.</li>
-      <li><b>Hyjal Summit:</b> new Map tab, the same as Barrow Deeps. Underground bosses are shown at their real depth. Turn on Show underground to see their caves.</li>
-      <li><b>Barrow Deeps:</b> new Map tab. See the whole raid in 3D with every boss pinned, and click one to open its guide.</li>
-      <li><b>New guide:</b> Sonya Darkhallow (Barrow Deeps). All eight Barrow bosses are up.</li>
-      <li><b>Barrow Deeps:</b> Umbrinoth, the hidden ninth boss, is on the home page, coming soon.</li>
-      <li><b>New guide:</b> Del&#x27;lynar Songwood (Barrow Deeps).</li>
-      <li><b>Ravus &amp; Darlissa:</b> new strat. Physical damage on one boss, casters on the other. Save tank cooldowns for a charmed healer.</li>
-      <li><b>All guides:</b> new 2× button in the player bar plays the walkthrough at double speed.</li>
+      <li><b>Mapas:</b> a glowing line shows the route most fast clears take, and the chefes are numbered in that order.</li>
+      <li><b>Página inicial:</b> each raid now starts with a Mapaa da raid tile.</li>
+      <li><b>Hyjal Summit:</b> new Mapa tab, the same as Barrow Deeps. Underground chefes are shown at their real depth. Turn on Show underground to see their caves.</li>
+      <li><b>Barrow Deeps:</b> nova aba Mapaa. Veja a raid inteira em 3D com cada chefe marcado e clique em um para abrir o guia.</li>
+      <li><b>Novo guia:</b> Sonya Darkhallow (Barrow Deeps). Todos os oito chefes de Barrow Deeps já estão disponíveis.</li>
+      <li><b>Barrow Deeps:</b> Umbrinoth, o nono chefe oculto, está na página inicial, em breve.</li>
+      <li><b>Novo guia:</b> Del&#x27;lynar Songwood (Barrow Deeps).</li>
+      <li><b>Ravus &amp; Darlissa:</b> new strat. Physical damage on one chefe, casters on the other. Save tank cooldowns for a charmed healer.</li>
+      <li><b>Todos os guias:</b> new 2× button in the player bar plays the walkthrough at double speed.</li>
       <li>New site icon.</li>
-      <li><b>New guide:</b> Ravus &amp; Darlissa (Barrow Deeps).</li>
-      <li><b>Barrow Deeps:</b> Del&#x27;lynar and Sonya are on the home page, coming soon.</li>
-      <li>Numbers updated for the raid patch.</li>
+      <li><b>Novo guia:</b> Ravus &amp; Darlissa (Barrow Deeps).</li>
+      <li><b>Barrow Deeps:</b> Del'lynar e Sonya estão na página inicial, em breve.</li>
+      <li>Números atualizados para o patch da raid.</li>
       <li><b>Anara:</b> Lunar Mark is on 4 players now, about 700 a second.</li>
       <li><b>Ancient of Decay:</b> Mycosis ticks for about 330.</li>
       <li><b>Gharalis:</b> Boiling Scream ticks for about 150.</li>
@@ -390,26 +390,26 @@ main{align-self:end;padding-bottom:clamp(20px,4vh,44px)}
       <li><b>Chillhowl:</b> Stalagmite Upheaval hits for about 1,300.</li>
       <li><b>Tangleclaw:</b> Flame Nova starts at about 460.</li>
     </ul>
-    <h3>Dec 14</h3>
+    <h3>14 de dez</h3>
     <ul>
       <li><b>Kathris:</b> tank her at the outer circle, moving right, middle, then left each wave. Ripped players go to the circle behind the tank.</li>
       <li><b>Kathris:</b> souls leave void pools, so each wave goes somewhere new. Stun the front souls, then Holy Wrath the pack.</li>
       <li><b>Kathris:</b> last wave is your call: kill the 10 souls or burn her. Swap tanks after every Shrouding Bolt.</li>
-      <li><b>Battalion:</b> all three bosses are tanked where the Archers stop. Fel Fire goes north.</li>
+      <li><b>Battalion:</b> all three chefes are tanked where the Archers stop. Fel Fire goes north.</li>
       <li><b>Gharalis:</b> two tanks. Swap on the Vicious Bite bleed, or when the tank needs to wash off Miasma.</li>
       <li><b>Gharalis:</b> Kathris has no mechanics in her middle phase. Get her to 40% before she goes back in and the fight ends.</li>
       <li><b>Old Gloomlurker:</b> an off-tank holds the Foglurker all fight and goes looking for each Horror.</li>
       <li><b>Ancient of Decay:</b> four spots in a diamond around the whole room. Don't use Abolish Disease.</li>
       <li><b>Bandalar:</b> new narration, shorter subtitles, and you can see the raid in the intro.</li>
     </ul>
-    <h3>Dec 13</h3>
+    <h3>13 de dez</h3>
     <ul>
-      <li>All 13 Hyjal bosses are up. The Wild King is the last one in.</li>
+      <li>All 13 Hyjal chefes are up. The Wild King is the last one in.</li>
       <li>Hyjal is first on the home page now.</li>
       <li>Enviar feedback button at the end of every guide.</li>
-      <li>"The fight" step is now called Fight Summary.</li>
+      <li>"The fight" step is now called Resumo da luta.</li>
       <li><b>Onyxia:</b> new Deep Breath safe spots. Whelp eggs and Tremor added.</li>
-      <li><b>Wild King:</b> kite the spirits through the boss so they get cleaved.</li>
+      <li><b>Wild King:</b> kite the spirits through the chefe so they get cleaved.</li>
       <li><b>Anara:</b> the rotation goes clockwise. Marked players stand close, not stacked.</li>
       <li><b>Kathris:</b> two kick teams for Shriek. Slows and roots don't work on souls, stuns do.</li>
       <li><b>Battalion:</b> swap tanks on Chaos Brand. Healthstones for Metamorphosis.</li>
@@ -417,13 +417,13 @@ main{align-self:end;padding-bottom:clamp(20px,4vh,44px)}
       <li><b>Minderel:</b> Talons come in pairs on the icebergs every 30 seconds.</li>
       <li>Cleaner narration on every guide, and a View summary button.</li>
     </ul>
-    <h3>Dec 12</h3>
+    <h3>12 de dez</h3>
     <ul>
       <li>Hyjal Summit guides added.</li>
     </ul>
-    <h3>Dec 11</h3>
+    <h3>11 de dez</h3>
     <ul>
-      <li>Site launched with Barrow Deeps and Onyxia's Lair. Volume slider added.</li>
+      <li>Site launched with Barrow Deeps and Covil da Onyxia. Volume slider added.</li>
     </ul>
   </div>
 </dialog>
@@ -434,7 +434,7 @@ main{align-self:end;padding-bottom:clamp(20px,4vh,44px)}
   addEventListener('load',()=>imgs.forEach(i=>{ if(i.dataset.srcset){ i.srcset=i.dataset.srcset; delete i.dataset.srcset; } }));
   const show=b=>{ const n=by[b]; if(!n||n.classList.contains('on')) return; if(n.dataset.srcset){ n.srcset=n.dataset.srcset; delete n.dataset.srcset; } imgs.forEach(i=>i.classList.toggle('on',i===n)); };
   document.querySelectorAll('.pick a').forEach(a=>{ a.addEventListener('pointerenter',()=>show(a.dataset.b)); a.addEventListener('focus',()=>show(a.dataset.b)); });
-  // raid tabs: one raid's bosses at a time; hovering a tab previews its room
+  // raid tabs: one raid's chefes at a time; hovering a tab previews its room
   const tabs=[...document.querySelectorAll('.raid[role=tab]')], lists=[...document.querySelectorAll('.panel[role=tabpanel]')];
   let curBg='bandalar';
   const pick=(id,fade)=>{

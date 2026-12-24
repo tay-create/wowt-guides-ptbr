@@ -25,7 +25,7 @@ def main():
         bundle=load_i18n(raid)
         for gid in gids:
             g=bundle.get(gid,{})
-            for lang in ('en','pt'):
+            for lang in ('pt',):
                 d=g.get(lang)
                 if not d:
                     problems.append((gid,lang,'MISSING_LANG')); continue
@@ -34,16 +34,6 @@ def main():
                 for step in tim:
                     if len(step.get('se',[]))==0: problems.append((gid,lang,f"EMPTY_SE {step.get('id')}"))
                     if len(step.get('ph',[]))==0: problems.append((gid,lang,f"EMPTY_PH {step.get('id')}"))
-                # compare structure
-                other='pt' if lang=='en' else 'en'
-                od=g.get(other,{})
-                otim=od.get('tim',[])
-                if otim and tim:
-                    if len(tim)!=len(otim): problems.append((gid,lang,f'STEP_COUNT_MISMATCH {len(tim)} vs {len(otim)}'))
-                    for a,b in zip(tim,otim):
-                        if a.get('id')!=b.get('id'): problems.append((gid,lang,f"STEP_ID_MISMATCH {a.get('id')} {b.get('id')}"))
-                        if len(a.get('se',[]))!=len(b.get('se',[])): print(f'WARN {gid} {lang} SE_COUNT_MISMATCH {a.get("id")} {len(a.get("se",[]))} vs {len(b.get("se",[]))}')
-                        if len(a.get('ph',[]))!=len(b.get('ph',[])): print(f'WARN {gid} {lang} PH_COUNT_MISMATCH {a.get("id")} {len(a.get("ph",[]))} vs {len(b.get("ph",[]))}')
                 # audio file
                 audio=d.get('audio')
                 if not audio:
@@ -59,6 +49,9 @@ def main():
                 dur=d.get('dur')
                 if not dur or dur <= 0:
                     problems.append((gid,lang,'BAD_DUR'))
+            # sanity: no EN bundle expected in PT-only mode
+            if 'en' in g:
+                print(f'WARN {gid} EN bundle still present (PT-only mode)')
 
     print(f'PROBLEMS: {len(problems)}')
     for p in problems[:120]:
