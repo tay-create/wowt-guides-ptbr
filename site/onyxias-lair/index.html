@@ -575,7 +575,7 @@ body.mapmode .stage.dragging{cursor:grabbing}
 <dialog class="fbd" id="fbd" aria-labelledby="fbt" data-ep="/api/feedback"><form id="fbf" novalidate><h2 id="fbt">Enviar feedback</h2><p class="fbs" id="fbs"></p><label class="vh" for="fbm">Seu feedback</label><textarea id="fbm" name="message" maxlength="1000" rows="6" aria-describedby="fbe" placeholder="O que ficou confuso, errado ou faltando?"></textarea><input class="hp" type="text" name="website" id="fbh" tabindex="-1" autocomplete="off" aria-hidden="true"><div class="fbl"><span>Enviado para a equipe WoWT Guides. Por favor, não inclua informações pessoais.</span><span class="num" id="fbn">0 / 1,000</span></div><p class="fbe" id="fbe" role="status" aria-live="polite"></p><div class="row"><button class="go" id="fbgo" type="submit">Enviar</button><button class="ghost" id="fbx" type="button">Cancelar</button></div></form></dialog>
 
 
-<script src="/onyxias-lair/i18n.js?v=1348ddd5fd"></script>
+<script src="/onyxias-lair/i18n.js?v=23c68b088c"></script>
 <script src="vendor/three.min.js"></script>
 <script>
 {
@@ -941,7 +941,7 @@ function choreo(){
   hit(FL2,'r2','#ff6a3d',1.2); flt(FL2+0.05,'r2','−3,000','r'); flt(FL2+0.1,'h2','Safe','g');
   lab(FC1+0.2,FL1-0.2,'Fireball on you','r1',0,-36,'#ffb08a');
   lab(FL1+0.2,P('fireball',2)-0.2,'Everyone near: about 3,000',[-22,11],0,-48,'#ffb08a');
-  lab(P('fireball',3),FL2+0.6,'Afaste-se from the group','r2',0,-36,'#ffe1a6');
+  lab(P('fireball',3),FL2+0.6,'Afaste-se do grupo','r2',0,-36,'#ffe1a6');
   lab(FL2+0.3,E('fireball')+0.1,'Only you are hit',R2OUT,0,-44,'#8fe3a8');
   draw(t=>{
     [[FC1,FL1,[-22,11],'r1'],[FC2,FL2,null,'r2']].forEach(([c,l,at,id])=>{
