@@ -1,1 +1,730 @@
-{"tim": [{"id": "intro", "t0": 0.0, "ph": [[0.85, 3.82, "Batalhão Perdido no Tempo traz Vaelorian, Basaltus e depois Astraea, cada um com tropas."], [4.29, 4.92, "Depois os três voltam, um por vez, cada um com a vida que tinha sobrando."], [5.16, 5.62, "Basaltus,"], [5.98, 6.79, "then Astraea,"], [7.08, 7.93, "each with troops."], [8.48, 9.69, "Then all three come back,"], [9.69, 10.93, "one at a time,"], [11.12, 12.35, "with the health they had left."]], "se": [[0.85, 3.82, "Batalhão Perdido no Tempo traz Vaelorian, Basaltus e depois Astraea, cada um com tropas."], [4.29, 7.93, "Depois os três voltam, um por vez, cada um com a vida que tinha sobrando."], [8.48, 10.93, "Then all three come back, one at a time,"], [11.12, 12.35, "with the health they had left."]], "w": [[0.0, 0.92, "The"], [0.92, 1.16, "time"], [1.16, 1.34, "lost"], [1.34, 1.72, "battalion"], [1.72, 2.1, "is"], [2.1, 2.38, "three"], [2.38, 2.74, "bosses"], [2.74, 3.06, "who"], [3.06, 3.26, "take"], [3.26, 3.58, "turns."], [4.3, 4.78, "Valorium,"], [5.08, 5.66, "Basaltis,"], [5.98, 6.12, "then"], [6.12, 6.42, "Australia,"], [7.0, 7.2, "each"], [7.2, 7.38, "with"], [7.38, 7.62, "troops."], [8.46, 8.7, "Then"], [8.7, 9.08, "all"], [9.08, 9.34, "three"], [9.34, 9.54, "come"], [9.54, 9.82, "back"], [9.82, 10.26, "one"], [10.26, 10.4, "at"], [10.4, 10.44, "a"], [10.44, 10.8, "time"], [10.8, 11.16, "with"], [11.16, 11.28, "the"], [11.28, 11.48, "health"], [11.48, 11.72, "they"], [11.72, 11.9, "had"], [11.9, 12.16, "left."]]}, {"id": "pos", "t0": 13.32, "ph": [[14.15, 14.59, "Dois tanks; os três bosses são tankados onde os Arqueiros e a Caçadora param, logo dentro da abertura oeste."], [15.62, 18.73, "Vaelorian virado para longe da raid, melee atrás dele."], [19.09, 20.31, "Ranged e healers ~25 jardas a leste dele."], [21.11, 22.37, "The tank holds Vaelorian there,"], [22.76, 24.09, "facing him away from the raid,"], [24.43, 25.49, "with melee behind him."], [26.17, 29.03, "Ranged and healers stand about 25 yards east of him."]], "se": [[14.15, 14.59, "Dois tanks; os três bosses são tankados onde os Arqueiros e a Caçadora param, logo dentro da abertura oeste."], [15.62, 18.73, "Vaelorian virado para longe da raid, melee atrás dele."], [19.09, 20.31, "Ranged e healers ~25 jardas a leste dele."], [21.11, 25.49, "The tank holds Vaelorian there, facing him away from the raid, with melee behind him."], [26.17, 29.03, "Ranged and healers stand about 25 yards east of him."]], "w": [[14.15, 14.37, "Two"], [14.37, 14.59, "tanks."], [15.62, 15.71, "All"], [15.71, 15.95, "three"], [15.95, 16.25, "bosses"], [16.25, 16.61, "are"], [16.61, 17.11, "tanked"], [17.11, 17.23, "where"], [17.23, 17.35, "the"], [17.35, 17.69, "Archers"], [17.69, 17.95, "and"], [17.95, 18.05, "the"], [18.05, 18.39, "Huntress"], [18.39, 18.73, "stop,"], [19.09, 19.27, "just"], [19.27, 19.55, "inside"], [19.55, 19.87, "the"], [19.87, 20.05, "west"], [20.05, 20.31, "gap."], [21.11, 21.16, "The"], [21.16, 21.33, "tank"], [21.33, 21.63, "holds"], [21.63, 22.11, "Vaelorian"], [22.11, 22.37, "there,"], [22.76, 22.89, "facing"], [22.89, 23.13, "him"], [23.13, 23.39, "away"], [23.39, 23.75, "from"], [23.75, 23.87, "the"], [23.87, 24.09, "raid,"], [24.43, 24.49, "with"], [24.49, 24.73, "melee"], [24.73, 25.15, "behind"], [25.15, 25.49, "him."], [26.17, 26.39, "Ranged"], [26.39, 26.57, "and"], [26.57, 26.93, "healers"], [26.93, 27.23, "stand"], [27.23, 27.51, "about"], [27.51, 27.91, "25"], [27.91, 28.35, "yards"], [28.35, 28.67, "east"], [28.67, 28.89, "of"], [28.89, 29.03, "him."]]}, {"id": "relay", "t0": 29.99, "ph": [[30.64, 34.48, "O próximo boss entra em ~45% do atual. O tank livre pega ele na hora."], [34.49, 36.32, "O boss antigo sai ~12 segundos depois: continue batendo, ele volta com essa vida."], [36.37, 38.25, "before he hits anyone else."], [38.88, 41.0, "The old boss stays about 12 seconds more:"], [41.51, 42.62, "keep hitting him until he leaves,"], [42.67, 45.4, "because he comes back later with the health he has left."]], "se": [[30.64, 34.48, "O próximo boss entra em ~45% do atual. O tank livre pega ele na hora."], [34.49, 36.32, "O boss antigo sai ~12 segundos depois: continue batendo, ele volta com essa vida."], [36.37, 38.25, "before he hits anyone else."], [38.88, 41.0, "The old boss stays about 12 seconds more:"], [41.51, 42.62, "keep hitting him until he leaves,"], [42.67, 45.4, "because he comes back later with the health he has left."]], "w": [[30.61, 30.83, "Each"], [30.83, 30.99, "new"], [30.99, 31.21, "boss"], [31.21, 31.55, "joins"], [31.55, 31.93, "when"], [31.93, 32.05, "the"], [32.05, 32.21, "one"], [32.21, 32.33, "in"], [32.33, 32.57, "play"], [32.57, 32.97, "reaches"], [32.97, 33.17, "about"], [33.17, 34.49, "45%."], [34.49, 35.01, "The"], [35.01, 35.19, "free"], [35.19, 35.47, "tank"], [35.47, 35.73, "picks"], [35.73, 35.91, "him"], [35.91, 36.03, "up"], [36.03, 36.13, "at"], [36.13, 36.37, "once"], [36.37, 36.97, "before"], [36.97, 37.21, "he"], [37.21, 37.41, "hits"], [37.41, 37.71, "anyone"], [37.71, 38.05, "else."], [38.81, 38.89, "The"], [38.89, 39.05, "old"], [39.05, 39.27, "boss"], [39.27, 39.57, "stays"], [39.57, 39.83, "about"], [39.83, 40.15, "12"], [40.15, 40.53, "seconds"], [40.53, 40.89, "more."], [41.43, 41.59, "Keep"], [41.59, 41.83, "hitting"], [41.83, 42.03, "him"], [42.03, 42.23, "until"], [42.23, 42.41, "he"], [42.41, 42.67, "leaves"], [42.67, 43.11, "because"], [43.11, 43.23, "he"], [43.23, 43.41, "comes"], [43.41, 43.67, "back"], [43.67, 43.97, "later"], [43.97, 44.23, "with"], [44.23, 44.37, "the"], [44.37, 44.57, "health"], [44.57, 44.77, "he"], [44.77, 44.91, "has"], [44.91, 45.17, "left."]]}, {"id": "vael", "t0": 46.36, "ph": [[47.17, 48.23, "Chaos Brand faz o tank dele queimar por 8 segundos e deixar Fel Fire onde andar."], [48.58, 50.87, "Troque tanks: o outro provoca e mantém ele no lugar. O tank marcado coloca o fogo em linha para o norte, longe da raid."], [51.35, 53.47, "Fel Kindling é magia em 5 jogadores, dissipe."], [54.21, 55.07, "So swap tanks:"], [55.86, 57.15, "the other tank taunts at once,"], [57.45, 58.45, "and keeps him where he is."], [59.17, 60.43, "The branded tank walks out,"], [60.63, 62.55, "and lays the fire in a line to the north,"], [62.87, 63.63, "away from the raid."], [64.37, 65.73, "It stays for about half a minute."], [66.68, 68.93, "Fel Kindling puts a magic debuff on 5 players:"], [69.64, 70.07, "dispel it."]], "se": [[47.17, 50.87, "Chaos Brand faz o tank dele queimar por 8 segundos e deixar Fel Fire onde andar."], [51.35, 53.47, "Troque tanks: o outro provoca e mantém ele no lugar. O tank marcado coloca o fogo em linha para o norte, longe da raid."], [54.21, 58.45, "Fel Kindling é magia em 5 jogadores, dissipe."], [59.17, 60.43, "The branded tank walks out,"], [60.63, 63.63, "and lays the fire in a line to the north, away from the raid."], [64.37, 65.73, "It stays for about half a minute."], [66.68, 70.07, "Fel Kindling puts a magic debuff on 5 players: dispel it."]], "w": [[47.17, 47.25, "As"], [47.25, 47.61, "Vaelorian"], [47.61, 47.93, "comes"], [47.93, 48.23, "in,"], [48.58, 48.73, "Chaos"], [48.73, 49.05, "Brand"], [49.05, 49.53, "burns"], [49.53, 49.77, "his"], [49.77, 49.99, "tank"], [49.99, 50.23, "for"], [50.23, 50.49, "8"], [50.49, 50.87, "seconds,"], [51.35, 51.4, "and"], [51.4, 51.59, "leaves"], [51.59, 51.91, "Fel"], [51.91, 52.17, "Fire"], [52.17, 52.49, "wherever"], [52.49, 52.97, "that"], [52.97, 53.21, "tank"], [53.21, 53.47, "walks."], [54.21, 54.39, "So"], [54.63, 54.83, "swap"], [54.83, 55.07, "tanks:"], [55.86, 55.91, "the"], [55.91, 56.09, "other"], [56.09, 56.41, "tank"], [56.41, 56.81, "taunts"], [56.81, 56.97, "at"], [56.97, 57.15, "once,"], [57.45, 57.49, "and"], [57.49, 57.73, "keeps"], [57.73, 57.93, "him"], [57.93, 58.09, "where"], [58.09, 58.25, "he"], [58.25, 58.45, "is."], [59.17, 59.22, "The"], [59.22, 59.45, "branded"], [59.45, 59.75, "tank"], [59.75, 60.07, "walks"], [60.07, 60.43, "out,"], [60.63, 60.67, "and"], [60.67, 60.89, "lays"], [60.89, 61.11, "the"], [61.11, 61.41, "fire"], [61.41, 61.61, "in"], [61.61, 61.65, "a"], [61.65, 61.97, "line"], [61.97, 62.17, "to"], [62.17, 62.25, "the"], [62.25, 62.55, "north,"], [62.87, 62.97, "away"], [62.97, 63.39, "from"], [63.39, 63.49, "the"], [63.49, 63.63, "raid."], [64.37, 64.42, "It"], [64.42, 64.61, "stays"], [64.61, 64.85, "for"], [64.85, 65.01, "about"], [65.01, 65.35, "half"], [65.35, 65.55, "a"], [65.55, 65.73, "minute."], [66.68, 66.71, "Fel"], [66.71, 66.87, "Kindling"], [66.87, 67.17, "puts"], [67.17, 67.29, "a"], [67.29, 67.63, "magic"], [67.63, 68.05, "debuff"], [68.05, 68.27, "on"], [68.27, 68.57, "5"], [68.57, 68.93, "players:"], [69.64, 69.93, "dispel"], [69.93, 70.07, "it."]]}, {"id": "troops", "t0": 70.97, "ph": [[71.6, 72.67, "2 Arqueiros e uma Caçadora entram pela abertura oeste."], [73.06, 75.51, "Os Arqueiros param bem ao lado do boss e atiram; Flecha Perdida no Tempo acerta qualquer um."], [76.32, 77.57, "Eles nunca vêm até você: melee mata primeiro, sem sair do boss. O off-tank segura a Caçadora."], [78.12, 78.99, "right next to the boss,"], [79.34, 79.61, "and shoot:"], [80.36, 82.35, "their Time-Lost Arrows hit anyone in the raid."], [83.08, 83.97, "They never come to you,"], [84.22, 84.53, "so melee,"], [85.03, 85.63, "kill them first,"], [85.87, 86.85, "without leaving the boss."], [87.67, 89.03, "The off-tank holds the Huntress:"], [89.64, 91.79, "her Glaive bounces between up to 5 players."]], "se": [[71.6, 75.51, "2 Arqueiros e uma Caçadora entram pela abertura oeste."], [76.32, 79.61, "Os Arqueiros param bem ao lado do boss e atiram; Flecha Perdida no Tempo acerta qualquer um."], [80.36, 82.35, "Eles nunca vêm até você: melee mata primeiro, sem sair do boss. O off-tank segura a Caçadora."], [83.08, 86.85, "They never come to you, so melee, kill them first, without leaving the boss."], [87.67, 91.79, "The off-tank holds the Huntress: her Glaive bounces between up to 5 players."]], "w": [[71.6, 71.69, "About"], [71.69, 72.09, "20"], [72.09, 72.41, "seconds"], [72.41, 72.67, "in,"], [73.06, 73.19, "two"], [73.19, 73.55, "Archers"], [73.55, 73.83, "and"], [73.83, 73.89, "a"], [73.89, 74.31, "Huntress"], [74.31, 74.57, "come"], [74.57, 74.77, "in"], [74.77, 74.95, "through"], [74.95, 75.05, "the"], [75.05, 75.31, "west"], [75.31, 75.51, "gap."], [76.32, 76.37, "The"], [76.37, 76.67, "Archers"], [76.67, 76.95, "stop"], [76.95, 77.33, "just"], [77.33, 77.57, "inside,"], [78.12, 78.31, "right"], [78.31, 78.57, "next"], [78.57, 78.71, "to"], [78.71, 78.79, "the"], [78.79, 78.99, "boss,"], [79.34, 79.39, "and"], [79.39, 79.61, "shoot:"], [80.36, 80.41, "their"], [80.41, 80.89, "Time-Lost"], [80.89, 81.17, "Arrows"], [81.17, 81.47, "hit"], [81.47, 81.83, "anyone"], [81.83, 82.09, "in"], [82.09, 82.19, "the"], [82.19, 82.35, "raid."], [83.08, 83.13, "They"], [83.13, 83.31, "never"], [83.31, 83.67, "come"], [83.67, 83.83, "to"], [83.83, 83.97, "you,"], [84.22, 84.33, "so"], [84.33, 84.53, "melee,"], [85.03, 85.11, "kill"], [85.11, 85.33, "them"], [85.33, 85.63, "first,"], [85.87, 85.93, "without"], [85.93, 86.49, "leaving"], [86.49, 86.63, "the"], [86.63, 86.85, "boss."], [87.67, 87.72, "The"], [87.72, 88.13, "off-tank"], [88.13, 88.45, "holds"], [88.45, 88.67, "the"], [88.67, 89.03, "Huntress:"], [89.64, 89.69, "her"], [89.69, 90.11, "Glaive"], [90.11, 90.41, "bounces"], [90.41, 90.77, "between"], [90.77, 91.01, "up"], [91.01, 91.13, "to"], [91.13, 91.51, "5"], [91.51, 91.79, "players."]]}, {"id": "meta", "t0": 93.11, "ph": [[93.87, 95.92, "Cerca de 35 segundos depois ele vira demônio, normalmente por poucos segundos."], [96.16, 98.63, "A cada 1–2 segundos acerta alguns jogadores, inclusive ranged, cerca de 1.300. Cada acerto respinga em quem estiver perto: espalhem-se de leve."], [98.71, 100.68, "but it usually ends within a few seconds."], [101.25, 101.82, "While it's up,"], [102.09, 103.26, "he hits a few players,"], [103.46, 104.12, "ranged too,"], [104.48, 106.57, "for about 1,300,"], [106.7, 109.14, "and each hit splashes onto anyone close by."], [109.56, 110.88, "So spread out loosely."]], "se": [[93.87, 100.68, "Cerca de 35 segundos depois ele vira demônio, normalmente por poucos segundos."], [101.25, 109.14, "A cada 1–2 segundos acerta alguns jogadores, inclusive ranged, cerca de 1.300. Cada acerto respinga em quem estiver perto: espalhem-se de leve."], [109.56, 110.88, "So spread out loosely."]], "w": [[93.87, 94.19, "About"], [94.27, 94.67, "35"], [94.75, 95.07, "seconds"], [95.15, 95.31, "into"], [95.39, 95.47, "his"], [95.67, 96.11, "turn,"], [96.19, 96.91, "Metamorphosis"], [97.03, 97.2, "turns"], [97.26, 97.31, "him"], [97.39, 97.47, "into"], [97.55, 97.63, "a"], [97.71, 98.43, "demon,"], [98.55, 98.67, "but"], [98.75, 98.91, "it"], [98.99, 99.39, "usually"], [99.47, 99.63, "ends"], [99.75, 99.87, "within"], [99.91, 99.95, "a"], [100.03, 100.11, "few"], [100.19, 101.23, "seconds."], [101.35, 101.47, "While"], [101.51, 101.63, "it's"], [101.71, 102.03, "up,"], [102.11, 102.19, "he"], [102.27, 102.35, "hits"], [102.43, 102.51, "a"], [102.59, 102.67, "few"], [102.75, 103.39, "players,"], [103.47, 103.79, "ranged"], [103.87, 104.43, "too,"], [104.47, 104.51, "for"], [104.59, 104.83, "about"], [104.91, 106.43, "1,300,"], [106.55, 106.67, "and"], [106.75, 106.91, "each"], [107.03, 107.15, "hit"], [107.23, 107.79, "splashes"], [107.95, 108.11, "onto"], [108.19, 108.59, "anyone"], [108.71, 108.83, "close"], [108.91, 109.55, "by."], [109.67, 109.79, "So"], [110.03, 110.27, "spread"], [110.35, 110.43, "out"], [110.47, 110.88, "loosely."]]}, {"id": "basal", "t0": 111.61, "ph": [[112.13, 113.4, "Quando ele entra, o tank livre pega e tanka no mesmo ponto."], [113.59, 114.86, "Maldição da Montanha: decurse. Onda de Avalanche: cast de 4 segundos, acerta todos por ~650 e depois ~950."], [114.95, 116.43, "O Druida da Garra e os Rebentos vão para o off-tank."], [117.04, 118.2, "He brings Curse of the Mountain:"], [118.67, 119.26, "decurse it."], [119.81, 122.67, "Avalanche Wave is a 4-second cast that hits everyone,"], [122.91, 124.22, "about 650,"], [124.48, 126.51, "then about 950 the next time,"], [126.78, 129.08, "so top everyone off before it lands."], [129.67, 132.66, "His Druid of the Claw and Treant Saplings go to the off-tank."]], "se": [[112.13, 116.43, "Quando ele entra, o tank livre pega e tanka no mesmo ponto."], [117.04, 119.26, "Maldição da Montanha: decurse. Onda de Avalanche: cast de 4 segundos, acerta todos por ~650 e depois ~950."], [119.81, 129.08, "O Druida da Garra e os Rebentos vão para o off-tank."], [129.67, 132.66, "His Druid of the Claw and Treant Saplings go to the off-tank."]], "w": [[114.3, 114.46, "When"], [114.58, 114.94, "Basaltus"], [115.02, 115.26, "comes"], [115.34, 115.74, "in,"], [115.78, 115.82, "the"], [115.9, 116.06, "free"], [116.14, 116.38, "tank"], [116.46, 116.7, "picks"], [116.74, 116.78, "him"], [116.86, 117.1, "up,"], [117.14, 117.18, "and"], [117.26, 117.58, "tanks"], [117.62, 117.66, "him"], [117.7, 117.74, "at"], [117.82, 117.9, "the"], [117.98, 118.14, "same"], [118.22, 118.7, "spot."], [119.18, 119.26, "He"], [119.3, 119.5, "brings"], [119.58, 119.82, "Curse"], [119.86, 119.9, "of"], [119.98, 120.02, "the"], [120.06, 120.78, "Mountain:"], [120.86, 121.26, "decurse"], [121.34, 121.5, "it."], [121.98, 122.38, "Avalanche"], [122.46, 122.7, "Wave"], [122.74, 122.78, "is"], [122.86, 122.94, "a"], [123.02, 123.5, "4-second"], [123.58, 123.9, "cast"], [123.94, 123.98, "that"], [124.06, 124.3, "hits"], [124.38, 125.02, "everyone,"], [125.18, 125.34, "about"], [125.5, 126.62, "650,"], [126.7, 126.94, "then"], [127.02, 127.26, "about"], [127.34, 127.5, "950"], [127.58, 128.14, "the"], [128.22, 128.38, "next"], [128.46, 128.94, "time,"], [129.02, 129.18, "so"], [129.34, 129.58, "top"], [129.74, 130.06, "everyone"], [130.14, 130.3, "off"], [130.38, 130.7, "before"], [130.74, 130.78, "it"], [130.86, 131.54, "lands."], [131.82, 131.98, "His"], [132.06, 132.22, "Druid"], [132.3, 132.34, "of"], [132.38, 132.46, "the"], [132.54, 132.78, "Claw"], [132.86, 132.94, "and"], [133.02, 133.34, "Treant"], [133.38, 133.82, "Saplings"], [133.9, 133.98, "go"], [134.02, 134.06, "to"], [134.14, 134.18, "the"], [134.22, 134.83, "off-tank."]]}, {"id": "boulder", "t0": 133.48, "ph": [[134.15, 137.37, "O pedregulho rola reto na direção em que ele está virado, rápido, causando ~1.900 em todos no caminho."], [137.64, 138.17, "Se for rápido, fique perto e passe por dentro dele. Se não, fique longe e espalhe. Nunca em linha ou agrupado."], [138.44, 141.9, "about 1,900 to everyone in its path."], [141.96, 142.8, "With quick reactions,"], [142.93, 143.68, "stand close,"], [143.75, 145.4, "and step through him as he throws."], [145.87, 146.28, "If not,"], [146.57, 147.82, "stand far away,"], [147.9, 148.3, "and spread out."], [148.79, 151.25, "Never stand in a line behind each other:"], [151.3, 151.93, "in a clump,"], [151.99, 153.32, "it crushes several at once."]], "se": [[134.15, 141.9, "O pedregulho rola reto na direção em que ele está virado, rápido, causando ~1.900 em todos no caminho."], [141.96, 145.4, "Se for rápido, fique perto e passe por dentro dele. Se não, fique longe e espalhe. Nunca em linha ou agrupado."], [145.87, 148.3, "If not, stand far away, and spread out."], [148.79, 153.32, "Never stand in a line behind each other: in a clump, it crushes several at once."]], "w": [[136.32, 136.56, "Boulder"], [136.64, 136.88, "Toss"], [136.96, 137.2, "rolls"], [137.24, 137.28, "a"], [137.32, 137.6, "boulder"], [137.76, 138.08, "straight"], [138.16, 138.24, "out"], [138.28, 138.32, "the"], [138.4, 138.48, "way"], [138.56, 139.04, "Basaltus"], [139.28, 139.76, "faces,"], [139.92, 140.56, "fast,"], [140.72, 140.88, "about"], [140.96, 141.52, "1,900"], [141.6, 142.4, "to"], [142.56, 142.72, "everyone"], [142.8, 142.84, "in"], [142.88, 143.04, "its"], [143.12, 143.92, "path."], [144.0, 144.08, "With"], [144.16, 144.32, "quick"], [144.4, 145.12, "reactions,"], [145.2, 145.44, "stand"], [145.52, 145.88, "close,"], [145.92, 146.0, "and"], [146.08, 146.32, "step"], [146.48, 146.72, "through"], [146.8, 146.88, "him"], [146.92, 146.96, "as"], [147.04, 147.12, "he"], [147.36, 148.0, "throws."], [148.08, 148.16, "If"], [148.24, 148.72, "not,"], [148.8, 149.04, "stand"], [149.2, 149.36, "far"], [149.44, 149.72, "away,"], [149.76, 149.84, "and"], [149.92, 150.24, "spread"], [150.32, 150.96, "out."], [151.12, 151.36, "Never"], [151.44, 151.68, "stand"], [151.72, 151.76, "in"], [151.84, 151.88, "a"], [151.92, 152.08, "line"], [152.16, 152.48, "behind"], [152.56, 152.64, "each"], [152.76, 153.28, "other:"], [153.32, 153.36, "in"], [153.4, 153.44, "a"], [153.52, 154.0, "clump,"], [154.08, 154.16, "it"], [154.2, 154.56, "crushes"], [154.64, 154.96, "several"], [155.0, 155.04, "at"], [155.12, 155.49, "once."]]}, {"id": "astr", "t0": 154.1, "ph": [[154.7, 158.37, "Rasgo Fásico no tank dela a cada 6–10 segundos, ~850."], [158.62, 160.03, "Flor Arcana: marca de 5 segundos, dissipe; se ficar, ~3.000 e uma flor por um minuto."], [160.68, 163.09, "Uma Dríade, um Arqueiro e um Rebento: um tank segura Dríade e Rebento perto dela; mate os três."], [163.46, 164.66, "dispel it at once."], [165.2, 165.78, "Left on,"], [165.83, 167.0, "it bursts for about 3,000,"], [167.05, 169.54, "and leaves a bloom on the ground for a minute,"], [169.88, 172.27, "about 650 a second to anyone in it."], [173.22, 174.42, "Then a Dryad comes,"], [174.47, 176.2, "with an Archer and a Treant Sapling."], [176.75, 179.04, "A tank holds the Dryad and the Sapling near her,"], [179.24, 180.76, "and the raid kills all three."], [181.38, 183.21, "The Dryad's Poison Spear slows:"], [183.7, 184.46, "cure the poison."]], "se": [[154.7, 158.37, "Rasgo Fásico no tank dela a cada 6–10 segundos, ~850."], [158.62, 160.03, "Flor Arcana: marca de 5 segundos, dissipe; se ficar, ~3.000 e uma flor por um minuto."], [160.68, 164.66, "Uma Dríade, um Arqueiro e um Rebento: um tank segura Dríade e Rebento perto dela; mate os três."], [165.2, 167.0, "Left on, it bursts for about 3,000,"], [167.05, 169.54, "and leaves a bloom on the ground for a minute,"], [169.88, 172.27, "about 650 a second to anyone in it."], [173.22, 176.2, "Then a Dryad comes, with an Archer and a Treant Sapling."], [176.75, 179.04, "A tank holds the Dryad and the Sapling near her,"], [179.24, 180.76, "and the raid kills all three."], [181.38, 184.46, "The Dryad's Poison Spear slows: cure the poison."]], "w": [[156.84, 157.36, "Astraya's"], [157.36, 157.76, "phasic"], [157.76, 157.94, "Ren"], [157.94, 158.5, "slashes"], [158.5, 158.74, "her"], [158.74, 158.92, "tank"], [158.92, 159.24, "every"], [159.24, 159.62, "6"], [159.62, 159.98, "-10"], [159.98, 160.22, "seconds,"], [160.8, 160.86, "about"], [160.86, 161.22, "850"], [161.22, 161.92, "a"], [161.92, 162.1, "hit."], [162.8, 163.04, "Arcane"], [163.04, 163.32, "Bloom"], [163.32, 163.74, "marks"], [163.74, 163.92, "a"], [163.92, 164.08, "player"], [164.08, 164.34, "for"], [164.34, 164.68, "5"], [164.68, 165.04, "seconds,"], [165.84, 165.84, "dispel"], [165.84, 166.08, "it"], [166.08, 166.24, "at"], [166.24, 166.56, "once."], [167.3, 167.48, "Left"], [167.48, 167.72, "on,"], [168.0, 168.12, "it"], [168.12, 168.34, "bursts"], [168.34, 168.7, "for"], [168.7, 168.84, "about"], [168.84, 169.22, "3000"], [169.22, 170.02, "and"], [170.02, 170.14, "leaves"], [170.14, 170.32, "a"], [170.32, 170.52, "bloom"], [170.52, 170.74, "on"], [170.74, 170.82, "the"], [170.82, 171.0, "ground"], [171.0, 171.26, "for"], [171.26, 171.36, "a"], [171.36, 171.58, "minute,"], [172.02, 172.16, "about"], [172.16, 172.54, "650"], [172.54, 173.16, "a"], [173.16, 173.46, "second"], [173.46, 173.68, "to"], [173.68, 174.06, "anyone"], [174.06, 174.24, "in"], [174.24, 174.38, "it."], [175.38, 175.5, "Then"], [175.5, 175.62, "a"], [175.62, 176.04, "Dryad"], [176.04, 176.24, "comes,"], [176.64, 176.7, "with"], [176.7, 176.8, "an"], [176.8, 177.02, "Archer"], [177.02, 177.46, "and"], [177.46, 177.5, "a"], [177.5, 177.84, "Triant"], [177.84, 178.24, "Sappling."], [178.9, 178.92, "A"], [178.92, 179.12, "tank"], [179.12, 179.42, "holds"], [179.42, 179.62, "the"], [179.62, 180.04, "Dryad"], [180.04, 180.16, "and"], [180.16, 180.24, "the"], [180.24, 180.64, "Sappling"], [180.64, 180.86, "near"], [180.86, 181.08, "her,"], [181.44, 181.5, "and"], [181.5, 181.58, "the"], [181.58, 181.76, "raid"], [181.76, 182.08, "kills"], [182.08, 182.46, "all"], [182.46, 182.76, "three."], [183.21, 183.56, "The"], [183.56, 184.02, "Dryad's"], [184.02, 184.24, "Poison"], [184.24, 184.66, "Spear"], [184.66, 185.08, "slows."], [185.84, 186.0, "Cure"], [186.0, 186.14, "the"], [186.14, 186.34, "poison."]]}, {"id": "aegis", "t0": 185.56, "ph": [[186.16, 189.34, "Égide Prismática coloca um escudo de 60.000 na Astraea."], [189.87, 191.0, "A partir de 5 segundos, a cada 2 segundos, acerta um jogador e quem estiver perto por ~2.200."], [191.21, 192.18, "Fiquem a alguns metros e todos continuem dando dano para quebrar."], [192.42, 194.52, "it strikes a player and anyone next to them,"], [194.66, 196.19, "for about 2,200,"], [196.4, 197.59, "until the shield breaks."], [198.11, 199.58, "So stay a few yards apart,"], [199.82, 201.82, "and everyone keeps doing damage to break it:"], [202.31, 203.29, "the faster it breaks,"], [203.46, 204.72, "the fewer hits land."]], "se": [[186.16, 189.34, "Égide Prismática coloca um escudo de 60.000 na Astraea."], [189.87, 197.59, "A partir de 5 segundos, a cada 2 segundos, acerta um jogador e quem estiver perto por ~2.200."], [198.11, 204.72, "Fiquem a alguns metros e todos continuem dando dano para quebrar."]], "w": [[188.33, 188.81, "Prismatic"], [188.89, 189.21, "Aegis"], [189.29, 189.37, "puts"], [189.45, 189.61, "a"], [189.73, 190.49, "60,000"], [190.57, 190.89, "shield"], [190.93, 190.97, "on"], [191.01, 192.01, "Astraea."], [192.13, 192.25, "From"], [192.37, 192.49, "5"], [192.57, 192.89, "seconds"], [192.97, 193.37, "in,"], [193.53, 193.69, "every"], [193.77, 193.85, "2"], [193.93, 194.57, "seconds,"], [194.61, 194.65, "it"], [194.73, 195.05, "strikes"], [195.09, 195.13, "a"], [195.21, 195.53, "player"], [195.61, 195.69, "and"], [195.77, 196.09, "anyone"], [196.17, 196.41, "next"], [196.45, 196.49, "to"], [196.57, 196.81, "them,"], [196.85, 196.89, "for"], [196.97, 197.21, "about"], [197.29, 198.57, "2,200,"], [198.73, 198.89, "until"], [198.93, 198.97, "the"], [199.05, 199.29, "shield"], [199.37, 200.25, "breaks."], [200.33, 200.41, "So"], [200.57, 200.73, "stay"], [200.81, 200.89, "a"], [200.97, 201.05, "few"], [201.13, 201.37, "yards"], [201.45, 201.93, "apart,"], [202.05, 202.17, "and"], [202.25, 202.57, "everyone"], [202.65, 202.89, "keeps"], [203.01, 203.13, "doing"], [203.29, 203.45, "damage"], [203.53, 203.61, "to"], [203.73, 203.85, "break"], [203.93, 204.41, "it:"], [204.49, 204.57, "the"], [204.65, 204.89, "faster"], [204.97, 205.05, "it"], [205.25, 205.61, "breaks,"], [205.69, 205.77, "the"], [205.85, 206.01, "fewer"], [206.09, 206.25, "hits"], [206.33, 206.89, "land."]]}, {"id": "round2", "t0": 205.5, "ph": [[206.13, 208.47, "Vaelorian volta com a vida que tinha: pegue na hora."], [208.63, 209.57, "Chaos Brand primeiro: se ninguém puder provocar, coloque o fogo em local seguro."], [209.57, 210.85, "Depois cada boss volta só quando o anterior morrer: finalize cada um. Tropas cerca de uma vez por minuto."], [211.41, 212.23, "Grab him at once,"], [212.23, 213.57, "or he goes for the healers."], [214.34, 215.65, "Chaos Brand is his first cast:"], [216.33, 218.11, "if the other tank is busy and can't taunt,"], [218.55, 220.57, "the branded tank lays the fire somewhere safe."], [221.37, 221.79, "After that,"], [222.04, 224.55, "each boss comes back only when the one before dies,"], [224.93, 225.87, "so finish each one."], [226.45, 227.39, "Troops keep coming,"], [227.59, 228.41, "about once a minute:"], [228.41, 229.47, "a third tank,"], [229.83, 230.51, "a cat druid,"], [230.69, 232.27, "or a warrior or paladin with a shield,"], [232.27, 233.23, "can pick them up."]], "se": [[206.13, 210.85, "Vaelorian volta com a vida que tinha: pegue na hora."], [211.41, 213.57, "Chaos Brand primeiro: se ninguém puder provocar, coloque o fogo em local seguro."], [214.34, 215.65, "Depois cada boss volta só quando o anterior morrer: finalize cada um. Tropas cerca de uma vez por minuto."], [216.33, 218.11, "if the other tank is busy and can't taunt,"], [218.55, 220.57, "the branded tank lays the fire somewhere safe."], [221.37, 225.87, "After that, each boss comes back only when the one before dies, so finish each one."], [226.45, 228.41, "Troops keep coming, about once a minute:"], [228.41, 233.23, "a third tank, a cat druid, or a warrior or paladin with a shield, can pick them up."]], "w": [[208.3, 208.38, "When"], [208.38, 208.66, "Astraea"], [208.66, 209.06, "reaches"], [209.06, 209.32, "about"], [209.32, 210.64, "45%,"], [210.8, 211.16, "Vaelorian"], [211.16, 211.46, "comes"], [211.46, 211.74, "back,"], [211.74, 212.16, "with"], [212.16, 212.28, "the"], [212.28, 212.48, "health"], [212.48, 212.64, "he"], [212.64, 212.78, "had"], [212.78, 213.02, "left."], [213.58, 213.82, "Grab"], [213.82, 214.02, "him"], [214.02, 214.12, "at"], [214.12, 214.4, "once,"], [214.4, 214.76, "or"], [214.76, 214.86, "he"], [214.86, 215.06, "goes"], [215.06, 215.3, "for"], [215.3, 215.38, "the"], [215.38, 215.74, "healers."], [216.36, 216.66, "Mana"], [216.66, 216.86, "is"], [216.86, 217.1, "low"], [217.1, 217.28, "by"], [217.28, 217.52, "now,"], [217.52, 217.74, "and"], [217.74, 217.86, "his"], [217.86, 218.1, "second"], [218.1, 218.44, "turn"], [218.44, 218.62, "is"], [218.62, 218.96, "just"], [218.96, 219.2, "as"], [219.2, 219.44, "deadly:"], [220.04, 220.08, "his"], [220.08, 220.74, "Metamorphosis"], [220.74, 221.04, "comes"], [221.04, 221.36, "again."], [222.19, 222.38, "Chaos"], [222.38, 222.64, "Brand"], [222.64, 222.84, "is"], [222.84, 222.94, "his"], [222.94, 223.2, "first"], [223.2, 223.5, "cast:"], [224.18, 224.24, "if"], [224.24, 224.36, "the"], [224.36, 224.56, "other"], [224.56, 224.74, "tank"], [224.74, 224.94, "is"], [224.94, 225.26, "busy"], [225.26, 225.42, "and"], [225.42, 225.76, "can't"], [225.76, 225.96, "taunt,"], [226.4, 226.44, "the"], [226.44, 226.72, "branded"], [226.72, 227.08, "tank"], [227.08, 227.34, "lays"], [227.34, 227.56, "the"], [227.56, 227.74, "fire"], [227.74, 228.06, "somewhere"], [228.06, 228.42, "safe."], [229.22, 229.4, "After"], [229.4, 229.64, "that,"], [229.89, 229.98, "each"], [229.98, 230.24, "boss"], [230.24, 230.52, "comes"], [230.52, 230.78, "back"], [230.78, 231.16, "only"], [231.16, 231.46, "when"], [231.46, 231.56, "the"], [231.56, 231.72, "one"], [231.72, 231.94, "before"], [231.94, 232.4, "dies,"], [232.78, 232.88, "so"], [232.88, 233.1, "finish"], [233.1, 233.46, "each"], [233.46, 233.72, "one."], [234.3, 234.62, "Troops"], [234.62, 234.82, "keep"], [234.82, 235.24, "coming,"], [235.44, 235.62, "about"], [235.62, 235.88, "once"], [235.88, 236.08, "a"], [236.08, 236.26, "minute:"], [236.26, 236.62, "a"], [236.62, 237.02, "third"], [237.02, 237.32, "tank,"], [237.68, 237.7, "a"], [237.7, 237.96, "cat"], [237.96, 238.36, "druid,"], [238.54, 238.62, "or"], [238.62, 238.76, "a"], [238.76, 239.0, "warrior"], [239.0, 239.26, "or"], [239.26, 239.64, "paladin"], [239.64, 239.78, "with"], [239.78, 239.86, "a"], [239.86, 240.12, "shield,"], [240.12, 240.42, "can"], [240.42, 240.62, "pick"], [240.62, 240.74, "them"], [240.74, 241.08, "up."]]}, {"id": "recap", "t0": 234.28, "ph": [[235.08, 236.99, "Os três bosses onde os Arqueiros param."], [237.44, 238.94, "Troque no Chaos Brand; leve o fogo para o norte."], [239.03, 240.16, "Melee mata os Arqueiros; espalhe-se de leve na Metamorfose."], [240.88, 241.32, "Veja para onde o Basaltus está virado. Dissipe a Flor; quebre o Aegis; finalize cada boss."], [241.56, 242.35, "kill the Archers."], [242.78, 244.53, "Spread loosely for Metamorphosis,"], [244.62, 246.05, "and top off for every Wave."], [246.58, 248.28, "Watch which way Basaltus faces."], [248.76, 249.57, "Dispel the Bloom,"], [249.83, 250.69, "break the Aegis,"], [250.87, 253.24, "and finish each boss in the second turns."]], "se": [[235.08, 236.99, "Os três bosses onde os Arqueiros param."], [237.44, 240.16, "Troque no Chaos Brand; leve o fogo para o norte."], [240.88, 242.35, "Melee mata os Arqueiros; espalhe-se de leve na Metamorfose."], [242.78, 246.05, "Veja para onde o Basaltus está virado. Dissipe a Flor; quebre o Aegis; finalize cada boss."], [246.58, 248.28, "Watch which way Basaltus faces."], [248.76, 253.24, "Dispel the Bloom, break the Aegis, and finish each boss in the second turns."]], "w": [[235.08, 235.24, "Tank"], [235.4, 235.56, "all"], [235.64, 235.88, "three"], [235.96, 236.04, "where"], [236.12, 236.16, "the"], [236.2, 236.6, "Archers"], [236.68, 237.24, "stop."], [237.48, 237.72, "Swap"], [237.8, 238.04, "tanks"], [238.08, 238.12, "on"], [238.2, 238.52, "Chaos"], [238.6, 239.0, "Brand,"], [239.04, 239.08, "and"], [239.24, 239.4, "walk"], [239.48, 239.56, "the"], [239.64, 239.88, "fire"], [239.96, 240.6, "north."], [240.92, 241.44, "Melee,"], [241.56, 241.72, "kill"], [241.8, 241.88, "the"], [242.0, 242.6, "Archers."], [242.84, 243.08, "Spread"], [243.24, 243.56, "loosely"], [243.6, 243.64, "for"], [243.72, 244.6, "Metamorphosis,"], [244.68, 244.76, "and"], [244.88, 245.0, "top"], [245.08, 245.24, "off"], [245.32, 245.4, "for"], [245.48, 245.72, "every"], [245.8, 246.36, "Wave."], [246.6, 246.84, "Watch"], [246.92, 247.08, "which"], [247.16, 247.24, "way"], [247.36, 247.8, "Basaltus"], [248.04, 248.52, "faces."], [248.76, 249.08, "Dispel"], [249.12, 249.16, "the"], [249.24, 249.8, "Bloom,"], [249.88, 250.12, "break"], [250.16, 250.2, "the"], [250.28, 250.84, "Aegis,"], [250.88, 250.92, "and"], [251.0, 251.32, "finish"], [251.4, 251.56, "each"], [251.64, 251.96, "boss"], [252.04, 252.08, "in"], [252.12, 252.2, "the"], [252.28, 252.52, "second"], [252.68, 253.24, "turns."]]}]}
+{
+  "tim": [
+    {
+      "id": "intro",
+      "t0": 0.0,
+      "ph": [
+        [
+          0.1,
+          4.0,
+          "Batalhão Perdido no Tempo traz Vaelorian, Basaltus e depois Astraea, cada um com tropas."
+        ],
+        [
+          4.188,
+          8.512,
+          "Depois os três voltam, um por vez, cada um com a vida que tinha sobrando."
+        ],
+        [
+          8.775,
+          9.037,
+          "Basaltus,"
+        ],
+        [
+          9.05,
+          9.238,
+          "then Astraea,"
+        ],
+        [
+          9.25,
+          9.787,
+          "cada um com tropas."
+        ],
+        [
+          9.8,
+          10.7,
+          "one at a time,"
+        ]
+      ],
+      "se": [
+        [
+          0.1,
+          5.387,
+          "Batalhão Perdido no Tempo traz Vaelorian, Basaltus e depois Astraea, cada um com tropas."
+        ],
+        [
+          6.25,
+          10.7,
+          "Depois os três voltam, um por vez, cada um com a vida que tinha sobrando."
+        ]
+      ]
+    },
+    {
+      "id": "pos",
+      "t0": 11.918,
+      "ph": [
+        [
+          12.018,
+          17.093,
+          "Dois tanks; os três bosses são tankados onde os Arqueiros e a Caçadora param, logo dentro da abertura oeste."
+        ],
+        [
+          17.105,
+          20.63,
+          "Vaelorian virado para longe da raid, melee atrás dele."
+        ],
+        [
+          20.643,
+          23.03,
+          "Ranged e healers ~25 jardas a leste dele."
+        ],
+        [
+          23.893,
+          25.543,
+          "O tanque segura Vaelorian ali,"
+        ],
+        [
+          25.555,
+          26.868,
+          "com os melees atrás dele."
+        ]
+      ],
+      "se": [
+        [
+          12.018,
+          18.48,
+          "Dois tanks; os três bosses são tankados onde os Arqueiros e a Caçadora param, logo dentro da abertura oeste."
+        ],
+        [
+          19.343,
+          23.03,
+          "Vaelorian virado para longe da raid, melee atrás dele."
+        ],
+        [
+          23.893,
+          26.868,
+          "Ranged e healers ~25 jardas a leste dele."
+        ]
+      ]
+    },
+    {
+      "id": "relay",
+      "t0": 28.084,
+      "ph": [
+        [
+          28.184,
+          33.934,
+          "O próximo boss entra em ~45% do atual. O tank livre pega ele na hora."
+        ],
+        [
+          33.947,
+          40.409,
+          "O boss antigo sai ~12 segundos depois: continue batendo, ele volta com essa vida."
+        ],
+        [
+          41.272,
+          43.109,
+          "antes que ele acerte mais algum."
+        ],
+        [
+          43.971,
+          46.209,
+          "continuar batendo nele até que ele saia,"
+        ]
+      ],
+      "se": [
+        [
+          28.184,
+          33.934,
+          "O próximo boss entra em ~45% do atual. O tank livre pega ele na hora."
+        ],
+        [
+          33.947,
+          40.409,
+          "O boss antigo sai ~12 segundos depois: continue batendo, ele volta com essa vida."
+        ],
+        [
+          41.272,
+          43.109,
+          "antes que ele acerte mais algum."
+        ],
+        [
+          43.971,
+          46.209,
+          "continuar batendo nele até que ele saia,"
+        ]
+      ]
+    },
+    {
+      "id": "vael",
+      "t0": 47.442,
+      "ph": [
+        [
+          47.542,
+          52.367,
+          "Chãos Brand faz o tank dele queimar por 8 segundos e deixar Fel Fire onde andar."
+        ],
+        [
+          53.23,
+          58.73,
+          "Troque tanks: o outro provoca e mantém ele no lugar. O tank marcado coloca o fogo em linha para o norte, longe da raid."
+        ],
+        [
+          58.742,
+          59.68,
+          "Fel Kindling é magia em 5 jogadores, dissipe."
+        ],
+        [
+          59.692,
+          60.117,
+          "So swap tanks:"
+        ],
+        [
+          60.342,
+          61.255,
+          "and keeps him where he is."
+        ],
+        [
+          62.117,
+          64.542,
+          "Fel Kindling puts a magic debuff on 5 players:"
+        ],
+        [
+          64.717,
+          65.304,
+          "dispel it."
+        ]
+      ],
+      "se": [
+        [
+          47.542,
+          54.654,
+          "Chãos Brand faz o tank dele queimar por 8 segundos e deixar Fel Fire onde andar."
+        ],
+        [
+          54.667,
+          61.255,
+          "Troque tanks: o outro provoca e mantém ele no lugar. O tank marcado coloca o fogo em linha para o norte, longe da raid."
+        ],
+        [
+          62.117,
+          65.304,
+          "Fel Kindling é magia em 5 jogadores, dissipe."
+        ]
+      ]
+    },
+    {
+      "id": "troops",
+      "t0": 66.536,
+      "ph": [
+        [
+          66.636,
+          68.674,
+          "2 Arqueiros e uma Caçadora entram pela abertura oeste."
+        ],
+        [
+          68.686,
+          74.111,
+          "Os Arqueiros param bem ao lado do boss e atiram; Flecha Perdida no Tempo acerta qualquer um."
+        ],
+        [
+          74.124,
+          79.961,
+          "Eles nunca vêm até você: melee mata primeiro, sem sair do boss. O off-tank segura a Caçadora."
+        ],
+        [
+          79.974,
+          80.474,
+          "and shoot:"
+        ],
+        [
+          80.486,
+          80.948,
+          "só melee,"
+        ],
+        [
+          81.811,
+          82.661,
+          "mate-os primeiro,"
+        ],
+        [
+          82.674,
+          83.799,
+          "sem deixar o chefe."
+        ]
+      ],
+      "se": [
+        [
+          66.636,
+          69.648,
+          "2 Arqueiros e uma Caçadora entram pela abertura oeste."
+        ],
+        [
+          70.511,
+          75.661,
+          "Os Arqueiros param bem ao lado do boss e atiram; Flecha Perdida no Tempo acerta qualquer um."
+        ],
+        [
+          76.523,
+          83.799,
+          "Eles nunca vêm até você: melee mata primeiro, sem sair do boss. O off-tank segura a Caçadora."
+        ]
+      ]
+    },
+    {
+      "id": "meta",
+      "t0": 85.03,
+      "ph": [
+        [
+          85.13,
+          90.43,
+          "Cerca de 35 segundos depois, ele vira demônio, normalmente por poucos segundos."
+        ],
+        [
+          91.293,
+          99.105,
+          "Enquanto estiver ativo, acerta alguns jogadores a cada 1 a 2 segundos, inclusive ranged, por cerca de 1 mil e 300."
+        ],
+        [
+          99.118,
+          102.668,
+          "Cada acerto respinga em quem estiver perto: então se espalhem de leve."
+        ]
+      ],
+      "se": [
+        [
+          85.13,
+          90.43,
+          "Cerca de 35 segundos depois, ele vira demônio, normalmente por poucos segundos."
+        ],
+        [
+          91.293,
+          102.668,
+          "Enquanto estiver ativo, acerta alguns jogadores a cada 1 a 2 segundos, inclusive ranged, por cerca de 1 mil e 300; cada acerto respinga em quem estiver perto, então se espalhem de leve."
+        ]
+      ]
+    },
+    {
+      "id": "basal",
+      "t0": 103.884,
+      "ph": [
+        [
+          103.984,
+          106.572,
+          "Quando ele entra, o tank livre pega e tanka no mesmo ponto."
+        ],
+        [
+          106.584,
+          115.096,
+          "Maldição da Montanha: decurse. Onda de Avalanche: cast de 4 segundos, acerta todos por ~650 e depois ~950."
+        ],
+        [
+          115.109,
+          119.434,
+          "O Druida da Garra e os Rebentos vão para o off-tank."
+        ],
+        [
+          119.447,
+          120.709,
+          "Ele traz Curse of the Mountain:"
+        ],
+        [
+          120.721,
+          120.909,
+          "decurse it."
+        ],
+        [
+          120.922,
+          121.697,
+          "cerca de 650,"
+        ]
+      ],
+      "se": [
+        [
+          103.984,
+          107.496,
+          "Quando ele entra, o tank livre pega e tanka no mesmo ponto."
+        ],
+        [
+          108.359,
+          117.972,
+          "Maldição da Montanha: decurse. Onda de Avalanche: cast de 4 segundos, acerta todos por ~650 e depois ~950."
+        ],
+        [
+          118.834,
+          121.697,
+          "O Druida da Garra e os Rebentos vão para o off-tank."
+        ]
+      ]
+    },
+    {
+      "id": "boulder",
+      "t0": 122.93,
+      "ph": [
+        [
+          123.03,
+          125.393,
+          "O pedregulho rola reto na direção em que ele está virado, rápido, causando ~1 mil e 900 em todos no caminho."
+        ],
+        [
+          125.405,
+          129.68,
+          "Se for rápido, fique perto e passe por dentro dele. Se não, fique longe e espalhe. Nunca em linha ou agrupado."
+        ],
+        [
+          130.543,
+          132.067,
+          "cerca de 1 mil e 900 para todos em seu caminho."
+        ],
+        [
+          132.08,
+          132.468,
+          "Com reação rápida,"
+        ],
+        [
+          132.48,
+          132.543,
+          "fique perto,"
+        ],
+        [
+          132.555,
+          133.73,
+          "e passe por ele enquanto ele arremessa."
+        ],
+        [
+          134.593,
+          134.805,
+          "Se não,"
+        ],
+        [
+          134.817,
+          135.118,
+          "fique longe,"
+        ],
+        [
+          135.368,
+          135.655,
+          "e espalhe-se."
+        ],
+        [
+          135.668,
+          137.93,
+          "Nunca fiquem em fila um atrás do outro:"
+        ],
+        [
+          137.942,
+          138.043,
+          "em grupo,"
+        ],
+        [
+          138.055,
+          139.118,
+          "ele acerta vários de uma vez."
+        ]
+      ],
+      "se": [
+        [
+          123.03,
+          129.218,
+          "O pedregulho rola reto na direção em que ele está virado, rápido, causando ~1 mil e 900 em todos no caminho."
+        ],
+        [
+          129.23,
+          139.118,
+          "Se for rápido, fique perto e passe por dentro dele. Se não, fique longe e espalhe. Nunca em linha ou agrupado."
+        ]
+      ]
+    },
+    {
+      "id": "astr",
+      "t0": 140.344,
+      "ph": [
+        [
+          140.444,
+          142.619,
+          "Rasgo Fásico no tank dela a cada 6–10 segundos, ~850."
+        ],
+        [
+          142.694,
+          150.832,
+          "Flor Arcana: marca de 5 segundos, dissipe; se ficar, ~3 mil e uma flor por um minuto."
+        ],
+        [
+          150.844,
+          156.119,
+          "Uma Dríade, um Arqueiro e um Rebento: um tank segura Dríade e Rebento perto dela; maté os três."
+        ],
+        [
+          156.531,
+          157.457,
+          "dispel it at once."
+        ],
+        [
+          157.469,
+          157.906,
+          "Left on,"
+        ],
+        [
+          157.919,
+          159.069,
+          "Depois vem uma Dryad,"
+        ],
+        [
+          159.281,
+          162.306,
+          "com um Arqueiro e um Muda de Ent."
+        ],
+        [
+          162.319,
+          164.181,
+          "The Dryad's Poison Spear slows:"
+        ],
+        [
+          164.194,
+          164.681,
+          "cure the poison."
+        ]
+      ],
+      "se": [
+        [
+          140.444,
+          143.481,
+          "Rasgo Fásico no tank dela a cada 6–10 segundos, ~850."
+        ],
+        [
+          143.781,
+          152.594,
+          "Flor Arcana: marca de 5 segundos, dissipe; se ficar, ~3 mil e uma flor por um minuto."
+        ],
+        [
+          152.606,
+          160.207,
+          "Uma Dríade, um Arqueiro e um Rebento: um tank segura Dríade e Rebento perto dela; maté os três."
+        ],
+        [
+          161.069,
+          164.681,
+          "A Lança Envenenada da Dríade causa lentidão: cure o veneno."
+        ]
+      ]
+    },
+    {
+      "id": "aegis",
+      "t0": 165.894,
+      "ph": [
+        [
+          165.994,
+          167.982,
+          "Égide Prismática coloca um escudo de 60 mil na Astraea."
+        ],
+        [
+          167.994,
+          173.944,
+          "A partir de 5 segundos, a cada 2 segundos, acerta um jogador e quem estiver perto por ~2 mil e 200."
+        ],
+        [
+          173.957,
+          175.757,
+          "Fiquem a alguns metros e todos continuem dando dano para quebrar."
+        ],
+        [
+          175.769,
+          176.444,
+          "por cerca de 2 mil e 200,"
+        ],
+        [
+          176.457,
+          178.781,
+          "até que o escudo se quebre."
+        ],
+        [
+          178.794,
+          180.281,
+          "Então, mantenham-se a alguns metros de distância,"
+        ],
+        [
+          180.294,
+          181.019,
+          "the faster it breaks,"
+        ],
+        [
+          181.031,
+          181.656,
+          "menos golpés entram."
+        ]
+      ],
+      "se": [
+        [
+          165.994,
+          170.507,
+          "Égide Prismática coloca um escudo de 60 mil na Astraea."
+        ],
+        [
+          170.519,
+          177.107,
+          "A partir de 5 segundos, a cada 2 segundos, acerta um jogador e quem estiver perto por ~2 mil e 200."
+        ],
+        [
+          177.969,
+          181.656,
+          "Fiquem a alguns metros e todos continuem dando dano para quebrar."
+        ]
+      ]
+    },
+    {
+      "id": "round2",
+      "t0": 182.876,
+      "ph": [
+        [
+          182.976,
+          184.714,
+          "Vaelorian volta com a vida que tinha: pegue na hora."
+        ],
+        [
+          184.726,
+          188.926,
+          "Chãos Brand primeiro: se ninguém puder provocar, coloque o fogo em local seguro."
+        ],
+        [
+          188.939,
+          194.176,
+          "Depois cada boss volta só quando o anterior morrer: finalize cada um. Tropas cerca de uma vez por minuto."
+        ],
+        [
+          194.189,
+          194.651,
+          "Grab him at once,"
+        ],
+        [
+          194.663,
+          196.426,
+          "ou ele vai para os healers."
+        ],
+        [
+          196.439,
+          198.589,
+          "Chãos Brand is his first cast:"
+        ],
+        [
+          198.601,
+          198.926,
+          "Depois disso,"
+        ],
+        [
+          198.939,
+          199.214,
+          "Troops keep coming,"
+        ],
+        [
+          199.226,
+          200.876,
+          "cerca de uma vez por minuto:"
+        ],
+        [
+          200.888,
+          201.814,
+          "a third tank,"
+        ],
+        [
+          201.826,
+          202.788,
+          "a cat druid,"
+        ],
+        [
+          202.801,
+          204.076,
+          "or a warrior or paladin with a shield,"
+        ]
+      ],
+      "se": [
+        [
+          182.976,
+          186.064,
+          "Vaelorian volta com a vida que tinha: pegue na hora."
+        ],
+        [
+          186.926,
+          191.926,
+          "Chãos Brand primeiro: se ninguém puder provocar, coloque o fogo em local seguro."
+        ],
+        [
+          192.788,
+          199.814,
+          "Depois cada boss volta só quando o anterior morrer: finalize cada um. Tropas cerca de uma vez por minuto."
+        ],
+        [
+          200.676,
+          204.076,
+          "As tropas continuam chegando, mais ou menos a cada minuto:"
+        ]
+      ]
+    },
+    {
+      "id": "recap",
+      "t0": 205.306,
+      "ph": [
+        [
+          205.406,
+          206.706,
+          "Os três bosses onde os Arqueiros param."
+        ],
+        [
+          206.719,
+          210.256,
+          "Troque no Chãos Brand; leve o fogo para o norte."
+        ],
+        [
+          210.269,
+          212.981,
+          "Melee mata os Arqueiros; espalhe-se de leve na Metamorfose."
+        ],
+        [
+          212.994,
+          218.981,
+          "Veja para onde o Basaltus está virado. Dissipe a Flor; quebre o Aegis; finalize cada boss."
+        ],
+        [
+          219.844,
+          220.394,
+          "Matar os arqueiros."
+        ],
+        [
+          220.406,
+          221.781,
+          "Espalhem-se de leve na Metamorfose,"
+        ],
+        [
+          222.044,
+          225.056,
+          "veja para que lado o Basaltus está virado."
+        ],
+        [
+          225.069,
+          225.906,
+          "Dissipe a Flor,"
+        ],
+        [
+          225.919,
+          226.694,
+          "quebre o Aegis,"
+        ]
+      ],
+      "se": [
+        [
+          205.406,
+          207.619,
+          "Os três bosses onde os Arqueiros param."
+        ],
+        [
+          208.481,
+          211.319,
+          "Troque no Chãos Brand; leve o fogo para o norte."
+        ],
+        [
+          212.181,
+          215.881,
+          "Melee mata os Arqueiros; espalhe-se de leve na Metamorfose."
+        ],
+        [
+          216.744,
+          223.419,
+          "Veja para onde o Basaltus está virado. Dissipe a Flor; quebre o Aegis; finalize cada boss."
+        ],
+        [
+          224.281,
+          226.694,
+          "Veja para que lado o Basaltus está virado."
+        ]
+      ]
+    }
+  ]
+}

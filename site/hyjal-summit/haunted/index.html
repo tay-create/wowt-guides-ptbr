@@ -586,7 +586,7 @@ body.mapmode .stage.dragging{cursor:grabbing}
 <dialog class="fbd" id="fbd" aria-labelledby="fbt" data-ep="/api/feedback"><form id="fbf" novalidate><h2 id="fbt">Enviar feedback</h2><p class="fbs" id="fbs"></p><label class="vh" for="fbm">Seu feedback</label><textarea id="fbm" name="message" maxlength="1000" rows="6" aria-describedby="fbe" placeholder="O que ficou confuso, errado ou faltando?"></textarea><input class="hp" type="text" name="website" id="fbh" tabindex="-1" autocomplete="off" aria-hidden="true"><div class="fbl"><span>Enviado para a equipe WoWF Guides. Por favor, não inclua informações pessoais.</span><span class="num" id="fbn">0 / 1,000</span></div><p class="fbe" id="fbe" role="status" aria-live="polite"></p><div class="row"><button class="go" id="fbgo" type="submit">Enviar</button><button class="ghost" id="fbx" type="button">Cancelar</button></div></form></dialog>
 
 
-<script src="/hyjal-summit/i18n.js?v=60705e3c44"></script>
+<script src="/hyjal-summit/i18n.js?v=fd9b70eee1"></script>
 <script src="vendor/three.min.js"></script>
 <script>
 {
@@ -2417,7 +2417,7 @@ hit(BO2+0.15,'m2','#ff655a',1.3); flt(BO2+0.5,'m2','−2,600','r'); mv('m2',SPL+
   ck('souls',[[s6,39.6],[P('souls',2),42],[STN,45],[HW,47],[P('souls',12)-0.4,49],[HAU-1.3,64.3],[HAU,66.4],[E('souls'),70]]);
   clockOn(s6,P('souls',12)-0.4); clockOn(HAU-1.4,E('souls'));
   lab(GO+0.3,PASTR,'They float to her','s3',0,-12,'#d9e8ff');
-  lab(PASTR,K1-0.4,'Melee encontra eles; ranged avan?a',MEET1.m4,0,34,'#ffc4ae');
+  lab(PASTR,K1-0.4,'Melee encontra eles; ranged avança',MEET1.m4,0,34,'#ffc4ae');
   lab(K1-0.4,K2+0.4,'Closest first',A,0,30,'#ffe1a6');
   lab(P('souls',4),SLOW,'More stuns: an easier fight',rel(0,14,-12),0,0,'#ffe1a6');
   lab(SLOW,STN-0.1,"Slows and roots don't hold them",C,0,30,'#a9d8ff');
@@ -2977,7 +2977,7 @@ function choreo(){
   lab(P('astr',1)+0.1,BL,'About 850 a hit','astr',0,-12,'#d7a4ff');
   lab(BL+0.2,DI,'A 5-second mark','r4',0,-34,'#ff9ae0');
   lab(DI+0.2,P('astr',4),'Dispel it at once','r4',0,-34,'#8fe3a8');
-  lab(BURST+0.1,POOL,'Left on: 3,000','r5',0,-34,'#ff9a90');
+  lab(BURST+0.1,POOL,'Se ficar: 3.000','r5',0,-34,'#ff9a90');
   lab(POOL+0.2,WT+0.3,'A bloom for a minute',POOLAT,0,30,'#ff9ae0');
   lab(WT+0.6,DRIN,'650 a second inside','h5',0,-34,'#ff9a90');
   lab(DRIN+0.3,EXIN,'A Dryad','dr1',0,-12,'#9fd86b');
@@ -4180,7 +4180,7 @@ function choreo(){
   hit(P('prism',7)+0.3,'r6','#c9a4ff',1.4); flt(P('prism',7)+0.35,'r6','−3,700','r');
   lab(P('prism',3),CURE+0.4,'Bloom: poison','r5',0,-34,'#9fd86b');
   lab(P('prism',5),DEC+0.4,'Enfeeble: curse','r6',0,-34,'#c9a4ff');
-  lab(P('prism',7)+0.3,P('prism',8),'Left on 10 s: 3,700','r6',0,-58,'#ff9a90');
+  lab(P('prism',7)+0.3,P('prism',8),'Se ficar 10 s: 3.700','r6',0,-58,'#ff9a90');
   lab(P('prism',8),E('prism')+0.2,'Wither: 30% slower','h1',0,-34,'#e0c27a');
   draw(t=>{
     const ring3=(ids,col,t0,t1)=>{ const a=env(t,t0,t1,0.1,0.4); if(a>0) ids.forEach(id=>ring(posOf(id,t),1.5,col,a,{w:0.32,dash:0.6,sp:0.6})); };

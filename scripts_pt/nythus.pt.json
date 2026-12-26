@@ -3,12 +3,12 @@
   "meta": {
     "name": "Nythus, o Ligado ao Sonho",
     "tab": "Nythus",
-    "order": "Empilhe, troque, quebre, burn",
+    "order": "Empilhe, troque, quebre, foco",
     "face": "img/nythus/boss-face.png",
     "subtitle": "Cume Hyjal, Agulha-raiz",
-    "gate_line": "Troque nos Breaths, quebre os espinhos, burn no Waking, passo a passo",
+    "gate_line": "Troque nos Breaths, quebre os espinhos, foco no Waking, passo a passo",
     "end_title": "Esse é Nythus, o Ligado ao Sonho",
-    "end_line": "Troque a provocação em cada Breath. Fique empilhado; um ou dois ranged bem longe. Quebre todo espinho rápido, inclusive os deles. Recupere mana no Sonho; burn no Despertar.",
+    "end_line": "Troque a provocação em cada Breath. Fique empilhado; um ou dois ranged bem longe. Quebre todo espinho rápido, inclusive os deles. Recupere mana no Sonho; foco no Despertar.",
     "foot": "",
     "biome": [
       "Floresta",
@@ -91,12 +91,12 @@
     {
       "t": "Resumo da luta",
       "sub": "Resumo",
-      "short": "Troque, empilhe, quebre, burn",
+      "short": "Troque, empilhe, quebre, foco",
       "li": [
         "Troque a provocação em cada Breath",
         "Fiquem empilhados; um ou dois ranged bem longe",
         "Quebre todo espinho rápido, os deles também",
-        "Recupere mana no Sonho; burn no Despertar"
+        "Recupere mana no Sonho; foco no Despertar"
       ]
     }
   ],
@@ -538,7 +538,7 @@
         [
           127.22,
           130.14,
-          "Quebre todo espinho rápido, os deles também. Recupere mana no Sonho; burn no Despertar."
+          "Quebre todo espinho rápido, os deles também. Recupere mana no Sonho; foco no Despertar."
         ],
         [
           130.26,
@@ -575,7 +575,7 @@
         [
           130.26,
           132.28,
-          "Quebre todo espinho rápido, os deles também. Recupere mana no Sonho; burn no Despertar."
+          "Quebre todo espinho rápido, os deles também. Recupere mana no Sonho; foco no Despertar."
         ]
       ],
       "w": []

@@ -1,1 +1,504 @@
-{"tim": [{"id": "intro", "t0": 0.0, "ph": [[0.85, 2.92, "O Ancião Garracardada é segurado por um único tank a luta inteira."], [3.35, 4.67, "Todo o resto foca em matar os totens que ele invoca."], [4.81, 6.24, "Dois totens aparecem por volta de 15 segundos, depois a cada 45 segundos, e todos os quatro voltam aos 30%."], [6.44, 7.43, "in priority order."]], "se": [[0.85, 2.92, "O Ancião Garracardada é segurado por um único tank a luta inteira."], [3.35, 7.43, "Todo o resto foca em matar os totens que ele invoca."]]}, {"id": "pos", "t0": 8.35, "ph": [[9.28, 10.55, "Um tank segura ele onde ele está."], [10.63, 11.86, "Melee fica empilhado nele."], [12.31, 14.05, "Ranged e healers ficam atrás, a 5 jardas de distância para evitar que a Cadeia de Raios salte."], [14.16, 14.94, "5 yards apart."]], "se": [[9.28, 11.86, "Um tank segura ele onde ele está."], [12.31, 14.94, "Melee fica empilhado nele."]]}, {"id": "chain", "t0": 15.67, "ph": [[16.37, 17.46, "Cadeia de Raios começa por volta de 6 segundos e depois a cada 14,5 segundos."], [17.6, 19.28, "É um cast de 3 segundos que causa cerca de 1.700 de dano de Natureza e salta para jogadores próximos, até 5 alvos."], [19.64, 24.57, "Se a raid estiver espalhada, acerta só uma pessoa. São 19% de todo o dano da luta, então fiquem 5 jardas separados."], [24.74, 26.48, "up to 5 players."], [26.54, 26.91, "Spread out,"], [27.09, 28.13, "and it only hits one."], [28.6, 30.96, "It's nearly a fifth of the raid's damage taken."]], "se": [[16.37, 26.48, "Cadeia de Raios começa por volta de 6 segundos e depois a cada 14,5 segundos."], [26.54, 28.13, "É um cast de 3 segundos que causa cerca de 1.700 de dano de Natureza e salta para jogadores próximos, até 5 alvos."], [28.6, 30.96, "Se a raid estiver espalhada, acerta só uma pessoa. São 19% de todo o dano da luta, então fiquem 5 jardas separados."]], "w": [[16.37, 16.53, "At"], [16.61, 16.85, "6"], [17.09, 17.57, "seconds,"], [17.65, 17.89, "then"], [17.97, 18.21, "every"], [18.29, 18.61, "14"], [18.69, 18.77, "and"], [18.81, 18.85, "a"], [19.05, 19.57, "half,"], [19.65, 19.81, "Chain"], [19.89, 20.13, "Lightning"], [20.21, 20.37, "hits"], [20.45, 20.49, "a"], [20.53, 20.85, "player"], [20.89, 20.93, "for"], [21.01, 21.33, "about"], [21.37, 21.97, "1,700"], [22.09, 23.09, "and"], [23.17, 23.33, "jumps"], [23.45, 23.57, "to"], [23.65, 23.97, "anyone"], [24.05, 24.69, "nearby,"], [24.77, 24.85, "up"], [24.93, 25.01, "to"], [25.09, 25.33, "5"], [25.41, 26.37, "players."], [26.53, 26.69, "Spread"], [26.77, 27.04, "out,"], [27.06, 27.09, "and"], [27.17, 27.25, "it"], [27.33, 27.49, "only"], [27.65, 27.81, "hits"], [27.89, 28.53, "one."], [28.57, 28.77, "It's"], [28.88, 29.09, "nearly"], [29.21, 29.33, "a"], [29.37, 29.65, "fifth"], [29.73, 29.81, "of"], [29.84, 29.86, "the"], [29.89, 30.21, "raid's"], [30.37, 30.53, "damage"], [30.61, 30.96, "taken."]]}, {"id": "totems", "t0": 31.69, "ph": [[32.44, 33.77, "Por volta de 15 segundos ele invoca dois totens aleatórios a 8 jardas dele — quaisquer dois dos quatro."], [33.91, 35.18, "Eles só levam dano de alvo único."], [35.48, 37.53, "A ordem de morte é sempre: Fogo, Água, Vento, depois Terra."], [38.08, 39.92, "Only single-target damage hurts them,"], [39.99, 42.05, "so cleave and AoE do nothing."], [42.63, 43.28, "Kill priority:"], [43.62, 44.11, "Fire,"], [44.29, 44.76, "Water,"], [44.89, 45.3, "Wind,"], [45.57, 45.85, "Earth."]], "se": [[32.44, 37.53, "Por volta de 15 segundos ele invoca dois totens aleatórios a 8 jardas dele — quaisquer dois dos quatro."], [38.08, 42.05, "Eles só levam dano de alvo único."], [42.63, 45.85, "A ordem de morte é sempre: Fogo, Água, Vento, depois Terra."]]}, {"id": "fire", "t0": 46.6, "ph": [[47.34, 49.92, "O Totem de Fogo conjura Nova de Chamas: cerca de 460 de dano de Fogo em todos, e cada pulso aumenta 20%."], [50.1, 52.76, "São 35% de todo o dano da luta."], [52.9, 54.5, "Mate ele primeiro — cada pulso bate mais forte que o anterior."], [54.95, 55.69, "Kill it first."]], "se": [[47.34, 49.92, "O Totem de Fogo conjura Nova de Chamas: cerca de 460 de dano de Fogo em todos, e cada pulso aumenta 20%."], [50.1, 54.5, "São 35% de todo o dano da luta."], [54.95, 55.69, "Mate ele primeiro — cada pulso bate mais forte que o anterior."]]}, {"id": "water", "t0": 56.4, "ph": [[57.18, 59.23, "O Totem de Água prende um jogador em Águas Esmagadoras: a pessoa não pode agir e leva cerca de 500 de dano a cada 1,5 segundo."], [59.64, 60.49, "Se o healer for preso, ranged quebra a bolha enquanto melee continua no totem."], [60.55, 63.22, "A bolha fica mesmo quando o totem morre. Bênção de Proteção também libera."], [63.83, 65.84, "The bubble stays after the totem dies,"], [65.91, 66.89, "so break it too."], [67.47, 68.56, "If a healer gets trapped,"], [68.83, 71.45, "ranged break the bubble while melee stay on the totem."], [71.91, 73.98, "A BoP frees them instantly."]], "se": [[57.18, 63.22, "O Totem de Água prende um jogador em Águas Esmagadoras: a pessoa não pode agir e leva cerca de 500 de dano a cada 1,5 segundo."], [63.83, 66.89, "Se o healer for preso, ranged quebra a bolha enquanto melee continua no totem."], [67.47, 71.45, "A bolha fica mesmo quando o totem morre. Bênção de Proteção também libera."], [71.91, 73.98, "A BoP frees them instantly."]], "w": [[57.18, 57.22, "The"], [57.26, 57.5, "Water"], [57.58, 57.82, "Totem"], [57.9, 58.22, "traps"], [58.26, 58.3, "a"], [58.38, 58.62, "player"], [58.7, 58.74, "in"], [58.78, 58.86, "a"], [58.94, 59.58, "bubble:"], [59.66, 59.74, "they"], [59.82, 60.06, "can't"], [60.22, 60.46, "act,"], [60.54, 60.62, "and"], [60.7, 60.78, "take"], [60.86, 61.1, "about"], [61.18, 61.34, "500"], [61.5, 62.14, "every"], [62.22, 62.3, "one"], [62.34, 62.38, "and"], [62.46, 62.54, "a"], [62.62, 62.7, "half"], [62.78, 63.74, "seconds."], [63.82, 63.9, "The"], [64.02, 64.14, "bubble"], [64.22, 64.62, "stays"], [64.78, 64.94, "after"], [64.98, 65.02, "the"], [65.1, 65.42, "totem"], [65.55, 65.9, "dies,"], [66.06, 66.22, "so"], [66.34, 66.46, "break"], [66.54, 66.62, "it"], [66.74, 67.42, "too."], [67.46, 67.5, "If"], [67.58, 67.66, "a"], [67.7, 67.98, "healer"], [68.1, 68.22, "gets"], [68.26, 68.78, "trapped,"], [68.86, 69.26, "ranged"], [69.38, 69.5, "break"], [69.54, 69.58, "the"], [69.78, 69.98, "bubble"], [70.1, 70.22, "while"], [70.3, 70.62, "melee"], [70.74, 70.86, "stay"], [70.9, 70.94, "on"], [70.98, 71.02, "the"], [71.1, 71.82, "totem."], [71.9, 71.98, "A"], [72.06, 72.62, "BoP"], [72.7, 72.94, "frees"], [73.02, 73.18, "them"], [73.26, 73.98, "instantly."]]}, {"id": "wind", "t0": 74.55, "ph": [[75.22, 77.71, "O Totem de Vento dá Assalto Furioso: cada acúmulo aumenta a velocidade dos golpes do Garracardada em 10%."], [77.93, 79.08, "Tank, use cooldowns enquanto ele estiver ativo."], [79.42, 81.7, "Matar o totem reseta os acúmulos."], [82.22, 83.7, "Killing it removes the stacks."], [84.18, 84.46, "Tank,"], [84.73, 86.06, "use cooldowns while it's up."]], "se": [[75.22, 77.71, "O Totem de Vento dá Assalto Furioso: cada acúmulo aumenta a velocidade dos golpes do Garracardada em 10%."], [77.93, 81.7, "Tank, use cooldowns enquanto ele estiver ativo."], [82.22, 83.7, "Matar o totem reseta os acúmulos."], [84.18, 86.06, "Tank, use cooldowns while it's up."]]}, {"id": "earth", "t0": 86.79, "ph": [[87.52, 89.65, "O Totem de Terra conjura Chamado da Terra: 4 Rumblers no tank, depois mais 1 a cada 5 segundos."], [89.89, 90.69, "O tank segura eles."], [90.75, 92.31, "Quando o totem morre, todos os Rumblers somem."], [92.85, 95.04, "Killing the totem despawns every Rumbler,"], [95.17, 97.73, "so the tank picks them up and DPS kill the totem."]], "se": [[87.52, 92.31, "O Totem de Terra conjura Chamado da Terra: 4 Rumblers no tank, depois mais 1 a cada 5 segundos."], [92.85, 95.04, "O tank segura eles."], [95.17, 97.73, "Quando o totem morre, todos os Rumblers somem."]]}, {"id": "resurgence", "t0": 98.45, "ph": [[99.16, 100.06, "Por volta de 30% de vida ele usa Ressurgência Totêmica."], [100.23, 103.07, "Todo totem que faltava volta, e qualquer um que ainda esteja vivo cura para 100%."], [103.24, 105.3, "Perto de 30%, se ainda houver totens vivos, deixe-os e empurre o boss."], [105.91, 108.74, "Depois mate na mesma ordem: Fogo, Água, Vento, Terra. Guarde cooldowns para isso."], [109.02, 109.8, "so if he's close,"], [110.07, 111.99, "ignore the totems and push him past it."], [112.45, 114.51, "Then kill all four in the same order,"], [114.69, 115.59, "and use cooldowns."]], "se": [[99.16, 103.07, "Por volta de 30% de vida ele usa Ressurgência Totêmica."], [103.24, 105.3, "Todo totem que faltava volta, e qualquer um que ainda esteja vivo cura para 100%."], [105.91, 108.74, "Perto de 30%, se ainda houver totens vivos, deixe-os e empurre o boss."], [109.02, 111.99, "Depois mate na mesma ordem: Fogo, Água, Vento, Terra. Guarde cooldowns para isso."], [112.45, 115.59, "Then kill all four in the same order, and use cooldowns."]]}, {"id": "recap", "t0": 115.84, "ph": [[118.84, 119.9, "Espalhem-se para a Cadeia de Raios."], [120.29, 121.51, "Mate os totens em alvo único na ordem: Fogo, Água, Vento, Terra."], [121.84, 122.32, "Quebre toda bolha. Aos 30% os quatro voltam — repita a ordem."], [122.5, 122.98, "Water,"], [123.14, 123.57, "Wind,"], [123.85, 124.17, "Earth."], [124.63, 125.77, "Break every bubble."], [126.27, 127.09, "At 30%,"], [127.34, 128.26, "all four come back."]], "se": [[118.84, 119.9, "Espalhem-se para a Cadeia de Raios."], [120.29, 124.17, "Mate os totens em alvo único na ordem: Fogo, Água, Vento, Terra."], [124.63, 125.77, "Quebre toda bolha. Aos 30% os quatro voltam — repita a ordem."], [126.27, 128.26, "At 30%, all four come back."]]}]}
+{
+  "tim": [
+    {
+      "id": "intro",
+      "t0": 0.0,
+      "ph": [
+        [
+          0.1,
+          2.2,
+          "O Ancião Garracardada é segurado por um único tank a luta inteira."
+        ],
+        [
+          2.212,
+          3.812,
+          "Todo o restão foca em matar os totens que ele invoca."
+        ],
+        [
+          4.675,
+          7.088,
+          "Dois totens aparecem por volta de 15 segundos, depois a cada 45 segundos, e todos os quatro voltam aos 30%."
+        ],
+        [
+          7.1,
+          7.587,
+          "in priority order."
+        ]
+      ],
+      "se": [
+        [
+          0.1,
+          3.812,
+          "O Ancião Garracardada é segurado por um único tank a luta inteira."
+        ],
+        [
+          4.675,
+          7.587,
+          "Todo o restão foca em matar os totens que ele invoca."
+        ]
+      ]
+    },
+    {
+      "id": "pos",
+      "t0": 8.798,
+      "ph": [
+        [
+          8.898,
+          9.46,
+          "Um tank segura ele onde ele está."
+        ],
+        [
+          9.473,
+          10.198,
+          "Melee fica empilhado nele."
+        ],
+        [
+          10.21,
+          12.636,
+          "Ranged e healers ficam atrás, a 5 jardas de distância para evitar que a Cadeia de Raios salte."
+        ],
+        [
+          12.648,
+          13.573,
+          "a 5 metros de distância."
+        ]
+      ],
+      "se": [
+        [
+          8.898,
+          11.023,
+          "Um tank segura ele onde ele está."
+        ],
+        [
+          11.886,
+          13.573,
+          "Melee fica empilhado nele."
+        ]
+      ]
+    },
+    {
+      "id": "chain",
+      "t0": 14.788,
+      "ph": [
+        [
+          14.888,
+          20.538,
+          "Cadeia de Raios começa por volta de 6 segundos e depois a cada 14,5 segundos."
+        ],
+        [
+          21.401,
+          29.826,
+          "É um cast de 3 segundos que causa cerca de 1 mil e 700 de dano de Natureza e salta para jogadores próximos, até 5 alvos."
+        ],
+        [
+          29.838,
+          37.925,
+          "Se a raid estiver espalhada, acerta só uma pessoa. São 19% de todo o dano da luta, então fiquem 5 jardas separados."
+        ],
+        [
+          37.938,
+          38.675,
+          "Espalhem-se,"
+        ]
+      ],
+      "se": [
+        [
+          14.888,
+          21.513,
+          "Cadeia de Raios começa por volta de 6 segundos e depois a cada 14,5 segundos."
+        ],
+        [
+          21.526,
+          29.826,
+          "É um cast de 3 segundos que causa cerca de 1 mil e 700 de dano de Natureza e salta para jogadores próximos, até 5 alvos."
+        ],
+        [
+          29.838,
+          38.675,
+          "Se a raid estiver espalhada, acerta só uma pessoa. São 19% de todo o dano da luta, então fiquem 5 jardas separados."
+        ]
+      ]
+    },
+    {
+      "id": "totems",
+      "t0": 39.906,
+      "ph": [
+        [
+          40.006,
+          45.381,
+          "Por volta de 15 segundos ele invoca dois totens aleatórios a 8 jardas dele — quaisquer dois dos quatro."
+        ],
+        [
+          45.394,
+          47.519,
+          "Eles só levam dano de alvo único."
+        ],
+        [
+          47.531,
+          50.681,
+          "A ordem de morte é sempre: Fogo, Água, Vento, depois Terra."
+        ],
+        [
+          50.694,
+          51.744,
+          "ento cleave e AoE no fazem nada."
+        ],
+        [
+          52.056,
+          53.119,
+          "Prioridade de matar:"
+        ],
+        [
+          53.419,
+          53.819,
+          "Fogo,"
+        ],
+        [
+          54.044,
+          54.494,
+          "gua,"
+        ],
+        [
+          39.906,
+          39.906,
+          "Vento,"
+        ],
+        [
+          54.506,
+          54.869,
+          "Terra."
+        ]
+      ],
+      "se": [
+        [
+          40.006,
+          47.519,
+          "Por volta de 15 segundos ele invoca dois totens aleatórios a 8 jardas dele — quaisquer dois dos quatro."
+        ],
+        [
+          47.531,
+          50.294,
+          "Eles só levam dano de alvo único."
+        ],
+        [
+          50.306,
+          54.869,
+          "A ordem de morte é sempre: Fogo, Água, Vento, depois Terra."
+        ]
+      ]
+    },
+    {
+      "id": "fire",
+      "t0": 56.096,
+      "ph": [
+        [
+          56.196,
+          63.321,
+          "O Totem de Fogo conjura Nova de Chamas: cerca de 460 de dano de Fogo em todos, e cada pulsó aumenta 20%."
+        ],
+        [
+          63.334,
+          67.321,
+          "São 35% de todo o dano da luta."
+        ],
+        [
+          67.334,
+          71.446,
+          "Maté ele primeiro — cada pulsó baté mais forte que o anterior."
+        ],
+        [
+          71.459,
+          72.096,
+          "Maté ele primeiro."
+        ]
+      ],
+      "se": [
+        [
+          56.196,
+          64.184,
+          "O Totem de Fogo conjura Nova de Chamas: cerca de 460 de dano de Fogo em todos, e cada pulsó aumenta 20%."
+        ],
+        [
+          65.046,
+          67.771,
+          "São 35% de todo o dano da luta."
+        ],
+        [
+          68.633,
+          72.096,
+          "Maté ele primeiro — cada pulsó baté mais forte que o anterior."
+        ]
+      ]
+    },
+    {
+      "id": "water",
+      "t0": 73.318,
+      "ph": [
+        [
+          73.418,
+          79.843,
+          "O Totem de Água prende um jogador em Águas Esmagadoras: a pessoa não pode agir e leva cerca de 500 de dano a cada 1,5 segundo."
+        ],
+        [
+          79.856,
+          84.268,
+          "A bolha fica mesmo quando o totem morre. Bênção de Proteção também libera."
+        ],
+        [
+          84.281,
+          86.131,
+          "só break it too."
+        ],
+        [
+          86.143,
+          88.543,
+          "Se um healer ficar preso,"
+        ],
+        [
+          88.556,
+          89.918,
+          "Um BoP liberta na hora."
+        ]
+      ],
+      "se": [
+        [
+          73.418,
+          82.606,
+          "O Totem de Água prende um jogador em Águas Esmagadoras: a pessoa não pode agir e leva cerca de 500 de dano a cada 1,5 segundo."
+        ],
+        [
+          82.618,
+          87.481,
+          "A bolha fica mesmo quando o totem morre. Bênção de Proteção também libera."
+        ],
+        [
+          88.343,
+          89.918,
+          "Um BoP liberta na hora."
+        ]
+      ]
+    },
+    {
+      "id": "wind",
+      "t0": 91.14,
+      "ph": [
+        [
+          91.24,
+          96.128,
+          "O Totem de Vento dá Assalto Furioso: cada acúmulo aumenta a velocidade dos golpés do Garracardada em 10%."
+        ],
+        [
+          96.14,
+          99.74,
+          "Tank, Usem cooldowns enquanto ele estiver ativo."
+        ],
+        [
+          99.753,
+          101.615,
+          "Matar o totem reseta os acúmulos."
+        ],
+        [
+          102.478,
+          102.99,
+          "Tank,"
+        ],
+        [
+          103.003,
+          104.615,
+          "Usem cooldowns enquanto ele estiver ativo."
+        ]
+      ],
+      "se": [
+        [
+          91.24,
+          97.953,
+          "O Totem de Vento dá Assalto Furioso: cada acúmulo aumenta a velocidade dos golpés do Garracardada em 10%."
+        ],
+        [
+          98.815,
+          101.615,
+          "Tank, Usem cooldowns enquanto ele estiver ativo."
+        ],
+        [
+          102.478,
+          104.615,
+          "Matar o totem reseta os acúmulos."
+        ]
+      ]
+    },
+    {
+      "id": "earth",
+      "t0": 105.842,
+      "ph": [
+        [
+          105.942,
+          110.605,
+          "O Totem de Terra conjura Chamado da Terra: 4 Rumblers no tank, depois mais 1 a cada 5 segundos."
+        ],
+        [
+          110.617,
+          111.43,
+          "O tank segura eles."
+        ],
+        [
+          111.442,
+          115.892,
+          "Quando o totem morre, todos os Rumblers somem."
+        ],
+        [
+          115.905,
+          118.342,
+          "Matar o totem faz com que todos os Rumblers desapareçam,"
+        ]
+      ],
+      "se": [
+        [
+          105.942,
+          113.505,
+          "O Totem de Terra conjura Chamado da Terra: 4 Rumblers no tank, depois mais 1 a cada 5 segundos."
+        ],
+        [
+          113.517,
+          115.892,
+          "O tank segura eles."
+        ],
+        [
+          115.905,
+          118.342,
+          "Quando o totem morre, todos os Rumblers somem."
+        ]
+      ]
+    },
+    {
+      "id": "resurgence",
+      "t0": 119.56,
+      "ph": [
+        [
+          119.66,
+          122.71,
+          "Por volta de 30% de vida ele usa Ressurgência Totêmica."
+        ],
+        [
+          122.723,
+          127.96,
+          "Todo totem que faltava volta, e qualquer um que ainda esteja vivo cura para 100%."
+        ],
+        [
+          127.973,
+          133.41,
+          "Perto de 30%, se ainda houver totens vivos, deixe-os e empurre o boss."
+        ],
+        [
+          133.623,
+          138.848,
+          "Depois maté na mesma ordem: Fogo, Água, Vento, Terra. Guarde cooldowns para isso."
+        ],
+        [
+          139.173,
+          141.523,
+          "só if he's close,"
+        ],
+        [
+          141.535,
+          142.648,
+          "and use cooldowns."
+        ]
+      ],
+      "se": [
+        [
+          119.66,
+          123.348,
+          "Por volta de 30% de vida ele usa Ressurgência Totêmica."
+        ],
+        [
+          124.21,
+          129.41,
+          "Todo totem que faltava volta, e qualquer um que ainda esteja vivo cura para 100%."
+        ],
+        [
+          130.273,
+          135.073,
+          "Perto de 30%, se ainda houver totens vivos, deixe-os e empurre o boss."
+        ],
+        [
+          135.935,
+          142.648,
+          "Depois maté na mesma ordem: Fogo, Água, Vento, Terra. Guarde cooldowns para isso."
+        ]
+      ]
+    },
+    {
+      "id": "recap",
+      "t0": 143.862,
+      "ph": [
+        [
+          143.962,
+          145.287,
+          "Espalhem-se para a Cadeia de Raios."
+        ],
+        [
+          145.3,
+          149.775,
+          "Maté os totens em alvo único na ordem: Fogo, Água, Vento, Terra."
+        ],
+        [
+          149.962,
+          156.1,
+          "Quebre toda bolha. Aos 30% os quatro voltam — repita a ordem."
+        ],
+        [
+          156.112,
+          156.5,
+          "Água,"
+        ],
+        [
+          156.725,
+          157.175,
+          "Vento,"
+        ],
+        [
+          143.862,
+          143.862,
+          "Terra."
+        ],
+        [
+          157.187,
+          158.812,
+          "Quebre toda bolha."
+        ],
+        [
+          158.825,
+          160.112,
+          "Aos 30%,"
+        ],
+        [
+          160.125,
+          160.962,
+          "os quatro voltam."
+        ]
+      ],
+      "se": [
+        [
+          143.962,
+          145.837,
+          "Espalhem-se para a Cadeia de Raios."
+        ],
+        [
+          146.7,
+          151.125,
+          "Maté os totens em alvo único na ordem: Fogo, Água, Vento, Terra."
+        ],
+        [
+          151.362,
+          157.675,
+          "Quebre toda bolha. Aos 30% os quatro voltam — repita a ordem."
+        ],
+        [
+          158.537,
+          160.962,
+          "Aos 30%, os quatro voltam."
+        ]
+      ]
+    }
+  ]
+}

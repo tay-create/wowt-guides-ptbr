@@ -5,1662 +5,462 @@
       "t0": 0.0,
       "ph": [
         [
-          3.733,
-          7.208,
+          0.1,
+          3.3,
           "Duas Caçadoras e ondas de elfos noturnos vêm primeiro."
         ],
         [
-          7.908,
-          13.282,
+          4.162,
+          10.688,
           "Ala'ro, o urso amigo, precisa de cura a luta inteira. Depois o Ancião Minderel entra."
         ]
       ],
       "se": [
         [
-          3.733,
-          7.208,
+          0.1,
+          3.3,
           "Duas Caçadoras e ondas de elfos noturnos vêm primeiro."
         ],
         [
-          7.908,
-          13.282,
+          4.162,
+          10.688,
           "Ala'ro, o urso amigo, precisa de cura a luta inteira. Depois o Ancião Minderel entra."
         ]
       ]
     },
     {
       "id": "pos",
-      "t0": 11.918,
+      "t0": 13.502,
       "ph": [
         [
-          12.018,
-          14.293,
+          13.602,
+          15.877,
           "Um tank em cada Caçadora, um pouco separadas."
         ],
         [
-          14.305,
-          19.618,
+          15.889,
+          21.202,
           "Melee na Sylandris primeiro; ranged e healers 15–20 jardas ao norte."
         ],
         [
-          19.63,
-          22.855,
+          21.215,
+          24.439,
           "Healers: curem o Ala'ro desde o pull."
         ],
         [
-          22.868,
-          24.056,
+          24.452,
+          25.639,
           "Melee start on Sylandris."
         ],
         [
-          24.068,
-          24.343,
+          25.652,
+          25.927,
           "Healers,"
         ]
       ],
       "se": [
         [
-          12.018,
-          15.105,
+          13.602,
+          16.689,
           "Um tank em cada Caçadora, um pouco separadas."
         ],
         [
-          15.968,
-          20.643,
+          17.552,
+          22.227,
           "Melee na Sylandris primeiro; ranged e healers 15–20 jardas ao norte."
         ],
         [
-          21.505,
-          24.343,
+          23.09,
+          25.927,
           "Healers: curem o Ala'ro desde o pull."
-        ]
-      ],
-      "w": [
-        [
-          12.018,
-          12.218,
-          "Um"
-        ],
-        [
-          12.23,
-          12.555,
-          "tank"
-        ],
-        [
-          12.568,
-          12.668,
-          "em"
-        ],
-        [
-          13.12,
-          13.12,
-          "cada"
-        ],
-        [
-          12.68,
-          12.918,
-          "Caçadora,"
-        ],
-        [
-          12.93,
-          13.53,
-          "um"
-        ],
-        [
-          13.793,
-          13.955,
-          "pouco"
-        ],
-        [
-          13.968,
-          14.293,
-          "separadas."
-        ],
-        [
-          14.305,
-          15.105,
-          "Melee"
-        ],
-        [
-          15.968,
-          16.418,
-          "na"
-        ],
-        [
-          16.43,
-          16.543,
-          "Sylandris"
-        ],
-        [
-          16.327,
-          16.327,
-          "primeiro;"
-        ],
-        [
-          16.555,
-          17.055,
-          "ranged"
-        ],
-        [
-          17.068,
-          17.493,
-          "e"
-        ],
-        [
-          17.78,
-          18.268,
-          "healers"
-        ],
-        [
-          18.28,
-          18.331,
-          "15–20"
-        ],
-        [
-          18.343,
-          18.805,
-          "jardas"
-        ],
-        [
-          18.818,
-          19.23,
-          "ao"
-        ],
-        [
-          19.331,
-          19.618,
-          "norte."
-        ],
-        [
-          19.533,
-          19.533,
-          "Healers:"
-        ],
-        [
-          19.63,
-          20.018,
-          "curem"
-        ],
-        [
-          20.03,
-          20.193,
-          "o"
-        ],
-        [
-          20.206,
-          20.643,
-          "Ala'ro"
-        ],
-        [
-          21.505,
-          22.181,
-          "desde"
-        ],
-        [
-          22.443,
-          22.743,
-          "o"
-        ],
-        [
-          22.755,
-          22.855,
-          "pull."
-        ],
-        [
-          22.868,
-          23.581,
-          "Melee"
-        ],
-        [
-          22.74,
-          22.74,
-          "start"
-        ],
-        [
-          23.593,
-          23.993,
-          "on"
-        ],
-        [
-          24.005,
-          24.056,
-          "Sylandris."
-        ],
-        [
-          24.068,
-          24.343,
-          "Healers,"
         ]
       ]
     },
     {
       "id": "hunt",
-      "t0": 25.564,
+      "t0": 27.148,
       "ph": [
         [
-          25.664,
-          28.177,
+          27.248,
+          29.848,
           "Maté Sylandris primeiro, depois Aelandra."
         ],
         [
-          29.039,
-          32.164,
+          30.71,
+          33.835,
           "Glaives ricocheteiam entre jogadores próximos: não empilhem."
         ],
         [
-          32.176,
-          42.426,
-          "Feixe Lucente acerta ~900 em um jogador; 3 segundos depois o ponto explode por ~1.600. Saia do ponto e não fique do lado de quem foi atingido."
+          33.848,
+          44.098,
+          "Feixe Lucente acerta ~900 em um jogador; 3 segundos depois o ponto explode por ~1 mil e 600. Saia do ponto e não fique do lado de quem foi atingido."
         ],
         [
-          42.439,
-          43.677,
+          44.11,
+          45.348,
           "e 3 segundos depois,"
         ]
       ],
       "se": [
         [
-          25.664,
-          28.177,
+          27.248,
+          29.848,
           "Maté Sylandris primeiro, depois Aelandra."
         ],
         [
-          29.039,
-          32.676,
+          30.71,
+          34.348,
           "Glaives ricocheteiam entre jogadores próximos: não empilhem."
         ],
         [
-          33.539,
-          43.677,
-          "Feixe Lucente acerta ~900 em um jogador; 3 segundos depois o ponto explode por ~1.600. Saia do ponto e não fique do lado de quem foi atingido."
-        ]
-      ],
-      "w": [
-        [
-          25.664,
-          26.002,
-          "Mate"
-        ],
-        [
-          26.014,
-          26.526,
-          "Sylandris"
-        ],
-        [
-          26.539,
-          26.951,
-          "primeiro,"
-        ],
-        [
-          27.177,
-          27.526,
-          "depois"
-        ],
-        [
-          27.539,
-          28.177,
-          "Aelandra."
-        ],
-        [
-          29.039,
-          29.489,
-          "Glaives"
-        ],
-        [
-          29.502,
-          30.239,
-          "ricocheteiam"
-        ],
-        [
-          28.513,
-          28.513,
-          "entre"
-        ],
-        [
-          30.252,
-          30.464,
-          "jogadores"
-        ],
-        [
-          30.477,
-          31.014,
-          "próximos:"
-        ],
-        [
-          31.026,
-          31.639,
-          "não"
-        ],
-        [
-          31.852,
-          32.164,
-          "empilhem."
-        ],
-        [
-          32.176,
-          32.676,
-          "Feixe"
-        ],
-        [
-          33.539,
-          33.939,
-          "Lucente"
-        ],
-        [
-          33.951,
-          34.389,
-          "acerta"
-        ],
-        [
-          34.401,
-          34.802,
-          "~900"
-        ],
-        [
-          34.814,
-          35.401,
-          "em"
-        ],
-        [
-          35.414,
-          35.564,
-          "um"
-        ],
-        [
-          35.576,
-          35.651,
-          "jogador;"
-        ],
-        [
-          35.664,
-          36.139,
-          "3"
-        ],
-        [
-          36.339,
-          37.077,
-          "segundos"
-        ],
-        [
-          34.41,
-          34.41,
-          "depois"
-        ],
-        [
-          37.089,
-          37.477,
-          "o"
-        ],
-        [
-          37.489,
-          37.614,
-          "ponto"
-        ],
-        [
-          37.627,
-          37.901,
-          "explode"
-        ],
-        [
-          37.914,
-          38.377,
-          "por"
-        ],
-        [
-          38.389,
-          38.514,
-          "~1.600."
-        ],
-        [
-          38.526,
-          38.639,
-          "Saia"
-        ],
-        [
-          38.651,
-          38.977,
-          "do"
-        ],
-        [
-          38.989,
-          39.714,
-          "ponto"
-        ],
-        [
-          40.576,
-          40.951,
-          "e"
-        ],
-        [
-          40.964,
-          41.077,
-          "não"
-        ],
-        [
-          41.089,
-          41.439,
-          "fique"
-        ],
-        [
-          41.451,
-          41.489,
-          "do"
-        ],
-        [
-          41.502,
-          41.677,
-          "lado"
-        ],
-        [
-          40.307,
-          40.307,
-          "de"
-        ],
-        [
-          41.689,
-          41.964,
-          "quem"
-        ],
-        [
-          41.977,
-          42.077,
-          "foi"
-        ],
-        [
-          42.089,
-          42.426,
-          "atingido."
-        ],
-        [
-          42.439,
-          42.564,
-          "e"
-        ],
-        [
-          42.576,
-          42.789,
-          "3"
-        ],
-        [
-          42.802,
-          43.002,
-          "segundos"
-        ],
-        [
-          43.014,
-          43.677,
-          "depois,"
+          35.21,
+          45.348,
+          "Feixe Lucente acerta ~900 em um jogador; 3 segundos depois o ponto explode por ~1 mil e 600. Saia do ponto e não fique do lado de quem foi atingido."
         ]
       ]
     },
     {
       "id": "rage",
-      "t0": 44.898,
+      "t0": 46.578,
       "ph": [
         [
-          44.998,
-          49.936,
+          46.678,
+          51.128,
           "Cada Caçadora conjura Lunar Rage uma vez, na metade da vida; depois continua acertando todos perto dela."
         ],
         [
-          49.948,
-          55.461,
+          51.14,
+          56.64,
           "Sylandris na metade, então troque para Aelandra; volte quando Aelandra conjurar. Tanks também saem."
         ],
         [
-          55.723,
-          57.298,
+          56.653,
+          58.978,
           "ele continua batendo em todo mundo perto dela."
         ],
         [
-          58.16,
-          60.473,
+          59.84,
+          62.578,
           "Então leve Sylandris até a metade,"
         ],
         [
-          60.486,
-          62.198,
+          62.59,
+          64.391,
           "e troque para Aelandra quando ela conjurar."
         ],
         [
-          62.211,
-          63.223,
+          64.403,
+          65.453,
           "Quando a Aelandra conjura isso,"
         ],
         [
-          63.236,
-          65.261,
+          65.465,
+          67.578,
           "volte e termine a Sylandris."
         ],
         [
-          65.273,
-          66.111,
+          67.59,
+          68.653,
           "Tanks também podem sair:"
         ]
       ],
       "se": [
         [
-          44.998,
-          51.636,
+          46.678,
+          53.316,
           "Cada Caçadora conjura Lunar Rage uma vez, na metade da vida; depois continua acertando todos perto dela."
         ],
         [
-          52.498,
-          59.348,
+          54.178,
+          61.028,
           "Sylandris na metade, então troque para Aelandra; volte quando Aelandra conjurar. Tanks também saem."
         ],
         [
-          60.211,
-          61.736,
+          61.89,
+          64.016,
           "Então leve Sylandris até a metade,"
         ],
         [
-          61.948,
-          64.061,
+          64.29,
+          66.365,
           "e troque para Aelandra quando ela conjurar."
         ],
         [
-          64.923,
-          66.111,
+          67.228,
+          68.653,
           "Tanks também podem sair:"
-        ]
-      ],
-      "w": [
-        [
-          44.998,
-          45.248,
-          "Cada"
-        ],
-        [
-          45.261,
-          45.798,
-          "Caçadora"
-        ],
-        [
-          45.582,
-          45.582,
-          "conjura"
-        ],
-        [
-          45.811,
-          46.198,
-          "Lunar"
-        ],
-        [
-          46.211,
-          46.561,
-          "Rage"
-        ],
-        [
-          46.573,
-          46.848,
-          "uma"
-        ],
-        [
-          46.951,
-          46.951,
-          "vez,"
-        ],
-        [
-          46.861,
-          47.036,
-          "na"
-        ],
-        [
-          47.048,
-          47.461,
-          "metade"
-        ],
-        [
-          47.686,
-          47.798,
-          "da"
-        ],
-        [
-          48.319,
-          48.319,
-          "vida;"
-        ],
-        [
-          47.811,
-          48.286,
-          "depois"
-        ],
-        [
-          48.298,
-          48.423,
-          "continua"
-        ],
-        [
-          48.436,
-          48.761,
-          "acertando"
-        ],
-        [
-          49.688,
-          49.688,
-          "todos"
-        ],
-        [
-          49.023,
-          49.448,
-          "perto"
-        ],
-        [
-          49.461,
-          49.936,
-          "dela."
-        ],
-        [
-          49.948,
-          50.511,
-          "Sylandris"
-        ],
-        [
-          51.056,
-          51.056,
-          "na"
-        ],
-        [
-          50.523,
-          50.936,
-          "metade,"
-        ],
-        [
-          50.948,
-          51.286,
-          "então"
-        ],
-        [
-          51.298,
-          51.636,
-          "troque"
-        ],
-        [
-          52.425,
-          52.425,
-          "para"
-        ],
-        [
-          52.498,
-          53.16,
-          "Aelandra;"
-        ],
-        [
-          53.173,
-          53.261,
-          "volte"
-        ],
-        [
-          53.273,
-          53.798,
-          "quando"
-        ],
-        [
-          53.794,
-          53.794,
-          "Aelandra"
-        ],
-        [
-          54.048,
-          54.436,
-          "conjurar."
-        ],
-        [
-          54.448,
-          54.798,
-          "Tanks"
-        ],
-        [
-          54.811,
-          54.961,
-          "também"
-        ],
-        [
-          54.973,
-          55.461,
-          "saem."
-        ],
-        [
-          55.504,
-          55.504,
-          "it"
-        ],
-        [
-          55.723,
-          56.111,
-          "keeps"
-        ],
-        [
-          56.123,
-          56.311,
-          "hitting"
-        ],
-        [
-          56.323,
-          56.773,
-          "everyone"
-        ],
-        [
-          56.873,
-          56.873,
-          "near"
-        ],
-        [
-          56.785,
-          57.298,
-          "her."
-        ],
-        [
-          58.16,
-          58.511,
-          "So"
-        ],
-        [
-          58.523,
-          58.91,
-          "bring"
-        ],
-        [
-          58.241,
-          58.241,
-          "Sylandris"
-        ],
-        [
-          58.923,
-          59.348,
-          "to"
-        ],
-        [
-          60.211,
-          60.473,
-          "half,"
-        ],
-        [
-          60.486,
-          60.723,
-          "and"
-        ],
-        [
-          59.61,
-          59.61,
-          "switch"
-        ],
-        [
-          60.736,
-          61.261,
-          "to"
-        ],
-        [
-          61.273,
-          61.448,
-          "Aelandra"
-        ],
-        [
-          61.461,
-          61.736,
-          "as"
-        ],
-        [
-          60.978,
-          60.978,
-          "she"
-        ],
-        [
-          61.948,
-          62.198,
-          "casts."
-        ],
-        [
-          62.211,
-          62.611,
-          "When"
-        ],
-        [
-          62.623,
-          62.748,
-          "Aelandra"
-        ],
-        [
-          62.347,
-          62.347,
-          "casts"
-        ],
-        [
-          62.761,
-          63.223,
-          "it,"
-        ],
-        [
-          63.236,
-          63.361,
-          "volte"
-        ],
-        [
-          63.373,
-          63.536,
-          "e"
-        ],
-        [
-          63.716,
-          63.716,
-          "termine"
-        ],
-        [
-          63.548,
-          64.061,
-          "a"
-        ],
-        [
-          64.923,
-          65.261,
-          "Sylandris."
-        ],
-        [
-          65.273,
-          65.498,
-          "Tanks"
-        ],
-        [
-          65.084,
-          65.084,
-          "can"
-        ],
-        [
-          65.511,
-          65.835,
-          "leave"
-        ],
-        [
-          65.848,
-          66.111,
-          "too:"
         ]
       ]
     },
     {
       "id": "adds",
-      "t0": 67.328,
+      "t0": 69.872,
       "ph": [
         [
-          59.867,
-          64.252,
+          69.972,
+          74.247,
           "Sentinelas pelo leste: o tank principal junta e o melee dá cleave."
         ],
         [
-          64.817,
-          70.454,
+          75.109,
+          83.397,
           "A partir de ~37 segundos, a cada 30 segundos, dois Druidas da Garra aparecem nos icebergs noroeste e nordeste."
         ],
         [
-          70.467,
-          73.079,
+          83.409,
+          86.184,
           "Eles Debilitam o Ala'ro: não deixe vivos."
         ],
         [
-          73.78,
-          77.467,
+          87.047,
+          91.722,
           "Ranged: coloque dano ao longo do tempo nos dois, ou mate um por vez."
         ],
         [
-          78.204,
-          83.154,
+          92.584,
+          98.959,
           "Melee sem nada para bater: use Draught of Water Walking e vá pela água ajudar nos Talons."
         ]
       ],
       "se": [
         [
-          59.867,
-          64.252,
+          69.972,
+          74.247,
           "Sentinelas pelo leste: o tank principal junta e o melee dá cleave."
         ],
         [
-          64.817,
-          73.079,
+          75.109,
+          86.184,
           "A partir de ~37 segundos, a cada 30 segundos, dois Druidas da Garra aparecem nos icebergs noroeste e nordeste. Eles Debilitam o Ala'ro: não deixe vivos."
         ],
         [
-          73.78,
-          77.467,
+          87.047,
+          91.722,
           "Ranged: coloque dano ao longo do tempo nos dois, ou mate um por vez."
         ],
         [
-          78.204,
-          83.154,
+          92.584,
+          98.959,
           "Melee sem nada para bater: use Draught of Water Walking e vá pela água ajudar nos Talons."
         ]
       ]
     },
     {
       "id": "claws",
-      "t0": 97.894,
+      "t0": 100.174,
       "ph": [
         [
-          97.994,
-          101.207,
+          100.274,
+          103.449,
           "Um por vez, a cada minuto; entra em Berserk e alguns golpés matam qualquer um."
         ],
         [
-          101.219,
-          107.094,
+          103.462,
+          109.387,
           "Não dependa de stuns. Um hunter kita, um jogador mantém Hamstring ou Frost Trap; a raid mata."
         ],
         [
-          107.107,
-          107.982,
+          109.399,
+          110.874,
           "Ele entra em Berserk,"
         ],
         [
-          107.994,
-          109.219,
+          110.887,
+          111.512,
           "até mesmo um tank."
         ],
         [
-          109.232,
-          110.294,
+          111.524,
+          112.587,
           "Não dependa de stuns:"
         ],
         [
-          110.306,
-          112.444,
+          112.599,
+          114.899,
           "Um erro e ele escapa."
         ],
         [
-          112.457,
-          114.094,
+          114.912,
+          116.474,
           "Um hunter kiteia ele no lugar,"
         ],
         [
-          114.107,
-          115.181,
+          116.487,
+          117.562,
           "Hamstring or Frost Trap."
         ]
       ],
       "se": [
         [
-          97.994,
-          102.544,
+          100.274,
+          104.837,
           "Um por vez, a cada minuto; entra em Berserk e alguns golpés matam qualquer um."
         ],
         [
-          103.407,
-          110.719,
+          105.699,
+          113.012,
           "Não dependa de stuns. Um hunter kita, um jogador mantém Hamstring ou Frost Trap; a raid mata."
         ],
         [
-          111.582,
-          113.169,
+          113.874,
+          115.599,
           "Um hunter kiteia ele no lugar,"
         ],
         [
-          113.469,
-          115.181,
+          115.887,
+          117.562,
           "Hamstring or Frost Trap."
-        ]
-      ],
-      "w": [
-        [
-          97.994,
-          98.169,
-          "Um"
-        ],
-        [
-          98.197,
-          98.197,
-          "por"
-        ],
-        [
-          98.181,
-          98.357,
-          "vez,"
-        ],
-        [
-          98.369,
-          98.794,
-          "a"
-        ],
-        [
-          98.919,
-          99.007,
-          "cada"
-        ],
-        [
-          99.41,
-          99.41,
-          "minuto;"
-        ],
-        [
-          99.019,
-          99.282,
-          "entra"
-        ],
-        [
-          99.294,
-          99.757,
-          "em"
-        ],
-        [
-          100.32,
-          100.32,
-          "Berserk"
-        ],
-        [
-          99.944,
-          100.219,
-          "e"
-        ],
-        [
-          100.232,
-          100.319,
-          "alguns"
-        ],
-        [
-          100.332,
-          100.844,
-          "golpes"
-        ],
-        [
-          101.533,
-          101.533,
-          "matam"
-        ],
-        [
-          100.857,
-          100.882,
-          "qualquer"
-        ],
-        [
-          100.894,
-          101.207,
-          "um."
-        ],
-        [
-          101.219,
-          101.594,
-          "Não"
-        ],
-        [
-          102.747,
-          102.747,
-          "dependa"
-        ],
-        [
-          101.607,
-          101.944,
-          "de"
-        ],
-        [
-          101.957,
-          102.357,
-          "stuns."
-        ],
-        [
-          103.657,
-          103.657,
-          "Um"
-        ],
-        [
-          102.369,
-          102.544,
-          "hunter"
-        ],
-        [
-          103.407,
-          103.669,
-          "kita,"
-        ],
-        [
-          103.681,
-          104.194,
-          "um"
-        ],
-        [
-          104.87,
-          104.87,
-          "jogador"
-        ],
-        [
-          104.207,
-          104.319,
-          "mantém"
-        ],
-        [
-          104.332,
-          104.806,
-          "Hamstring"
-        ],
-        [
-          105.78,
-          105.78,
-          "ou"
-        ],
-        [
-          105.669,
-          105.869,
-          "Frost"
-        ],
-        [
-          105.882,
-          106.244,
-          "Trap;"
-        ],
-        [
-          106.257,
-          106.607,
-          "a"
-        ],
-        [
-          106.993,
-          106.993,
-          "raid"
-        ],
-        [
-          106.944,
-          107.094,
-          "mata."
-        ],
-        [
-          107.107,
-          107.594,
-          "It"
-        ],
-        [
-          107.903,
-          107.903,
-          "goes"
-        ],
-        [
-          107.607,
-          107.982,
-          "Berserk,"
-        ],
-        [
-          107.994,
-          108.582,
-          "até"
-        ],
-        [
-          108.594,
-          108.669,
-          "mesmo"
-        ],
-        [
-          109.116,
-          109.116,
-          "um"
-        ],
-        [
-          108.681,
-          109.219,
-          "tank."
-        ],
-        [
-          109.232,
-          109.694,
-          "Don't"
-        ],
-        [
-          110.026,
-          110.026,
-          "rely"
-        ],
-        [
-          109.944,
-          110.032,
-          "on"
-        ],
-        [
-          110.044,
-          110.294,
-          "stuns:"
-        ],
-        [
-          110.306,
-          110.719,
-          "Um"
-        ],
-        [
-          111.239,
-          111.239,
-          "erro"
-        ],
-        [
-          111.582,
-          111.694,
-          "e"
-        ],
-        [
-          111.707,
-          112.107,
-          "ele"
-        ],
-        [
-          112.119,
-          112.444,
-          "escapa."
-        ],
-        [
-          112.452,
-          112.452,
-          "A"
-        ],
-        [
-          112.457,
-          112.732,
-          "hunter"
-        ],
-        [
-          112.744,
-          113.169,
-          "kites"
-        ],
-        [
-          113.362,
-          113.362,
-          "it"
-        ],
-        [
-          113.469,
-          114.094,
-          "instead,"
-        ],
-        [
-          114.107,
-          114.282,
-          "Hamstring"
-        ],
-        [
-          114.294,
-          114.782,
-          "or"
-        ],
-        [
-          114.575,
-          114.575,
-          "Frost"
-        ],
-        [
-          114.794,
-          115.181,
-          "Trap."
         ]
       ]
     },
     {
       "id": "elder",
-      "t0": 116.412,
+      "t0": 118.788,
       "ph": [
         [
-          116.512,
-          118.525,
+          118.888,
+          120.901,
           "Cure o Ala'ro até encher e ele entra."
         ],
         [
-          118.537,
-          128.85,
-          "Cristalizar: congelado 10 segundos ao entrar e a cada 45 segundos. Congelado recebe +25% de dano de Fogo. Burn nele."
-        ],
-        [
-          129.712,
-          130.549,
-          "Quando ele entra,"
-        ],
-        [
-          131.412,
-          133.975,
-          "Crystallize freezes him for 10 seconds,"
-        ],
-        [
-          134.2,
-          135.112,
-          "Burn him then."
+          120.913,
+          131.226,
+          "Quando ele entra (e a cada 45 s), Cristalizar congela ele por 10 s. Congelado ele recebe +25% de dano de Fogo, foque nele."
         ]
       ],
       "se": [
         [
-          116.512,
-          118.525,
+          118.888,
+          120.901,
           "Cure o Ala'ro até encher e ele entra."
         ],
         [
-          118.537,
-          130.549,
-          "Cristalizar: congelado 10 segundos ao entrar e a cada 45 segundos. Congelado recebe +25% de dano de Fogo. Burn nele."
-        ],
-        [
-          131.412,
-          133.975,
-          "Crystallize freezes him for 10 seconds,"
-        ],
-        [
-          134.2,
-          135.112,
-          "Burn him then."
-        ]
-      ],
-      "w": [
-        [
-          116.512,
-          116.8,
-          "Cure"
-        ],
-        [
-          116.812,
-          116.9,
-          "o"
-        ],
-        [
-          116.912,
-          117.55,
-          "Ala'ro"
-        ],
-        [
-          117.815,
-          117.815,
-          "até"
-        ],
-        [
-          117.562,
-          117.787,
-          "encher"
-        ],
-        [
-          117.8,
-          118.212,
-          "e"
-        ],
-        [
-          118.225,
-          118.3,
-          "ele"
-        ],
-        [
-          118.312,
-          118.525,
-          "entra."
-        ],
-        [
-          118.537,
-          118.9,
-          "Cristalizar:"
-        ],
-        [
-          120.62,
-          120.62,
-          "congelado"
-        ],
-        [
-          119.762,
-          120.5,
-          "10"
-        ],
-        [
-          120.825,
-          121.475,
-          "segundos"
-        ],
-        [
-          121.487,
-          122.125,
-          "ao"
-        ],
-        [
-          122.137,
-          122.35,
-          "entrar"
-        ],
-        [
-          122.362,
-          122.675,
-          "e"
-        ],
-        [
-          122.687,
-          122.762,
-          "a"
-        ],
-        [
-          123.892,
-          123.892,
-          "cada"
-        ],
-        [
-          122.775,
-          122.862,
-          "45"
-        ],
-        [
-          122.875,
-          123.162,
-          "segundos."
-        ],
-        [
-          123.175,
-          124.587,
-          "Congelado"
-        ],
-        [
-          125.45,
-          126.1,
-          "recebe"
-        ],
-        [
-          126.112,
-          126.55,
-          "+25%"
-        ],
-        [
-          126.562,
-          127.925,
-          "de"
-        ],
-        [
-          127.165,
-          127.165,
-          "dano"
-        ],
-        [
-          127.937,
-          128.037,
-          "de"
-        ],
-        [
-          128.049,
-          128.337,
-          "Fogo."
-        ],
-        [
-          128.35,
-          128.45,
-          "Burn"
-        ],
-        [
-          128.462,
-          128.85,
-          "nele."
-        ],
-        [
-          129.712,
-          130.125,
-          "When"
-        ],
-        [
-          130.137,
-          130.549,
-          "he"
-        ],
-        [
-          130.437,
-          130.437,
-          "joins,"
-        ],
-        [
-          131.412,
-          132.087,
-          "Crystallize"
-        ],
-        [
-          132.1,
-          132.612,
-          "freezes"
-        ],
-        [
-          132.625,
-          132.85,
-          "him"
-        ],
-        [
-          132.862,
-          133.075,
-          "for"
-        ],
-        [
-          133.087,
-          133.975,
-          "10"
-        ],
-        [
-          133.242,
-          133.242,
-          "seconds,"
-        ],
-        [
-          134.2,
-          134.575,
-          "Burn"
-        ],
-        [
-          134.587,
-          134.825,
-          "him"
-        ],
-        [
-          134.837,
-          135.112,
-          "then."
+          120.913,
+          132.925,
+          "Quando ele entra (e a cada 45 s), Cristalizar congela ele por 10 s. Congelado ele recebe +25% de dano de Fogo, foque nele."
         ]
       ]
     },
     {
       "id": "moon",
-      "t0": 136.346,
+      "t0": 138.722,
       "ph": [
         [
-          138.168,
-          141.955,
+          138.822,
+          144.972,
           "Fogo Lunar acerta 7 jogadores e depois queima por 12 segundos: cure-os."
         ],
         [
-          142.656,
-          146.718,
+          144.984,
+          150.385,
           "Ciclone vai e volta: desvie, ou você fica atordoado por 6 segundos."
         ],
         [
-          147.406,
-          152.143,
+          150.397,
+          155.697,
           "Faerie Fire corta a armadura do tank por 25 segundos: o outro tank provoca quando cair."
         ]
       ],
       "se": [
         [
-          138.168,
-          141.955,
+          138.822,
+          144.972,
           "Fogo Lunar acerta 7 jogadores e depois queima por 12 segundos: cure-os."
         ],
         [
-          142.656,
-          146.718,
+          144.984,
+          150.385,
           "Ciclone vai e volta: desvie, ou você fica atordoado por 6 segundos."
         ],
         [
-          147.406,
-          152.143,
+          150.397,
+          155.697,
           "Faerie Fire corta a armadura do tank por 25 segundos: o outro tank provoca quando cair."
         ]
       ]
     },
     {
       "id": "prism",
-      "t0": 157.24,
+      "t0": 156.928,
       "ph": [
         [
-          154.824,
-          160.386,
+          157.028,
+          164.753,
           "A partir de ~3:40, e a cada 47 segundos, Prismatic Affliction coloca três debuffs em 4 ou 5 jogadores cada."
         ],
         [
-          160.974,
-          163.349,
+          164.766,
+          168.666,
           "Bloom é veneno: dissipe."
         ],
         [
-          163.937,
-          168.512,
-          "Enfeeble é maldição: remova em 10 segundos, ou causa cerca de 3.700 de dano."
+          169.528,
+          177.69,
+          "Enfeeble é maldição: remova em 10 segundos, ou causa cerca de 3 mil e 700 de dano."
         ],
         [
-          169.099,
-          171.324,
+          177.703,
+          180.003,
           "Wither reduz sua velocidade em 30%."
         ]
       ],
       "se": [
         [
-          154.824,
-          160.386,
+          157.028,
+          164.753,
           "A partir de ~3:40, e a cada 47 segundos, Prismatic Affliction coloca três debuffs em 4 ou 5 jogadores cada."
         ],
         [
-          160.974,
-          163.349,
+          164.766,
+          168.666,
           "Bloom é veneno: dissipe."
         ],
         [
-          163.937,
-          168.512,
-          "Enfeeble é maldição: remova em 10 segundos, ou causa cerca de 3.700 de dano."
+          169.528,
+          177.69,
+          "Enfeeble é maldição: remova em 10 segundos, ou causa cerca de 3 mil e 700 de dano."
         ],
         [
-          169.099,
-          171.324,
+          177.703,
+          180.003,
           "Wither reduz sua velocidade em 30%."
         ]
       ]
     },
     {
       "id": "recap",
-      "t0": 177.606,
+      "t0": 181.23,
       "ph": [
         [
-          177.706,
-          181.056,
+          181.33,
+          184.792,
           "Cure o Ala'ro; troque as Caçadoras no Lunar Rage."
         ],
         [
-          181.918,
-          186.243,
+          185.655,
+          189.78,
           "Mate os Talons nos icebergs, junte as Sentinelas e kite cada Garra."
         ],
         [
-          187.106,
-          191.793,
+          190.642,
+          195.83,
           "Queime o Minderel enquanto ele estiver congelado, troque tanks no Faerie Fire e cure no Moonfire."
         ]
       ],
       "se": [
         [
-          177.706,
-          181.056,
+          181.33,
+          184.792,
           "Cure o Ala'ro; troque as Caçadoras no Lunar Rage."
         ],
         [
-          181.918,
-          186.243,
+          185.655,
+          189.78,
           "Mate os Talons nos icebergs, junte as Sentinelas e kite cada Garra."
         ],
         [
-          187.106,
-          191.793,
+          190.642,
+          195.83,
           "Queime o Minderel enquanto ele estiver congelado, troque tanks no Faerie Fire e cure no Moonfire."
         ]
       ]

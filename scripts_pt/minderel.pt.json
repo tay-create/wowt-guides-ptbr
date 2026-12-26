@@ -8,7 +8,7 @@
     "subtitle": "Cume Hyjal, Picos do Sul",
     "gate_line": "Caçadoras, adds e Ala'ro, passo a passo",
     "end_title": "Esse é o Ancião Minderel",
-    "end_line": "Cure o Ala'ro; troque Caçadoras no Lunar Rage. Mate os Talons nos icebergs, junte Sentinelas, kite cada Garra. Burn nele enquanto congelado; troque tanks no Faerie Fire; cure no Moonfire.",
+    "end_line": "Cure o Ala'ro; troque Caçadoras no Lunar Rage. Mate os Talons nos icebergs, junte Sentinelas, kite cada Garra. Foque nele enquanto congelado; troque tanks no Faerie Fire; cure no Moonfire.",
     "foot": "",
     "biome": [
       "Nevado",
@@ -83,11 +83,11 @@
     {
       "t": "Ancião Minderel",
       "sub": "Entra quando Ala'ro estiver cheio",
-      "short": "Burn enquanto congelado",
+      "short": "Foque enquanto congelado",
       "li": [
         "Cure o Ala'ro <b>até encher</b> e ele entra",
         "<b>Cristalizar</b>: congelado 10 s, ao entrar e a cada 45 s",
-        "Congelado: +25% de dano de Fogo recebido. <b>Burn nele</b>"
+        "Congelado: +25% de dano de Fogo recebido. <b>Foque nele</b>"
       ]
     },
     {
@@ -113,11 +113,11 @@
     {
       "t": "Resumo da luta",
       "sub": "Resumo",
-      "short": "Cure Ala'ro, troque, kite, burn",
+      "short": "Cure Ala'ro, troque, kite, foco",
       "li": [
         "Cure o Ala'ro; troque Caçadoras no Lunar Rage",
         "Mate os Talons nos icebergs, junte Sentinelas, kite cada Garra",
-        "Burn nele enquanto congelado; troque tanks no Faerie Fire; cure no Moonfire"
+        "Foque nele enquanto congelado; troque tanks no Faerie Fire; cure no Moonfire"
       ]
     }
   ],
@@ -150,7 +150,7 @@
           "rm": "10 seconds remaining"
         }
       ],
-      "g": "Burn him while frozen"
+      "g": "Foque nele enquanto congelado"
     },
     "img/minderel/cyclone.jpg": {
       "n": "Cyclone",
@@ -583,22 +583,7 @@
         [
           122.947,
           124.747,
-          "Cristalizar: congelado 10 segundos ao entrar e a cada 45 segundos. Congelado recebe +25% de dano de Fogo. Burn nele."
-        ],
-        [
-          124.827,
-          125.627,
-          "When he joins,"
-        ],
-        [
-          127.787,
-          130.107,
-          "Crystallize freezes him for 10 seconds,"
-        ],
-        [
-          133.627,
-          134.987,
-          "Burn him then."
+          "Quando ele entra (e a cada 45 s), Cristalizar congela ele por 10 s. Congelado ele recebe +25% de dano de Fogo, foque nele."
         ]
       ],
       "se": [
@@ -610,17 +595,7 @@
         [
           124.827,
           127.707,
-          "Cristalizar: congelado 10 segundos ao entrar e a cada 45 segundos. Congelado recebe +25% de dano de Fogo. Burn nele."
-        ],
-        [
-          127.787,
-          130.107,
-          "Crystallize freezes him for 10 seconds,"
-        ],
-        [
-          133.627,
-          134.987,
-          "Burn him then."
+          "Quando ele entra (e a cada 45 s), Cristalizar congela ele por 10 s. Congelado ele recebe +25% de dano de Fogo, foque nele."
         ]
       ],
       "w": []
@@ -760,7 +735,7 @@
         [
           177.85,
           179.28,
-          "Burn nele enquanto congelado; troque tanks no Faerie Fire; cure no Moonfire."
+          "Foque nele enquanto congelado; troque tanks no Faerie Fire; cure no Moonfire."
         ],
         [
           179.52,
@@ -802,7 +777,7 @@
         [
           177.85,
           179.28,
-          "Burn nele enquanto congelado; troque tanks no Faerie Fire; cure no Moonfire."
+          "Foque nele enquanto congelado; troque tanks no Faerie Fire; cure no Moonfire."
         ],
         [
           182.31,

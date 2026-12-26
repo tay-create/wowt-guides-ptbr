@@ -8,7 +8,7 @@
     "subtitle": "Cume Hyjal, Sub-bosque",
     "gate_line": "Gritos, maldições e almas, passo a passo",
     "end_title": "Essa ? a Assombrada",
-    "end_line": "Duas equipes de kick para o Grito, tanque no meio com melee no alcance máximo, cada onda de rasgados para um ponto novo, atordoe as almas; aos 10%, mate-as ou faça burn nela.",
+    "end_line": "Duas equipes de kick para o Grito, tanque no meio com melee no alcance máximo, cada onda de rasgados para um ponto novo, atordoe as almas; aos 10%, mate-as ou foque nela.",
     "foot": "",
     "biome": [
       "Floresta",
@@ -108,12 +108,12 @@
     {
       "t": "As ondas",
       "sub": "20% e 10%",
-      "short": "Ponto do meio, depois esquerda; aos 10%, mate ou burn",
+      "short": "Ponto do meio, depois esquerda; aos 10%, mate ou foco",
       "li": [
         "20%: 8 rasgados, para o <b>ponto do meio</b>; a raid mata os 8",
         "10%: 10 rasgados, para o <b>ponto da esquerda</b>",
         "Opção 1: <b>matar os 10</b>, com todo stun que tiver",
-        "Opção 2: <b>burn nela</b> antes do vínculo acabar",
+        "Opção 2: <b>foque nela</b> antes do vínculo acabar",
         "Cada alma rasgada: +2% no dano dela; cooldown de cura para a última onda"
       ]
     },
@@ -126,7 +126,7 @@
         "Tankeie no meio; melee no alcance melee máximo",
         "Cooldowns para Assombrar e após cada vínculo; decurse rápido",
         "Rasgados: um ponto novo a cada onda, perto uns dos outros, não em cima",
-        "Atordoe a mais próxima, Holy Wrath no grupo; aos 10%: mate-as ou faça burn nela"
+        "Atordoe a mais próxima, Holy Wrath no grupo; aos 10%: mate-as ou foque nela"
       ]
     }
   ],
@@ -768,7 +768,7 @@
         [
           170.99,
           171.94,
-          "Opção 1: matar os 10, com todo stun que tiver. Opção 2: fazer burn nela antes do vínculo acabar."
+          "Opção 1: matar os 10, com todo stun que tiver. Opção 2: focar nela antes do vínculo acabar."
         ],
         [
           172.1,
@@ -820,7 +820,7 @@
         [
           178.05,
           179.03,
-          "Opção 1: matar os 10, com todo stun que tiver. Opção 2: fazer burn nela antes do vínculo acabar."
+          "Opção 1: matar os 10, com todo stun que tiver. Opção 2: focar nela antes do vínculo acabar."
         ],
         [
           179.48,
@@ -852,7 +852,7 @@
         [
           203.3,
           204.3,
-          "Atordoe a mais próxima, Holy Wrath no grupo; aos 10%: mate-as ou faça burn nela."
+          "Atordoe a mais próxima, Holy Wrath no grupo; aos 10%: mate-as ou foque nela."
         ],
         [
           204.64,
@@ -914,7 +914,7 @@
         [
           206.44,
           211.38,
-          "Atordoe a mais próxima, Holy Wrath no grupo; aos 10%: mate-as ou faça burn nela."
+          "Atordoe a mais próxima, Holy Wrath no grupo; aos 10%: mate-as ou foque nela."
         ]
       ],
       "w": []

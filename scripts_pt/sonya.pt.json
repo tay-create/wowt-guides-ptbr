@@ -18,10 +18,10 @@
   "steps": [
     {
       "t": "Sonya Darkhallow",
-      "sub": "Três fases: Sonya, Avatar dela, burn final",
-      "short": "Três fases: Sonya, Avatar, burn",
+      "sub": "Três fases: Sonya, Avatar dela, foco final",
+      "short": "Três fases: Sonya, Avatar, foco",
       "li": [
-        "Três fases: <b>Sonya</b>, o <b>Avatar</b> dela, depois um burn final",
+        "Três fases: <b>Sonya</b>, o <b>Avatar</b> dela, depois um foco final",
         "Tanke contra uma <b>parede</b>",
         "Cure pelas sombras; <b>dois ranged fora</b> para as facas dela"
       ]
@@ -99,7 +99,7 @@
       "sub": "Atordoe o Avatar após a provocação; todo dano nele",
       "short": "Stun no Avatar, mate rápido",
       "li": [
-        "Após as Sombras de <span class=\"t\">25%</span>, <b>continue batendo nela</b>: quanto mais baixo, mais curto o burn",
+        "Após as Sombras de <span class=\"t\">25%</span>, <b>continue batendo nela</b>: quanto mais baixo, mais curto o foco",
         "Cerca de <span class=\"t\">8 s</span> após a última Barragem, ela chama o Avatar",
         "Enquanto ele vive, Sonya recebe <span class=\"t\">99%</span> menos dano e continua lutando",
         "O <b>outro tank</b> pega o Avatar, de costas para a parede",
@@ -120,24 +120,24 @@
     },
     {
       "t": "Assimilar",
-      "sub": "Atordoada por 10 s: burn nela",
-      "short": "Burn final",
+      "sub": "Atordoada por 10 s: foque nela",
+      "short": "Foco final",
       "li": [
         "Os espíritos somem",
         "Sonya: atordoada por <span class=\"t\">10 s</span>, recebe <span class=\"t\">15%</span> mais dano",
-        "Faça burn nela a partir de cerca de <span class=\"t\">20%</span>: chutes, facas e raios continuam"
+        "Faça foque nela a partir de cerca de <span class=\"t\">20%</span>: chutes, facas e raios continuam"
       ]
     },
     {
       "t": "Resumo da luta",
       "sub": "Costas na parede, dois fora, movam-se juntos",
-      "short": "Parede, troque, stack, stun, burn",
+      "short": "Parede, troque, stack, stun, foco",
       "li": [
         "Tanks de costas na parede; provoque após cada Shadow Strike",
         "Dois ranged fora para as facas; cure nas Sombras Envolventes",
         "Nas sombras: empilhem e movam-se juntos contornando as armadilhas",
         "Leve o raio para longe da raid",
-        "Após as últimas Sombras continue batendo nela; depois <b>guarde um stun para o Avatar</b>: mate rápido e então burn nela"
+        "Após as últimas Sombras continue batendo nela; depois <b>guarde um stun para o Avatar</b>: mate rápido e então foque nela"
       ]
     }
   ],
@@ -286,7 +286,7 @@
           "rm": "10 seconds remaining"
         }
       ],
-      "g": "Stunned for 10 s: burn her"
+      "g": "Stunned for 10 s: foco her"
     }
   },
   "tim": [
@@ -297,7 +297,7 @@
         [
           0.1,
           3.387,
-          "Sonya Darkhallow tem três fases: Sonya, o Avatar dela e um burn final."
+          "Sonya Darkhallow tem três fases: Sonya, o Avatar dela e um foco final."
         ],
         [
           3.4,
@@ -334,7 +334,7 @@
         [
           0.1,
           4.625,
-          "Sonya Darkhallow tem três fases: Sonya, o Avatar dela e um burn final."
+          "Sonya Darkhallow tem três fases: Sonya, o Avatar dela e um foco final."
         ],
         [
           5.487,
@@ -401,7 +401,7 @@
         [
           2.539,
           2.539,
-          "burn"
+          "foco"
         ],
         [
           2.9,
@@ -521,7 +521,7 @@
         [
           8.079,
           8.079,
-          "burn."
+          "foco."
         ],
         [
           8.463,
@@ -2602,7 +2602,7 @@
         [
           102.198,
           106.673,
-          "Após as Sombras de 25%, continue batendo nela: quanto mais baixo, mais curto o burn."
+          "Após as Sombras de 25%, continue batendo nela: quanto mais baixo, mais curto o foco."
         ],
         [
           106.686,
@@ -2674,7 +2674,7 @@
         [
           102.198,
           108.461,
-          "Após as Sombras de 25%, continue batendo nela: quanto mais baixo, mais curto o burn."
+          "Após as Sombras de 25%, continue batendo nela: quanto mais baixo, mais curto o foco."
         ],
         [
           109.323,
@@ -2776,7 +2776,7 @@
         [
           106.22,
           106.22,
-          "burn."
+          "foco."
         ],
         [
           106.686,
@@ -3552,7 +3552,7 @@
         [
           155.792,
           159.98,
-          "Faça burn nela a partir de cerca de 20%: chutes, facas e raios continuam."
+          "Faça foque nela a partir de cerca de 20%: chutes, facas e raios continuam."
         ],
         [
           159.992,
@@ -3584,7 +3584,7 @@
         [
           158.992,
           164.055,
-          "Faça burn nela a partir de cerca de 20%: chutes, facas e raios continuam."
+          "Faça foque nela a partir de cerca de 20%: chutes, facas e raios continuam."
         ]
       ],
       "w": [
@@ -3666,7 +3666,7 @@
         [
           156.23,
           157.13,
-          "burn"
+          "foco"
         ],
         [
           156.235,
@@ -3756,7 +3756,7 @@
         [
           161.553,
           161.553,
-          "Burn"
+          "Foco"
         ],
         [
           161.718,
@@ -3822,7 +3822,7 @@
         [
           177.309,
           183.846,
-          "Após as últimas Sombras continue batendo nela; depois guarde um stun para o Avatar: mate rápido e então burn nela."
+          "Após as últimas Sombras continue batendo nela; depois guarde um stun para o Avatar: mate rápido e então foque nela."
         ],
         [
           183.859,
@@ -3884,7 +3884,7 @@
         [
           182.446,
           189.296,
-          "Após as últimas Sombras continue batendo nela; depois guarde um stun para o Avatar: mate rápido e então burn nela."
+          "Após as últimas Sombras continue batendo nela; depois guarde um stun para o Avatar: mate rápido e então foque nela."
         ]
       ],
       "w": [
@@ -4161,7 +4161,7 @@
         [
           181.908,
           181.908,
-          "burn"
+          "foco"
         ],
         [
           183.397,
@@ -4271,7 +4271,7 @@
         [
           188.681,
           188.681,
-          "burn"
+          "foco"
         ],
         [
           188.946,

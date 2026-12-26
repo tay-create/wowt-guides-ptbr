@@ -1,1 +1,388 @@
-{"tim": [{"id": "intro", "t0": 0.0, "ph": [[0.81, 2.99, "Nythus, o Ligado ao Sonho, nunca se move; a luta termina em 10%."], [3.2, 5.29, "Agonia Enraizada causa ~140 em todos a cada 2 segundos a luta inteira. Dois tanks."], [5.92, 10.19, "Rootbound Agony hits everyone for about 140 every 2 seconds,"], [10.48, 11.07, "all fight."]], "se": [[0.81, 5.29, "Nythus, o Ligado ao Sonho, nunca se move; a luta termina em 10%."], [5.92, 11.07, "Agonia Enraizada causa ~140 em todos a cada 2 segundos a luta inteira. Dois tanks."]], "w": [[0.81, 1.21, "Nythus"], [1.29, 1.33, "the"], [1.37, 2.09, "Dreambound"], [2.17, 2.41, "never"], [2.49, 3.13, "moves,"], [3.17, 3.21, "and"], [3.29, 3.33, "the"], [3.37, 3.61, "fight"], [3.69, 3.93, "ends"], [4.01, 4.09, "when"], [4.17, 4.25, "he"], [4.29, 4.57, "reaches"], [4.65, 5.61, "10%."], [5.93, 6.41, "Rootbound"], [6.49, 6.89, "Agony"], [7.01, 7.13, "hits"], [7.21, 7.61, "everyone"], [7.69, 7.77, "for"], [7.93, 8.09, "about"], [8.17, 8.25, "140"], [8.33, 9.37, "every"], [9.45, 9.53, "2"], [9.69, 10.41, "seconds,"], [10.53, 10.65, "all"], [10.73, 11.07, "fight."]]}, {"id": "pos", "t0": 12.02, "ph": [[12.96, 14.56, "Dois tanks ao sul dele, ~25 jardas do meio: a hitbox dele é enorme."], [14.77, 16.59, "Todos os outros, healers também, em um grupo no lado leste, ~20 jardas fora."], [17.06, 18.73, "Apenas um ou dois ranged bem longe, sozinhos."], [19.3, 19.99, "Everyone else,"], [20.18, 20.92, "healers too,"], [21.23, 23.4, "stacks in one group at his east side,"], [23.63, 25.03, "about 20 yards from his middle."], [25.63, 28.07, "Only one or two ranged players stand far out,"], [28.21, 28.8, "on their own."]], "se": [[12.96, 18.73, "Dois tanks ao sul dele, ~25 jardas do meio: a hitbox dele é enorme."], [19.3, 25.03, "Todos os outros, healers também, em um grupo no lado leste, ~20 jardas fora."], [25.63, 28.8, "Apenas um ou dois ranged bem longe, sozinhos."]], "w": [[12.96, 13.2, "Two"], [13.24, 13.52, "tanks"], [13.6, 13.84, "stand"], [14.0, 14.16, "south"], [14.24, 14.32, "of"], [14.4, 14.72, "him,"], [14.88, 15.04, "about"], [15.2, 15.6, "25"], [15.68, 15.92, "yards"], [16.0, 16.08, "from"], [16.16, 16.24, "his"], [16.32, 16.96, "middle:"], [17.08, 17.2, "his"], [17.28, 17.84, "hitbox"], [18.0, 18.16, "is"], [18.24, 19.28, "huge."], [19.44, 19.6, "Everyone"], [19.68, 20.16, "else,"], [20.2, 20.56, "healers"], [20.64, 21.2, "too,"], [21.28, 21.6, "stacks"], [21.68, 21.92, "in"], [22.0, 22.08, "one"], [22.16, 22.4, "group"], [22.44, 22.48, "at"], [22.56, 22.72, "his"], [22.8, 23.04, "east"], [23.12, 23.6, "side,"], [23.76, 23.92, "about"], [24.04, 24.16, "20"], [24.24, 24.48, "yards"], [24.56, 24.64, "from"], [24.72, 24.8, "his"], [24.92, 25.6, "middle."], [25.76, 25.92, "Only"], [26.0, 26.08, "one"], [26.16, 26.24, "or"], [26.32, 26.4, "two"], [26.48, 26.8, "ranged"], [26.88, 27.2, "players"], [27.36, 27.52, "stand"], [27.6, 27.76, "far"], [27.84, 28.24, "out,"], [28.28, 28.32, "on"], [28.4, 28.48, "their"], [28.56, 28.8, "own."]]}, {"id": "lightning", "t0": 29.58, "ph": [[30.45, 32.12, "Raio Esmeralda é um cast de 2 segundos em um dos jogadores mais distantes; encadeia em quem estiver a 12 jardas."], [32.34, 35.81, "Em grupo acerta 3–5 de uma vez. Ranged longe a 13 jardas de qualquer um: só eles levam, ~1.500."], [36.12, 38.6, "and it chains to anyone within 12 yards of them."], [39.1, 39.81, "Through a group,"], [39.92, 41.56, "it hits 3 to 5 at once."], [42.09, 45.36, "So the far-out players stand 13 yards from anyone:"], [45.51, 46.7, "it only ever hits them,"], [47.0, 48.51, "for about 1,500."], [49.06, 50.05, "Keep them healed."]], "se": [[30.45, 38.6, "Raio Esmeralda é um cast de 2 segundos em um dos jogadores mais distantes; encadeia em quem estiver a 12 jardas."], [39.1, 41.56, "Em grupo acerta 3–5 de uma vez. Ranged longe a 13 jardas de qualquer um: só eles levam, ~1.500."], [42.09, 48.51, "So the far-out players stand 13 yards from anyone: it only ever hits them, for about 1,500."], [49.06, 50.05, "Keep them healed."]], "w": [[30.45, 30.69, "About"], [30.77, 31.01, "every"], [31.09, 31.49, "16"], [31.65, 32.29, "seconds,"], [32.37, 32.69, "Emerald"], [32.81, 33.09, "Lightning"], [33.17, 33.25, "is"], [33.33, 33.41, "a"], [33.49, 33.89, "2-second"], [33.97, 34.37, "cast"], [34.45, 34.53, "on"], [34.57, 34.61, "one"], [34.69, 34.73, "of"], [34.77, 34.93, "the"], [35.01, 35.33, "farthest"], [35.57, 36.05, "players,"], [36.09, 36.13, "and"], [36.21, 36.29, "it"], [36.37, 36.69, "chains"], [36.81, 36.93, "to"], [37.09, 37.33, "anyone"], [37.49, 37.65, "within"], [37.73, 37.97, "12"], [38.05, 38.29, "yards"], [38.33, 38.37, "of"], [38.45, 39.09, "them."], [39.17, 39.25, "Through"], [39.33, 39.41, "a"], [39.57, 39.89, "group,"], [39.93, 39.97, "it"], [40.05, 40.29, "hits"], [40.37, 40.45, "3"], [40.53, 40.69, "to"], [40.77, 40.93, "5"], [41.01, 41.09, "at"], [41.25, 42.05, "once."], [42.13, 42.21, "So"], [42.29, 42.37, "the"], [42.45, 42.77, "far-out"], [42.97, 43.17, "players"], [43.33, 43.49, "stand"], [43.57, 43.97, "13"], [44.05, 44.29, "yards"], [44.41, 44.53, "from"], [44.61, 45.25, "anyone:"], [45.37, 45.49, "it"], [45.57, 45.89, "only"], [46.01, 46.13, "ever"], [46.21, 46.45, "hits"], [46.57, 46.93, "them,"], [47.01, 47.09, "for"], [47.21, 47.33, "about"], [47.41, 49.01, "1,500."], [49.09, 49.25, "Keep"], [49.33, 49.41, "them"], [49.49, 50.05, "healed."]]}, {"id": "breath", "t0": 50.62, "ph": [[51.41, 52.58, "Sopro da Decadência é um cast de 3 segundos: ~3.700 de Natureza no tank."], [52.58, 55.36, "Depois 60% mais dano de Natureza recebido por 30 segundos. Troque a provocação em todo Breath; ninguém mais na frente dele."], [55.69, 57.59, "about 3,700 Nature,"], [57.87, 61.09, "and 60% more Nature damage taken for 30 seconds."], [61.73, 64.36, "A second Breath on the same tank hits far harder,"], [64.7, 66.72, "so the tanks taunt-swap on every Breath."], [67.31, 68.81, "Nobody else stands in front of him."]], "se": [[51.41, 61.09, "Sopro da Decadência é um cast de 3 segundos: ~3.700 de Natureza no tank."], [61.73, 66.72, "Depois 60% mais dano de Natureza recebido por 30 segundos. Troque a provocação em todo Breath; ninguém mais na frente dele."], [67.31, 68.81, "Nobody else stands in front of him."]]}, {"id": "bramble", "t0": 69.58, "ph": [[70.15, 71.21, "Espinhos Esmagadores enraíza 5 jogadores aleatórios, inclusive tanks: ~1.600 a cada 1,5 segundo."], [71.42, 72.66, "Após 25 segundos, Abraço Esmagador mata eles. Empilhados, ficam todos no mesmo lugar: todos quebram. Em um ranged longe, ranged quebra na hora."], [73.03, 75.93, "Crushing Brambles roots 5 random players in a bramble,"], [76.15, 76.95, "tanks included:"], [77.38, 80.44, "about 1,600 every one and a half seconds,"], [80.89, 82.17, "and after 25 seconds,"], [82.44, 84.42, "Crushing Embrace kills them."], [84.48, 85.39, "With the raid stacked,"], [85.5, 87.2, "the brambles are all in one place:"], [87.61, 89.88, "everyone swaps to them and breaks them fast."], [90.36, 91.79, "If one roots a far-out player,"], [92.04, 93.83, "ranged break it at once."]], "se": [[70.15, 84.42, "Espinhos Esmagadores enraíza 5 jogadores aleatórios, inclusive tanks: ~1.600 a cada 1,5 segundo."], [84.48, 89.88, "Após 25 segundos, Abraço Esmagador mata eles. Empilhados, ficam todos no mesmo lugar: todos quebram. Em um ranged longe, ranged quebra na hora."], [90.36, 93.83, "If one roots a far-out player, ranged break it at once."]], "w": [[70.15, 70.27, "At"], [70.31, 70.53, "30"], [70.55, 71.19, "seconds,"], [71.43, 71.69, "then"], [71.75, 72.02, "every"], [72.07, 72.63, "51,"], [73.03, 73.31, "Crushing"], [73.35, 73.83, "Brambles"], [73.91, 74.15, "roots"], [74.31, 74.55, "5"], [74.63, 74.95, "random"], [75.11, 75.27, "players"], [75.35, 75.39, "in"], [75.43, 75.51, "a"], [75.55, 76.15, "bramble,"], [76.19, 76.47, "tanks"], [76.71, 77.35, "included:"], [77.51, 77.67, "about"], [77.75, 78.23, "1,600"], [78.39, 79.35, "every"], [79.43, 79.51, "one"], [79.59, 79.67, "and"], [79.71, 79.75, "a"], [79.83, 79.91, "half"], [79.99, 80.87, "seconds,"], [80.91, 80.95, "and"], [81.03, 81.27, "after"], [81.39, 81.67, "25"], [81.83, 82.39, "seconds,"], [82.47, 82.71, "Crushing"], [82.79, 83.19, "Embrace"], [83.27, 83.59, "kills"], [83.67, 84.31, "them."], [84.39, 84.47, "With"], [84.51, 84.55, "the"], [84.63, 84.87, "raid"], [84.95, 85.51, "stacked,"], [85.55, 85.59, "the"], [85.67, 86.07, "brambles"], [86.15, 86.23, "are"], [86.31, 86.39, "all"], [86.47, 86.55, "in"], [86.63, 86.79, "one"], [86.87, 87.59, "place:"], [87.67, 87.99, "everyone"], [88.07, 88.39, "swaps"], [88.43, 88.47, "to"], [88.59, 88.71, "them"], [88.79, 88.87, "and"], [88.99, 89.19, "breaks"], [89.31, 89.43, "them"], [89.51, 90.31, "fast."], [90.39, 90.47, "If"], [90.55, 90.71, "one"], [90.83, 90.95, "roots"], [90.99, 91.03, "a"], [91.11, 91.43, "far-out"], [91.51, 92.07, "player,"], [92.15, 92.47, "ranged"], [92.63, 92.87, "break"], [92.91, 92.95, "it"], [93.03, 93.11, "at"], [93.19, 93.83, "once."]]}, {"id": "dream", "t0": 93.92, "ph": [[94.62, 95.96, "Sonho Instável: cast de 5 segundos, depois 30 segundos para todos com 15% de aceleração e grande bônus de regeneração de mana."], [95.96, 98.56, "Mas 15% mais dano recebido; healers, recuperem mana."], [98.98, 100.03, "Then for 30 seconds,"], [100.21, 103.7, "everyone gets 15% haste and a huge boost to mana regen,"], [103.99, 105.87, "but takes 15% more damage."], [106.37, 106.79, "Healers,"], [107.0, 107.91, "refill your mana."]], "se": [[94.62, 98.56, "Sonho Instável: cast de 5 segundos, depois 30 segundos para todos com 15% de aceleração e grande bônus de regeneração de mana."], [98.98, 105.87, "Mas 15% mais dano recebido; healers, recuperem mana."], [106.37, 107.91, "Healers, refill your mana."]]}, {"id": "waking", "t0": 108.62, "ph": [[109.33, 110.51, "Despertar sem Sonhos: ele fica atordoado 10 segundos e recebe dano dobrado."], [110.51, 111.68, "Todos os cooldowns e poções vão aqui. Depois Breath, Raio e Espinhos até 10%."], [111.95, 113.89, "Dreamless Waking stuns him for 10 seconds,"], [113.89, 115.72, "and he takes double damage."], [116.2, 118.07, "Every cooldown and potion goes here."], [118.71, 119.22, "After that,"], [119.46, 120.02, "it's Breath,"], [120.27, 122.8, "Lightning and Brambles until he reaches 10%."]], "se": [[109.33, 115.72, "Despertar sem Sonhos: ele fica atordoado 10 segundos e recebe dano dobrado."], [116.2, 118.07, "Todos os cooldowns e poções vão aqui. Depois Breath, Raio e Espinhos até 10%."], [118.71, 122.8, "After that, it's Breath, Lightning and Brambles until he reaches 10%."]]}, {"id": "recap", "t0": 123.5, "ph": [[124.19, 125.72, "Troque a provocação em cada Breath."], [126.31, 127.12, "Fiquem empilhados; um ou dois ranged bem longe."], [127.22, 130.14, "Quebre todo espinho rápido, os deles também. Recupere mana no Sonho; burn no Despertar."], [130.26, 131.54, "Break every bramble fast,"], [131.7, 132.28, "theirs too."], [132.85, 134.15, "Refill mana in the Dream,"], [134.28, 135.63, "and burn the Waking."]], "se": [[124.19, 125.72, "Troque a provocação em cada Breath."], [126.31, 130.14, "Fiquem empilhados; um ou dois ranged bem longe."], [130.26, 132.28, "Quebre todo espinho rápido, os deles também. Recupere mana no Sonho; burn no Despertar."], [132.85, 135.63, "Refill mana in the Dream, and burn the Waking."]], "w": [[124.19, 124.75, "Taunt-swap"], [124.83, 124.91, "on"], [125.15, 125.31, "every"], [125.47, 126.35, "Breath."], [126.47, 126.59, "Stack"], [126.67, 127.23, "together,"], [127.35, 127.47, "with"], [127.51, 127.55, "one"], [127.63, 127.71, "or"], [127.79, 127.87, "two"], [128.03, 128.35, "ranged"], [128.51, 128.67, "far"], [128.75, 128.83, "out"], [128.91, 128.99, "for"], [129.02, 129.05, "the"], [129.07, 129.95, "Lightning."], [130.11, 130.27, "Break"], [130.39, 130.51, "every"], [130.67, 130.99, "bramble"], [131.15, 131.71, "fast,"], [131.75, 132.03, "theirs"], [132.15, 132.83, "too."], [132.91, 133.23, "Refill"], [133.31, 133.55, "mana"], [133.59, 133.63, "in"], [133.71, 133.79, "the"], [133.95, 134.27, "Dream,"], [134.39, 134.51, "and"], [134.63, 134.75, "burn"], [134.79, 134.83, "the"], [134.91, 135.63, "Waking."]]}]}
+{
+  "tim": [
+    {
+      "id": "intro",
+      "t0": 0.0,
+      "ph": [
+        [
+          0.1,
+          4.237,
+          "Nythus, o Ligado ao Sonho, nunca se move; a luta termina em 10%."
+        ],
+        [
+          4.25,
+          10.688,
+          "Agonia Enraizada causa ~140 em todos a cada 2 segundos a luta inteira. Dois tanks."
+        ],
+        [
+          11.55,
+          12.388,
+          "all fight."
+        ]
+      ],
+      "se": [
+        [
+          0.1,
+          5.138,
+          "Nythus, o Ligado ao Sonho, nunca se move; a luta termina em 10%."
+        ],
+        [
+          6.0,
+          12.388,
+          "Agonia Enraizada causa ~140 em todos a cada 2 segundos a luta inteira. Dois tanks."
+        ]
+      ]
+    },
+    {
+      "id": "pos",
+      "t0": 13.598,
+      "ph": [
+        [
+          13.698,
+          16.473,
+          "Dois tanks ao sul dele, ~25 jardas do meio: a hitbox dele é enorme."
+        ],
+        [
+          16.485,
+          20.148,
+          "Todos os outros, healers também, em um grupo no lado leste, ~20 jardas fora."
+        ],
+        [
+          20.386,
+          22.011,
+          "Apenas um ou dois ranged bem longe, sozinhos."
+        ],
+        [
+          22.023,
+          22.111,
+          "Todo o resto,"
+        ],
+        [
+          22.123,
+          22.898,
+          "healers too,"
+        ],
+        [
+          23.185,
+          25.598,
+          "o grupo se empilha no lado leste dele,"
+        ],
+        [
+          25.61,
+          26.935,
+          "a cerca de 20 metros do centro dele."
+        ],
+        [
+          26.948,
+          28.273,
+          "on their own."
+        ]
+      ],
+      "se": [
+        [
+          13.698,
+          18.373,
+          "Dois tanks ao sul dele, ~25 jardas do meio: a hitbox dele é enorme."
+        ],
+        [
+          19.235,
+          24.248,
+          "Todos os outros, healers também, em um grupo no lado leste, ~20 jardas fora."
+        ],
+        [
+          25.11,
+          28.273,
+          "Apenas um ou dois ranged bem longe, sozinhos."
+        ]
+      ]
+    },
+    {
+      "id": "lightning",
+      "t0": 29.5,
+      "ph": [
+        [
+          29.6,
+          35.525,
+          "Raio Esmeralda é um cast de 2 segundos em um dos jogadores mais distantes; encadeia em quem estiver a 12 jardas."
+        ],
+        [
+          35.538,
+          43.638,
+          "Em grupo acerta 3–5 de uma vez. Ranged longe a 13 jardas de qualquer um: só eles levam, ~1 mil e 500."
+        ],
+        [
+          43.65,
+          44.675,
+          "Through a group,"
+        ],
+        [
+          44.688,
+          45.763,
+          "por cerca de 1 mil e 500."
+        ],
+        [
+          46.625,
+          47.962,
+          "Mantenha-os curados."
+        ]
+      ],
+      "se": [
+        [
+          29.6,
+          37.875,
+          "Raio Esmeralda é um cast de 2 segundos em um dos jogadores mais distantes; encadeia em quem estiver a 12 jardas."
+        ],
+        [
+          37.888,
+          45.763,
+          "Em grupo acerta 3–5 de uma vez. Ranged longe a 13 jardas de qualquer um: só eles levam, ~1 mil e 500."
+        ],
+        [
+          46.625,
+          47.962,
+          "Mantenha-os curados."
+        ]
+      ]
+    },
+    {
+      "id": "breath",
+      "t0": 49.194,
+      "ph": [
+        [
+          49.294,
+          57.482,
+          "Depois 60% mais dano de Natureza recebido por 30 segundos. Troque a provocação em todo Breath; ninguém mais na frente dele."
+        ],
+        [
+          57.494,
+          59.556,
+          "cerca de 3 mil e 700 de Natureza,"
+        ],
+        [
+          59.569,
+          61.056,
+          "Ninguém mais fica na frente dele."
+        ]
+      ],
+      "se": [
+        [
+          49.294,
+          58.232,
+          "Depois 60% mais dano de Natureza recebido por 30 segundos. Troque a provocação em todo Breath; ninguém mais na frente dele."
+        ],
+        [
+          59.094,
+          61.056,
+          "Ninguém mais fica na frente dele."
+        ]
+      ]
+    },
+    {
+      "id": "bramble",
+      "t0": 62.288,
+      "ph": [
+        [
+          62.388,
+          66.876,
+          "Espinhos Esmagadores enraíza 5 jogadores aleatórios, inclusive tanks: ~1 mil e 600 a cada 1,5 segundo."
+        ],
+        [
+          67.188,
+          76.138,
+          "Após 25 segundos, Abraço Esmagador mata eles. Empilhados, ficam todos no mesmo lugar: todos quebram. Em um ranged longe, ranged quebra na hora."
+        ],
+        [
+          76.425,
+          78.001,
+          "Crushing Brambles roots 5 random players in a bramble,"
+        ],
+        [
+          78.226,
+          79.05,
+          "tanks included:"
+        ],
+        [
+          79.913,
+          80.163,
+          "Crushing Embrace kills them."
+        ],
+        [
+          80.175,
+          81.701,
+          "Se uma enraizar um jogador longe,"
+        ],
+        [
+          81.713,
+          82.526,
+          "ranged break it at once."
+        ]
+      ],
+      "se": [
+        [
+          62.388,
+          70.026,
+          "Espinhos Esmagadores enraíza 5 jogadores aleatórios, inclusive tanks: ~1 mil e 600 a cada 1,5 segundo."
+        ],
+        [
+          70.888,
+          82.526,
+          "Após 25 segundos, Abraço Esmagador mata eles. Empilhados, ficam todos no mesmo lugar: todos quebram. Em um ranged longe, ranged quebra na hora."
+        ]
+      ]
+    },
+    {
+      "id": "dream",
+      "t0": 83.758,
+      "ph": [
+        [
+          83.858,
+          93.571,
+          "Sonho Instável: cast de 5 segundos, depois 30 segundos para todos com 15% de aceleração e grande bônus de regeneração de mana."
+        ],
+        [
+          93.583,
+          97.583,
+          "Mas 15% mais dano recebido; healers, recuperem mana."
+        ],
+        [
+          98.446,
+          99.121,
+          "Healers,"
+        ],
+        [
+          99.396,
+          100.521,
+          "refill your mana."
+        ]
+      ],
+      "se": [
+        [
+          83.858,
+          93.571,
+          "Sonho Instável: cast de 5 segundos, depois 30 segundos para todos com 15% de aceleração e grande bônus de regeneração de mana."
+        ],
+        [
+          93.583,
+          97.583,
+          "Mas 15% mais dano recebido; healers, recuperem mana."
+        ],
+        [
+          98.446,
+          100.521,
+          "Healers, recuperem a mana."
+        ]
+      ]
+    },
+    {
+      "id": "waking",
+      "t0": 101.748,
+      "ph": [
+        [
+          101.848,
+          104.548,
+          "Despertar sem Sonhos: ele fica atordoado 10 segundos e recebe dano dobrado."
+        ],
+        [
+          104.561,
+          107.861,
+          "Todos os cooldowns e poções vão aqui. Depois Breath, Raio e Espinhos até 10%."
+        ],
+        [
+          107.873,
+          109.186,
+          "Dreamless Waking stuns him for 10 seconds,"
+        ],
+        [
+          109.198,
+          111.473,
+          "Todos os tempós de espera e poções ficam aqui."
+        ],
+        [
+          111.711,
+          111.998,
+          "Depois disso,"
+        ],
+        [
+          112.011,
+          112.048,
+          "it's Breath,"
+        ],
+        [
+          112.061,
+          113.698,
+          "Relâmpago e Espinheiros até chegar a 10%."
+        ]
+      ],
+      "se": [
+        [
+          101.848,
+          107.861,
+          "Despertar sem Sonhos: ele fica atordoado 10 segundos e recebe dano dobrado."
+        ],
+        [
+          107.873,
+          113.698,
+          "Todos os cooldowns e poções vão aqui. Depois Breath, Raio e Espinhos até 10%."
+        ]
+      ]
+    },
+    {
+      "id": "recap",
+      "t0": 114.914,
+      "ph": [
+        [
+          115.014,
+          116.189,
+          "Troque a provocação em cada Breath."
+        ],
+        [
+          116.202,
+          119.252,
+          "Fiquem empilhados; um ou dois ranged bem longe."
+        ],
+        [
+          119.264,
+          123.202,
+          "Quebre todo espinho rápido, os deles também. Recupere mana no Sonho; foco no Despertar."
+        ],
+        [
+          123.489,
+          124.002,
+          "Quebre todo espinho rápido,"
+        ],
+        [
+          124.014,
+          125.914,
+          "os deles também."
+        ],
+        [
+          125.927,
+          126.777,
+          "Recupere mana no Sonho,"
+        ],
+        [
+          127.027,
+          128.102,
+          "e foque no Despertar."
+        ]
+      ],
+      "se": [
+        [
+          115.014,
+          116.927,
+          "Troque a provocação em cada Breath."
+        ],
+        [
+          117.789,
+          120.864,
+          "Fiquem empilhados; um ou dois ranged bem longe."
+        ],
+        [
+          121.727,
+          128.102,
+          "Quebre todo espinho rápido, os deles também. Recupere mana no Sonho; foco no Despertar."
+        ]
+      ]
+    }
+  ]
+}

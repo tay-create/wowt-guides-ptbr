@@ -6,33 +6,33 @@
       "ph": [
         [
           0.1,
-          3.712,
+          4.725,
           "Umbrinoth tem berserk por volta de 8 minutos e 30 segundos."
         ],
         [
-          4.575,
-          10.363,
+          4.737,
+          10.787,
           "Um portal de demônios abre aos 80%, 60% e 40%, cada um em uma parede diferente."
         ],
         [
-          10.375,
-          14.888,
+          10.8,
+          15.0,
           "Aos 20%, os três portais abrem ao mesmo tempo."
         ],
         [
-          14.9,
-          15.788,
-          "60 and 40 percent,"
+          15.012,
+          16.925,
+          "60% e 40%,"
         ],
         [
-          16.65,
-          18.275,
-          "At 20 percent,"
+          16.938,
+          18.2,
+          "Aos 20%,"
         ],
         [
-          18.288,
-          19.613,
-          "all three open at once."
+          18.212,
+          19.725,
+          "os três abrem ao mesmo tempo."
         ]
       ],
       "se": [
@@ -43,5986 +43,1126 @@
         ],
         [
           4.737,
-          11.413,
+          12.55,
           "Um portal de demônios abre aos 80%, 60% e 40%, cada um em uma parede diferente."
         ],
         [
-          12.275,
+          12.562,
           15.788,
           "Aos 20%, os três portais abrem ao mesmo tempo."
         ],
         [
           16.65,
-          19.613,
-          "At 20 percent, all three open at once."
-        ]
-      ],
-      "w": [
-        [
-          0.1,
-          0.662,
-          "Umbrinoth"
-        ],
-        [
-          0.675,
-          0.812,
-          "tem"
-        ],
-        [
-          0.825,
-          1.288,
-          "berserk"
-        ],
-        [
-          1.226,
-          1.226,
-          "por"
-        ],
-        [
-          1.3,
-          1.45,
-          "volta"
-        ],
-        [
-          1.462,
-          1.825,
-          "de"
-        ],
-        [
-          1.837,
-          1.962,
-          "8"
-        ],
-        [
-          1.975,
-          2.6,
-          "minutos"
-        ],
-        [
-          2.612,
-          2.762,
-          "e"
-        ],
-        [
-          2.775,
-          3.712,
-          "30"
-        ],
-        [
-          4.086,
-          4.086,
-          "segundos."
-        ],
-        [
-          4.575,
-          4.725,
-          "Um"
-        ],
-        [
-          4.737,
-          5.138,
-          "portal"
-        ],
-        [
-          5.15,
-          5.238,
-          "de"
-        ],
-        [
-          5.25,
-          5.6,
-          "demônios"
-        ],
-        [
-          5.612,
-          5.938,
-          "abre"
-        ],
-        [
-          5.95,
-          6.025,
-          "aos"
-        ],
-        [
-          6.946,
-          6.946,
-          "80%,"
-        ],
-        [
-          6.037,
-          7.05,
-          "60%"
-        ],
-        [
-          7.338,
-          8.325,
-          "e"
-        ],
-        [
-          8.338,
-          8.35,
-          "40%,"
-        ],
-        [
-          8.363,
-          9.35,
-          "cada"
-        ],
-        [
-          9.6,
-          9.85,
-          "um"
-        ],
-        [
-          9.398,
-          9.398,
-          "em"
-        ],
-        [
-          9.863,
-          10.088,
-          "uma"
-        ],
-        [
-          10.1,
-          10.175,
-          "parede"
-        ],
-        [
-          10.188,
-          10.363,
-          "diferente."
-        ],
-        [
-          10.375,
-          10.787,
-          "Aos"
-        ],
-        [
-          10.8,
-          11.413,
-          "20%,"
-        ],
-        [
-          12.275,
-          12.55,
-          "os"
-        ],
-        [
-          12.258,
-          12.258,
-          "três"
-        ],
-        [
-          12.562,
-          13.387,
-          "portais"
-        ],
-        [
-          13.675,
-          13.825,
-          "abrem"
-        ],
-        [
-          13.838,
-          14.075,
-          "ao"
-        ],
-        [
-          14.088,
-          14.537,
-          "mesmo"
-        ],
-        [
-          14.55,
-          14.888,
-          "tempo."
-        ],
-        [
-          14.9,
-          15.0,
-          "60"
-        ],
-        [
-          15.118,
-          15.118,
-          "and"
-        ],
-        [
-          15.012,
-          15.412,
-          "40"
-        ],
-        [
-          15.425,
-          15.788,
-          "percent,"
-        ],
-        [
-          16.65,
-          17.0,
-          "At"
-        ],
-        [
-          17.012,
-          17.95,
-          "20"
-        ],
-        [
-          18.125,
-          18.275,
-          "percent,"
-        ],
-        [
-          18.288,
-          18.513,
-          "all"
-        ],
-        [
-          17.978,
-          17.978,
-          "three"
-        ],
-        [
-          18.525,
-          18.862,
-          "open"
-        ],
-        [
-          18.875,
-          19.15,
-          "at"
-        ],
-        [
-          19.163,
-          19.613,
-          "once."
+          19.725,
+          "Aos 20%, os três abrem ao mesmo tempo."
         ]
       ]
     },
     {
       "id": "pos",
-      "t0": 20.846,
+      "t0": 20.942,
       "ph": [
         [
-          20.924,
-          21.576,
+          21.042,
+          21.93,
           "Posições."
         ],
         [
-          22.248,
-          23.232,
+          22.792,
+          24.305,
           "Os portais nunca se movem:"
         ],
         [
-          23.368,
-          24.975,
+          24.654,
+          26.68,
           "os imps vêm do centro da parede norte,"
         ],
         [
-          25.161,
-          26.358,
+          27.029,
+          28.654,
           "o Felguard da parede leste,"
         ],
         [
-          26.563,
-          27.946,
+          28.667,
+          30.342,
           "e os Felhunters da parede oeste."
         ],
         [
-          28.628,
-          29.63,
+          31.204,
+          32.779,
           "Puxe ele para a parede norte,"
         ],
         [
-          29.854,
-          30.77,
+          33.005,
+          34.755,
           "bem embaixo do portal dos imps,"
         ],
         [
-          30.916,
-          32.055,
+          35.029,
+          36.592,
           "e tanque virado para a parede."
         ],
         [
-          32.727,
-          34.003,
+          37.454,
+          39.18,
           "Os portais abrem nas paredes,"
         ],
         [
-          34.168,
-          35.347,
+          39.467,
+          41.529,
           "então é onde o tank quer ficar mesmo,"
         ],
         [
-          35.356,
-          36.438,
+          41.817,
+          42.392,
           "para pegar os adds."
         ],
         [
-          36.447,
-          39.476,
+          42.404,
+          46.13,
           "Todos os outros ficam juntos atrás e ao lado dele,"
         ],
         [
-          39.486,
-          40.858,
+          46.142,
+          48.38,
           "a 5 jardas de distância."
         ],
         [
-          41.54,
-          42.894,
+          49.242,
+          51.692,
           "Assim a Marca da Perdição sai de uma vez,"
         ],
         [
-          43.089,
-          44.618,
+          51.967,
+          54.179,
           "e um único Slash ainda acerta todo mundo."
         ],
         [
-          45.3,
-          46.137,
+          55.042,
+          56.242,
           "Antes de cada portal,"
         ],
         [
-          46.303,
-          47.179,
+          56.542,
+          57.717,
           "logo após um Slash,"
         ],
         [
-          47.365,
-          48.951,
+          58.029,
+          60.429,
           "o tank arrasta ele devagar para aquela parede,"
         ],
         [
-          49.156,
-          50.295,
+          60.73,
+          62.192,
           "e a raid inteira vai junto."
         ]
       ],
       "se": [
         [
-          20.924,
-          21.576,
+          21.042,
+          21.93,
           "Posições."
         ],
         [
-          22.248,
-          27.946,
+          22.792,
+          30.342,
           "Os portais nunca se movem: os imps vêm do centro da parede norte, o Felguard da parede leste e os Felhunters da parede oeste."
         ],
         [
-          28.628,
-          32.055,
+          31.204,
+          36.592,
           "Puxe ele para a parede norte, bem embaixo do portal dos imps, e tanque virado para a parede."
         ],
         [
-          32.727,
-          36.438,
+          37.454,
+          42.392,
           "Os portais abrem nas paredes, então é onde o tank quer ficar mesmo, para pegar os adds."
         ],
         [
-          36.447,
-          40.858,
+          42.404,
+          48.38,
           "Todos os outros ficam juntos atrás e ao lado dele, a 5 jardas de distância."
         ],
         [
-          41.54,
-          44.618,
+          49.242,
+          54.179,
           "Assim a Marca da Perdição sai de uma vez, e um único Slash ainda acerta todo mundo."
         ],
         [
-          45.3,
-          50.295,
+          55.042,
+          62.192,
           "Antes de cada portal, logo após um Slash, o tank arrasta ele devagar para aquela parede, e a raid inteira vai junto."
         ]
       ]
     },
     {
       "id": "slash",
-      "t0": 51.436,
+      "t0": 63.412,
       "ph": [
         [
-          51.536,
-          55.861,
+          63.512,
+          66.262,
           "Infernal Slash é um cone estreito na frente dele que alcança a sala inteira."
         ],
         [
-          55.873,
-          61.286,
-          "Causa cerca de 10.000 de dano de Fogo, dividido igualmente entre todos atingidos. Resistência a Fogo não ajuda."
+          66.275,
+          72.137,
+          "Causa cerca de 10 mil de dano de Fogo, dividido igualmente entre todos atingidos. Resistência a Fogo não ajuda."
         ],
         [
-          61.299,
-          67.636,
-          "Sozinho, o tank leva cerca de 9.000. Em dez pessoas, cerca de 1.000 cada."
+          72.15,
+          78.225,
+          "Sozinho, o tank leva cerca de 9 mil. Em dez pessoas, cerca de 1 mil cada."
         ],
         [
-          67.648,
-          74.561,
+          78.237,
+          84.987,
           "Logo antes de cada Slash o tank dá a volta e vira ele para a raid. Ninguém mais se mexe."
         ],
         [
-          74.573,
-          76.049,
+          84.999,
+          86.9,
           "Todos dentro, nunca menos que 5. Depois volta para a parede."
         ],
         [
-          76.061,
-          78.336,
+          86.912,
+          88.862,
           "dividido igualmente entre todos os afetados,"
         ],
         [
-          78.349,
-          81.211,
+          88.874,
+          92.062,
           "e Fire Resistance não faz nada contra isso."
         ],
         [
-          81.224,
-          81.561,
+          92.075,
+          92.412,
           "Taken alone,"
         ],
         [
-          81.573,
-          83.511,
+          92.424,
+          94.362,
           "Split ten ways,"
         ],
         [
-          83.523,
-          84.061,
+          94.374,
+          94.912,
           "Custa cerca de mil cada."
         ],
         [
-          84.073,
-          86.136,
+          94.924,
+          96.987,
           "Ninguém mais se move,"
         ],
         [
-          86.148,
-          87.486,
+          96.999,
+          98.337,
           "Todos ficam dentro dela,"
         ],
         [
-          87.499,
-          88.386,
+          98.35,
+          99.237,
           "nunca menos de cinco."
         ]
       ],
       "se": [
         [
-          51.536,
-          57.898,
+          63.512,
+          67.537,
           "Infernal Slash é um cone estreito na frente dele que alcança a sala inteira."
         ],
         [
-          57.911,
-          66.624,
-          "Causa cerca de 10.000 de dano de Fogo, dividido igualmente entre todos atingidos. Resistência a Fogo não ajuda."
+          68.4,
+          75.937,
+          "Causa cerca de 10 mil de dano de Fogo, dividido igualmente entre todos atingidos. Resistência a Fogo não ajuda."
         ],
         [
-          66.911,
-          73.424,
-          "Sozinho, o tank leva cerca de 9.000. Em dez pessoas, cerca de 1.000 cada."
+          76.799,
+          84.275,
+          "Sozinho, o tank leva cerca de 9 mil. Em dez pessoas, cerca de 1 mil cada."
         ],
         [
-          73.436,
-          80.148,
+          84.287,
+          89.787,
           "Logo antes de cada Slash o tank dá a volta e vira ele para a raid. Ninguém mais se mexe."
         ],
         [
-          80.161,
-          84.561,
+          90.65,
+          95.412,
           "Todos dentro, nunca menos que 5. Depois volta para a parede."
         ],
         [
-          85.423,
-          88.386,
+          96.274,
+          99.237,
           "Todos ficam dentro dela, nunca menos de cinco."
-        ]
-      ],
-      "w": [
-        [
-          51.536,
-          52.148,
-          "Infernal"
-        ],
-        [
-          51.766,
-          51.766,
-          "Slash"
-        ],
-        [
-          52.161,
-          52.699,
-          ""
-        ],
-        [
-          53.561,
-          53.748,
-          "um"
-        ],
-        [
-          53.761,
-          53.986,
-          "cone"
-        ],
-        [
-          53.086,
-          53.086,
-          "estreito"
-        ],
-        [
-          53.998,
-          54.423,
-          "na"
-        ],
-        [
-          54.436,
-          54.561,
-          "frente"
-        ],
-        [
-          54.574,
-          54.974,
-          "dele"
-        ],
-        [
-          54.405,
-          54.405,
-          "que"
-        ],
-        [
-          54.986,
-          55.286,
-          "alcança"
-        ],
-        [
-          55.298,
-          55.386,
-          "a"
-        ],
-        [
-          55.398,
-          55.861,
-          "sala"
-        ],
-        [
-          55.725,
-          55.725,
-          "inteira."
-        ],
-        [
-          55.873,
-          55.898,
-          "Causa"
-        ],
-        [
-          55.911,
-          56.186,
-          "cerca"
-        ],
-        [
-          56.715,
-          56.715,
-          "de"
-        ],
-        [
-          56.199,
-          56.686,
-          "10.000"
-        ],
-        [
-          57.548,
-          57.898,
-          "de"
-        ],
-        [
-          57.911,
-          58.273,
-          "dano"
-        ],
-        [
-          58.034,
-          58.034,
-          "de"
-        ],
-        [
-          58.286,
-          58.398,
-          "Fogo,"
-        ],
-        [
-          58.411,
-          58.998,
-          "dividido"
-        ],
-        [
-          59.011,
-          59.261,
-          "igualmente"
-        ],
-        [
-          59.354,
-          59.354,
-          "entre"
-        ],
-        [
-          59.273,
-          59.386,
-          "todos"
-        ],
-        [
-          59.398,
-          59.773,
-          "atingidos."
-        ],
-        [
-          60.344,
-          60.344,
-          "Resistência"
-        ],
-        [
-          60.023,
-          60.474,
-          "a"
-        ],
-        [
-          60.486,
-          61.023,
-          "Fogo"
-        ],
-        [
-          61.036,
-          61.286,
-          "não"
-        ],
-        [
-          61.663,
-          61.663,
-          "ajuda."
-        ],
-        [
-          61.299,
-          61.636,
-          "Sozinho,"
-        ],
-        [
-          61.648,
-          62.449,
-          "o"
-        ],
-        [
-          63.311,
-          64.036,
-          "tank"
-        ],
-        [
-          62.983,
-          62.983,
-          "leva"
-        ],
-        [
-          64.049,
-          64.086,
-          "cerca"
-        ],
-        [
-          64.099,
-          64.398,
-          "de"
-        ],
-        [
-          64.411,
-          64.624,
-          "9.000."
-        ],
-        [
-          64.303,
-          64.303,
-          "Em"
-        ],
-        [
-          64.636,
-          65.086,
-          "dez"
-        ],
-        [
-          65.948,
-          66.624,
-          "pessoas,"
-        ],
-        [
-          65.292,
-          65.292,
-          "cerca"
-        ],
-        [
-          66.911,
-          67.036,
-          "de"
-        ],
-        [
-          67.049,
-          67.374,
-          "1.000"
-        ],
-        [
-          67.386,
-          67.636,
-          "cada."
-        ],
-        [
-          66.612,
-          66.612,
-          "Logo"
-        ],
-        [
-          67.648,
-          68.036,
-          "antes"
-        ],
-        [
-          68.049,
-          68.148,
-          "de"
-        ],
-        [
-          68.161,
-          68.799,
-          "cada"
-        ],
-        [
-          67.932,
-          67.932,
-          "Slash"
-        ],
-        [
-          69.661,
-          69.786,
-          "o"
-        ],
-        [
-          69.799,
-          70.061,
-          "tank"
-        ],
-        [
-          70.073,
-          70.736,
-          "dá"
-        ],
-        [
-          69.251,
-          69.251,
-          "a"
-        ],
-        [
-          71.011,
-          71.398,
-          "volta"
-        ],
-        [
-          71.411,
-          71.523,
-          "e"
-        ],
-        [
-          70.241,
-          70.241,
-          "vira"
-        ],
-        [
-          71.536,
-          72.198,
-          "ele"
-        ],
-        [
-          73.061,
-          73.424,
-          "para"
-        ],
-        [
-          73.436,
-          73.736,
-          "a"
-        ],
-        [
-          71.561,
-          71.561,
-          "raid."
-        ],
-        [
-          73.749,
-          73.861,
-          "Ninguém"
-        ],
-        [
-          73.874,
-          74.136,
-          "mais"
-        ],
-        [
-          74.148,
-          74.561,
-          "se"
-        ],
-        [
-          72.88,
-          72.88,
-          "mexe."
-        ],
-        [
-          74.573,
-          74.624,
-          "Todos"
-        ],
-        [
-          74.636,
-          74.948,
-          "dentro,"
-        ],
-        [
-          74.961,
-          75.099,
-          "nunca"
-        ],
-        [
-          74.2,
-          74.2,
-          "menos"
-        ],
-        [
-          75.111,
-          75.161,
-          "que"
-        ],
-        [
-          75.174,
-          75.499,
-          "5."
-        ],
-        [
-          75.19,
-          75.19,
-          "Depois"
-        ],
-        [
-          75.511,
-          75.549,
-          "volta"
-        ],
-        [
-          75.561,
-          75.836,
-          "para"
-        ],
-        [
-          75.849,
-          76.049,
-          "a"
-        ],
-        [
-          76.509,
-          76.509,
-          "parede."
-        ],
-        [
-          76.061,
-          76.236,
-          "dividido"
-        ],
-        [
-          76.249,
-          76.273,
-          "igualmente"
-        ],
-        [
-          76.286,
-          76.648,
-          "entre"
-        ],
-        [
-          77.829,
-          77.829,
-          "todos"
-        ],
-        [
-          77.511,
-          78.011,
-          "os"
-        ],
-        [
-          78.023,
-          78.336,
-          "afetados,"
-        ],
-        [
-          78.349,
-          78.448,
-          "and"
-        ],
-        [
-          79.148,
-          79.148,
-          "Fire"
-        ],
-        [
-          78.461,
-          78.936,
-          "Resistance"
-        ],
-        [
-          79.799,
-          80.148,
-          "does"
-        ],
-        [
-          80.138,
-          80.138,
-          "nothing"
-        ],
-        [
-          80.161,
-          80.573,
-          "against"
-        ],
-        [
-          80.811,
-          81.211,
-          "it."
-        ],
-        [
-          81.224,
-          81.561,
-          "Taken"
-        ],
-        [
-          81.458,
-          81.458,
-          "alone,"
-        ],
-        [
-          81.573,
-          81.698,
-          "Split"
-        ],
-        [
-          81.711,
-          82.136,
-          "ten"
-        ],
-        [
-          82.999,
-          83.511,
-          "ways,"
-        ],
-        [
-          82.778,
-          82.778,
-          "Custa"
-        ],
-        [
-          83.523,
-          83.861,
-          "cerca"
-        ],
-        [
-          83.874,
-          84.023,
-          "de"
-        ],
-        [
-          83.767,
-          83.767,
-          "mil"
-        ],
-        [
-          84.036,
-          84.061,
-          "cada."
-        ],
-        [
-          84.073,
-          84.561,
-          "Ninguém"
-        ],
-        [
-          85.423,
-          85.798,
-          "mais"
-        ],
-        [
-          85.087,
-          85.087,
-          "se"
-        ],
-        [
-          85.811,
-          86.136,
-          "move,"
-        ],
-        [
-          86.148,
-          86.499,
-          "Everyone"
-        ],
-        [
-          86.511,
-          86.849,
-          "stands"
-        ],
-        [
-          86.407,
-          86.407,
-          "in"
-        ],
-        [
-          87.073,
-          87.486,
-          "it,"
-        ],
-        [
-          87.499,
-          87.823,
-          "nunca"
-        ],
-        [
-          87.836,
-          87.948,
-          "menos"
-        ],
-        [
-          87.726,
-          87.726,
-          "de"
-        ],
-        [
-          87.961,
-          88.386,
-          "cinco."
         ]
       ]
     },
     {
       "id": "rain",
-      "t0": 89.61,
+      "t0": 100.458,
       "ph": [
         [
-          89.71,
-          92.085,
+          100.558,
+          103.358,
           "Chuva do Caos causa dano de Fogo na raid inteira por 6 segundos."
         ],
         [
-          92.097,
-          97.16,
-          "Não dá para sair. Dá cerca de 5.600 por jogador antes das resistências."
+          103.37,
+          108.008,
+          "Não dá para sair. Dá cerca de 5 mil e 600 por jogador antes das resistências."
         ],
         [
-          97.172,
-          102.11,
+          108.02,
+          112.483,
           " mais de metade de todo o dano que você toma."
         ],
         [
-          102.123,
-          103.71,
+          112.495,
+          114.558,
           "Usem Fire Resistance Aura e Juju Ember e curem durante."
         ],
         [
-          104.573,
-          105.998,
-          "about 5,600 per player,"
+          115.421,
+          116.87,
+          "cerca de 5 mil e 600 por jogador,"
         ],
         [
-          106.01,
-          106.322,
+          116.883,
+          117.195,
           "before resistances."
         ],
         [
-          106.335,
-          108.01,
+          117.208,
+          118.883,
           "só bring Fire Resistance Aura and Juju Ember,"
         ]
       ],
       "se": [
         [
-          89.71,
-          93.573,
+          100.558,
+          104.421,
           "Chuva do Caos causa dano de Fogo na raid inteira por 6 segundos."
         ],
         [
-          94.435,
-          100.36,
-          "Não dá para sair. Dá cerca de 5.600 por jogador antes das resistências."
+          105.283,
+          112.395,
+          "Não dá para sair. Dá cerca de 5 mil e 600 por jogador antes das resistências."
         ],
         [
-          101.222,
-          104.922,
+          112.408,
+          114.558,
           " mais de metade de todo o dano que você toma."
         ],
         [
-          104.935,
-          108.01,
+          115.421,
+          118.883,
           "Usem Fire Resistance Aura e Juju Ember e curem durante."
-        ]
-      ],
-      "w": [
-        [
-          89.71,
-          90.11,
-          "Chuva"
-        ],
-        [
-          89.912,
-          89.912,
-          "do"
-        ],
-        [
-          90.123,
-          90.235,
-          "Caos"
-        ],
-        [
-          90.248,
-          90.535,
-          "causa"
-        ],
-        [
-          90.547,
-          90.873,
-          "dano"
-        ],
-        [
-          91.118,
-          91.118,
-          "de"
-        ],
-        [
-          90.885,
-          91.185,
-          "Fogo"
-        ],
-        [
-          91.198,
-          91.31,
-          "na"
-        ],
-        [
-          92.023,
-          92.023,
-          "raid"
-        ],
-        [
-          91.323,
-          91.66,
-          "inteira"
-        ],
-        [
-          91.672,
-          91.797,
-          "por"
-        ],
-        [
-          91.81,
-          92.085,
-          "6"
-        ],
-        [
-          93.23,
-          93.23,
-          "segundos."
-        ],
-        [
-          92.097,
-          92.51,
-          "Não"
-        ],
-        [
-          92.522,
-          92.685,
-          "dá"
-        ],
-        [
-          92.698,
-          93.573,
-          "para"
-        ],
-        [
-          94.436,
-          94.436,
-          "sair."
-        ],
-        [
-          94.435,
-          94.735,
-          "Dá"
-        ],
-        [
-          94.748,
-          94.91,
-          "cerca"
-        ],
-        [
-          95.341,
-          95.341,
-          "de"
-        ],
-        [
-          94.922,
-          95.123,
-          "5.600"
-        ],
-        [
-          95.135,
-          95.535,
-          "por"
-        ],
-        [
-          96.397,
-          96.597,
-          "jogador"
-        ],
-        [
-          96.548,
-          96.548,
-          "antes"
-        ],
-        [
-          96.61,
-          97.022,
-          "das"
-        ],
-        [
-          97.035,
-          97.16,
-          "resistências."
-        ],
-        [
-          97.453,
-          97.453,
-          ""
-        ],
-        [
-          97.172,
-          98.547,
-          "mais"
-        ],
-        [
-          98.56,
-          99.01,
-          "de"
-        ],
-        [
-          99.022,
-          99.323,
-          "metade"
-        ],
-        [
-          98.659,
-          98.659,
-          "de"
-        ],
-        [
-          99.335,
-          99.485,
-          "todo"
-        ],
-        [
-          99.498,
-          100.36,
-          "o"
-        ],
-        [
-          101.222,
-          101.547,
-          "dano"
-        ],
-        [
-          99.866,
-          99.866,
-          "que"
-        ],
-        [
-          101.56,
-          101.635,
-          "você"
-        ],
-        [
-          101.647,
-          102.11,
-          "toma."
-        ],
-        [
-          100.771,
-          100.771,
-          "Use"
-        ],
-        [
-          102.123,
-          102.26,
-          "Fire"
-        ],
-        [
-          102.272,
-          102.547,
-          "Resistance"
-        ],
-        [
-          102.56,
-          102.597,
-          "Aura"
-        ],
-        [
-          101.977,
-          101.977,
-          "e"
-        ],
-        [
-          102.61,
-          102.935,
-          "Juju"
-        ],
-        [
-          102.948,
-          103.047,
-          "Ember"
-        ],
-        [
-          102.882,
-          102.882,
-          "e"
-        ],
-        [
-          103.06,
-          103.31,
-          "curem"
-        ],
-        [
-          103.323,
-          103.71,
-          "durante."
-        ],
-        [
-          104.573,
-          104.922,
-          "about"
-        ],
-        [
-          104.089,
-          104.089,
-          "5,600"
-        ],
-        [
-          104.935,
-          105.272,
-          "per"
-        ],
-        [
-          105.285,
-          105.998,
-          "player,"
-        ],
-        [
-          106.01,
-          106.322,
-          "before"
-        ],
-        [
-          105.295,
-          105.295,
-          "resistances."
-        ],
-        [
-          106.335,
-          106.385,
-          "so"
-        ],
-        [
-          106.398,
-          106.773,
-          "bring"
-        ],
-        [
-          106.2,
-          106.2,
-          "Fire"
-        ],
-        [
-          106.785,
-          107.135,
-          "Resistance"
-        ],
-        [
-          107.148,
-          107.21,
-          "Aura"
-        ],
-        [
-          107.222,
-          107.498,
-          "and"
-        ],
-        [
-          107.407,
-          107.407,
-          "Juju"
-        ],
-        [
-          107.51,
-          108.01,
-          "Ember,"
         ]
       ]
     },
     {
       "id": "doom",
-      "t0": 109.232,
+      "t0": 120.104,
       "ph": [
         [
-          109.332,
-          112.519,
+          120.204,
+          123.379,
           "Marcas da Legião coloca dois debuffs: um Doom e um Chãos em dois jogadores."
         ],
         [
-          112.532,
-          119.982,
+          123.391,
+          128.704,
           "Doom é uma maldição, muitas vezes no tank. Todos já estáo a 5 jardas separados, então decurse na hora."
         ],
         [
-          119.995,
-          125.245,
-          "Remover causa cerca de 2.400 de dano de Sombra em você e em quem estiver a 5 jardas."
+          129.566,
+          135.204,
+          "Remover causa cerca de 2 mil e 400 de dano de Sombra em você e em quem estiver a 5 jardas."
         ],
         [
-          125.257,
-          128.157,
-          "Se ficar 10 segundos, explode por cerca de 22.000. Mata você."
+          135.216,
+          137.742,
+          "Se ficar 10 segundos, explode por cerca de 22 mil. Mata você."
         ],
         [
-          128.169,
-          128.894,
+          137.754,
+          138.454,
           "Mark of Doom is a curse,"
         ],
         [
-          128.907,
-          133.019,
+          138.466,
+          142.979,
           "Você já está a 5 metros de distância de todos,"
         ],
         [
-          133.032,
-          136.157,
+          142.992,
+          146.117,
           "e para qualquer pessoa a menos de 5 metros."
         ]
       ],
       "se": [
         [
-          109.332,
-          113.445,
+          120.204,
+          124.229,
           "Marcas da Legião coloca dois debuffs: um Doom e um Chãos em dois jogadores."
         ],
         [
-          113.457,
-          123.094,
+          124.242,
+          133.054,
           "Doom é uma maldição, muitas vezes no tank. Todos já estáo a 5 jardas separados, então decurse na hora."
         ],
         [
-          123.107,
-          129.97,
-          "Remover causa cerca de 2.400 de dano de Sombra em você e em quem estiver a 5 jardas."
+          133.066,
+          139.929,
+          "Remover causa cerca de 2 mil e 400 de dano de Sombra em você e em quem estiver a 5 jardas."
         ],
         [
-          130.832,
-          136.157,
-          "Se ficar 10 segundos, explode por cerca de 22.000. Mata você."
-        ]
-      ],
-      "w": [
-        [
-          109.332,
-          109.769,
-          "Marcas"
-        ],
-        [
-          109.541,
-          109.541,
-          "da"
-        ],
-        [
-          109.782,
-          109.857,
-          "Legião"
-        ],
-        [
-          109.87,
-          110.269,
-          "coloca"
-        ],
-        [
-          110.47,
-          110.47,
-          "dois"
-        ],
-        [
-          110.282,
-          110.732,
-          "debuffs:"
-        ],
-        [
-          110.745,
-          110.957,
-          "um"
-        ],
-        [
-          111.398,
-          111.398,
-          "Doom"
-        ],
-        [
-          110.969,
-          111.469,
-          "e"
-        ],
-        [
-          111.87,
-          111.982,
-          "um"
-        ],
-        [
-          112.327,
-          112.327,
-          "Chãos"
-        ],
-        [
-          111.995,
-          112.469,
-          "em"
-        ],
-        [
-          112.482,
-          112.519,
-          "dois"
-        ],
-        [
-          113.255,
-          113.255,
-          "jogadores."
-        ],
-        [
-          112.532,
-          112.669,
-          "Doom"
-        ],
-        [
-          113.874,
-          113.874,
-          ""
-        ],
-        [
-          112.682,
-          112.995,
-          "uma"
-        ],
-        [
-          113.007,
-          113.157,
-          "maldição,"
-        ],
-        [
-          114.803,
-          114.803,
-          "muitas"
-        ],
-        [
-          113.169,
-          113.445,
-          "vezes"
-        ],
-        [
-          113.457,
-          114.12,
-          "no"
-        ],
-        [
-          115.731,
-          115.731,
-          "tank."
-        ],
-        [
-          114.982,
-          115.482,
-          "Todos"
-        ],
-        [
-          116.344,
-          116.544,
-          "já"
-        ],
-        [
-          116.66,
-          116.66,
-          "estáo"
-        ],
-        [
-          116.557,
-          117.157,
-          "a"
-        ],
-        [
-          117.394,
-          117.82,
-          "5"
-        ],
-        [
-          117.588,
-          117.588,
-          "jardas"
-        ],
-        [
-          117.832,
-          118.207,
-          "separados,"
-        ],
-        [
-          118.219,
-          118.344,
-          "então"
-        ],
-        [
-          118.516,
-          118.516,
-          "decurse"
-        ],
-        [
-          118.357,
-          118.745,
-          "na"
-        ],
-        [
-          119.607,
-          119.982,
-          "hora."
-        ],
-        [
-          119.445,
-          119.445,
-          "Remover"
-        ],
-        [
-          119.995,
-          120.094,
-          "causa"
-        ],
-        [
-          120.107,
-          120.419,
-          "cerca"
-        ],
-        [
-          120.373,
-          120.373,
-          "de"
-        ],
-        [
-          120.432,
-          120.482,
-          "2.400"
-        ],
-        [
-          120.495,
-          121.245,
-          "de"
-        ],
-        [
-          121.302,
-          121.302,
-          "dano"
-        ],
-        [
-          121.257,
-          121.907,
-          "de"
-        ],
-        [
-          122.144,
-          122.445,
-          "Sombra"
-        ],
-        [
-          122.23,
-          122.23,
-          "em"
-        ],
-        [
-          122.457,
-          122.945,
-          "você"
-        ],
-        [
-          122.849,
-          122.849,
-          "e"
-        ],
-        [
-          122.957,
-          123.094,
-          "em"
-        ],
-        [
-          123.107,
-          123.394,
-          "quem"
-        ],
-        [
-          123.778,
-          123.778,
-          "estiver"
-        ],
-        [
-          124.257,
-          124.857,
-          "a"
-        ],
-        [
-          124.87,
-          125.245,
-          "5"
-        ],
-        [
-          124.706,
-          124.706,
-          "jardas."
-        ],
-        [
-          125.257,
-          125.594,
-          "Se"
-        ],
-        [
-          125.607,
-          125.707,
-          "ficar"
-        ],
-        [
-          125.635,
-          125.635,
-          "10"
-        ],
-        [
-          125.719,
-          126.882,
-          "segundos,"
-        ],
-        [
-          126.894,
-          127.182,
-          "explode"
-        ],
-        [
-          126.563,
-          126.563,
-          "por"
-        ],
-        [
-          127.195,
-          127.307,
-          "cerca"
-        ],
-        [
-          127.32,
-          127.707,
-          "de"
-        ],
-        [
-          127.491,
-          127.491,
-          "22.000."
-        ],
-        [
-          127.719,
-          127.782,
-          "Mata"
-        ],
-        [
-          127.794,
-          128.157,
-          "você."
-        ],
-        [
-          128.42,
-          128.42,
-          "Mark"
-        ],
-        [
-          128.169,
-          128.195,
-          "of"
-        ],
-        [
-          128.207,
-          128.32,
-          "Doom"
-        ],
-        [
-          129.348,
-          129.348,
-          "is"
-        ],
-        [
-          128.332,
-          128.495,
-          "a"
-        ],
-        [
-          128.507,
-          128.894,
-          "curse,"
-        ],
-        [
-          130.277,
-          130.277,
-          "Você"
-        ],
-        [
-          128.907,
-          128.97,
-          "já"
-        ],
-        [
-          128.982,
-          129.97,
-          "está"
-        ],
-        [
-          131.205,
-          131.205,
-          "a"
-        ],
-        [
-          130.832,
-          131.044,
-          "5"
-        ],
-        [
-          131.824,
-          131.824,
-          "metros"
-        ],
-        [
-          131.057,
-          131.432,
-          "de"
-        ],
-        [
-          131.445,
-          132.232,
-          "distância"
-        ],
-        [
-          132.753,
-          132.753,
-          "de"
-        ],
-        [
-          132.532,
-          133.019,
-          "todos,"
-        ],
-        [
-          133.032,
-          133.195,
-          "e"
-        ],
-        [
-          133.681,
-          133.681,
-          "para"
-        ],
-        [
-          133.207,
-          133.557,
-          "qualquer"
-        ],
-        [
-          133.57,
-          133.682,
-          "pessoa"
-        ],
-        [
-          134.61,
-          134.61,
-          "a"
-        ],
-        [
-          133.695,
-          134.432,
-          "menos"
-        ],
-        [
-          135.294,
-          135.682,
-          "de"
-        ],
-        [
-          135.538,
-          135.538,
-          "5"
-        ],
-        [
-          135.695,
-          136.157,
-          "metros."
+          140.791,
+          146.117,
+          "Se ficar 10 segundos, explode por cerca de 22 mil. Mata você."
         ]
       ]
     },
     {
       "id": "chaos",
-      "t0": 137.374,
+      "t0": 147.334,
       "ph": [
         [
-          137.474,
-          143.286,
+          147.434,
+          154.284,
           "Marca do Caos é uma marca mágica. Quando acaba, dissipada ou não, um Infernal cai onde você está."
         ],
         [
-          143.774,
-          149.374,
+          155.147,
+          162.284,
           "O Fogo Infernal do Infernal queima quem estiver a cerca de 10 jardas: corra primeiro, depois dissipe."
         ],
         [
-          149.886,
-          154.236,
+          162.297,
+          167.509,
           "Até cerca de 10 Infernais: faça uma linha pelas paredes, cada um ao lado do anterior."
         ],
         [
-          154.749,
-          160.436,
+          168.371,
+          177.297,
           "Comece na parede norte, a leste do boss, e siga no sentido horário: parede leste, parede sul passando pela entrada, parede oeste."
         ],
         [
-          160.949,
-          166.549,
+          178.159,
+          185.197,
           "Se não der para chegar lá, solte em qualquer lugar seguro e volte para o dano. Deixe os Infernais em paz."
         ]
       ],
       "se": [
         [
-          137.474,
-          143.286,
+          147.434,
+          154.284,
           "Marca do Caos é uma marca mágica. Quando acaba, dissipada ou não, um Infernal cai onde você está."
         ],
         [
-          143.774,
-          149.374,
+          155.147,
+          162.284,
           "O Fogo Infernal do Infernal queima quem estiver a cerca de 10 jardas: corra primeiro, depois dissipe."
         ],
         [
-          149.886,
-          154.236,
+          162.297,
+          167.509,
           "Até cerca de 10 Infernais: faça uma linha pelas paredes, cada um ao lado do anterior."
         ],
         [
-          154.749,
-          160.436,
+          168.371,
+          177.297,
           "Comece na parede norte, a leste do boss, e siga no sentido horário: parede leste, parede sul passando pela entrada, parede oeste."
         ],
         [
-          160.949,
-          166.549,
+          178.159,
+          185.197,
           "Se não der para chegar lá, solte em qualquer lugar seguro e volte para o dano. Deixe os Infernais em paz."
         ]
       ]
     },
     {
       "id": "trail",
-      "t0": 172.692,
+      "t0": 186.42,
       "ph": [
         [
-          172.792,
-          175.755,
+          186.52,
+          189.483,
           "Enquanto alguém tiver Marca do Caos, o tank deixa fogo por onde anda."
         ],
         [
-          175.767,
-          179.667,
+          189.495,
+          193.395,
           "Faça zigue-zague dentro do alcance melee: desça pelo lado dele, atravesse, suba pela borda."
         ],
         [
-          179.68,
-          183.38,
+          193.408,
+          197.108,
           "Cada poça em chão limpo, longe da raid, nunca embaixo de você."
         ],
         [
-          183.392,
-          187.13,
+          197.12,
+          200.858,
           "A trilha para quando esse Chãos acaba: dissipe quando o portador estiver no lugar."
         ],
         [
-          187.43,
-          190.405,
+          201.158,
+          204.133,
           "O fogo que já caiu queima por até 15 segundos."
         ],
         [
-          190.417,
-          191.092,
+          204.145,
+          204.545,
           "Fique no alcance melee,"
         ],
         [
-          191.105,
-          193.567,
+          204.558,
+          206.883,
           "e caminhar um pouco em zigue-zague ao lado dele:"
         ],
         [
-          193.579,
-          194.992,
+          206.895,
+          208.758,
           "pelo lado dele, bem de perto,"
         ],
         [
-          195.005,
-          195.417,
+          208.77,
+          209.183,
           "across,"
         ],
         [
-          195.43,
-          196.392,
+          209.195,
+          210.158,
           "Cada poa cai em cho limpo,"
         ],
         [
-          196.405,
-          197.867,
+          210.17,
+          211.633,
           "e nunca abaixo de você."
         ]
       ],
       "se": [
         [
-          172.792,
-          176.855,
+          186.52,
+          190.583,
           "Enquanto alguém tiver Marca do Caos, o tank deixa fogo por onde anda."
         ],
         [
-          177.717,
-          183.842,
+          191.445,
+          197.57,
           "Faça zigue-zague dentro do alcance melee: desça pelo lado dele, atravesse, suba pela borda."
         ],
         [
-          184.704,
-          188.355,
+          198.433,
+          202.083,
           "Cada poça em chão limpo, longe da raid, nunca embaixo de você."
         ],
         [
-          188.367,
-          193.655,
+          202.095,
+          207.408,
           "A trilha para quando esse Chãos acaba: dissipe quando o portador estiver no lugar."
         ],
         [
-          193.667,
-          197.867,
+          207.42,
+          211.633,
           "O fogo que já caiu queima por até 15 segundos."
-        ]
-      ],
-      "w": [
-        [
-          172.792,
-          173.217,
-          "Enquanto"
-        ],
-        [
-          172.963,
-          172.963,
-          "alguém"
-        ],
-        [
-          173.23,
-          173.48,
-          "tiver"
-        ],
-        [
-          173.492,
-          173.792,
-          "Marca"
-        ],
-        [
-          173.775,
-          173.775,
-          "do"
-        ],
-        [
-          173.805,
-          174.142,
-          "Caos,"
-        ],
-        [
-          174.155,
-          174.267,
-          "o"
-        ],
-        [
-          174.587,
-          174.587,
-          "tank"
-        ],
-        [
-          174.28,
-          174.68,
-          "deixa"
-        ],
-        [
-          174.905,
-          175.03,
-          "fogo"
-        ],
-        [
-          175.399,
-          175.399,
-          "por"
-        ],
-        [
-          175.042,
-          175.405,
-          "onde"
-        ],
-        [
-          175.417,
-          175.755,
-          "anda."
-        ],
-        [
-          176.211,
-          176.211,
-          "Faça"
-        ],
-        [
-          175.767,
-          176.105,
-          "zigue-zague"
-        ],
-        [
-          176.117,
-          176.267,
-          "dentro"
-        ],
-        [
-          177.023,
-          177.023,
-          "do"
-        ],
-        [
-          176.28,
-          176.542,
-          "alcance"
-        ],
-        [
-          176.555,
-          176.855,
-          "melee:"
-        ],
-        [
-          177.835,
-          177.835,
-          "desça"
-        ],
-        [
-          177.717,
-          178.13,
-          "pelo"
-        ],
-        [
-          178.142,
-          178.755,
-          "lado"
-        ],
-        [
-          178.647,
-          178.647,
-          "dele,"
-        ],
-        [
-          178.767,
-          179.092,
-          "atravesse,"
-        ],
-        [
-          179.105,
-          179.18,
-          "suba"
-        ],
-        [
-          179.459,
-          179.459,
-          "pela"
-        ],
-        [
-          179.192,
-          179.667,
-          "borda."
-        ],
-        [
-          179.68,
-          180.03,
-          "Cada"
-        ],
-        [
-          180.272,
-          180.272,
-          "poça"
-        ],
-        [
-          180.38,
-          180.767,
-          "em"
-        ],
-        [
-          180.78,
-          180.98,
-          "chão"
-        ],
-        [
-          181.084,
-          181.084,
-          "limpo,"
-        ],
-        [
-          180.992,
-          181.305,
-          "longe"
-        ],
-        [
-          181.317,
-          181.667,
-          "da"
-        ],
-        [
-          181.896,
-          181.896,
-          "raid,"
-        ],
-        [
-          181.892,
-          182.579,
-          "nunca"
-        ],
-        [
-          182.805,
-          183.155,
-          "embaixo"
-        ],
-        [
-          182.708,
-          182.708,
-          "de"
-        ],
-        [
-          183.167,
-          183.38,
-          "você."
-        ],
-        [
-          183.392,
-          183.842,
-          "A"
-        ],
-        [
-          183.52,
-          183.52,
-          "trilha"
-        ],
-        [
-          184.704,
-          184.992,
-          "para"
-        ],
-        [
-          185.005,
-          185.317,
-          "quando"
-        ],
-        [
-          184.332,
-          184.332,
-          "esse"
-        ],
-        [
-          185.329,
-          185.392,
-          "Chãos"
-        ],
-        [
-          185.405,
-          185.642,
-          "acaba:"
-        ],
-        [
-          185.144,
-          185.144,
-          "dissipe"
-        ],
-        [
-          185.655,
-          186.017,
-          "quando"
-        ],
-        [
-          186.317,
-          186.667,
-          "o"
-        ],
-        [
-          185.956,
-          185.956,
-          "portador"
-        ],
-        [
-          186.68,
-          186.792,
-          "estiver"
-        ],
-        [
-          186.805,
-          187.13,
-          "no"
-        ],
-        [
-          186.768,
-          186.768,
-          "lugar."
-        ],
-        [
-          187.43,
-          187.817,
-          "O"
-        ],
-        [
-          187.829,
-          188.255,
-          "fogo"
-        ],
-        [
-          187.58,
-          187.58,
-          "que"
-        ],
-        [
-          188.267,
-          188.355,
-          "já"
-        ],
-        [
-          188.367,
-          188.829,
-          "caiu"
-        ],
-        [
-          188.393,
-          188.393,
-          "queima"
-        ],
-        [
-          189.692,
-          189.829,
-          "por"
-        ],
-        [
-          189.842,
-          190.204,
-          "até"
-        ],
-        [
-          189.205,
-          189.205,
-          "15"
-        ],
-        [
-          190.217,
-          190.405,
-          "segundos."
-        ],
-        [
-          190.417,
-          190.617,
-          "Stay"
-        ],
-        [
-          190.017,
-          190.017,
-          "in"
-        ],
-        [
-          190.63,
-          190.817,
-          "melee"
-        ],
-        [
-          190.829,
-          191.092,
-          "range,"
-        ],
-        [
-          190.829,
-          190.829,
-          "e"
-        ],
-        [
-          191.105,
-          191.579,
-          "caminhar"
-        ],
-        [
-          191.88,
-          192.405,
-          "um"
-        ],
-        [
-          191.641,
-          191.641,
-          "pouco"
-        ],
-        [
-          192.417,
-          192.605,
-          "em"
-        ],
-        [
-          192.617,
-          192.642,
-          "zigue-zague"
-        ],
-        [
-          192.453,
-          192.453,
-          "ao"
-        ],
-        [
-          192.655,
-          193.142,
-          "lado"
-        ],
-        [
-          193.155,
-          193.567,
-          "dele:"
-        ],
-        [
-          193.265,
-          193.265,
-          "down"
-        ],
-        [
-          193.579,
-          193.655,
-          "his"
-        ],
-        [
-          193.667,
-          194.005,
-          "side"
-        ],
-        [
-          194.077,
-          194.077,
-          "up"
-        ],
-        [
-          194.867,
-          194.992,
-          "close,"
-        ],
-        [
-          195.005,
-          195.417,
-          "across,"
-        ],
-        [
-          194.889,
-          194.889,
-          "Every"
-        ],
-        [
-          195.43,
-          195.517,
-          "patch"
-        ],
-        [
-          195.53,
-          195.692,
-          "lands"
-        ],
-        [
-          195.701,
-          195.701,
-          "on"
-        ],
-        [
-          195.704,
-          196.017,
-          "clean"
-        ],
-        [
-          196.03,
-          196.392,
-          "floor,"
-        ],
-        [
-          196.514,
-          196.514,
-          "e"
-        ],
-        [
-          196.405,
-          196.53,
-          "nunca"
-        ],
-        [
-          196.542,
-          196.767,
-          "abaixo"
-        ],
-        [
-          197.326,
-          197.326,
-          "de"
-        ],
-        [
-          196.78,
-          197.867,
-          "você."
         ]
       ]
     },
     {
       "id": "imps",
-      "t0": 199.082,
+      "t0": 212.858,
       "ph": [
         [
-          199.182,
-          202.269,
+          212.958,
+          216.046,
           "12 diabretes saem do centro da parede norte, em duas ondas de seis. O tank pega todos."
         ],
         [
-          202.282,
-          207.507,
-          "Um imp quase morto pisca até 10 jardas, conjura por 1,5 segundo e explode por cerca de 3.000 em 10 jardas."
+          216.058,
+          221.283,
+          "Um imp quase morto pisca até 10 jardas, conjura por 1,5 segundo e explode por cerca de 3 mil em 10 jardas."
         ],
         [
-          207.519,
-          211.869,
-          "Maté rápido no boss com AoE, ou ignore e faça burn. Nunca deixe pela metade."
+          221.296,
+          225.645,
+          "Maté rápido no boss com AoE, ou ignore e foque. Nunca deixe pela metade."
         ],
         [
-          211.882,
-          215.757,
+          225.658,
+          229.583,
           "Se um piscar perto de você, afaste-se. Healers fiquem a 10+ jardas do grupo."
         ],
         [
-          215.769,
-          217.119,
+          229.596,
+          230.983,
           "Suas Explosões Vil apenas atingem quem elas estão atacando,"
         ],
         [
-          217.132,
-          219.607,
+          230.995,
+          233.483,
           "Os diabretes só ficam perigosos quando estão com pouca energia."
         ],
         [
-          219.619,
-          220.744,
+          233.495,
+          234.62,
           "inicia um conjuro de 1,5 segundo,"
         ],
         [
-          221.607,
-          221.894,
+          235.483,
+          235.77,
           "then explodes:"
         ],
         [
-          221.907,
-          226.132,
-          "cerca de 3.000 de Fogo em todos que estiverem a até 10 metros,"
+          235.783,
+          240.008,
+          "cerca de 3 mil de Fogo em todos que estiverem a até 10 metros,"
         ],
         [
-          226.144,
-          226.232,
+          240.02,
+          240.108,
           "before resistances."
         ],
         [
-          226.244,
-          226.57,
+          240.12,
+          240.446,
           "with AoE:"
         ],
         [
-          199.082,
-          199.082,
+          212.858,
+          212.858,
           "Consecration,"
         ],
         [
-          226.582,
-          226.832,
+          240.458,
+          240.708,
           "Fire Nova,"
         ],
         [
-          226.844,
-          227.232,
+          240.721,
+          241.108,
           "Magma Totems,"
         ],
         [
-          227.244,
-          227.357,
+          241.12,
+          241.233,
           "dynamite."
         ],
         [
-          199.082,
-          199.082,
+          212.858,
+          212.858,
           "afaste-se."
         ],
         [
-          227.369,
-          227.707,
+          241.245,
+          241.583,
           "Healers,"
         ]
       ],
       "se": [
         [
-          199.182,
-          205.407,
+          212.958,
+          219.183,
           "12 diabretes saem do centro da parede norte, em duas ondas de seis. O tank pega todos."
         ],
         [
-          205.419,
-          215.757,
-          "Um imp quase morto pisca até 10 jardas, conjura por 1,5 segundo e explode por cerca de 3.000 em 10 jardas."
+          219.196,
+          229.583,
+          "Um imp quase morto pisca até 10 jardas, conjura por 1,5 segundo e explode por cerca de 3 mil em 10 jardas."
         ],
         [
-          215.769,
-          221.894,
-          "Maté rápido no boss com AoE, ou ignore e faça burn. Nunca deixe pela metade."
+          229.596,
+          235.77,
+          "Maté rápido no boss com AoE, ou ignore e foque. Nunca deixe pela metade."
         ],
         [
-          221.907,
-          227.707,
+          235.783,
+          241.583,
           "Se um piscar perto de você, afaste-se. Healers fiquem a 10+ jardas do grupo."
-        ]
-      ],
-      "w": [
-        [
-          199.182,
-          199.57,
-          "12"
-        ],
-        [
-          199.323,
-          199.323,
-          "diabretes"
-        ],
-        [
-          199.582,
-          200.182,
-          "saem"
-        ],
-        [
-          199.804,
-          199.804,
-          "do"
-        ],
-        [
-          200.195,
-          200.394,
-          "centro"
-        ],
-        [
-          200.285,
-          200.285,
-          "da"
-        ],
-        [
-          200.407,
-          200.519,
-          "parede"
-        ],
-        [
-          200.766,
-          200.766,
-          "norte,"
-        ],
-        [
-          200.532,
-          200.957,
-          "em"
-        ],
-        [
-          201.247,
-          201.247,
-          "duas"
-        ],
-        [
-          200.969,
-          201.07,
-          "ondas"
-        ],
-        [
-          201.728,
-          201.728,
-          "de"
-        ],
-        [
-          201.082,
-          201.469,
-          "seis."
-        ],
-        [
-          201.482,
-          201.919,
-          "O"
-        ],
-        [
-          202.45,
-          202.45,
-          "tank"
-        ],
-        [
-          202.157,
-          202.269,
-          "pega"
-        ],
-        [
-          202.931,
-          202.931,
-          "todos."
-        ],
-        [
-          202.282,
-          202.594,
-          "Um"
-        ],
-        [
-          203.412,
-          203.412,
-          "imp"
-        ],
-        [
-          202.607,
-          203.044,
-          "quase"
-        ],
-        [
-          203.893,
-          203.893,
-          "morto"
-        ],
-        [
-          203.057,
-          203.157,
-          "pisca"
-        ],
-        [
-          204.374,
-          204.374,
-          "até"
-        ],
-        [
-          203.169,
-          203.644,
-          "10"
-        ],
-        [
-          204.855,
-          204.855,
-          "jardas,"
-        ],
-        [
-          204.507,
-          204.657,
-          "conjura"
-        ],
-        [
-          204.669,
-          205.07,
-          "por"
-        ],
-        [
-          205.577,
-          205.577,
-          "1,5"
-        ],
-        [
-          205.082,
-          205.407,
-          "segundo"
-        ],
-        [
-          206.058,
-          206.058,
-          "e"
-        ],
-        [
-          205.419,
-          205.945,
-          "explode"
-        ],
-        [
-          206.539,
-          206.539,
-          "por"
-        ],
-        [
-          206.807,
-          206.994,
-          "cerca"
-        ],
-        [
-          207.02,
-          207.02,
-          "de"
-        ],
-        [
-          207.007,
-          207.144,
-          "3.000"
-        ],
-        [
-          207.501,
-          207.501,
-          "em"
-        ],
-        [
-          207.157,
-          207.507,
-          "10"
-        ],
-        [
-          207.982,
-          207.982,
-          "jardas."
-        ],
-        [
-          207.519,
-          207.882,
-          "Mate"
-        ],
-        [
-          207.894,
-          208.195,
-          "rápido"
-        ],
-        [
-          208.704,
-          208.704,
-          "no"
-        ],
-        [
-          208.207,
-          208.382,
-          "boss"
-        ],
-        [
-          209.185,
-          209.185,
-          "com"
-        ],
-        [
-          208.394,
-          209.182,
-          "AoE,"
-        ],
-        [
-          209.666,
-          209.666,
-          "ou"
-        ],
-        [
-          209.407,
-          209.945,
-          "ignore"
-        ],
-        [
-          210.147,
-          210.147,
-          "e"
-        ],
-        [
-          209.957,
-          210.119,
-          "faça"
-        ],
-        [
-          210.628,
-          210.628,
-          "burn."
-        ],
-        [
-          210.132,
-          211.369,
-          "Nunca"
-        ],
-        [
-          211.109,
-          211.109,
-          "deixe"
-        ],
-        [
-          211.382,
-          211.407,
-          "pela"
-        ],
-        [
-          211.419,
-          211.869,
-          "metade."
-        ],
-        [
-          211.831,
-          211.831,
-          "Se"
-        ],
-        [
-          211.882,
-          212.019,
-          "um"
-        ],
-        [
-          212.312,
-          212.312,
-          "piscar"
-        ],
-        [
-          212.032,
-          212.382,
-          "perto"
-        ],
-        [
-          212.793,
-          212.793,
-          "de"
-        ],
-        [
-          212.394,
-          212.507,
-          "você,"
-        ],
-        [
-          213.274,
-          213.274,
-          "afaste-se."
-        ],
-        [
-          212.519,
-          213.195,
-          "Healers"
-        ],
-        [
-          213.755,
-          213.755,
-          "fiquem"
-        ],
-        [
-          213.207,
-          214.107,
-          "a"
-        ],
-        [
-          214.236,
-          214.236,
-          "10+"
-        ],
-        [
-          214.969,
-          215.344,
-          "jardas"
-        ],
-        [
-          214.718,
-          214.718,
-          "do"
-        ],
-        [
-          215.357,
-          215.757,
-          "grupo."
-        ],
-        [
-          215.769,
-          215.882,
-          "Suas"
-        ],
-        [
-          215.439,
-          215.439,
-          "Explosões"
-        ],
-        [
-          215.894,
-          216.169,
-          "Vil"
-        ],
-        [
-          215.92,
-          215.92,
-          "apenas"
-        ],
-        [
-          216.182,
-          216.332,
-          "atingem"
-        ],
-        [
-          216.401,
-          216.401,
-          "quem"
-        ],
-        [
-          216.344,
-          216.594,
-          "elas"
-        ],
-        [
-          216.882,
-          216.882,
-          "estão"
-        ],
-        [
-          216.957,
-          217.119,
-          "atacando,"
-        ],
-        [
-          217.364,
-          217.364,
-          "Os"
-        ],
-        [
-          217.132,
-          217.557,
-          "diabretes"
-        ],
-        [
-          217.845,
-          217.845,
-          "só"
-        ],
-        [
-          217.57,
-          217.594,
-          "ficam"
-        ],
-        [
-          217.607,
-          217.919,
-          "perigosos"
-        ],
-        [
-          218.566,
-          218.566,
-          "quando"
-        ],
-        [
-          217.932,
-          218.332,
-          "estão"
-        ],
-        [
-          219.047,
-          219.047,
-          "com"
-        ],
-        [
-          219.195,
-          219.607,
-          "pouca"
-        ],
-        [
-          219.528,
-          219.528,
-          "energia."
-        ],
-        [
-          219.619,
-          219.957,
-          "inicia"
-        ],
-        [
-          220.01,
-          220.01,
-          "um"
-        ],
-        [
-          219.969,
-          220.169,
-          "conjuro"
-        ],
-        [
-          220.491,
-          220.491,
-          "de"
-        ],
-        [
-          220.182,
-          220.744,
-          "1,5"
-        ],
-        [
-          220.972,
-          220.972,
-          "segundo,"
-        ],
-        [
-          221.607,
-          221.794,
-          "then"
-        ],
-        [
-          221.807,
-          221.894,
-          "explodes:"
-        ],
-        [
-          221.693,
-          221.693,
-          "cerca"
-        ],
-        [
-          221.907,
-          222.32,
-          "de"
-        ],
-        [
-          222.174,
-          222.174,
-          "3.000"
-        ],
-        [
-          222.332,
-          222.707,
-          "de"
-        ],
-        [
-          222.656,
-          222.656,
-          "Fogo"
-        ],
-        [
-          222.719,
-          222.807,
-          "em"
-        ],
-        [
-          223.137,
-          223.137,
-          "todos"
-        ],
-        [
-          222.82,
-          223.344,
-          "que"
-        ],
-        [
-          223.618,
-          223.618,
-          "estiverem"
-        ],
-        [
-          223.582,
-          224.357,
-          "a"
-        ],
-        [
-          224.099,
-          224.099,
-          "até"
-        ],
-        [
-          225.219,
-          225.82,
-          "10"
-        ],
-        [
-          225.832,
-          226.132,
-          "metros,"
-        ],
-        [
-          224.82,
-          224.82,
-          "before"
-        ],
-        [
-          226.144,
-          226.232,
-          "resistances."
-        ],
-        [
-          225.302,
-          225.302,
-          "with"
-        ],
-        [
-          226.244,
-          226.57,
-          "AoE:"
-        ],
-        [
-          225.783,
-          225.783,
-          "Consecration,"
-        ],
-        [
-          226.582,
-          226.832,
-          "Fire"
-        ],
-        [
-          226.264,
-          226.264,
-          "Nova,"
-        ],
-        [
-          226.844,
-          227.232,
-          "Magma"
-        ],
-        [
-          226.745,
-          226.745,
-          "Totems,"
-        ],
-        [
-          227.244,
-          227.357,
-          "dynamite."
-        ],
-        [
-          227.226,
-          227.226,
-          "afaste-se."
-        ],
-        [
-          227.369,
-          227.707,
-          "Healers,"
         ]
       ]
     },
     {
       "id": "felguard",
-      "t0": 228.928,
+      "t0": 242.8,
       "ph": [
         [
-          229.028,
-          234.69,
+          242.9,
+          248.562,
           "Aos 65%, logo após um Slash, o tank arrasta ele para a parede leste; a raid vai junto."
         ],
         [
-          234.703,
-          240.69,
-          "No tanqueie o Felguard: cerca de 12.000 por golpe antes da armadura e cada golpe cura ele."
+          248.575,
+          254.475,
+          "No tanqueie o Felguard: cerca de 12 mil por golpe antes da armadura e cada golpe cura ele."
         ],
         [
-          240.703,
-          245.266,
+          254.488,
+          259.025,
           "Um ranged acerta ele assim que sair e mantém a cerca de 20 jardas atrás; ele anda devagar."
         ],
         [
-          245.278,
-          250.528,
+          259.038,
+          264.288,
           "Leve passando pelo melee: atordoe e mate. Ele não deve acertar nenhum golpe."
         ],
         [
-          250.778,
-          251.928,
+          264.538,
+          265.688,
           "At 60 percent,"
         ],
         [
-          252.791,
-          253.128,
+          266.55,
+          266.887,
           "One ranged player,"
         ],
         [
-          253.141,
-          254.203,
+          266.9,
+          267.963,
           "like a warlock,"
         ],
         [
-          254.215,
-          255.84,
+          267.975,
+          269.525,
           "Ele anda devagar."
         ],
         [
-          255.853,
-          257.89,
+          269.538,
+          271.35,
           "who stun it,"
         ],
         [
-          257.903,
-          259.453,
+          271.363,
+          272.713,
           "Ele nunca deve dar um golpe."
         ]
       ],
       "se": [
         [
-          229.028,
-          235.59,
+          242.9,
+          249.463,
           "Aos 65%, logo após um Slash, o tank arrasta ele para a parede leste; a raid vai junto."
         ],
         [
-          236.453,
-          242.016,
-          "No tanqueie o Felguard: cerca de 12.000 por golpe antes da armadura e cada golpe cura ele."
+          250.325,
+          255.775,
+          "No tanqueie o Felguard: cerca de 12 mil por golpe antes da armadura e cada golpe cura ele."
         ],
         [
-          242.878,
-          249.428,
+          256.637,
+          263.188,
           "Um ranged acerta ele assim que sair e mantém a cerca de 20 jardas atrás; ele anda devagar."
         ],
         [
-          249.44,
-          254.653,
+          263.2,
+          268.413,
           "Leve passando pelo melee: atordoe e mate. Ele não deve acertar nenhum golpe."
         ],
         [
-          255.516,
-          256.728,
+          269.275,
+          270.288,
           "Ele anda devagar."
         ],
         [
-          257.591,
-          259.453,
+          271.15,
+          272.713,
           "Ele nunca deve dar um golpe."
-        ]
-      ],
-      "w": [
-        [
-          229.028,
-          229.266,
-          "Aos"
-        ],
-        [
-          229.278,
-          230.49,
-          "65%,"
-        ],
-        [
-          230.766,
-          231.041,
-          "logo"
-        ],
-        [
-          229.981,
-          229.981,
-          "após"
-        ],
-        [
-          231.053,
-          231.291,
-          "um"
-        ],
-        [
-          231.303,
-          231.478,
-          "Slash,"
-        ],
-        [
-          231.49,
-          231.978,
-          "o"
-        ],
-        [
-          232.278,
-          232.403,
-          "tank"
-        ],
-        [
-          232.416,
-          232.715,
-          "arrasta"
-        ],
-        [
-          232.086,
-          232.086,
-          "ele"
-        ],
-        [
-          232.728,
-          233.115,
-          "para"
-        ],
-        [
-          233.128,
-          233.328,
-          "a"
-        ],
-        [
-          233.34,
-          233.478,
-          "parede"
-        ],
-        [
-          233.49,
-          233.516,
-          "leste;"
-        ],
-        [
-          233.528,
-          233.891,
-          "a"
-        ],
-        [
-          234.191,
-          234.191,
-          "raid"
-        ],
-        [
-          233.903,
-          234.391,
-          "vai"
-        ],
-        [
-          234.603,
-          234.69,
-          "junto."
-        ],
-        [
-          234.703,
-          235.003,
-          "Não"
-        ],
-        [
-          235.016,
-          235.178,
-          "tanqueie"
-        ],
-        [
-          235.19,
-          235.59,
-          "o"
-        ],
-        [
-          236.296,
-          236.296,
-          "Felguard:"
-        ],
-        [
-          236.453,
-          236.74,
-          "cerca"
-        ],
-        [
-          236.753,
-          237.178,
-          "de"
-        ],
-        [
-          237.19,
-          237.215,
-          "12.000"
-        ],
-        [
-          237.228,
-          237.815,
-          "por"
-        ],
-        [
-          238.103,
-          238.465,
-          "golpe"
-        ],
-        [
-          238.401,
-          238.401,
-          "antes"
-        ],
-        [
-          238.478,
-          238.603,
-          "da"
-        ],
-        [
-          238.615,
-          239.365,
-          "armadura"
-        ],
-        [
-          239.378,
-          239.766,
-          "e"
-        ],
-        [
-          239.778,
-          240.078,
-          "cada"
-        ],
-        [
-          240.09,
-          240.153,
-          "golpe"
-        ],
-        [
-          240.166,
-          240.69,
-          "cura"
-        ],
-        [
-          240.857,
-          240.857,
-          "ele."
-        ],
-        [
-          240.703,
-          240.778,
-          "Um"
-        ],
-        [
-          240.791,
-          241.041,
-          "ranged"
-        ],
-        [
-          241.053,
-          241.403,
-          "acerta"
-        ],
-        [
-          241.416,
-          241.715,
-          "ele"
-        ],
-        [
-          241.728,
-          242.016,
-          "assim"
-        ],
-        [
-          242.962,
-          242.962,
-          "que"
-        ],
-        [
-          242.878,
-          243.078,
-          "sair"
-        ],
-        [
-          243.09,
-          243.478,
-          "e"
-        ],
-        [
-          243.49,
-          243.903,
-          "mantém"
-        ],
-        [
-          243.916,
-          244.016,
-          "a"
-        ],
-        [
-          244.028,
-          244.328,
-          "cerca"
-        ],
-        [
-          245.068,
-          245.068,
-          "de"
-        ],
-        [
-          244.34,
-          244.44,
-          "20"
-        ],
-        [
-          244.453,
-          244.815,
-          "jardas"
-        ],
-        [
-          244.828,
-          244.865,
-          "atrás;"
-        ],
-        [
-          244.878,
-          245.203,
-          "ele"
-        ],
-        [
-          245.215,
-          245.266,
-          "anda"
-        ],
-        [
-          247.173,
-          247.173,
-          "devagar."
-        ],
-        [
-          245.278,
-          245.628,
-          "Leve"
-        ],
-        [
-          245.641,
-          245.74,
-          "passando"
-        ],
-        [
-          245.753,
-          246.428,
-          "pelo"
-        ],
-        [
-          246.44,
-          246.953,
-          "melee:"
-        ],
-        [
-          247.24,
-          247.44,
-          "atordoe"
-        ],
-        [
-          247.453,
-          247.715,
-          "e"
-        ],
-        [
-          249.629,
-          249.629,
-          "mate."
-        ],
-        [
-          247.728,
-          248.19,
-          "Ele"
-        ],
-        [
-          249.053,
-          249.428,
-          "não"
-        ],
-        [
-          249.44,
-          249.94,
-          "deve"
-        ],
-        [
-          249.953,
-          250.141,
-          "acertar"
-        ],
-        [
-          250.153,
-          250.528,
-          "nenhum"
-        ],
-        [
-          251.734,
-          251.734,
-          "golpe."
-        ],
-        [
-          250.778,
-          251.428,
-          "At"
-        ],
-        [
-          251.44,
-          251.49,
-          "60"
-        ],
-        [
-          251.503,
-          251.928,
-          "percent,"
-        ],
-        [
-          252.791,
-          252.965,
-          "One"
-        ],
-        [
-          252.978,
-          253.128,
-          "ranged"
-        ],
-        [
-          253.839,
-          253.839,
-          "player,"
-        ],
-        [
-          253.141,
-          253.378,
-          "like"
-        ],
-        [
-          253.391,
-          253.84,
-          "a"
-        ],
-        [
-          253.853,
-          254.203,
-          "warlock,"
-        ],
-        [
-          254.215,
-          254.653,
-          "It"
-        ],
-        [
-          255.516,
-          255.84,
-          "walks"
-        ],
-        [
-          255.944,
-          255.944,
-          "slowly."
-        ],
-        [
-          255.853,
-          256.228,
-          "who"
-        ],
-        [
-          256.24,
-          256.728,
-          "stun"
-        ],
-        [
-          257.591,
-          257.89,
-          "it,"
-        ],
-        [
-          257.903,
-          258.291,
-          "It"
-        ],
-        [
-          258.303,
-          258.591,
-          "should"
-        ],
-        [
-          258.05,
-          258.05,
-          "never"
-        ],
-        [
-          258.603,
-          258.903,
-          "land"
-        ],
-        [
-          258.916,
-          258.953,
-          "a"
-        ],
-        [
-          258.966,
-          259.453,
-          "swing."
         ]
       ]
     },
     {
       "id": "felhunters",
-      "t0": 260.67,
+      "t0": 273.942,
       "ph": [
         [
-          260.77,
-          265.283,
+          274.042,
+          278.555,
           "Aos 45%, logo após um Slash, o tank arrasta ele para a parede oeste. Ele fica lá."
         ],
         [
-          265.295,
-          270.533,
-          "Quatro Felhunters se ligam a ele: cerca de 1.400 de cura por segundo cada, 5.500 com quatro."
+          278.567,
+          283.805,
+          "Quatro Felhunters se ligam a ele: cerca de 1 mil e 400 de cura por segundo cada, 5 mil e 500 com quatro."
         ],
         [
-          270.87,
-          278.07,
+          284.142,
+          291.342,
           "Quando os links aparecerem, dá um stun nos quatro. Holy Wrath, War Stomp ou granada. Link quebrado não volta."
         ],
         [
-          278.345,
-          284.808,
+          291.617,
+          298.079,
           "Eles não podem ser provocados: o tank pega com ameaça em área. Não tank fazem quase nada. Não ataque eles."
         ],
         [
-          284.82,
-          286.308,
-          "At 40 percent,"
+          298.092,
+          298.492,
+          "Aos 40%,"
         ],
         [
-          286.32,
-          286.795,
-          "four Felhunters come out,"
+          299.355,
+          299.779,
+          "quatro Felhunters saem,"
         ],
         [
-          286.808,
-          288.82,
-          "curando-o a cerca de 1.400 por segundo."
+          299.792,
+          301.767,
+          "curando-o em cerca de 1 mil e 400 por segundo cada."
         ],
         [
-          288.833,
-          289.845,
-          "As soon as the links show,"
+          301.779,
+          302.805,
+          "Assim que os links aparecerem,"
         ],
         [
-          290.708,
-          290.908,
+          302.817,
+          303.117,
           "Holy Wrath,"
         ],
         [
-          290.92,
-          291.645,
+          303.98,
+          304.317,
           "War Stomp,"
         ],
         [
-          291.658,
-          292.382,
-          "or a grenade."
+          304.329,
+          305.38,
+          "ou uma granada."
         ],
         [
-          293.245,
-          293.533,
-          "Depois de quebrada,"
+          305.392,
+          306.904,
+          "Depois de quebrado,"
         ],
         [
-          293.545,
-          295.558,
+          306.917,
+          308.93,
           "Felhunters não podem ser provocados,"
         ],
         [
-          295.57,
-          296.433,
-          "Não ataque eles."
+          308.942,
+          309.805,
+          "não ataque eles."
         ]
       ],
       "se": [
         [
-          260.77,
-          267.92,
+          274.042,
+          281.192,
           "Aos 45%, logo após um Slash, o tank arrasta ele para a parede oeste. Ele fica lá."
         ],
         [
-          268.783,
-          276.908,
-          "Quatro Felhunters se ligam a ele: cerca de 1.400 de cura por segundo cada, 5.500 com quatro."
+          282.055,
+          290.18,
+          "Quatro Felhunters se ligam a ele: cerca de 1 mil e 400 de cura por segundo cada, 5 mil e 500 com quatro."
         ],
         [
-          276.92,
-          286.308,
+          290.192,
+          299.579,
           "Quando os links aparecerem, dá um stun nos quatro. Holy Wrath, War Stomp ou granada. Link quebrado não volta."
         ],
         [
-          286.32,
-          294.408,
+          299.592,
+          307.779,
           "Eles não podem ser provocados: o tank pega com ameaça em área. Não tank fazem quase nada. Não ataque eles."
         ],
         [
-          295.27,
-          296.433,
+          308.642,
+          309.805,
           "Não ataque eles."
-        ]
-      ],
-      "w": [
-        [
-          260.77,
-          261.02,
-          "Aos"
-        ],
-        [
-          260.998,
-          260.998,
-          "45%,"
-        ],
-        [
-          261.033,
-          262.245,
-          "logo"
-        ],
-        [
-          262.52,
-          262.77,
-          "após"
-        ],
-        [
-          261.982,
-          261.982,
-          "um"
-        ],
-        [
-          262.783,
-          263.02,
-          "Slash,"
-        ],
-        [
-          263.033,
-          263.208,
-          "o"
-        ],
-        [
-          262.967,
-          262.967,
-          "tank"
-        ],
-        [
-          263.22,
-          263.708,
-          "arrasta"
-        ],
-        [
-          263.983,
-          264.095,
-          "ele"
-        ],
-        [
-          263.951,
-          263.951,
-          "para"
-        ],
-        [
-          264.108,
-          264.445,
-          "a"
-        ],
-        [
-          264.458,
-          264.858,
-          "parede"
-        ],
-        [
-          264.87,
-          265.095,
-          "oeste."
-        ],
-        [
-          265.263,
-          265.263,
-          "Ele"
-        ],
-        [
-          265.108,
-          265.245,
-          "fica"
-        ],
-        [
-          265.257,
-          265.283,
-          "lá."
-        ],
-        [
-          266.248,
-          266.248,
-          "Quatro"
-        ],
-        [
-          265.295,
-          265.67,
-          "Felhunters"
-        ],
-        [
-          265.683,
-          266.132,
-          "se"
-        ],
-        [
-          267.232,
-          267.232,
-          "ligam"
-        ],
-        [
-          266.995,
-          267.27,
-          "a"
-        ],
-        [
-          267.283,
-          267.608,
-          "ele:"
-        ],
-        [
-          268.216,
-          268.216,
-          "cerca"
-        ],
-        [
-          267.62,
-          267.92,
-          "de"
-        ],
-        [
-          268.783,
-          269.158,
-          "1.400"
-        ],
-        [
-          269.201,
-          269.201,
-          "de"
-        ],
-        [
-          269.17,
-          269.72,
-          "cura"
-        ],
-        [
-          269.733,
-          269.833,
-          "por"
-        ],
-        [
-          270.185,
-          270.185,
-          "segundo"
-        ],
-        [
-          269.845,
-          270.195,
-          "cada,"
-        ],
-        [
-          270.208,
-          270.283,
-          "5.500"
-        ],
-        [
-          271.169,
-          271.169,
-          "com"
-        ],
-        [
-          270.295,
-          270.533,
-          "quatro."
-        ],
-        [
-          270.87,
-          271.245,
-          "Quando"
-        ],
-        [
-          272.153,
-          272.153,
-          "os"
-        ],
-        [
-          271.257,
-          271.37,
-          "links"
-        ],
-        [
-          271.382,
-          272.408,
-          "aparecerem,"
-        ],
-        [
-          273.138,
-          273.138,
-          "dá"
-        ],
-        [
-          272.42,
-          272.708,
-          "um"
-        ],
-        [
-          272.72,
-          272.845,
-          "stun"
-        ],
-        [
-          272.858,
-          273.283,
-          "nos"
-        ],
-        [
-          274.45,
-          274.45,
-          "quatro."
-        ],
-        [
-          273.295,
-          273.645,
-          "Holy"
-        ],
-        [
-          273.882,
-          275.333,
-          "Wrath,"
-        ],
-        [
-          275.434,
-          275.434,
-          "War"
-        ],
-        [
-          275.345,
-          275.783,
-          "Stomp"
-        ],
-        [
-          276.645,
-          276.908,
-          "ou"
-        ],
-        [
-          276.419,
-          276.419,
-          "granada."
-        ],
-        [
-          276.92,
-          277.033,
-          "Link"
-        ],
-        [
-          277.045,
-          277.333,
-          "quebrado"
-        ],
-        [
-          277.403,
-          277.403,
-          "não"
-        ],
-        [
-          277.345,
-          278.07,
-          "volta."
-        ],
-        [
-          278.345,
-          278.495,
-          "Eles"
-        ],
-        [
-          278.387,
-          278.387,
-          "não"
-        ],
-        [
-          278.507,
-          278.67,
-          "podem"
-        ],
-        [
-          278.683,
-          278.945,
-          "ser"
-        ],
-        [
-          279.371,
-          279.371,
-          "provocados:"
-        ],
-        [
-          278.958,
-          279.132,
-          "o"
-        ],
-        [
-          279.145,
-          279.583,
-          "tank"
-        ],
-        [
-          280.356,
-          280.356,
-          "pega"
-        ],
-        [
-          280.445,
-          280.808,
-          "com"
-        ],
-        [
-          280.82,
-          281.17,
-          "ameaça"
-        ],
-        [
-          281.34,
-          281.34,
-          "em"
-        ],
-        [
-          281.507,
-          281.757,
-          "área."
-        ],
-        [
-          281.77,
-          282.17,
-          "No"
-        ],
-        [
-          282.324,
-          282.324,
-          "tank"
-        ],
-        [
-          282.183,
-          282.27,
-          "fazem"
-        ],
-        [
-          282.283,
-          282.833,
-          "quase"
-        ],
-        [
-          283.695,
-          284.058,
-          "nada."
-        ],
-        [
-          283.637,
-          283.637,
-          "Não"
-        ],
-        [
-          284.07,
-          284.583,
-          "ataque"
-        ],
-        [
-          284.595,
-          284.808,
-          "eles."
-        ],
-        [
-          284.621,
-          284.621,
-          "At"
-        ],
-        [
-          284.82,
-          285.22,
-          "40"
-        ],
-        [
-          286.083,
-          286.308,
-          "percent,"
-        ],
-        [
-          285.605,
-          285.605,
-          "four"
-        ],
-        [
-          286.32,
-          286.507,
-          "Felhunters"
-        ],
-        [
-          286.52,
-          286.795,
-          "come"
-        ],
-        [
-          286.59,
-          286.59,
-          "out,"
-        ],
-        [
-          286.808,
-          286.97,
-          "curando-o"
-        ],
-        [
-          286.983,
-          287.695,
-          "a"
-        ],
-        [
-          287.574,
-          287.574,
-          "cerca"
-        ],
-        [
-          287.995,
-          288.108,
-          "de"
-        ],
-        [
-          288.12,
-          288.495,
-          "1.400"
-        ],
-        [
-          288.558,
-          288.558,
-          "por"
-        ],
-        [
-          288.507,
-          288.82,
-          "segundo."
-        ],
-        [
-          288.833,
-          288.958,
-          "As"
-        ],
-        [
-          289.542,
-          289.542,
-          "soon"
-        ],
-        [
-          288.97,
-          289.42,
-          "as"
-        ],
-        [
-          289.433,
-          289.533,
-          "the"
-        ],
-        [
-          290.527,
-          290.527,
-          "links"
-        ],
-        [
-          289.545,
-          289.845,
-          "show,"
-        ],
-        [
-          290.708,
-          290.908,
-          "Holy"
-        ],
-        [
-          291.511,
-          291.511,
-          "Wrath,"
-        ],
-        [
-          290.92,
-          291.27,
-          "War"
-        ],
-        [
-          291.283,
-          291.645,
-          "Stomp,"
-        ],
-        [
-          291.658,
-          291.995,
-          "or"
-        ],
-        [
-          292.823,
-          292.823,
-          "a"
-        ],
-        [
-          292.007,
-          292.382,
-          "grenade."
-        ],
-        [
-          293.245,
-          293.533,
-          "Once"
-        ],
-        [
-          293.808,
-          293.808,
-          "broken,"
-        ],
-        [
-          293.545,
-          294.007,
-          "Felhunters"
-        ],
-        [
-          294.02,
-          294.408,
-          "can't"
-        ],
-        [
-          294.792,
-          294.792,
-          "be"
-        ],
-        [
-          295.27,
-          295.558,
-          "taunted,"
-        ],
-        [
-          295.57,
-          296.033,
-          "Não"
-        ],
-        [
-          295.776,
-          295.776,
-          "ataque"
-        ],
-        [
-          296.045,
-          296.433,
-          "eles."
         ]
       ]
     },
     {
       "id": "last",
-      "t0": 297.644,
+      "t0": 311.036,
       "ph": [
         [
-          297.744,
-          302.044,
+          311.136,
+          315.436,
           "Aos 20%, os três portais abrem e ele ataca 15% mais rápido até morrer."
         ],
         [
-          302.057,
-          306.469,
+          315.449,
+          319.861,
           "Atordoe os novos links; o tank pega os Felhunters e os imps da parede norte."
         ],
         [
-          306.481,
-          310.119,
+          319.873,
+          323.511,
           "O kiter leva o novo Felguard ao redor da sala: ninguém ataca ele."
         ],
         [
-          310.132,
-          316.819,
+          323.524,
+          330.211,
           "Por volta de 14% vem o Cave In: 4 segundos de cast, depois todos atordoados por 2 segundos. Atordoe o Felguard durante o cast."
         ],
         [
-          317.007,
-          323.694,
-          "Curem os adds soltos. Nem todo mundo full é necessário: fiquem juntos e façam burn."
+          330.399,
+          336.724,
+          "Curem os adds soltos. Nem todo mundo full é necessário: fiquem juntos e foquem."
         ],
         [
-          323.707,
-          324.531,
-          "Não ataque os Caçadores Vil."
+          336.736,
+          337.524,
+          "Não ataque os Felhunters."
         ],
         [
-          324.544,
-          325.394,
-          "Nobody attacks it."
+          337.536,
+          338.224,
+          "Ninguém ataca ele."
         ],
         [
-          326.257,
-          327.182,
-          "At about 14 percent,"
+          338.236,
+          340.224,
+          "Por volta de 14%,"
         ],
         [
-          327.194,
-          329.794,
-          "he casts Cave In:"
+          340.236,
+          340.811,
+          "ele conjura Cave In:"
         ],
         [
-          329.807,
-          330.194,
-          "4 seconds,"
+          340.824,
+          341.449,
+          "4 segundos,"
         ],
         [
-          330.207,
-          330.731,
-          "and smashed."
+          341.724,
+          342.599,
+          "e você é esmagado."
         ],
         [
-          330.744,
-          332.544,
-          "pop a cooldown,"
+          342.611,
+          344.798,
+          "use um cooldown,"
         ],
         [
-          332.557,
-          333.619,
-          "Cure por cima,"
+          344.811,
+          345.636,
+          "cure por cima,"
         ],
         [
-          333.632,
-          334.132,
-          "Short on room for Infernais"
+          346.498,
+          347.399,
+          "pouco espaço para Infernals?"
         ],
         [
-          334.144,
-          334.994,
-          "Sem pnico."
+          347.411,
+          348.111,
+          "Sem pânico."
         ],
         [
-          335.007,
-          336.669,
-          "and that's fine."
+          348.974,
+          351.048,
+          "e está tudo bem."
         ],
         [
-          336.682,
-          337.744,
+          351.061,
+          351.574,
           "Fiquem juntos,"
         ],
         [
-          337.757,
-          338.419,
-          "and burn him."
+          351.586,
+          352.724,
+          "e foquem nele."
         ]
       ],
       "se": [
         [
-          297.744,
-          302.969,
+          311.136,
+          316.361,
           "Aos 20%, os três portais abrem e ele ataca 15% mais rápido até morrer."
         ],
         [
-          303.832,
-          308.007,
+          317.224,
+          321.399,
           "Atordoe os novos links; o tank pega os Felhunters e os imps da parede norte."
         ],
         [
-          308.019,
-          313.057,
+          321.411,
+          326.449,
           "O kiter leva o novo Felguard ao redor da sala: ninguém ataca ele."
         ],
         [
-          313.069,
-          324.132,
+          326.461,
+          337.861,
           "Por volta de 14% vem o Cave In: 4 segundos de cast, depois todos atordoados por 2 segundos. Atordoe o Felguard durante o cast."
         ],
         [
-          324.144,
-          331.156,
-          "Curem os adds soltos. Nem todo mundo full é necessário: fiquem juntos e façam burn."
+          337.873,
+          343.436,
+          "Curem os adds soltos. Nem todo mundo full é necessário: fiquem juntos e foquem."
         ],
         [
-          332.019,
-          333.156,
-          "Nobody attacks it."
+          344.298,
+          345.636,
+          "Ninguém ataca ele."
         ],
         [
-          333.169,
-          334.669,
-          "Short on room for Infernais"
+          346.498,
+          348.111,
+          "Pouco espaço para Infernals?"
         ],
         [
-          334.682,
-          335.419,
-          "Sem pnico."
+          348.974,
+          349.798,
+          "Sem pânico."
         ],
         [
-          336.281,
-          338.419,
-          "Fiquem juntos e queimem ele."
-        ]
-      ],
-      "w": [
-        [
-          297.744,
-          298.019,
-          "Aos"
-        ],
-        [
-          298.031,
-          298.819,
-          "20%,"
-        ],
-        [
-          298.312,
-          298.312,
-          "os"
-        ],
-        [
-          299.132,
-          299.269,
-          "três"
-        ],
-        [
-          299.281,
-          299.531,
-          "portais"
-        ],
-        [
-          299.544,
-          299.994,
-          "abrem"
-        ],
-        [
-          299.649,
-          299.649,
-          "e"
-        ],
-        [
-          300.007,
-          300.394,
-          "ele"
-        ],
-        [
-          300.406,
-          300.444,
-          "ataca"
-        ],
-        [
-          300.457,
-          300.557,
-          "15%"
-        ],
-        [
-          300.986,
-          300.986,
-          "mais"
-        ],
-        [
-          300.569,
-          300.932,
-          "rápido"
-        ],
-        [
-          300.944,
-          301.819,
-          "até"
-        ],
-        [
-          301.832,
-          302.044,
-          "morrer."
-        ],
-        [
-          302.323,
-          302.323,
-          "Atordoe"
-        ],
-        [
-          302.057,
-          302.394,
-          "os"
-        ],
-        [
-          302.406,
-          302.582,
-          "novos"
-        ],
-        [
-          302.594,
-          302.969,
-          "links;"
-        ],
-        [
-          303.66,
-          303.66,
-          "o"
-        ],
-        [
-          303.832,
-          304.382,
-          "tank"
-        ],
-        [
-          304.394,
-          304.494,
-          "pega"
-        ],
-        [
-          304.507,
-          304.869,
-          "os"
-        ],
-        [
-          304.882,
-          305.344,
-          "Felhunters"
-        ],
-        [
-          305.331,
-          305.331,
-          "e"
-        ],
-        [
-          305.656,
-          305.769,
-          "os"
-        ],
-        [
-          305.781,
-          306.144,
-          "imps"
-        ],
-        [
-          306.156,
-          306.382,
-          "da"
-        ],
-        [
-          306.668,
-          306.668,
-          "parede"
-        ],
-        [
-          306.394,
-          306.469,
-          "norte."
-        ],
-        [
-          306.481,
-          306.994,
-          "O"
-        ],
-        [
-          307.007,
-          307.132,
-          "kiter"
-        ],
-        [
-          308.005,
-          308.005,
-          "leva"
-        ],
-        [
-          307.144,
-          307.207,
-          "o"
-        ],
-        [
-          307.219,
-          307.494,
-          "novo"
-        ],
-        [
-          307.507,
-          307.619,
-          "Felguard"
-        ],
-        [
-          309.342,
-          309.342,
-          "ao"
-        ],
-        [
-          307.632,
-          308.007,
-          "redor"
-        ],
-        [
-          308.019,
-          308.432,
-          "da"
-        ],
-        [
-          309.294,
-          309.419,
-          "sala:"
-        ],
-        [
-          310.679,
-          310.679,
-          "ninguém"
-        ],
-        [
-          309.432,
-          309.869,
-          "ataca"
-        ],
-        [
-          309.882,
-          310.119,
-          "ele."
-        ],
-        [
-          310.132,
-          310.156,
-          "Por"
-        ],
-        [
-          310.169,
-          310.469,
-          "volta"
-        ],
-        [
-          312.35,
-          312.35,
-          "de"
-        ],
-        [
-          310.481,
-          311.019,
-          "14%"
-        ],
-        [
-          311.031,
-          311.082,
-          "vem"
-        ],
-        [
-          311.094,
-          311.419,
-          "o"
-        ],
-        [
-          313.687,
-          313.687,
-          "Cave"
-        ],
-        [
-          311.432,
-          311.557,
-          "In:"
-        ],
-        [
-          311.569,
-          311.944,
-          "4"
-        ],
-        [
-          312.119,
-          312.557,
-          "segundos"
-        ],
-        [
-          315.024,
-          315.024,
-          "de"
-        ],
-        [
-          312.569,
-          313.057,
-          "cast,"
-        ],
-        [
-          313.069,
-          313.369,
-          "depois"
-        ],
-        [
-          314.231,
-          314.432,
-          "todos"
-        ],
-        [
-          316.36,
-          316.36,
-          "atordoados"
-        ],
-        [
-          314.444,
-          314.794,
-          "por"
-        ],
-        [
-          314.807,
-          314.906,
-          "2"
-        ],
-        [
-          314.919,
-          316.019,
-          "segundos."
-        ],
-        [
-          317.697,
-          317.697,
-          "Atordoe"
-        ],
-        [
-          316.031,
-          316.219,
-          "o"
-        ],
-        [
-          316.231,
-          316.307,
-          "Felguard"
-        ],
-        [
-          316.319,
-          316.656,
-          "durante"
-        ],
-        [
-          316.669,
-          316.819,
-          "o"
-        ],
-        [
-          319.368,
-          319.368,
-          "cast."
-        ],
-        [
-          317.007,
-          317.856,
-          "Curem"
-        ],
-        [
-          317.869,
-          317.981,
-          "os"
-        ],
-        [
-          317.994,
-          318.382,
-          "adds"
-        ],
-        [
-          320.705,
-          320.705,
-          "soltos."
-        ],
-        [
-          318.669,
-          319.082,
-          "Nem"
-        ],
-        [
-          319.094,
-          319.382,
-          "todo"
-        ],
-        [
-          319.394,
-          320.156,
-          "mundo"
-        ],
-        [
-          322.042,
-          322.042,
-          "full"
-        ],
-        [
-          320.169,
-          320.369,
-          ""
-        ],
-        [
-          320.382,
-          321.307,
-          "necessário:"
-        ],
-        [
-          322.169,
-          322.719,
-          "fiquem"
-        ],
-        [
-          323.379,
-          323.379,
-          "juntos"
-        ],
-        [
-          322.731,
-          322.757,
-          "e"
-        ],
-        [
-          322.769,
-          323.332,
-          "façam"
-        ],
-        [
-          323.344,
-          323.694,
-          "burn."
-        ],
-        [
-          323.707,
-          323.744,
-          "Não"
-        ],
-        [
-          325.05,
-          325.05,
-          "ataque"
-        ],
-        [
-          323.757,
-          324.132,
-          "os"
-        ],
-        [
-          324.144,
-          324.469,
-          "Caçadores"
-        ],
-        [
-          324.481,
-          324.531,
-          "Vil."
-        ],
-        [
-          326.387,
-          326.387,
-          "Nobody"
-        ],
-        [
-          324.544,
-          324.832,
-          "attacks"
-        ],
-        [
-          324.844,
-          325.394,
-          "it."
-        ],
-        [
-          326.257,
-          326.569,
-          "At"
-        ],
-        [
-          327.724,
-          327.724,
-          "about"
-        ],
-        [
-          326.582,
-          326.869,
-          "14"
-        ],
-        [
-          326.882,
-          327.182,
-          "percent,"
-        ],
-        [
-          327.194,
-          327.507,
-          "he"
-        ],
-        [
-          329.061,
-          329.061,
-          "casts"
-        ],
-        [
-          328.369,
-          329.156,
-          "Cave"
-        ],
-        [
-          329.444,
-          329.794,
-          "In:"
-        ],
-        [
-          329.807,
-          330.194,
-          "4"
-        ],
-        [
-          330.398,
-          330.398,
-          "seconds,"
-        ],
-        [
-          330.207,
-          330.332,
-          "and"
-        ],
-        [
-          330.344,
-          330.731,
-          "smashed."
-        ],
-        [
-          330.744,
-          331.156,
-          "pop"
-        ],
-        [
-          332.019,
-          332.544,
-          "a"
-        ],
-        [
-          332.069,
-          332.069,
-          "cooldown,"
-        ],
-        [
-          332.557,
-          332.944,
-          "Heal"
-        ],
-        [
-          332.957,
-          333.156,
-          "through"
-        ],
-        [
-          333.169,
-          333.619,
-          "it,"
-        ],
-        [
-          333.406,
-          333.406,
-          "Short"
-        ],
-        [
-          333.632,
-          333.757,
-          "on"
-        ],
-        [
-          333.769,
-          333.919,
-          "room"
-        ],
-        [
-          333.932,
-          334.132,
-          "for"
-        ],
-        [
-          334.743,
-          334.743,
-          "Infernais"
-        ],
-        [
-          334.144,
-          334.669,
-          "Don't"
-        ],
-        [
-          334.682,
-          334.994,
-          "panic."
-        ],
-        [
-          335.007,
-          335.419,
-          "and"
-        ],
-        [
-          336.079,
-          336.079,
-          "that's"
-        ],
-        [
-          336.281,
-          336.669,
-          "fine."
-        ],
-        [
-          336.682,
-          337.207,
-          "Stay"
-        ],
-        [
-          337.494,
-          337.744,
-          "together,"
-        ],
-        [
-          337.416,
-          337.416,
-          "and"
-        ],
-        [
-          337.757,
-          338.094,
-          "burn"
-        ],
-        [
-          338.106,
-          338.419,
-          "him."
+          350.661,
+          352.724,
+          "Fiquem juntos e foquem nele."
         ]
       ]
     },
     {
       "id": "recap",
-      "t0": 339.634,
+      "t0": 353.938,
       "ph": [
         [
-          339.734,
-          342.784,
+          354.038,
+          356.413,
           "Virado para a parede sob o portal dos imps; todos 5 jardas separados atrás e ao lado dele."
         ],
         [
-          342.797,
-          347.172,
+          356.675,
+          361.063,
           "Vire ele para a raid em cada Slash. Decurse Doom na hora; Chãos para o próximo ponto da parede."
         ],
         [
-          347.184,
-          351.471,
+          361.075,
+          364.638,
           "Tank faz a trilha de fogo. Imps no tank. 65%: leste, kite e maté o Felguard. 45%: oeste, stun nos links."
         ],
         [
-          351.484,
-          351.997,
-          "a 5 metros de distância."
+          364.65,
+          365.525,
+          "a 5 jardas de distância."
         ],
         [
-          352.009,
-          352.997,
-          "Antes de cada corte,"
+          365.538,
+          365.726,
+          "Antes de cada Slash,"
         ],
         [
-          353.859,
-          354.397,
-          "e todo mundo absorve isso."
+          365.738,
+          366.726,
+          "e todo mundo divide o dano."
         ],
         [
-          354.409,
-          354.971,
-          "Remova a maldição do Destino imediatamente."
+          366.738,
+          368.601,
+          "Remova a maldição do Doom imediatamente."
         ],
         [
-          354.984,
-          356.522,
-          "then dispel it."
+          368.613,
+          368.75,
+          "depois dissipe."
         ],
         [
-          356.534,
-          356.659,
+          368.763,
+          369.063,
           "Tank,"
         ],
         [
-          356.672,
-          359.422,
-          "snake the fire trail."
+          369.075,
+          370.726,
+          "faça a trilha de fogo em zigue-zague."
         ],
         [
-          359.672,
-          360.134,
+          370.738,
+          370.863,
           "mate-os rápido,"
         ],
         [
-          360.297,
-          360.634,
-          "ou abandoná-los e queimar."
+          370.875,
+          374.788,
+          "ou deixe-os no tank e foque o boss."
         ],
         [
-          360.647,
-          360.971,
-          "At 65 percent,"
+          374.8,
+          374.838,
+          "Aos 65%,"
         ],
         [
-          360.984,
-          361.647,
-          "drag him east,"
+          374.851,
+          375.188,
+          "arraste ele para o leste,"
         ],
         [
-          362.509,
-          364.522,
-          "At 45 percent,"
+          375.2,
+          375.838,
+          "Aos 45%,"
         ],
         [
-          364.784,
-          364.997,
-          "drag him west,"
+          376.7,
+          379.188,
+          "arraste ele para o oeste,"
         ],
         [
-          365.009,
-          365.697,
-          "stun the Felhunters' links,"
+          379.2,
+          379.888,
+          "dê stun nos links dos Felhunters,"
         ],
         [
-          366.559,
-          367.134,
-          "At 20 percent:"
+          380.75,
+          381.3,
+          "Aos 20%:"
         ],
         [
-          367.147,
-          367.884,
-          "stun the links,"
+          381.313,
+          381.938,
+          "dê stun nos links,"
         ],
         [
-          367.897,
-          370.447,
-          "kite the Felguard without attacking it,"
+          381.95,
+          383.4,
+          "kite o Felguard sem atacar,"
         ],
         [
-          370.709,
-          371.047,
-          "stun it during Cave In,"
+          384.263,
+          385.238,
+          "dê stun nele durante o Cave In,"
         ],
         [
-          371.059,
-          371.484,
-          "stay together,"
+          385.25,
+          385.675,
+          "fiquem juntos,"
         ],
         [
-          371.497,
-          372.009,
-          "and burn him."
+          385.688,
+          386.2,
+          "e foquem nele."
         ]
       ],
       "se": [
         [
-          339.734,
-          346.759,
+          354.038,
+          361.063,
           "Virado para a parede sob o portal dos imps; todos 5 jardas separados atrás e ao lado dele."
         ],
         [
-          346.772,
-          352.997,
+          361.075,
+          367.2,
           "Vire ele para a raid em cada Slash. Decurse Doom na hora; Chãos para o próximo ponto da parede."
         ],
         [
-          353.859,
-          365.697,
+          368.063,
+          379.888,
           "Tank faz a trilha de fogo. Imps no tank. 65%: leste, kite e maté o Felguard. 45%: oeste, stun nos links."
         ],
         [
-          366.559,
-          369.209,
+          380.75,
+          383.4,
           "Remova a maldição do Destino imediatamente."
         ],
         [
-          370.072,
-          372.009,
+          384.263,
+          386.2,
           "Tank, siga o rastro de fogo."
-        ]
-      ],
-      "w": [
-        [
-          339.734,
-          340.234,
-          "Virado"
-        ],
-        [
-          339.883,
-          339.883,
-          "para"
-        ],
-        [
-          340.247,
-          340.397,
-          "a"
-        ],
-        [
-          340.381,
-          340.381,
-          "parede"
-        ],
-        [
-          340.409,
-          340.434,
-          "sob"
-        ],
-        [
-          340.879,
-          340.879,
-          "o"
-        ],
-        [
-          340.447,
-          340.846,
-          "portal"
-        ],
-        [
-          341.377,
-          341.377,
-          "dos"
-        ],
-        [
-          340.859,
-          341.109,
-          "imps;"
-        ],
-        [
-          341.875,
-          341.875,
-          "todos"
-        ],
-        [
-          341.122,
-          341.159,
-          "5"
-        ],
-        [
-          342.373,
-          342.373,
-          "jardas"
-        ],
-        [
-          341.172,
-          341.584,
-          "separados"
-        ],
-        [
-          342.872,
-          342.872,
-          "atrás"
-        ],
-        [
-          341.596,
-          341.709,
-          "e"
-        ],
-        [
-          343.37,
-          343.37,
-          "ao"
-        ],
-        [
-          341.721,
-          342.109,
-          "lado"
-        ],
-        [
-          342.372,
-          342.784,
-          "dele."
-        ],
-        [
-          344.117,
-          344.117,
-          "Vire"
-        ],
-        [
-          342.797,
-          343.559,
-          "ele"
-        ],
-        [
-          344.615,
-          344.615,
-          "para"
-        ],
-        [
-          343.572,
-          344.109,
-          "a"
-        ],
-        [
-          345.113,
-          345.113,
-          "raid"
-        ],
-        [
-          344.122,
-          344.572,
-          "em"
-        ],
-        [
-          345.611,
-          345.611,
-          "cada"
-        ],
-        [
-          344.584,
-          344.697,
-          "Slash."
-        ],
-        [
-          346.109,
-          346.109,
-          "Decurse"
-        ],
-        [
-          344.709,
-          344.809,
-          "Doom"
-        ],
-        [
-          346.607,
-          346.607,
-          "na"
-        ],
-        [
-          344.822,
-          345.159,
-          "hora;"
-        ],
-        [
-          347.105,
-          347.105,
-          "Chãos"
-        ],
-        [
-          345.172,
-          345.509,
-          "para"
-        ],
-        [
-          346.372,
-          346.759,
-          "o"
-        ],
-        [
-          347.852,
-          347.852,
-          "próximo"
-        ],
-        [
-          346.772,
-          346.984,
-          "ponto"
-        ],
-        [
-          348.35,
-          348.35,
-          "da"
-        ],
-        [
-          346.997,
-          347.172,
-          "parede."
-        ],
-        [
-          348.848,
-          348.848,
-          "Tank"
-        ],
-        [
-          347.184,
-          347.209,
-          "faz"
-        ],
-        [
-          349.346,
-          349.346,
-          "a"
-        ],
-        [
-          347.221,
-          347.522,
-          "trilha"
-        ],
-        [
-          349.845,
-          349.845,
-          "de"
-        ],
-        [
-          347.534,
-          347.647,
-          "fogo."
-        ],
-        [
-          350.343,
-          350.343,
-          "Imps"
-        ],
-        [
-          347.659,
-          347.922,
-          "no"
-        ],
-        [
-          350.841,
-          350.841,
-          "tank."
-        ],
-        [
-          347.934,
-          348.447,
-          "65%:"
-        ],
-        [
-          351.339,
-          351.339,
-          "leste,"
-        ],
-        [
-          349.309,
-          349.897,
-          "kite"
-        ],
-        [
-          349.909,
-          350.184,
-          "e"
-        ],
-        [
-          352.086,
-          352.086,
-          "mate"
-        ],
-        [
-          350.197,
-          350.322,
-          "o"
-        ],
-        [
-          352.584,
-          352.584,
-          "Felguard."
-        ],
-        [
-          350.334,
-          350.622,
-          "45%:"
-        ],
-        [
-          353.082,
-          353.082,
-          "oeste,"
-        ],
-        [
-          350.859,
-          351.309,
-          "stun"
-        ],
-        [
-          353.58,
-          353.58,
-          "nos"
-        ],
-        [
-          351.322,
-          351.471,
-          "links."
-        ],
-        [
-          354.078,
-          354.078,
-          "a"
-        ],
-        [
-          351.484,
-          351.522,
-          "5"
-        ],
-        [
-          354.576,
-          354.576,
-          "metros"
-        ],
-        [
-          351.534,
-          351.997,
-          "de"
-        ],
-        [
-          355.074,
-          355.074,
-          "distância."
-        ],
-        [
-          352.009,
-          352.384,
-          "Antes"
-        ],
-        [
-          355.572,
-          355.572,
-          "de"
-        ],
-        [
-          352.397,
-          352.497,
-          "cada"
-        ],
-        [
-          352.509,
-          352.997,
-          "corte,"
-        ],
-        [
-          356.32,
-          356.32,
-          "e"
-        ],
-        [
-          353.859,
-          354.209,
-          "todo"
-        ],
-        [
-          356.818,
-          356.818,
-          "mundo"
-        ],
-        [
-          354.221,
-          354.397,
-          "absorve"
-        ],
-        [
-          357.316,
-          357.316,
-          "isso."
-        ],
-        [
-          354.409,
-          354.547,
-          "Remova"
-        ],
-        [
-          357.814,
-          357.814,
-          "a"
-        ],
-        [
-          354.559,
-          354.859,
-          "maldição"
-        ],
-        [
-          358.312,
-          358.312,
-          "do"
-        ],
-        [
-          354.872,
-          354.971,
-          "Destino"
-        ],
-        [
-          358.81,
-          358.81,
-          "imediatamente."
-        ],
-        [
-          354.984,
-          355.384,
-          "then"
-        ],
-        [
-          359.308,
-          359.308,
-          "dispel"
-        ],
-        [
-          356.247,
-          356.522,
-          "it."
-        ],
-        [
-          356.534,
-          356.659,
-          "Tank,"
-        ],
-        [
-          360.055,
-          360.055,
-          "snake"
-        ],
-        [
-          356.672,
-          357.072,
-          "the"
-        ],
-        [
-          360.553,
-          360.553,
-          "fire"
-        ],
-        [
-          357.934,
-          359.422,
-          "trail."
-        ],
-        [
-          361.051,
-          361.051,
-          "mate-os"
-        ],
-        [
-          359.672,
-          360.134,
-          "rápido,"
-        ],
-        [
-          361.549,
-          361.549,
-          "ou"
-        ],
-        [
-          360.297,
-          360.596,
-          "abandoná-los"
-        ],
-        [
-          362.047,
-          362.047,
-          "e"
-        ],
-        [
-          360.609,
-          360.634,
-          "queimar."
-        ],
-        [
-          362.546,
-          362.546,
-          "At"
-        ],
-        [
-          360.647,
-          360.971,
-          "65"
-        ],
-        [
-          363.044,
-          363.044,
-          "percent,"
-        ],
-        [
-          360.984,
-          361.009,
-          "drag"
-        ],
-        [
-          363.542,
-          363.542,
-          "him"
-        ],
-        [
-          361.022,
-          361.647,
-          "east,"
-        ],
-        [
-          362.509,
-          363.846,
-          "At"
-        ],
-        [
-          364.289,
-          364.289,
-          "45"
-        ],
-        [
-          364.059,
-          364.522,
-          "percent,"
-        ],
-        [
-          364.787,
-          364.787,
-          "drag"
-        ],
-        [
-          364.784,
-          364.997,
-          "him"
-        ],
-        [
-          365.285,
-          365.285,
-          "west,"
-        ],
-        [
-          365.009,
-          365.172,
-          "stun"
-        ],
-        [
-          365.783,
-          365.783,
-          "the"
-        ],
-        [
-          365.184,
-          365.697,
-          "Felhunters'"
-        ],
-        [
-          366.281,
-          366.281,
-          "links,"
-        ],
-        [
-          366.559,
-          367.109,
-          "At"
-        ],
-        [
-          366.779,
-          366.779,
-          "20"
-        ],
-        [
-          367.122,
-          367.134,
-          "percent:"
-        ],
-        [
-          367.277,
-          367.277,
-          "stun"
-        ],
-        [
-          367.147,
-          367.747,
-          "the"
-        ],
-        [
-          367.759,
-          367.884,
-          "links,"
-        ],
-        [
-          368.024,
-          368.024,
-          "kite"
-        ],
-        [
-          367.897,
-          368.359,
-          "the"
-        ],
-        [
-          368.522,
-          368.522,
-          "Felguard"
-        ],
-        [
-          368.372,
-          369.209,
-          "without"
-        ],
-        [
-          369.021,
-          369.021,
-          "attacking"
-        ],
-        [
-          370.072,
-          370.447,
-          "it,"
-        ],
-        [
-          369.519,
-          369.519,
-          "stun"
-        ],
-        [
-          370.709,
-          371.009,
-          "it"
-        ],
-        [
-          370.017,
-          370.017,
-          "during"
-        ],
-        [
-          371.022,
-          371.047,
-          "Cave"
-        ],
-        [
-          370.515,
-          370.515,
-          "In,"
-        ],
-        [
-          371.059,
-          371.484,
-          "stay"
-        ],
-        [
-          371.013,
-          371.013,
-          "together,"
-        ],
-        [
-          371.497,
-          371.596,
-          "and"
-        ],
-        [
-          371.511,
-          371.511,
-          "burn"
-        ],
-        [
-          371.609,
-          372.009,
-          "him."
         ]
       ]
     }

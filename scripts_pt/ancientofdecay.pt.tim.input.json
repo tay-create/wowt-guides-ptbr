@@ -1,1 +1,448 @@
-{"tim": [{"id": "intro", "t0": 0.0, "ph": [[0.85, 4.58, "O Ancião da Decomposição coloca uma doença na raid e um sopro com acúmulos nos tanks,"], [4.7, 6.44, "e a cada 51 segundos faz crescer cogumelos sob seus pés."], [6.56, 8.46, "he grows mushrooms under your feet."]], "se": [[0.85, 4.58, "O Ancião da Decomposição coloca uma doença na raid e um sopro com acúmulos nos tanks,"], [4.7, 8.46, "e a cada 51 segundos faz crescer cogumelos sob seus pés."]], "w": [[0.0, 0.94, "The"], [0.94, 1.14, "ancient"], [1.14, 1.38, "of"], [1.38, 1.64, "decay"], [1.64, 2.02, "puts"], [2.02, 2.16, "a"], [2.16, 2.42, "disease"], [2.42, 2.72, "on"], [2.72, 2.82, "the"], [2.82, 3.04, "raid"], [3.04, 3.34, "and"], [3.34, 3.42, "a"], [3.42, 3.76, "stacking"], [3.76, 4.1, "breath"], [4.1, 4.36, "on"], [4.36, 4.44, "the"], [4.44, 4.7, "tanks"], [4.7, 5.28, "and"], [5.28, 5.62, "every"], [5.62, 6.1, "51"], [6.1, 6.56, "seconds"], [6.56, 6.98, "he"], [6.98, 7.14, "grows"], [7.14, 7.48, "mushrooms"], [7.48, 7.98, "under"], [7.98, 8.14, "your"], [8.14, 8.36, "feet."]]}, {"id": "pos", "t0": 9.49, "ph": [[10.04, 11.36, "Tankeie na borda da sala, nunca no meio."], [11.87, 12.62, "O tank principal vira ele para longe da raid; o off-tank fica ao lado."], [12.88, 14.12, "Melee atrás dele; ranged e healers cerca de 20 jardas atrás."], [14.12, 15.22, "Ele se move muito: sentido horário, pelo menos 4 pontos pela sala."], [16.12, 16.96, "Melee behind him."], [17.57, 19.5, "Ranged and healers about 20 yards back."], [20.28, 22.66, "You will need to move this boss a lot during this fight,"], [23.07, 25.94, "in a clockwise rotation of at least 4 points in the room."]], "se": [[10.04, 12.62, "Tankeie na borda da sala, nunca no meio."], [12.88, 15.22, "O tank principal vira ele para longe da raid; o off-tank fica ao lado."], [16.12, 16.96, "Melee atrás dele; ranged e healers cerca de 20 jardas atrás."], [17.57, 19.5, "Ele se move muito: sentido horário, pelo menos 4 pontos pela sala."], [20.28, 22.66, "You will need to move this boss a lot during this fight,"], [23.07, 25.94, "in a clockwise rotation of at least 4 points in the room."]], "w": [[10.04, 10.22, "Tank"], [10.22, 10.44, "him"], [10.44, 10.58, "at"], [10.58, 10.68, "the"], [10.68, 10.94, "edge"], [10.94, 11.08, "of"], [11.08, 11.18, "the"], [11.18, 11.36, "room,"], [11.87, 12.08, "never"], [12.08, 12.3, "in"], [12.3, 12.36, "the"], [12.36, 12.62, "middle,"], [12.88, 13.08, "facing"], [13.08, 13.5, "away"], [13.5, 13.82, "from"], [13.82, 13.92, "the"], [13.92, 14.12, "raid,"], [14.12, 14.46, "with"], [14.46, 14.56, "the"], [14.56, 15.02, "off-tank"], [15.02, 15.22, "beside."], [16.12, 16.28, "Melee"], [16.28, 16.62, "behind"], [16.62, 16.96, "him."], [17.57, 17.72, "Ranged"], [17.85, 17.98, "and"], [17.98, 18.3, "healers"], [18.3, 18.56, "about"], [18.56, 18.92, "20"], [18.92, 19.2, "yards"], [19.2, 19.5, "back."], [20.28, 20.32, "You"], [20.32, 20.42, "will"], [20.42, 20.6, "need"], [20.6, 20.74, "to"], [20.74, 20.92, "move"], [20.92, 21.1, "this"], [21.1, 21.3, "boss"], [21.3, 21.62, "a"], [21.62, 21.94, "lot"], [21.94, 22.22, "during"], [22.22, 22.42, "this"], [22.42, 22.66, "fight,"], [23.07, 23.09, "in"], [23.12, 23.18, "a"], [23.18, 23.68, "clockwise"], [23.68, 23.96, "rotation"], [23.96, 24.38, "of"], [24.38, 24.46, "at"], [24.46, 24.76, "least"], [24.76, 25.14, "4"], [25.14, 25.46, "points"], [25.46, 25.66, "in"], [25.66, 25.72, "the"], [25.72, 25.94, "room."]]}, {"id": "strike", "t0": 26.62, "ph": [[27.36, 28.24, "Golpe Pútrido é uma pancada forte no tank principal, cerca de 3.300."], [28.36, 29.83, "Acontece a cada 13 segundos. Mantenha o tank cheio."], [29.95, 33.79, "Putrid Strike hits the main tank for about 3,300."], [33.91, 35.0, "Keep the tank topped off."]], "se": [[27.36, 29.83, "Golpe Pútrido é uma pancada forte no tank principal, cerca de 3.300."], [29.95, 33.79, "Acontece a cada 13 segundos. Mantenha o tank cheio."], [33.91, 35.0, "Keep the tank topped off."]], "w": [[26.62, 27.42, "At"], [27.42, 27.6, "8"], [27.6, 27.86, "seconds,"], [28.38, 28.48, "then"], [28.48, 28.64, "about"], [28.64, 28.84, "every"], [28.84, 29.4, "13,"], [30.02, 30.22, "putrid"], [30.22, 30.46, "strike"], [30.46, 30.86, "hits"], [30.86, 31.02, "the"], [31.02, 31.18, "main"], [31.18, 31.44, "tank"], [31.44, 31.72, "for"], [31.72, 31.86, "about"], [31.86, 32.3, "3"], [32.3, 33.0, ",300."], [33.92, 34.0, "Keep"], [34.0, 34.14, "the"], [34.14, 34.32, "tank"], [34.32, 34.62, "topped"], [34.62, 34.9, "off."]]}, {"id": "mycosis", "t0": 35.88, "ph": [[36.54, 37.84, "Micose é uma doença: cerca de 180 por segundo até ser limpa."], [38.17, 40.3, "Limpar deixa uma mancha de pequenos cogumelos laranja, difícil de ver, que fica a luta inteira. Pisar na mancha faz você pegar também."], [41.02, 42.01, "Os portadores saem por trás dele, evitando manchas antigas, e então pedem para dissipar."], [42.14, 45.77, "Cada dispel deixa Marcado por Esporos: +20% de dano de Natureza recebido por stack. Nunca use Totem de Limpeza de Doenças ou Abolish Disease."], [46.24, 47.85, "and it stays there for the rest of the fight."], [48.54, 50.75, "Anyone who walks on it catches Mycosis too,"], [51.23, 52.69, "and now they will need to be dispelled."], [53.41, 55.17, "So carriers walk out behind the boss,"], [55.55, 56.85, "away from where he moves next,"], [57.29, 58.15, "avoiding old patches,"], [58.86, 60.13, "and healers dispel them there:"], [60.7, 62.07, "Cure Disease or Cleanse."], [62.68, 65.83, "Every dispel also leaves you Spore-Scarred for the rest of the fight:"], [66.47, 68.25, "20% more Nature damage taken,"], [68.27, 68.95, "per stack."], [69.77, 72.99, "Never use Disease Cleansing Totem or Abolish Disease on this fight:"], [73.53, 76.05, "you need full control over when the disease is dispelled."], [76.81, 80.91, "Players who have the debuff should call out for a cleanse when they reach a safe spot to drop it."], [81.53, 84.81, "If you accidentally run onto someone else's mushroom patch and get Mycosis,"], [85.34, 86.85, "make sure you run it out to a safe spot,"], [86.85, 88.35, "so it doesn't continue to spread."]], "se": [[36.54, 40.3, "Micose é uma doença: cerca de 180 por segundo até ser limpa."], [41.02, 42.01, "Limpar deixa uma mancha de pequenos cogumelos laranja, difícil de ver, que fica a luta inteira. Pisar na mancha faz você pegar também."], [42.14, 45.77, "Os portadores saem por trás dele, evitando manchas antigas, e então pedem para dissipar."], [46.24, 47.85, "Cada dispel deixa Marcado por Esporos: +20% de dano de Natureza recebido por stack. Nunca use Totem de Limpeza de Doenças ou Abolish Disease."], [48.54, 52.69, "Anyone who walks on it catches Mycosis too, and now they will need to be dispelled."], [53.41, 56.85, "So carriers walk out behind the boss, away from where he moves next,"], [57.29, 62.07, "avoiding old patches, and healers dispel them there: Cure Disease or Cleanse."], [62.68, 65.83, "Every dispel also leaves you Spore-Scarred for the rest of the fight:"], [66.47, 68.95, "20% more Nature damage taken, per stack."], [69.77, 72.99, "Never use Disease Cleansing Totem or Abolish Disease on this fight:"], [73.53, 76.05, "you need full control over when the disease is dispelled."], [76.81, 80.91, "Players who have the debuff should call out for a cleanse when they reach a safe spot to drop it."], [81.53, 84.81, "If you accidentally run onto someone else's mushroom patch and get Mycosis,"], [85.34, 88.35, "make sure you run it out to a safe spot, so it doesn't continue to spread."]], "w": [[36.54, 36.48, "About"], [36.48, 36.94, "every"], [36.94, 37.44, "12"], [37.44, 37.84, "seconds,"], [38.17, 38.6, "Mycosis"], [38.6, 38.88, "puts"], [38.88, 38.98, "a"], [38.98, 39.24, "disease"], [39.24, 39.6, "on"], [39.6, 39.88, "3"], [39.88, 40.3, "players:"], [40.98, 41.04, "it"], [41.04, 41.2, "ticks"], [41.2, 41.44, "for"], [41.44, 41.6, "about"], [41.6, 42.0, "330"], [42.0, 42.9, "every"], [42.9, 43.38, "second"], [43.38, 43.66, "until"], [43.66, 43.86, "it's"], [43.86, 44.42, "cleansed."], [44.89, 44.98, "When"], [44.98, 45.08, "it"], [45.08, 45.28, "is"], [45.28, 45.88, "cleansed,"], [46.01, 46.06, "it"], [46.06, 46.2, "leaves"], [46.2, 46.36, "a"], [46.36, 46.62, "patch"], [46.62, 46.76, "of"], [46.76, 47.12, "small"], [47.12, 47.52, "orange"], [47.52, 47.84, "mushrooms"], [47.84, 48.2, "on"], [48.2, 48.3, "the"], [48.3, 48.56, "ground"], [48.56, 48.76, "that"], [48.76, 48.88, "can"], [48.88, 48.98, "be"], [48.98, 49.24, "hard"], [49.24, 49.38, "to"], [49.38, 49.64, "see,"], [50.11, 50.16, "and"], [50.16, 50.22, "it"], [50.22, 50.48, "stays"], [50.48, 50.78, "there"], [50.78, 50.92, "for"], [50.92, 51.02, "the"], [51.02, 51.26, "rest"], [51.26, 51.42, "of"], [51.42, 51.48, "the"], [51.48, 51.72, "fight."], [52.41, 52.54, "Anyone"], [52.54, 52.78, "who"], [52.78, 53.08, "walks"], [53.08, 53.38, "on"], [53.38, 53.46, "it"], [53.46, 53.7, "catches"], [53.7, 54.32, "Mycosis"], [54.32, 54.62, "too,"], [55.1, 55.15, "and"], [55.15, 55.36, "now"], [55.36, 55.64, "they"], [55.64, 55.86, "will"], [55.86, 56.0, "need"], [56.0, 56.12, "to"], [56.12, 56.24, "be"], [56.24, 56.56, "dispelled."], [57.28, 57.38, "So"], [57.38, 57.64, "carriers"], [57.64, 58.0, "walk"], [58.0, 58.24, "out"], [58.24, 58.46, "behind"], [58.46, 58.86, "the"], [58.86, 59.04, "boss,"], [59.42, 59.48, "away"], [59.48, 59.9, "from"], [59.9, 60.04, "where"], [60.04, 60.18, "he"], [60.18, 60.38, "moves"], [60.38, 60.72, "next,"], [61.16, 61.36, "avoiding"], [61.36, 61.72, "old"], [61.72, 62.02, "patches,"], [62.73, 62.78, "and"], [62.78, 63.26, "healers"], [63.26, 63.4, "dispel"], [63.4, 63.76, "them"], [63.76, 64.0, "there:"], [64.57, 64.68, "Cure"], [64.68, 64.98, "Disease"], [64.98, 65.42, "or"], [65.42, 65.94, "Cleanse."], [66.55, 66.74, "Every"], [66.74, 66.9, "dispel"], [66.9, 67.38, "also"], [67.38, 67.84, "leaves"], [67.84, 67.96, "you"], [67.96, 68.68, "Spore-Scarred"], [68.68, 68.92, "for"], [68.92, 69.0, "the"], [69.0, 69.22, "rest"], [69.22, 69.42, "of"], [69.42, 69.5, "the"], [69.5, 69.7, "fight:"], [70.34, 70.86, "20%"], [70.86, 71.12, "more"], [71.12, 71.42, "Nature"], [71.42, 71.76, "damage"], [71.76, 72.12, "taken,"], [72.14, 72.5, "per"], [72.5, 72.82, "stack."], [73.64, 73.9, "Never"], [73.9, 74.22, "use"], [74.22, 74.54, "Disease"], [74.54, 74.86, "Cleansing"], [74.86, 75.22, "Totem"], [75.22, 75.56, "or"], [75.56, 75.76, "Abolish"], [75.82, 76.28, "Disease"], [76.28, 76.5, "on"], [76.5, 76.64, "this"], [76.64, 76.86, "fight:"], [77.4, 77.46, "you"], [77.46, 77.6, "need"], [77.6, 77.88, "full"], [77.88, 78.32, "control"], [78.32, 78.68, "over"], [78.68, 78.94, "when"], [78.94, 79.08, "the"], [79.08, 79.32, "disease"], [79.32, 79.54, "is"], [79.54, 79.92, "dispelled."], [80.68, 80.84, "Players"], [80.84, 81.04, "who"], [81.04, 81.28, "have"], [81.28, 81.44, "the"], [81.44, 81.76, "debuff"], [81.76, 81.94, "should"], [81.94, 82.22, "call"], [82.22, 82.44, "out"], [82.44, 82.6, "for"], [82.6, 82.68, "a"], [82.68, 83.16, "cleanse"], [83.16, 83.24, "when"], [83.24, 83.38, "they"], [83.38, 83.54, "reach"], [83.54, 83.68, "a"], [83.68, 83.88, "safe"], [83.88, 84.14, "spot"], [84.14, 84.36, "to"], [84.36, 84.56, "drop"], [84.56, 84.78, "it."], [85.4, 85.45, "If"], [85.45, 85.52, "you"], [85.52, 85.94, "accidentally"], [85.94, 86.32, "run"], [86.32, 86.48, "onto"], [86.48, 86.78, "someone"], [86.78, 87.24, "else's"], [87.24, 87.42, "mushroom"], [87.42, 87.84, "patch"], [87.84, 88.06, "and"], [88.06, 88.18, "get"], [88.18, 88.68, "Mycosis,"], [89.21, 89.3, "make"], [89.3, 89.48, "sure"], [89.48, 89.62, "you"], [89.62, 89.82, "run"], [89.82, 89.92, "it"], [89.92, 90.04, "out"], [90.04, 90.18, "to"], [90.18, 90.26, "a"], [90.26, 90.48, "safe"], [90.48, 90.72, "spot,"], [90.72, 91.04, "so"], [91.04, 91.12, "it"], [91.12, 91.44, "doesn't"], [91.44, 91.78, "continue"], [91.78, 91.94, "to"], [91.94, 92.22, "spread."]]}, {"id": "breath", "t0": 89.24, "ph": [[89.88, 91.41, "Sopro Podre é a mecânica de troca de tank: um cone frontal no tank que aplica 25% menos cura recebida por stack."], [91.73, 93.17, "Troque a provocação após cada sopro. Ninguém mais fica na frente."], [93.69, 94.19, "Rotting Breath,"], [94.89, 99.23, "a frontal cone on the tank that reduces healing taken by 25% per stack."], [99.95, 101.65, "Taunt-swap after every breath."], [102.21, 103.65, "Nobody else stands in front."]], "se": [[89.88, 94.19, "Sopro Podre é a mecânica de troca de tank: um cone frontal no tank que aplica 25% menos cura recebida por stack."], [94.89, 99.23, "Troque a provocação após cada sopro. Ninguém mais fica na frente."], [99.95, 101.65, "Taunt-swap after every breath."], [102.21, 103.65, "Nobody else stands in front."]], "w": [[93.75, 94.06, "Roughly"], [94.06, 94.26, "every"], [94.26, 94.8, "18"], [94.8, 95.28, "seconds,"], [95.6, 95.74, "he"], [95.74, 95.96, "casts"], [95.96, 96.18, "a"], [96.18, 96.42, "tank"], [96.42, 96.7, "swap"], [96.7, 97.04, "mechanic,"], [97.56, 97.72, "Rotting"], [97.72, 98.06, "Breath,"], [98.76, 98.78, "a"], [98.78, 99.0, "frontal"], [99.0, 99.4, "cone"], [99.4, 99.58, "on"], [99.58, 99.7, "the"], [99.7, 99.92, "tank"], [99.92, 100.1, "that"], [100.1, 100.44, "reduces"], [100.44, 100.9, "healing"], [100.9, 101.22, "taken"], [101.22, 101.5, "by"], [101.5, 102.64, "25%"], [102.64, 102.78, "per"], [102.78, 103.1, "stack."], [103.82, 104.36, "Taunt-swap"], [104.36, 104.8, "after"], [104.8, 105.08, "every"], [105.08, 105.52, "breath."], [106.08, 106.34, "Nobody"], [106.34, 106.82, "else"], [106.82, 107.1, "stands"], [107.1, 107.32, "in"], [107.32, 107.52, "front."]]}, {"id": "putre", "t0": 104.53, "ph": [[105.3, 106.84, "Quando as mãos dele sobem, ele canaliza Putrefação por 8 segundos."], [106.99, 109.33, "Cogumelos crescem sob todos; cada um estoura 5 segundos depois por cerca de 2.000 perto dele."], [109.86, 113.56, "A raid anda no sentido horário pela borda, sem parar até limpar. Depois ele corre de volta para o tank, em chão limpo."], [114.19, 117.42, "Espalhem-se um pouco para deixar área limpa para os próximos portadores."], [117.58, 122.37, "and each mushroom bursts 5 seconds later for about 2,000 on anyone standing near it."], [122.93, 123.66, "Stand still,"], [123.74, 125.0, "and they stack up under you,"], [125.17, 126.6, "and the bursts keep hitting you."], [127.06, 130.38, "So the whole raid walks clockwise along the edge while he channels,"], [130.71, 133.37, "not stopping until everyone is clear of the mushrooms."], [133.98, 134.97, "When he's done channeling,"], [135.24, 136.59, "he will run back to the tank,"], [136.83, 138.02, "onto clean ground,"], [138.09, 138.81, "and everyone spreads out a little,"], [138.88, 143.54, "so the next Mycosis carriers have a clear area to drop their debuffs."]], "se": [[105.3, 109.33, "Quando as mãos dele sobem, ele canaliza Putrefação por 8 segundos."], [109.86, 113.56, "Cogumelos crescem sob todos; cada um estoura 5 segundos depois por cerca de 2.000 perto dele."], [114.19, 122.37, "A raid anda no sentido horário pela borda, sem parar até limpar. Depois ele corre de volta para o tank, em chão limpo."], [122.93, 126.6, "Espalhem-se um pouco para deixar área limpa para os próximos portadores."], [127.06, 133.37, "So the whole raid walks clockwise along the edge while he channels, not stopping until everyone is clear of the mushrooms."], [133.98, 143.54, "When he's done channeling, he will run back to the tank, onto clean ground, and everyone spreads out a little, so the next Mycosis carriers have a clear area to drop their debuffs."]], "w": [[105.3, 105.38, "At"], [105.54, 105.7, "about"], [105.86, 106.18, "29"], [106.34, 106.9, "seconds,"], [106.98, 107.06, "he"], [107.14, 107.46, "channels"], [107.54, 108.34, "Putrefaction"], [108.42, 108.58, "for"], [108.66, 108.74, "8"], [108.9, 109.78, "seconds."], [109.86, 109.94, "You"], [110.02, 110.1, "can"], [110.22, 110.34, "spot"], [110.46, 110.58, "this"], [110.66, 111.06, "easily"], [111.1, 111.14, "when"], [111.22, 111.3, "his"], [111.38, 111.62, "hands"], [111.7, 111.86, "go"], [111.94, 112.02, "up"], [112.06, 112.1, "in"], [112.18, 112.26, "the"], [112.38, 112.5, "air"], [112.54, 112.58, "and"], [112.62, 112.66, "he"], [112.74, 113.06, "begins"], [113.22, 114.18, "channeling."], [114.22, 114.66, "Mushrooms"], [114.74, 114.9, "grow"], [114.98, 115.3, "under"], [115.38, 115.78, "everyone"], [115.82, 115.86, "for"], [115.94, 116.02, "the"], [116.18, 116.34, "next"], [116.42, 116.58, "8"], [116.66, 117.3, "seconds,"], [117.42, 117.54, "and"], [117.62, 117.78, "each"], [117.86, 118.26, "mushroom"], [118.34, 118.82, "bursts"], [118.9, 119.06, "5"], [119.14, 119.46, "seconds"], [119.54, 119.78, "later"], [119.86, 119.94, "for"], [120.14, 120.34, "about"], [120.42, 121.06, "2,000"], [121.18, 121.3, "on"], [121.38, 121.66, "anyone"], [121.7, 122.1, "standing"], [122.18, 122.26, "near"], [122.34, 122.9, "it."], [122.98, 123.22, "Stand"], [123.3, 123.7, "still,"], [123.74, 123.78, "and"], [123.86, 124.02, "they"], [124.18, 124.34, "stack"], [124.42, 124.5, "up"], [124.58, 124.82, "under"], [124.9, 125.14, "you,"], [125.18, 125.22, "and"], [125.26, 125.3, "the"], [125.38, 125.86, "bursts"], [125.94, 126.18, "keep"], [126.26, 126.42, "hitting"], [126.5, 127.06, "you."], [127.1, 127.14, "So"], [127.22, 127.3, "the"], [127.38, 127.54, "whole"], [127.62, 127.94, "raid"], [128.02, 128.26, "walks"], [128.46, 128.9, "clockwise"], [129.02, 129.14, "along"], [129.22, 129.3, "the"], [129.38, 129.62, "edge"], [129.7, 129.78, "while"], [129.86, 129.94, "he"], [130.14, 130.66, "channels,"], [130.74, 130.98, "not"], [131.06, 131.38, "stopping"], [131.62, 131.86, "until"], [132.06, 132.26, "everyone"], [132.34, 132.42, "is"], [132.54, 132.66, "clear"], [132.7, 132.74, "of"], [132.78, 132.82, "the"], [132.86, 133.94, "mushrooms."], [133.98, 134.02, "When"], [134.1, 134.26, "he's"], [134.34, 134.42, "done"], [134.5, 135.14, "channeling,"], [135.22, 135.3, "he"], [135.38, 135.46, "will"], [135.54, 135.78, "run"], [135.9, 136.02, "back"], [136.06, 136.1, "to"], [136.18, 136.26, "the"], [136.42, 136.82, "tank,"], [136.94, 137.06, "onto"], [137.14, 137.38, "clean"], [137.46, 138.02, "ground,"], [138.1, 138.26, "and"], [138.34, 138.66, "everyone"], [138.74, 139.06, "spreads"], [139.14, 139.22, "out"], [139.3, 139.34, "a"], [139.38, 139.62, "little,"], [139.66, 139.7, "so"], [139.78, 139.94, "the"], [140.06, 140.18, "next"], [140.26, 140.74, "Mycosis"], [140.82, 141.22, "carriers"], [141.26, 141.3, "have"], [141.38, 141.46, "a"], [141.54, 141.78, "clear"], [141.86, 142.18, "area"], [142.26, 142.34, "to"], [142.46, 142.58, "drop"], [142.66, 142.74, "their"], [142.82, 143.54, "debuffs."]]}, {"id": "loop", "t0": 143.83, "ph": [[144.65, 147.24, "Putrefação acontece de novo por volta de 1:20."], [147.6, 149.15, "Cada vez siga no sentido horário, com o boss pela borda. As manchas ficam atrás de você e o chão limpo à frente."], [149.77, 150.34, "Each time,"], [150.56, 152.09, "the raid moves on clockwise,"], [152.18, 154.39, "and the tank brings him along the edge."], [154.44, 156.02, "The patches stay behind you,"], [156.09, 157.31, "with clean ground ahead."]], "se": [[144.65, 149.15, "Putrefação acontece de novo por volta de 1:20."], [149.77, 154.39, "Cada vez siga no sentido horário, com o boss pela borda. As manchas ficam atrás de você e o chão limpo à frente."], [154.44, 157.31, "The patches stay behind you, with clean ground ahead."]], "w": [[144.65, 145.23, "Putrefaction"], [145.35, 145.47, "comes"], [145.59, 145.71, "back"], [145.79, 146.11, "every"], [146.19, 146.67, "51"], [146.75, 147.55, "seconds:"], [147.59, 147.63, "the"], [147.71, 147.95, "next"], [148.07, 148.19, "one"], [148.23, 148.27, "at"], [148.35, 148.59, "about"], [148.63, 149.71, "1:20."], [149.79, 149.95, "Each"], [150.03, 150.55, "time,"], [150.59, 150.67, "the"], [150.79, 150.91, "raid"], [150.99, 151.15, "moves"], [151.23, 151.39, "on"], [151.47, 152.15, "clockwise,"], [152.19, 152.23, "and"], [152.27, 152.35, "the"], [152.43, 152.67, "tank"], [152.75, 152.99, "brings"], [153.03, 153.07, "him"], [153.15, 153.39, "along"], [153.43, 153.47, "the"], [153.55, 154.27, "edge."], [154.35, 154.43, "The"], [154.63, 154.83, "patches"], [154.95, 155.07, "stay"], [155.19, 155.47, "behind"], [155.55, 155.95, "you,"], [156.03, 156.11, "with"], [156.27, 156.43, "clean"], [156.55, 156.67, "ground"], [156.75, 157.31, "ahead."]]}, {"id": "recap", "t0": 158.14, "ph": [[158.72, 159.52, "Tankeie na borda, virado para longe."], [159.9, 160.32, "Micose: saia por trás dele, contorne manchas antigas e dissipe."], [161.14, 161.68, "Troque após cada sopro."], [162.03, 162.96, "Continue andando no sentido horário até o último cogumelo estourar, depois espalhe um pouco. Nunca pise em uma mancha."], [163.28, 163.98, "round the old patches,"], [164.55, 164.84, "then dispel."], [165.68, 167.04, "Swap after every breath."], [167.76, 170.02, "Keep moving clockwise until the last mushroom bursts,"], [170.56, 171.48, "then spread out a little."], [172.04, 173.38, "Never step onto a patch."]], "se": [[158.72, 160.32, "Tankeie na borda, virado para longe."], [161.14, 164.84, "Micose: saia por trás dele, contorne manchas antigas e dissipe."], [165.68, 167.04, "Troque após cada sopro."], [167.76, 171.48, "Continue andando no sentido horário até o último cogumelo estourar, depois espalhe um pouco. Nunca pise em uma mancha."], [172.04, 173.38, "Never step onto a patch."]], "w": [[162.6, 162.72, "Tank"], [162.72, 162.9, "him"], [162.9, 163.02, "at"], [163.02, 163.12, "the"], [163.12, 163.4, "edge,"], [163.78, 163.92, "facing"], [163.92, 164.2, "away."], [165.02, 165.07, "For"], [165.07, 165.56, "Mycosis,"], [165.91, 166.1, "walk"], [166.1, 166.24, "out"], [166.24, 166.52, "behind"], [166.52, 166.84, "him,"], [167.16, 167.3, "round"], [167.3, 167.5, "the"], [167.5, 167.64, "old"], [167.64, 167.86, "patches,"], [168.43, 168.6, "then"], [168.6, 168.72, "dispel."], [169.56, 169.8, "Swap"], [169.8, 170.16, "after"], [170.16, 170.54, "every"], [170.54, 170.92, "breath."], [171.64, 171.74, "Keep"], [171.74, 172.02, "moving"], [172.02, 172.54, "clockwise"], [172.54, 172.8, "until"], [172.8, 172.94, "the"], [172.94, 173.2, "last"], [173.2, 173.44, "mushroom"], [173.44, 173.9, "bursts,"], [174.44, 174.6, "then"], [174.6, 174.9, "spread"], [174.9, 175.12, "out"], [175.12, 175.22, "a"], [175.22, 175.36, "little."], [175.92, 176.24, "Never"], [176.24, 176.58, "step"], [176.58, 176.84, "onto"], [176.84, 177.08, "a"], [177.08, 177.26, "patch."]]}]}
+{
+  "tim": [
+    {
+      "id": "intro",
+      "t0": 0.0,
+      "ph": [
+        [
+          0.1,
+          3.475,
+          "O Ancião da Decomposição coloca uma doença na raid e um sopro com acúmulos nos tanks,"
+        ],
+        [
+          3.487,
+          6.725,
+          "e a cada 51 segundos faz crescer cogumelos sob seus pés."
+        ],
+        [
+          6.737,
+          8.588,
+          "ele faz crescer cogumelos sob seus pés."
+        ]
+      ],
+      "se": [
+        [
+          0.1,
+          4.275,
+          "O Ancião da Decomposição coloca uma doença na raid e um sopro com acúmulos nos tanks,"
+        ],
+        [
+          4.287,
+          8.588,
+          "e a cada 51 segundos faz crescer cogumelos sob seus pés."
+        ]
+      ]
+    },
+    {
+      "id": "pos",
+      "t0": 9.806,
+      "ph": [
+        [
+          9.906,
+          12.069,
+          "Tankeie na borda da sala, nunca no meio."
+        ],
+        [
+          12.081,
+          17.118,
+          "O tank principal vira ele para longe da raid; o off-tank fica ao lado."
+        ],
+        [
+          17.131,
+          21.218,
+          "Melee atrás dele; ranged e healers cerca de 20 jardas atrás."
+        ],
+        [
+          21.231,
+          26.581,
+          "Ele se move muito: sentido horário, pelo menos 4 pontos pela sala."
+        ],
+        [
+          26.593,
+          28.093,
+          "Melee atrás dele."
+        ],
+        [
+          28.956,
+          32.756,
+          "sempre em sentido horário, em pelo menos 4 pontos da sala."
+        ]
+      ],
+      "se": [
+        [
+          9.906,
+          12.393,
+          "Tankeie na borda da sala, nunca no meio."
+        ],
+        [
+          13.256,
+          17.206,
+          "O tank principal vira ele para longe da raid; o off-tank fica ao lado."
+        ],
+        [
+          17.218,
+          21.906,
+          "Melee atrás dele; ranged e healers cerca de 20 jardas atrás."
+        ],
+        [
+          21.919,
+          28.093,
+          "Ele se move muito: sentido horário, pelo menos 4 pontos pela sala."
+        ],
+        [
+          28.956,
+          32.756,
+          "sempre em sentido horário, em pelo menos 4 pontos da sala."
+        ]
+      ]
+    },
+    {
+      "id": "strike",
+      "t0": 33.988,
+      "ph": [
+        [
+          34.088,
+          37.876,
+          "Golpe Pútrido é uma pancada forte no tank principal, cerca de 3 mil e 300."
+        ],
+        [
+          37.888,
+          44.363,
+          "Acontece a cada 13 segundos. Mantenha o tank cheio."
+        ]
+      ],
+      "se": [
+        [
+          34.088,
+          37.876,
+          "Golpe Pútrido é uma pancada forte no tank principal, cerca de 3 mil e 300."
+        ],
+        [
+          37.888,
+          44.363,
+          "Acontece a cada 13 segundos. Mantenha o tank cheio."
+        ]
+      ]
+    },
+    {
+      "id": "mycosis",
+      "t0": 45.594,
+      "ph": [
+        [
+          45.694,
+          49.882,
+          "Micose é uma doença: cerca de 180 por segundo até ser limpa."
+        ],
+        [
+          50.744,
+          58.731,
+          "Limpar deixa uma mancha de pequenos cogumelos laranja, difícil de ver, que fica a luta inteira. Pisar na mancha faz você pegar também."
+        ],
+        [
+          58.744,
+          64.244,
+          "Os portadores saem por trás dele, evitando manchas antigas, e então pedem para dissipar."
+        ],
+        [
+          64.257,
+          74.281,
+          "Cada dispel deixa Marcado por Esporos: +20% de dano de Natureza recebido por stack. Nunca use Totem de Limpeza de Doenças ou Abolish Disease."
+        ],
+        [
+          74.294,
+          75.319,
+          "avoiding old patches,"
+        ],
+        [
+          75.332,
+          77.982,
+          "e os healers os dissipam lá:"
+        ],
+        [
+          77.994,
+          79.369,
+          "Cure Disease or Cleanse."
+        ],
+        [
+          79.382,
+          81.619,
+          "20% mais dano da Natureza sofrido,"
+        ],
+        [
+          81.632,
+          82.344,
+          "per stack."
+        ]
+      ],
+      "se": [
+        [
+          45.694,
+          51.269,
+          "Micose é uma doença: cerca de 180 por segundo até ser limpa."
+        ],
+        [
+          51.282,
+          60.532,
+          "Limpar deixa uma mancha de pequenos cogumelos laranja, difícil de ver, que fica a luta inteira. Pisar na mancha faz você pegar também."
+        ],
+        [
+          60.544,
+          65.656,
+          "Os portadores saem por trás dele, evitando manchas antigas, e então pedem para dissipar."
+        ],
+        [
+          66.519,
+          76.444,
+          "Cada dispel deixa Marcado por Esporos: +20% de dano de Natureza recebido por stack. Nunca use Totem de Limpeza de Doenças ou Abolish Disease."
+        ],
+        [
+          77.306,
+          82.344,
+          "evitando as poças antigas, e os healers dissipam ali: Cure Disease ou Cleanse."
+        ]
+      ]
+    },
+    {
+      "id": "breath",
+      "t0": 83.576,
+      "ph": [
+        [
+          83.676,
+          90.626,
+          "Sopro Podre é a mecânica de troca de tank: um cone frontal no tank que aplica 25% menos cura recebida por stack."
+        ],
+        [
+          90.638,
+          96.163,
+          "Troque a provocação após cada sopro. Ninguém mais fica na frente."
+        ],
+        [
+          96.176,
+          96.638,
+          "Rotting Breath,"
+        ],
+        [
+          97.501,
+          99.813,
+          "Troca de provocação a cada respiração."
+        ],
+        [
+          100.676,
+          102.338,
+          "Ninguém mais fica na frente."
+        ]
+      ],
+      "se": [
+        [
+          83.676,
+          91.138,
+          "Sopro Podre é a mecânica de troca de tank: um cone frontal no tank que aplica 25% menos cura recebida por stack."
+        ],
+        [
+          92.001,
+          96.638,
+          "Troque a provocação após cada sopro. Ninguém mais fica na frente."
+        ],
+        [
+          97.501,
+          99.813,
+          "Troca de provocação a cada respiração."
+        ],
+        [
+          100.676,
+          102.338,
+          "Ninguém mais fica na frente."
+        ]
+      ]
+    },
+    {
+      "id": "putre",
+      "t0": 103.558,
+      "ph": [
+        [
+          103.658,
+          106.608,
+          "Quando as mãos dele sobem, ele canaliza Putrefação por 8 segundos."
+        ],
+        [
+          106.62,
+          112.87,
+          "Cogumelos crescem sob todos; cada um estoura 5 segundos depois por cerca de 2 mil perto dele."
+        ],
+        [
+          112.883,
+          120.458,
+          "A raid anda no sentido horário pela borda, sem parar até limpar. Depois ele corre de volta para o tank, em chão limpo."
+        ],
+        [
+          120.47,
+          122.483,
+          "Espalhem-se um pouco para deixar área limpa para os próximos portadores."
+        ],
+        [
+          122.495,
+          122.87,
+          "Fique parado."
+        ],
+        [
+          123.733,
+          124.945,
+          "Quando ele terminar de canalizar,"
+        ],
+        [
+          124.958,
+          125.47,
+          "em chão limpo,"
+        ],
+        [
+          125.483,
+          127.395,
+          "e todos se afastam um pouco,"
+        ]
+      ],
+      "se": [
+        [
+          103.658,
+          107.72,
+          "Quando as mãos dele sobem, ele canaliza Putrefação por 8 segundos."
+        ],
+        [
+          108.583,
+          115.758,
+          "Cogumelos crescem sob todos; cada um estoura 5 segundos depois por cerca de 2 mil perto dele."
+        ],
+        [
+          115.77,
+          124.32,
+          "A raid anda no sentido horário pela borda, sem parar até limpar. Depois ele corre de volta para o tank, em chão limpo."
+        ],
+        [
+          124.333,
+          127.395,
+          "Espalhem-se um pouco para deixar área limpa para os próximos portadores."
+        ]
+      ]
+    },
+    {
+      "id": "loop",
+      "t0": 128.628,
+      "ph": [
+        [
+          128.728,
+          131.628,
+          "Putrefação acontece de novo por volta de 1 minuto e 20 segundos."
+        ],
+        [
+          131.64,
+          138.765,
+          "Cada vez siga no sentido horário, com o boss pela borda. As manchas ficam atrás de você e o chão limpo à frente."
+        ],
+        [
+          138.778,
+          139.178,
+          "A cada vez,"
+        ],
+        [
+          139.19,
+          139.89,
+          "Os emplastros ficam para trás,"
+        ],
+        [
+          139.903,
+          140.703,
+          "com chão limpo pela frente."
+        ]
+      ],
+      "se": [
+        [
+          128.728,
+          133.815,
+          "Putrefação acontece de novo por volta de 1 minuto e 20 segundos."
+        ],
+        [
+          133.828,
+          140.703,
+          "Cada vez siga no sentido horário, com o boss pela borda. As manchas ficam atrás de você e o chão limpo à frente."
+        ]
+      ]
+    },
+    {
+      "id": "recap",
+      "t0": 141.914,
+      "ph": [
+        [
+          142.014,
+          143.726,
+          "Tankeie na borda, virado para longe."
+        ],
+        [
+          143.739,
+          148.101,
+          "Micose: saia por trás dele, contorne manchas antigas e dissipe."
+        ],
+        [
+          148.114,
+          149.114,
+          "Troque após cada sopro."
+        ],
+        [
+          149.126,
+          155.839,
+          "Continue andando no sentido horário até o último cogumelo estourar, depois espalhe um pouco. Nunca pise em uma mancha."
+        ],
+        [
+          155.851,
+          157.376,
+          "contornando as poças antigas,"
+        ],
+        [
+          157.389,
+          157.876,
+          "then dispel."
+        ],
+        [
+          158.739,
+          159.614,
+          "Troque após cada respiração."
+        ],
+        [
+          159.626,
+          161.514,
+          "em seguida, espalhe um pouco."
+        ],
+        [
+          161.526,
+          162.676,
+          "Nunca pise em um adesivo."
+        ]
+      ],
+      "se": [
+        [
+          142.014,
+          144.389,
+          "Tankeie na borda, virado para longe."
+        ],
+        [
+          145.251,
+          149.676,
+          "Micose: saia por trás dele, contorne manchas antigas e dissipe."
+        ],
+        [
+          150.539,
+          152.014,
+          "Troque após cada sopro."
+        ],
+        [
+          152.876,
+          160.239,
+          "Continue andando no sentido horário até o último cogumelo estourar, depois espalhe um pouco. Nunca pise em uma mancha."
+        ],
+        [
+          161.101,
+          162.676,
+          "Nunca pise em um adesivo."
+        ]
+      ]
+    }
+  ]
+}

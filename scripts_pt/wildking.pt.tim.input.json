@@ -6,12 +6,12 @@
       "ph": [
         [
           0.1,
-          4.938,
+          6.262,
           "O Rei Selvagem muda de forma de besta a cada ~40 segundos, por 30 segundos, em ordem aleatória."
         ],
         [
-          5.188,
-          11.812,
+          7.125,
+          14.887,
           "Aos 85% começa Queda do Sonho, aos 65% Espíritos Selvagens e aos 44% Forma Selvagem."
         ]
       ],
@@ -23,1260 +23,422 @@
         ],
         [
           7.125,
-          14.275,
+          14.887,
           "Aos 85% começa Queda do Sonho, aos 65% Espíritos Selvagens e aos 44% Forma Selvagem."
         ]
       ]
     },
     {
       "id": "pos",
-      "t0": 29.63,
+      "t0": 16.118,
       "ph": [
         [
-          29.73,
-          30.768,
+          16.218,
+          17.256,
           "Puxe ele do spawn para o meio."
         ],
         [
-          30.78,
-          36.443,
+          17.268,
+          22.931,
           "Um tank segura, virado para longe da raid. O outro tank e melee nas costas. Healers ~12 jardas atrás, ranged ~18 jardas."
         ],
         [
-          36.455,
-          37.242,
+          22.943,
+          23.731,
           "One tank holds him there,"
         ],
         [
-          37.255,
-          40.755,
+          23.743,
+          27.243,
           "Os healers ficam a cerca de 12 metros atrás dele,"
         ],
         [
-          40.993,
-          42.568,
+          27.481,
+          29.056,
           "ficava em torno de 18."
         ]
       ],
       "se": [
         [
-          29.73,
-          31.343,
+          16.218,
+          17.831,
           "Puxe ele do spawn para o meio."
         ],
         [
-          32.205,
-          42.568,
+          18.693,
+          29.056,
           "Um tank segura, virado para longe da raid. O outro tank e melee nas costas. Healers ~12 jardas atrás, ranged ~18 jardas."
-        ]
-      ],
-      "w": [
-        [
-          29.73,
-          30.08,
-          "Puxe"
-        ],
-        [
-          29.894,
-          29.894,
-          "ele"
-        ],
-        [
-          30.093,
-          30.268,
-          "do"
-        ],
-        [
-          30.422,
-          30.422,
-          "spawn"
-        ],
-        [
-          30.28,
-          30.418,
-          "para"
-        ],
-        [
-          30.43,
-          30.768,
-          "o"
-        ],
-        [
-          31.214,
-          31.214,
-          "meio."
-        ],
-        [
-          30.78,
-          30.955,
-          "Um"
-        ],
-        [
-          31.742,
-          31.742,
-          "tank"
-        ],
-        [
-          30.968,
-          31.005,
-          "segura,"
-        ],
-        [
-          31.018,
-          31.343,
-          "virado"
-        ],
-        [
-          32.534,
-          32.534,
-          "para"
-        ],
-        [
-          32.205,
-          32.418,
-          "longe"
-        ],
-        [
-          33.062,
-          33.062,
-          "da"
-        ],
-        [
-          32.43,
-          32.73,
-          "raid."
-        ],
-        [
-          33.59,
-          33.59,
-          "O"
-        ],
-        [
-          32.742,
-          33.23,
-          "outro"
-        ],
-        [
-          33.518,
-          33.955,
-          "tank"
-        ],
-        [
-          34.383,
-          34.383,
-          "e"
-        ],
-        [
-          33.968,
-          34.143,
-          "melee"
-        ],
-        [
-          34.911,
-          34.911,
-          "nas"
-        ],
-        [
-          34.155,
-          34.568,
-          "costas."
-        ],
-        [
-          34.58,
-          34.693,
-          "Healers"
-        ],
-        [
-          35.703,
-          35.703,
-          "~12"
-        ],
-        [
-          34.705,
-          35.08,
-          "jardas"
-        ],
-        [
-          36.231,
-          36.231,
-          "atrás,"
-        ],
-        [
-          35.943,
-          36.068,
-          "ranged"
-        ],
-        [
-          36.08,
-          36.443,
-          "~18"
-        ],
-        [
-          37.023,
-          37.023,
-          "jardas."
-        ],
-        [
-          36.455,
-          36.818,
-          "One"
-        ],
-        [
-          37.551,
-          37.551,
-          "tank"
-        ],
-        [
-          36.83,
-          36.855,
-          "holds"
-        ],
-        [
-          36.867,
-          37.242,
-          "him"
-        ],
-        [
-          38.343,
-          38.343,
-          "there,"
-        ],
-        [
-          37.255,
-          37.455,
-          "Os"
-        ],
-        [
-          38.871,
-          38.871,
-          "healers"
-        ],
-        [
-          37.468,
-          38.068,
-          "ficam"
-        ],
-        [
-          39.399,
-          39.399,
-          "a"
-        ],
-        [
-          38.93,
-          39.455,
-          "cerca"
-        ],
-        [
-          39.468,
-          39.805,
-          "de"
-        ],
-        [
-          40.191,
-          40.191,
-          "12"
-        ],
-        [
-          39.818,
-          40.205,
-          "metros"
-        ],
-        [
-          40.719,
-          40.719,
-          "atrás"
-        ],
-        [
-          40.218,
-          40.755,
-          "dele,"
-        ],
-        [
-          40.993,
-          41.443,
-          "ficava"
-        ],
-        [
-          41.511,
-          41.511,
-          "em"
-        ],
-        [
-          41.455,
-          41.955,
-          "torno"
-        ],
-        [
-          42.039,
-          42.039,
-          "de"
-        ],
-        [
-          41.968,
-          42.568,
-          "18."
         ]
       ]
     },
     {
       "id": "wrath",
-      "t0": 43.78,
+      "t0": 30.268,
       "ph": [
         [
-          43.88,
-          47.168,
+          30.368,
+          33.656,
           "Ira Cósmica: casts de 2 segundos, em sequência, entre as formas."
         ],
         [
-          47.38,
-          53.38,
-          "Cerca de 6.400 de Natureza cada. Um Totem de Grounding no grupo do tank come um."
+          33.868,
+          39.493,
+          "Cerca de 6 mil e 400 de Natureza cada. Um Totem de Grounding no grupo do tank come um."
         ],
         [
-          53.392,
-          54.43,
+          39.505,
+          40.918,
           "ele conjura Cosmic Wrath em sequência no tank dele,"
         ],
         [
-          54.443,
-          55.305,
-          "cerca de 6.400 Nature cada."
+          40.931,
+          41.793,
+          "cerca de 6 mil e 400 Nature cada."
         ]
       ],
       "se": [
         [
-          43.88,
-          48.318,
+          30.368,
+          34.806,
           "Ira Cósmica: casts de 2 segundos, em sequência, entre as formas."
         ],
         [
-          49.18,
-          55.305,
-          "Cerca de 6.400 de Natureza cada. Um Totem de Grounding no grupo do tank come um."
-        ]
-      ],
-      "w": [
-        [
-          43.88,
-          44.13,
-          "Ira"
-        ],
-        [
-          44.076,
-          44.076,
-          "Cósmica:"
-        ],
-        [
-          44.142,
-          44.73,
-          "casts"
-        ],
-        [
-          44.905,
-          45.23,
-          "de"
-        ],
-        [
-          44.962,
-          44.962,
-          "2"
-        ],
-        [
-          45.242,
-          45.343,
-          "segundos,"
-        ],
-        [
-          45.553,
-          45.553,
-          "em"
-        ],
-        [
-          45.355,
-          46.205,
-          "sequência,"
-        ],
-        [
-          46.443,
-          46.53,
-          "entre"
-        ],
-        [
-          46.44,
-          46.44,
-          "as"
-        ],
-        [
-          46.543,
-          47.168,
-          "formas."
-        ],
-        [
-          47.38,
-          47.642,
-          "Cerca"
-        ],
-        [
-          47.326,
-          47.326,
-          "de"
-        ],
-        [
-          47.655,
-          47.78,
-          "6.400"
-        ],
-        [
-          47.793,
-          48.318,
-          "de"
-        ],
-        [
-          48.213,
-          48.213,
-          "Natureza"
-        ],
-        [
-          49.18,
-          49.668,
-          "cada."
-        ],
-        [
-          49.68,
-          49.78,
-          "Um"
-        ],
-        [
-          49.099,
-          49.099,
-          "Totem"
-        ],
-        [
-          49.793,
-          51.043,
-          "de"
-        ],
-        [
-          49.69,
-          49.69,
-          "Grounding"
-        ],
-        [
-          51.055,
-          51.568,
-          "no"
-        ],
-        [
-          51.58,
-          51.943,
-          "grupo"
-        ],
-        [
-          50.577,
-          50.577,
-          "do"
-        ],
-        [
-          52.805,
-          53.005,
-          "tank"
-        ],
-        [
-          53.017,
-          53.38,
-          "come"
-        ],
-        [
-          51.463,
-          51.463,
-          "um."
-        ],
-        [
-          53.392,
-          53.492,
-          "he"
-        ],
-        [
-          53.505,
-          53.855,
-          "chain-casts"
-        ],
-        [
-          52.35,
-          52.35,
-          "Cosmic"
-        ],
-        [
-          53.867,
-          53.968,
-          "Wrath"
-        ],
-        [
-          53.98,
-          54.293,
-          "at"
-        ],
-        [
-          53.236,
-          53.236,
-          "his"
-        ],
-        [
-          54.305,
-          54.43,
-          "tank,"
-        ],
-        [
-          53.827,
-          53.827,
-          "cerca"
-        ],
-        [
-          54.443,
-          54.805,
-          "de"
-        ],
-        [
-          54.818,
-          55.105,
-          "6.400"
-        ],
-        [
-          54.714,
-          54.714,
-          "Nature"
-        ],
-        [
-          55.117,
-          55.305,
-          "cada."
+          35.668,
+          41.793,
+          "Cerca de 6 mil e 400 de Natureza cada. Um Totem de Grounding no grupo do tank come um."
         ]
       ]
     },
     {
       "id": "spider",
-      "t0": 56.538,
+      "t0": 43.026,
       "ph": [
         [
-          35.657,
-          39.594,
+          43.126,
+          45.926,
           "Forma de Aranha: todos a ~10 jardas dele."
         ],
         [
-          39.994,
-          45.569,
-          "Malignancy duas vezes: veneno em at 5; limpe na hora. Silken Tomb ~18 segundos depois: 5 casulos com ~11.000 de vida cada."
+          46.788,
+          57.513,
+          "Malignancy duas vezes: veneno em at 5; limpe na hora. Silken Tomb ~18 segundos depois: 5 casulos com ~11 mil de vida cada."
         ],
         [
-          45.982,
-          52.119,
+          57.526,
+          65.863,
           "Dinamite e cargas de sapador quebram mais rpido. Guarde sapador para uma forma de aranha aps 65%."
         ]
       ],
       "se": [
         [
-          35.657,
-          39.594,
+          43.126,
+          45.926,
           "Forma de Aranha: todos a ~10 jardas dele."
         ],
         [
-          39.994,
-          45.569,
-          "Malignancy duas vezes: veneno em at 5; limpe na hora. Silken Tomb ~18 segundos depois: 5 casulos com ~11.000 de vida cada."
+          46.788,
+          57.513,
+          "Malignancy duas vezes: veneno em at 5; limpe na hora. Silken Tomb ~18 segundos depois: 5 casulos com ~11 mil de vida cada."
         ],
         [
-          45.982,
-          52.119,
+          57.526,
+          65.863,
           "Dinamite e cargas de sapador quebram mais rpido. Guarde sapador para uma forma de aranha aps 65%."
         ]
       ]
     },
     {
       "id": "lizard",
-      "t0": 86.336,
+      "t0": 67.088,
       "ph": [
         [
-          80.281,
-          85.356,
+          67.188,
+          72.788,
           "Forma de Lagarto Trovo: ranged e healers ~22 jardas atrs, 5 jardas separados."
         ],
         [
-          85.906,
-          91.718,
+          73.65,
+          81.95,
           "Chain Lightning no tank dele 3 vezes. Salta para quem estiver a 10 jardas, mais forte a cada salto."
         ],
         [
-          92.456,
-          97.593,
+          81.963,
+          87.675,
           "Melee e o outro tank ficam 10+ jardas do tank dele. Um Totem de Grounding absorve um."
         ]
       ],
       "se": [
         [
-          80.281,
-          85.356,
+          67.188,
+          72.788,
           "Forma de Lagarto Trovo: ranged e healers ~22 jardas atrs, 5 jardas separados."
         ],
         [
-          85.906,
-          91.718,
+          73.65,
+          81.95,
           "Chain Lightning no tank dele 3 vezes. Salta para quem estiver a 10 jardas, mais forte a cada salto."
         ],
         [
-          92.456,
-          97.593,
+          81.963,
+          87.675,
           "Melee e o outro tank ficam 10+ jardas do tank dele. Um Totem de Grounding absorve um."
         ]
       ]
     },
     {
       "id": "slam",
-      "t0": 111.334,
+      "t0": 88.894,
       "ph": [
         [
-          104.962,
-          108.262,
+          88.994,
+          92.169,
           "Slam Selvagem: ele salta em um jogador aleatrio."
         ],
         [
-          108.662,
-          116.574,
-          "Cast de 3 segundos: ~3.350 e stun de 4 segundos em 15 jardas. Quem estiver perto corre para fora; melee no persegue. Os tanks pegam ele de volta."
+          93.031,
+          105.344,
+          "Cast de 3 segundos: ~3 mil e 350 e stun de 4 segundos em 15 jardas. Quem estiver perto corre para fora; melee no persegue. Os tanks pegam ele de volta."
         ]
       ],
       "se": [
         [
-          104.962,
-          108.262,
+          88.994,
+          92.169,
           "Slam Selvagem: ele salta em um jogador aleatrio."
         ],
         [
-          108.662,
-          116.574,
-          "Cast de 3 segundos: ~3.350 e stun de 4 segundos em 15 jardas. Quem estiver perto corre para fora; melee no persegue. Os tanks pegam ele de volta."
+          93.031,
+          105.344,
+          "Cast de 3 segundos: ~3 mil e 350 e stun de 4 segundos em 15 jardas. Quem estiver perto corre para fora; melee no persegue. Os tanks pegam ele de volta."
         ]
       ]
     },
     {
       "id": "raven",
-      "t0": 131.724,
+      "t0": 106.572,
       "ph": [
         [
-          124.62,
-          130.932,
+          106.672,
+          115.909,
           "Forma de Corvo do Medo: Brutal Laceration aplica sangramento de 30 segundos e reduz metade da cura recebida. Troque tanks aps cada um."
         ],
         [
-          131.52,
-          139.02,
+          116.772,
+          126.959,
           "Screech ~16 segundos depois teme at 5. Dissipe (Magia) ou Totem de Tremor. Se um esprito te perseguir, fique longe dele."
         ]
       ],
       "se": [
         [
-          124.62,
-          130.932,
+          106.672,
+          115.909,
           "Forma de Corvo do Medo: Brutal Laceration aplica sangramento de 30 segundos e reduz metade da cura recebida. Troque tanks aps cada um."
         ],
         [
-          131.52,
-          139.02,
+          116.772,
+          126.959,
           "Screech ~16 segundos depois teme at 5. Dissipe (Magia) ou Totem de Tremor. Se um esprito te perseguir, fique longe dele."
         ]
       ]
     },
     {
       "id": "dream",
-      "t0": 157.466,
+      "t0": 128.186,
       "ph": [
         [
-          157.466,
-          157.466,
+          128.186,
+          128.186,
           "Dreamfall."
         ],
         [
-          157.566,
-          159.616,
+          128.286,
+          130.336,
           "a cada 2 segundos"
         ],
         [
-          159.628,
-          160.753,
+          130.348,
+          131.473,
           "Nature resistance helps."
         ]
       ],
       "se": [
         [
-          157.566,
-          158.316,
+          128.286,
+          129.036,
           "Dreamfall."
         ],
         [
-          159.178,
-          160.753,
+          129.898,
+          131.473,
           "Nature resistance helps."
-        ]
-      ],
-      "w": [
-        [
-          157.466,
-          157.466,
-          "Dreamfall."
-        ],
-        [
-          157.566,
-          158.316,
-          "a"
-        ],
-        [
-          159.178,
-          159.616,
-          "cada"
-        ],
-        [
-          158.699,
-          158.699,
-          "2"
-        ],
-        [
-          159.11,
-          159.11,
-          "segundos"
-        ],
-        [
-          159.628,
-          160.328,
-          "Nature"
-        ],
-        [
-          160.341,
-          160.753,
-          "resistance"
-        ],
-        [
-          160.343,
-          160.343,
-          "helps."
         ]
       ]
     },
     {
       "id": "spirits",
-      "t0": 161.968,
+      "t0": 132.688,
       "ph": [
         [
-          162.068,
-          164.63,
-          "Um espírito a cada 8 segundos perto da borda; fixa em um jogador aleatório. ~14.000 de vida: ranged mata na hora."
+          132.788,
+          135.35,
+          "Um espírito a cada 8 segundos perto da borda; fixa em um jogador aleatório. ~14 mil de vida: ranged mata na hora."
         ],
         [
-          164.868,
-          165.343,
+          135.588,
+          136.163,
           "Cada um fixa em um jogador aleatrio,"
         ],
         [
-          165.355,
-          166.555,
+          136.175,
+          137.275,
           "e caminha lentamente em direção a elas."
         ],
         [
-          167.418,
-          168.03,
-          "Ele tem cerca de 14.000 de vida."
+          138.138,
+          140.125,
+          "Ele tem cerca de 14 mil de vida."
         ],
         [
-          168.043,
-          168.405,
+          132.688,
+          132.688,
           "Ranged,"
         ],
         [
-          168.418,
-          169.405,
+          140.138,
+          140.575,
           "Se for o seu,"
         ],
         [
-          169.418,
-          169.53,
+          140.8,
+          141.25,
           "Continue andando. "
         ],
         [
-          169.543,
-          169.855,
+          141.263,
+          141.575,
           "Se ele te alcanar,"
         ],
         [
-          170.081,
-          170.53,
+          141.588,
+          141.725,
           "it detonates:"
         ],
         [
-          170.543,
-          172.63,
-          "cerca de 3.400 de Natureza para todos que estiverem a até 10 metros."
+          141.738,
+          143.763,
+          "cerca de 3 mil e 400 de Natureza para todos que estiverem a até 10 metros."
         ],
         [
-          161.968,
-          161.968,
+          132.688,
+          132.688,
           "Melee,"
         ],
         [
-          172.643,
-          173.13,
+          143.775,
+          144.713,
           "longe da sua."
         ],
         [
-          173.143,
-          175.505,
+          144.725,
+          145.1,
           "That way,"
         ]
       ],
       "se": [
         [
-          162.068,
-          171.005,
-          "Um espírito a cada 8 segundos perto da borda; fixa em um jogador aleatório. ~14.000 de vida: ranged mata na hora."
+          132.788,
+          141.725,
+          "Um espírito a cada 8 segundos perto da borda; fixa em um jogador aleatório. ~14 mil de vida: ranged mata na hora."
         ],
         [
-          171.018,
-          175.505,
-          "Ele tem cerca de 14.000 de vida."
-        ]
-      ],
-      "w": [
-        [
-          161.968,
-          161.968,
-          "Um"
-        ],
-        [
-          162.068,
-          162.193,
-          "espírito"
-        ],
-        [
-          162.355,
-          162.355,
-          "a"
-        ],
-        [
-          162.548,
-          162.548,
-          "cada"
-        ],
-        [
-          162.206,
-          162.668,
-          "8"
-        ],
-        [
-          162.935,
-          162.935,
-          "segundos"
-        ],
-        [
-          162.68,
-          162.73,
-          "perto"
-        ],
-        [
-          163.322,
-          163.322,
-          "da"
-        ],
-        [
-          163.515,
-          163.515,
-          "borda;"
-        ],
-        [
-          162.743,
-          163.03,
-          "fixa"
-        ],
-        [
-          163.902,
-          163.902,
-          "em"
-        ],
-        [
-          164.095,
-          164.095,
-          "um"
-        ],
-        [
-          163.043,
-          163.793,
-          "jogador"
-        ],
-        [
-          164.482,
-          164.482,
-          "aleatório."
-        ],
-        [
-          163.805,
-          164.105,
-          "~14.000"
-        ],
-        [
-          164.869,
-          164.869,
-          "de"
-        ],
-        [
-          165.062,
-          165.062,
-          "vida:"
-        ],
-        [
-          164.118,
-          164.218,
-          "ranged"
-        ],
-        [
-          165.449,
-          165.449,
-          "mata"
-        ],
-        [
-          165.642,
-          165.642,
-          "na"
-        ],
-        [
-          164.23,
-          164.63,
-          "hora."
-        ],
-        [
-          166.029,
-          166.029,
-          "Each"
-        ],
-        [
-          164.868,
-          165.255,
-          "one"
-        ],
-        [
-          166.416,
-          166.416,
-          "fixates"
-        ],
-        [
-          166.609,
-          166.609,
-          "a"
-        ],
-        [
-          165.268,
-          165.343,
-          "random"
-        ],
-        [
-          166.996,
-          166.996,
-          "player,"
-        ],
-        [
-          167.19,
-          167.19,
-          "e"
-        ],
-        [
-          165.355,
-          165.443,
-          "caminha"
-        ],
-        [
-          167.576,
-          167.576,
-          "lentamente"
-        ],
-        [
-          165.456,
-          165.93,
-          "em"
-        ],
-        [
-          167.963,
-          167.963,
-          "direção"
-        ],
-        [
-          168.157,
-          168.157,
-          "a"
-        ],
-        [
-          165.943,
-          166.555,
-          "elas."
-        ],
-        [
-          168.543,
-          168.543,
-          "It"
-        ],
-        [
-          168.737,
-          168.737,
-          "has"
-        ],
-        [
-          167.418,
-          168.03,
-          "about"
-        ],
-        [
-          169.124,
-          169.124,
-          "14,000"
-        ],
-        [
-          169.317,
-          169.317,
-          "health."
-        ],
-        [
-          168.043,
-          168.405,
-          "Ranged,"
-        ],
-        [
-          169.704,
-          169.704,
-          "If"
-        ],
-        [
-          168.418,
-          169.405,
-          "it's"
-        ],
-        [
-          170.09,
-          170.09,
-          "yours,"
-        ],
-        [
-          170.284,
-          170.284,
-          "Continue"
-        ],
-        [
-          169.418,
-          169.53,
-          "andando."
-        ],
-        [
-          170.671,
-          170.671,
-          "If"
-        ],
-        [
-          170.864,
-          170.864,
-          "it"
-        ],
-        [
-          169.543,
-          169.855,
-          "reaches"
-        ],
-        [
-          171.251,
-          171.251,
-          "you,"
-        ],
-        [
-          170.081,
-          170.53,
-          "it"
-        ],
-        [
-          171.638,
-          171.638,
-          "detonates:"
-        ],
-        [
-          171.831,
-          171.831,
-          "cerca"
-        ],
-        [
-          170.543,
-          170.855,
-          "de"
-        ],
-        [
-          172.218,
-          172.218,
-          "3.400"
-        ],
-        [
-          172.411,
-          172.411,
-          "de"
-        ],
-        [
-          170.868,
-          171.005,
-          "Natureza"
-        ],
-        [
-          172.798,
-          172.798,
-          "para"
-        ],
-        [
-          171.018,
-          171.305,
-          "todos"
-        ],
-        [
-          173.185,
-          173.185,
-          "que"
-        ],
-        [
-          173.378,
-          173.378,
-          "estiverem"
-        ],
-        [
-          172.168,
-          172.456,
-          "a"
-        ],
-        [
-          173.765,
-          173.765,
-          "até"
-        ],
-        [
-          173.958,
-          173.958,
-          "10"
-        ],
-        [
-          172.468,
-          172.63,
-          "metros."
-        ],
-        [
-          174.345,
-          174.345,
-          "Melee,"
-        ],
-        [
-          172.643,
-          173.13,
-          "longe"
-        ],
-        [
-          174.732,
-          174.732,
-          "da"
-        ],
-        [
-          174.925,
-          174.925,
-          "sua."
-        ],
-        [
-          173.143,
-          175.505,
-          "That"
-        ],
-        [
-          175.312,
-          175.312,
-          "way,"
+          141.738,
+          145.1,
+          "Ele tem cerca de 14 mil de vida."
         ]
       ]
     },
     {
       "id": "wild",
-      "t0": 176.718,
+      "t0": 146.334,
       "ph": [
         [
-          164.833,
-          168.533,
+          146.434,
+          151.671,
           "Forma Selvagem: cast de 15 segundos, depois at ele morrer."
         ],
         [
-          169.046,
-          174.858,
+          151.684,
+          158.596,
           "Chain Lightning a cada 13 segundos; Malignancy e Brutal Laceration cerca de a cada 20 segundos."
         ],
         [
-          175.346,
-          182.42,
-          "Poas de Assimilation a cada 10 segundos: ~1.700 por golpe e cura ele. Espritos e Dreamfall continuam."
+          158.609,
+          165.896,
+          "Poas de Assimilation a cada 10 segundos: ~1 mil e 700 por golpe e cura ele. Espritos e Dreamfall continuam."
         ],
         [
-          182.833,
-          184.233,
+          166.759,
+          168.146,
           "Saia de cima na hora."
         ]
       ],
       "se": [
         [
-          164.833,
-          168.533,
+          146.434,
+          151.671,
           "Forma Selvagem: cast de 15 segundos, depois at ele morrer."
         ],
         [
-          169.046,
-          174.858,
+          151.684,
+          158.596,
           "Chain Lightning a cada 13 segundos; Malignancy e Brutal Laceration cerca de a cada 20 segundos."
         ],
         [
-          175.346,
-          182.42,
-          "Poas de Assimilation a cada 10 segundos: ~1.700 por golpe e cura ele. Espritos e Dreamfall continuam."
+          158.609,
+          165.896,
+          "Poas de Assimilation a cada 10 segundos: ~1 mil e 700 por golpe e cura ele. Espritos e Dreamfall continuam."
         ],
         [
-          182.833,
-          184.233,
+          166.759,
+          168.146,
           "Saia de cima na hora."
         ]
       ]
     },
     {
       "id": "recap",
-      "t0": 206.996,
+      "t0": 169.364,
       "ph": [
         [
-          207.096,
-          209.408,
+          169.464,
+          171.739,
           "Um tank na frente, todos atrs."
         ],
         [
-          210.271,
-          215.846,
+          172.601,
+          181.039,
           "Aranha: empilhe, limpe, quebre os casulos. Lagarto: espalhe, 10 jardas do tank, corra do golpe."
         ],
         [
-          216.708,
-          222.571,
+          181.901,
+          188.164,
           "Corvo: troque tanks, remova o medo. Mate todo esprito; fique fora das poas."
         ]
       ],
       "se": [
         [
-          207.096,
-          209.408,
+          169.464,
+          171.739,
           "Um tank na frente, todos atrs."
         ],
         [
-          210.271,
-          215.846,
+          172.601,
+          181.039,
           "Aranha: empilhe, limpe, quebre os casulos. Lagarto: espalhe, 10 jardas do tank, corra do golpe."
         ],
         [
-          216.708,
-          222.571,
+          181.901,
+          188.164,
           "Corvo: troque tanks, remova o medo. Mate todo esprito; fique fora das poas."
         ]
       ]

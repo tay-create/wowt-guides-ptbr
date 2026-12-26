@@ -6,9 +6,9 @@
     "order": "Nono boss oculto",
     "face": "img/umbrinoth/umbrinoth-face.png",
     "subtitle": "Profundezas do Barrow",
-    "gate_line": "Vire ele para a parede, soque todo Slash, leve as marcas para fora, arraste-o até cada portal, burn aos 20%",
+    "gate_line": "Vire ele para a parede, soque todo Slash, leve as marcas para fora, arraste-o até cada portal, foco aos 20%",
     "end_title": "Esse ? o Umbrinoth",
-    "end_line": "Tanqueado virado para a parede sob cada portal, a raid 5 yd separada ao lado dele, todo Slash virado para a raid e dividido, Doom decursado na hora, Chaos levado para o próximo ponto na parede, a trilha de fogo do tank feita dentro do alcance melee, imps segurados pelo tank, Felguard kitado e morto, links dos Felhunters atordoados e deixados no tank, e aos 20% atordoe os links, kite o Felguard, atordoe no Cave In e faça burn.",
+    "end_line": "Tanqueado virado para a parede sob cada portal, a raid 5 yd separada ao lado dele, todo Slash virado para a raid e dividido, Doom decursado na hora, Chaos levado para o próximo ponto na parede, a trilha de fogo do tank feita dentro do alcance melee, imps segurados pelo tank, Felguard kitado e morto, links dos Felhunters atordoados e deixados no tank, e aos 20% atordoe os links, kite o Felguard, atordoe no Cave In e foque.",
     "foot": "",
     "biome": [
       "Subterrâneo"
@@ -19,7 +19,7 @@
     {
       "t": "Umbrinoth",
       "sub": "Portais em 80, 60, 40 e 20%",
-      "short": "Portais e burn aos 20%",
+      "short": "Portais e foco aos 20%",
       "li": [
         "Berserk por volta de <span class=\"t\">8:30</span>",
         "Um portal de demônios aos <span class=\"t\">80%</span>, <span class=\"t\">60%</span> e <span class=\"t\">40%</span>, cada um em uma parede",
@@ -104,7 +104,7 @@
         "<span class=\"t\">12</span> diabretes saem do centro da <b>parede norte</b>, duas ondas de seis. <b>O tank pega todos</b>",
         "Fel Blasts só acertam <b>quem eles estáo atacando</b>: no tank, só dano extra no tank",
         "Um imp quase morto pisca até <span class=\"t\">10 yd</span>, conjura por <span class=\"t\">1,5 s</span> e causa cerca de <span class=\"t\">3.000</span> em 10 yd",
-        "<b>Mate rápido</b> no boss com AoE (Holy Wrath atordoa todos por <span class=\"t\">2 s</span>), <b>ou ignore</b> e faça burn. Nunca deixe pela metade",
+        "<b>Mate rápido</b> no boss com AoE (Holy Wrath atordoa todos por <span class=\"t\">2 s</span>), <b>ou ignore</b> e foque. Nunca deixe pela metade",
         "Se um piscar perto de você, afaste-se. Healers: <span class=\"t\">10+ yd</span> do grupo"
       ]
     },
@@ -133,25 +133,25 @@
     },
     {
       "t": "Os últimos 20%",
-      "sub": "Stun nos links, kite, stun no Cave In, burn",
-      "short": "Stun, kite, burn",
+      "sub": "Stun nos links, kite, stun no Cave In, foco",
+      "short": "Stun, kite, foco",
       "li": [
         "Os três portais; ele ataca <span class=\"t\">15%</span> mais rápido até morrer",
         "Atordoe os novos links; <b>o tank pega</b> os Felhunters e os imps da parede norte",
         "O kiter leva o novo Felguard ao redor da sala: <b>ninguém ataca ele</b>",
         "Por volta de <span class=\"t\">14%</span>, Cave In: <span class=\"t\">4 s</span>, depois todos atordoados por <span class=\"t\">2 s</span>. <b>Atordoe o Felguard durante o cast</b>",
-        "Curem os adds soltos. Nem todo mundo full ? ok: <b>fiquem juntos e façam burn</b>"
+        "Curem os adds soltos. Nem todo mundo full ? ok: <b>fiquem juntos e foquem</b>"
       ]
     },
     {
       "t": "Resumo da luta",
-      "sub": "Parede, absorva todo Slash, portais, burn",
-      "short": "Parede, soque, portais, burn",
+      "sub": "Parede, absorva todo Slash, portais, foco",
+      "short": "Parede, soque, portais, foco",
       "li": [
         "Virado para a parede sob o portal dos imps; todos 5 yd separados atrás e ao lado dele",
         "Vire ele para a raid em cada Slash. Decurse Doom na hora; Chaos para o próximo ponto da parede",
         "Tank faz a trilha de fogo. Imps no tank. 65%: leste, kite e mate o Felguard. 45%: oeste, stun nos links",
-        "20%: stun nos links, tank os adds, kite o Felguard, stun no Cave In, burn"
+        "20%: stun nos links, tank os adds, kite o Felguard, stun no Cave In, foco"
       ]
     }
   ],
@@ -292,7 +292,7 @@
         ]
       ],
       "d": "Umbrinoth summons a Nether Portal at a nearby location that periodically summons Fel Imps to assault enemies.",
-      "g": "Stun the links, kite the Felguard, stun it in Cave In, burn"
+      "g": "Stun the links, kite the Felguard, stun it in Cave In, foco"
     },
     "img/umbrinoth/phasex.jpg": {
       "n": "Phase Explosion",
@@ -887,7 +887,7 @@
         [
           215.37,
           216.96,
-          "Mate rápido no boss com AoE, ou ignore e faça burn. Nunca deixe pela metade."
+          "Mate rápido no boss com AoE, ou ignore e foque. Nunca deixe pela metade."
         ],
         [
           217.17,
@@ -974,7 +974,7 @@
         [
           220.97,
           226.67,
-          "Mate rápido no boss com AoE, ou ignore e faça burn. Nunca deixe pela metade."
+          "Mate rápido no boss com AoE, ou ignore e foque. Nunca deixe pela metade."
         ],
         [
           227.29,
@@ -1204,7 +1204,7 @@
         [
           347.71,
           348.97,
-          "Curem os adds soltos. Nem todo mundo full ? necessário: fiquem juntos e façam burn."
+          "Curem os adds soltos. Nem todo mundo full ? necessário: fiquem juntos e foquem."
         ],
         [
           354.74,
@@ -1269,7 +1269,7 @@
         [
           393.64,
           395.19,
-          "and burn him."
+          "e foque nele."
         ]
       ],
       "se": [
@@ -1296,7 +1296,7 @@
         [
           356.41,
           360.45,
-          "Curem os adds soltos. Nem todo mundo full ? necessário: fiquem juntos e façam burn."
+          "Curem os adds soltos. Nem todo mundo full ? necessário: fiquem juntos e foquem."
         ],
         [
           360.45,
@@ -1316,7 +1316,7 @@
         [
           392.55,
           395.19,
-          "Stay together, and burn him."
+          "Stay together, e foque nele."
         ]
       ],
       "w": []
@@ -1438,7 +1438,7 @@
         [
           442.88,
           443.71,
-          "and burn him."
+          "e foque nele."
         ]
       ],
       "se": [

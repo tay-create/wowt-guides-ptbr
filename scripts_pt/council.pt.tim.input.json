@@ -5,644 +5,644 @@
       "t0": 0.0,
       "ph": [
         [
-          0.0,
-          4.2,
+          0.1,
+          4.013,
           "O Conselho dos Espinhos são quatro druidas que compartilham uma barra de vida:"
         ],
         [
-          4.5,
-          5.0,
+          4.312,
+          4.8,
           "Baelin,"
         ],
         [
-          5.2,
-          5.7,
+          5.037,
+          5.4,
           "Mave,"
         ],
         [
-          6.0,
-          7.8,
+          5.713,
+          7.787,
           "Lady Starsong e Ancião Sendariel."
         ],
         [
-          8.5,
-          10.2,
+          8.65,
+          10.375,
           "Dano em qualquer um deles conta,"
         ],
         [
-          10.4,
-          12.2,
+          10.675,
+          12.812,
           "e cada um precisa do seu próprio tank."
         ]
       ],
       "se": [
         [
-          0.0,
-          7.8,
+          0.1,
+          7.787,
           "O Conselho dos Espinhos são quatro druidas que compartilham uma barra de vida: Baelin, Mave, Lady Starsong e Ancião Sendariel."
         ],
         [
-          8.5,
-          12.2,
+          8.65,
+          12.812,
           "Dano em qualquer um deles conta, e cada um precisa do seu próprio tank."
         ]
       ]
     },
     {
       "id": "pos",
-      "t0": 13.0,
+      "t0": 14.03,
       "ph": [
         [
-          13.0,
-          13.8,
+          14.13,
+          15.018,
           "Posições."
         ],
         [
-          14.0,
-          15.8,
+          15.88,
+          18.168,
           "Dividam a plataforma, norte e sul."
         ],
         [
-          16.2,
-          23.0,
+          19.03,
+          26.305,
           "No sul: Ancião Sendariel, com um tank paladino, dois healers e dois hunters, ou um hunter e um frost mage."
         ],
         [
-          23.4,
-          28.0,
+          27.167,
+          33.005,
           "Os healers e os hunters ficam espalhados, longe do paladino, para que os Furacões não caiam no kite."
         ],
         [
-          28.4,
-          33.5,
+          33.867,
+          39.417,
           "No norte: dois tanks seguram Baelin e Mave lado a lado, e o resto da raid dá cleave nos dois."
         ],
         [
-          34.0,
-          38.0,
+          39.43,
+          45.142,
           "O tank da Lady Starsong é um warlock, lá no nordeste, segurando ela de longe."
         ],
         [
-          38.5,
-          44.0,
+          45.155,
+          52.718,
           "Mantenham os dois grupos a mais de 40 metros de distância, e só o grupo do sul precisa lidar com o Furacão."
         ]
       ],
       "se": [
         [
-          13.0,
-          15.8,
+          14.13,
+          18.168,
           "Posições. Dividam a plataforma, norte e sul."
         ],
         [
-          16.2,
-          23.0,
+          19.03,
+          26.305,
           "No sul: Ancião Sendariel, com um tank paladino, dois healers e dois hunters, ou um hunter e um frost mage."
         ],
         [
-          23.4,
-          28.0,
+          27.167,
+          33.005,
           "Os healers e os hunters ficam espalhados, longe do paladino, para que os Furacões não caiam no kite."
         ],
         [
-          28.4,
-          33.5,
+          33.867,
+          39.417,
           "No norte: dois tanks seguram Baelin e Mave lado a lado, e o resto da raid dá cleave nos dois."
         ],
         [
-          34.0,
-          38.0,
+          39.43,
+          45.142,
           "O tank da Lady Starsong é um warlock, lá no nordeste, segurando ela de longe."
         ],
         [
-          38.5,
-          44.0,
+          45.155,
+          52.718,
           "Mantenham os dois grupos a mais de 40 metros de distância, e só o grupo do sul precisa lidar com o Furacão."
         ]
       ]
     },
     {
       "id": "starsong",
-      "t0": 45.0,
+      "t0": 53.932,
       "ph": [
         [
-          45.0,
-          46.2,
+          54.032,
+          55.032,
           "Lady Starsong."
         ],
         [
-          46.5,
-          49.5,
+          55.895,
+          58.745,
           "Ela não fica no melee: ela para e conjura no tank dela."
         ],
         [
-          50.0,
-          55.8,
+          58.757,
+          65.732,
           "A 20 metros dela, uma aura reduz em 75 por cento a sua resistência Arcana e de Natureza."
         ],
         [
-          56.2,
-          57.2,
+          66.594,
+          68.057,
           "Então fique fora disso."
         ],
         [
-          57.8,
-          62.5,
+          68.919,
+          75.294,
           "O tank dela é um warlock, se você tiver um, segurando ela de longe, a cerca de 25 metros, no nordeste."
         ],
         [
-          63.0,
-          70.0,
+          75.307,
+          83.919,
           "O warlock usa todo o equipamento de resistência Arcana que tiver, coloca Soul Link, mantém o Felhunter fora e usa uma Magic Resistance Potion."
         ],
         [
-          70.5,
-          75.0,
+          83.932,
+          89.757,
           "Soul Link envia parte de cada golpe para o Felhunter, então cure o pet também."
         ],
         [
-          75.5,
-          82.0,
+          89.769,
+          97.245,
           "A partir de 16 segundos, e depois a cada 23, ela conjura Starsurge, um cast de 3 segundos:"
         ],
         [
-          82.3,
-          85.0,
-          "cerca de 3.300 em um warlock."
+          97.257,
+          100.307,
+          "cerca de 3 mil e 300 em um warlock."
         ],
         [
-          85.3,
-          86.2,
+          100.32,
+          102.394,
           "Cure durante o dano."
         ],
         [
-          86.8,
-          90.5,
+          102.407,
+          107.407,
           "Dissipe Moonfire do tank dela: o Devour Magic do Felhunter faz isso."
         ],
         [
-          91.0,
-          94.5,
+          107.419,
+          111.632,
           "Ela deixa um círculo roxo de 3 metros no chão: saia dele,"
         ],
         [
-          94.7,
-          96.5,
+          111.982,
+          113.794,
           "ou você vai receber mais dano Arcano."
         ],
         [
-          97.0,
-          103.0,
+          113.807,
+          120.57,
           "Aos 46 segundos, e depois a cada 46, Mass Insect Swarm envenena 5 jogadores,"
         ],
         [
-          103.3,
-          106.0,
-          "causando cerca de 1.100 a cada 3 segundos."
+          120.582,
+          124.607,
+          "causando cerca de 1 mil e 100 a cada 3 segundos."
         ],
         [
-          106.3,
-          107.5,
+          125.469,
+          126.695,
           "Cure imediatamente."
         ]
       ],
       "se": [
         [
-          45.0,
-          46.2,
+          54.032,
+          55.032,
           "Lady Starsong."
         ],
         [
-          46.5,
-          49.5,
+          55.895,
+          58.745,
           "Ela não fica no melee: ela para e conjura no tank dela."
         ],
         [
-          50.0,
-          55.8,
+          58.757,
+          65.732,
           "A 20 metros dela, uma aura reduz em 75 por cento a sua resistência Arcana e de Natureza."
         ],
         [
-          56.2,
-          57.2,
+          66.594,
+          68.057,
           "Então fique fora disso."
         ],
         [
-          57.8,
-          62.5,
+          68.919,
+          75.294,
           "O tank dela é um warlock, se você tiver um, segurando ela de longe, a cerca de 25 metros, no nordeste."
         ],
         [
-          63.0,
-          70.0,
+          75.307,
+          83.919,
           "O warlock usa todo o equipamento de resistência Arcana que tiver, coloca Soul Link, mantém o Felhunter fora e usa uma Magic Resistance Potion."
         ],
         [
-          70.5,
-          75.0,
+          83.932,
+          89.757,
           "Soul Link envia parte de cada golpe para o Felhunter, então cure o pet também."
         ],
         [
-          75.5,
-          82.0,
+          89.769,
+          97.245,
           "A partir de 16 segundos, e depois a cada 23, ela conjura Starsurge, um cast de 3 segundos:"
         ],
         [
-          82.3,
-          85.0,
-          "cerca de 3.300 em um warlock."
+          97.257,
+          100.307,
+          "cerca de 3 mil e 300 em um warlock."
         ],
         [
-          85.3,
-          86.2,
+          100.32,
+          102.394,
           "Cure durante o dano."
         ],
         [
-          86.8,
-          90.5,
+          102.407,
+          107.407,
           "Dissipe Moonfire do tank dela: o Devour Magic do Felhunter faz isso."
         ],
         [
-          91.0,
-          96.5,
+          107.419,
+          113.794,
           "Ela deixa um círculo roxo de 3 metros no chão: saia dele, ou você vai receber mais dano Arcano."
         ],
         [
-          97.0,
-          106.0,
-          "Aos 46 segundos, e depois a cada 46, Mass Insect Swarm envenena 5 jogadores, causando cerca de 1.100 a cada 3 segundos."
+          113.807,
+          124.607,
+          "Aos 46 segundos, e depois a cada 46, Mass Insect Swarm envenena 5 jogadores, causando cerca de 1 mil e 100 a cada 3 segundos."
         ],
         [
-          106.3,
-          107.5,
+          125.469,
+          126.695,
           "Cure imediatamente."
         ]
       ]
     },
     {
       "id": "treants",
-      "t0": 108.0,
+      "t0": 127.914,
       "ph": [
         [
-          108.0,
-          109.2,
+          128.014,
+          129.189,
           "Force of Nature."
         ],
         [
-          109.6,
-          114.5,
+          130.052,
+          139.601,
           "A partir de 16 segundos, e cerca de a cada 35 segundos depois, Sendariel planta uma semente: um círculo verde no chão."
         ],
         [
-          115.0,
-          118.0,
+          139.614,
+          144.039,
           "Cerca de 5 segundos depois, Treants saem dela."
         ],
         [
-          118.5,
-          122.5,
+          144.052,
+          148.577,
           "O paladino joga Consecration no círculo e pega cada um quando nasce."
         ],
         [
-          123.0,
-          128.0,
+          148.589,
+          154.239,
           "Depois ele anda com eles pela alcova sul a luta toda, com Sendariel seguindo."
         ],
         [
-          128.5,
-          132.0,
+          154.251,
+          159.039,
           "Hunters mantêm Frost Trap embaixo deles, e o mage congela eles."
         ],
         [
-          132.5,
-          136.0,
+          159.052,
+          162.014,
           "Não mate: mais vão continuar vindo e vão se acumular."
         ],
         [
-          136.3,
-          139.0,
+          162.876,
+          165.539,
           "Se soltarem, eles destroem o grupo do sul."
         ]
       ],
       "se": [
         [
-          108.0,
-          109.2,
+          128.014,
+          129.189,
           "Force of Nature."
         ],
         [
-          109.6,
-          114.5,
+          130.052,
+          139.601,
           "A partir de 16 segundos, e cerca de a cada 35 segundos depois, Sendariel planta uma semente: um círculo verde no chão."
         ],
         [
-          115.0,
-          118.0,
+          139.614,
+          144.039,
           "Cerca de 5 segundos depois, Treants saem dela."
         ],
         [
-          118.5,
-          122.5,
+          144.052,
+          148.577,
           "O paladino joga Consecration no círculo e pega cada um quando nasce."
         ],
         [
-          123.0,
-          128.0,
+          148.589,
+          154.239,
           "Depois ele anda com eles pela alcova sul a luta toda, com Sendariel seguindo."
         ],
         [
-          128.5,
-          132.0,
+          154.251,
+          159.039,
           "Hunters mantêm Frost Trap embaixo deles, e o mage congela eles."
         ],
         [
-          132.5,
-          136.0,
+          159.052,
+          162.014,
           "Não mate: mais vão continuar vindo e vão se acumular."
         ],
         [
-          136.3,
-          139.0,
+          162.876,
+          165.539,
           "Se soltarem, eles destroem o grupo do sul."
         ]
       ]
     },
     {
       "id": "hurricane",
-      "t0": 140.0,
+      "t0": 166.76,
       "ph": [
         [
-          140.0,
-          141.0,
+          166.86,
+          167.535,
           "Furacão."
         ],
         [
-          141.5,
-          149.0,
-          "Aos 33 segundos, e depois a cada 49, Sendariel joga um Furacão em jogadores perto dele: cerca de 1.050 a cada 3 segundos, e 25 por cento de lentidão, por 30 segundos."
+          168.397,
+          181.735,
+          "Aos 33 segundos, e depois a cada 49, Sendariel joga um Furacão em jogadores perto dele: cerca de 1 mil e 50 a cada 3 segundos, e 25 por cento de lentidão, por 30 segundos."
         ],
         [
-          149.5,
-          152.0,
+          181.972,
+          184.735,
           "No sul, saia dele imediatamente."
         ],
         [
-          152.3,
-          156.0,
+          184.748,
+          189.61,
           "O grupo norte fica fora do alcance, então a raid nunca precisa se mover por causa disso."
         ]
       ],
       "se": [
         [
-          140.0,
-          141.0,
+          166.86,
+          167.535,
           "Furacão."
         ],
         [
-          141.5,
-          149.0,
-          "Aos 33 segundos, e depois a cada 49, Sendariel joga um Furacão em jogadores perto dele: cerca de 1.050 a cada 3 segundos, e 25 por cento de lentidão, por 30 segundos."
+          168.397,
+          181.735,
+          "Aos 33 segundos, e depois a cada 49, Sendariel joga um Furacão em jogadores perto dele: cerca de 1 mil e 50 a cada 3 segundos, e 25 por cento de lentidão, por 30 segundos."
         ],
         [
-          149.5,
-          152.0,
+          181.972,
+          184.735,
           "No sul, saia dele imediatamente."
         ],
         [
-          152.3,
-          156.0,
+          184.748,
+          189.61,
           "O grupo norte fica fora do alcance, então a raid nunca precisa se mover por causa disso."
         ]
       ]
     },
     {
       "id": "tranq",
-      "t0": 157.0,
+      "t0": 190.822,
       "ph": [
         [
-          157.0,
-          158.0,
+          190.922,
+          191.722,
           "Tranquility."
         ],
         [
-          158.5,
-          164.0,
+          192.584,
+          199.959,
           "Aos 21 segundos, e depois cerca de a cada 22, Mave começa Tranquility, um cast de 1,5 segundos."
         ],
         [
-          164.5,
-          169.0,
+          200.822,
+          206.01,
           "Interrompa todas: o tank dela pega a maior parte, com rogues e shamans prontos para o resto."
         ],
         [
-          169.5,
-          176.0,
-          "Uma que terminar cura os quatro em 18.000 a cada 2 segundos, por 10 segundos: cerca de 350.000 de volta."
+          206.022,
+          214.597,
+          "Uma que terminar cura os quatro em 18 mil a cada 2 segundos, por 10 segundos: cerca de 350 mil de volta."
         ]
       ],
       "se": [
         [
-          157.0,
-          158.0,
+          190.922,
+          191.722,
           "Tranquility."
         ],
         [
-          158.5,
-          164.0,
+          192.584,
+          199.959,
           "Aos 21 segundos, e depois cerca de a cada 22, Mave começa Tranquility, um cast de 1,5 segundos."
         ],
         [
-          164.5,
-          169.0,
+          200.822,
+          206.01,
           "Interrompa todas: o tank dela pega a maior parte, com rogues e shamans prontos para o resto."
         ],
         [
-          169.5,
-          176.0,
-          "Uma que terminar cura os quatro em 18.000 a cada 2 segundos, por 10 segundos: cerca de 350.000 de volta."
+          206.022,
+          214.597,
+          "Uma que terminar cura os quatro em 18 mil a cada 2 segundos, por 10 segundos: cerca de 350 mil de volta."
         ]
       ]
     },
     {
       "id": "baelin",
-      "t0": 177.0,
+      "t0": 215.82,
       "ph": [
         [
-          177.0,
-          178.0,
+          215.92,
+          216.532,
           "Baelin."
         ],
         [
-          178.3,
-          180.5,
+          217.395,
+          222.782,
           "Ele faz um ciclo a cada 70 segundos."
         ],
         [
-          181.0,
-          186.0,
+          223.032,
+          229.183,
           "Primeiro, forma de gato, por 30 segundos: Rake, Rip e Ferocious Bite no tank dele."
         ],
         [
-          186.5,
-          193.0,
+          229.195,
+          237.407,
           "Depois, forma de urso, por 30 segundos: Maul a cada 6 segundos, cerca de quatro vezes mais forte que os golpes normais."
         ],
         [
-          193.5,
-          197.0,
+          237.42,
+          240.357,
           "Cooldowns de tank vão na forma de urso, ou o tank dele morre."
         ]
       ],
       "se": [
         [
-          177.0,
-          178.0,
+          215.92,
+          216.532,
           "Baelin."
         ],
         [
-          178.3,
-          180.5,
+          217.395,
+          222.782,
           "Ele faz um ciclo a cada 70 segundos."
         ],
         [
-          181.0,
-          186.0,
+          223.032,
+          229.183,
           "Primeiro, forma de gato, por 30 segundos: Rake, Rip e Ferocious Bite no tank dele."
         ],
         [
-          186.5,
-          193.0,
+          229.195,
+          237.407,
           "Depois, forma de urso, por 30 segundos: Maul a cada 6 segundos, cerca de quatro vezes mais forte que os golpes normais."
         ],
         [
-          193.5,
-          197.0,
+          237.42,
+          240.357,
           "Cooldowns de tank vão na forma de urso, ou o tank dele morre."
         ]
       ]
     },
     {
       "id": "roar",
-      "t0": 198.0,
+      "t0": 241.586,
       "ph": [
         [
-          198.0,
-          199.2,
+          241.686,
+          242.711,
           "Empowering Roar."
         ],
         [
-          199.5,
-          205.5,
+          243.573,
+          252.873,
           "Quando a forma de urso termina, Baelin ruge: os quatro, e todos os Treants, causam 5 por cento a mais de dano, e isso acumula pelo resto da luta."
         ],
         [
-          206.0,
-          210.0,
+          253.736,
+          258.399,
           "Depois Baelin fica atordoado por 10 segundos, e o tank dele ganha um respiro."
         ]
       ],
       "se": [
         [
-          198.0,
-          199.2,
+          241.686,
+          242.711,
           "Empowering Roar."
         ],
         [
-          199.5,
-          205.5,
+          243.573,
+          252.873,
           "Quando a forma de urso termina, Baelin ruge: os quatro, e todos os Treants, causam 5 por cento a mais de dano, e isso acumula pelo resto da luta."
         ],
         [
-          206.0,
-          210.0,
+          253.736,
+          258.399,
           "Depois Baelin fica atordoado por 10 segundos, e o tank dele ganha um respiro."
         ]
       ]
     },
     {
       "id": "recap",
-      "t0": 211.0,
+      "t0": 259.624,
       "ph": [
         [
-          211.0,
-          212.0,
+          259.724,
+          260.324,
           "A luta."
         ],
         [
-          212.5,
-          216.5,
+          261.186,
+          265.736,
           "Sendariel ao sul, com o paladino, o grupo dele e todos os Treants."
         ],
         [
-          217.0,
-          220.0,
+          266.599,
+          270.211,
           "Baelin e Mave ao norte, com a raid dando cleave nos dois."
         ],
         [
-          220.3,
-          223.0,
+          271.074,
+          273.436,
           "Um warlock segura a Starsong no nordeste."
         ],
         [
-          223.5,
-          225.0,
+          274.299,
+          275.411,
           "Saia do Furacão."
         ],
         [
-          225.2,
-          226.5,
+          276.274,
+          278.011,
           "Interrompa toda Tranquility."
         ],
         [
-          226.8,
-          228.5,
+          278.874,
+          280.961,
           "Cooldowns de tank na forma de urso."
         ],
         [
-          228.8,
-          230.0,
+          281.824,
+          282.949,
           "E cure o Enxame."
         ]
       ],
       "se": [
         [
-          211.0,
-          212.0,
+          259.724,
+          260.324,
           "A luta."
         ],
         [
-          212.5,
-          216.5,
+          261.186,
+          265.736,
           "Sendariel ao sul, com o paladino, o grupo dele e todos os Treants."
         ],
         [
-          217.0,
-          220.0,
+          266.599,
+          270.211,
           "Baelin e Mave ao norte, com a raid dando cleave nos dois."
         ],
         [
-          220.3,
-          223.0,
+          271.074,
+          273.436,
           "Um warlock segura a Starsong no nordeste."
         ],
         [
-          223.5,
-          225.0,
+          274.299,
+          275.411,
           "Saia do Furacão."
         ],
         [
-          225.2,
-          226.5,
+          276.274,
+          278.011,
           "Interrompa toda Tranquility."
         ],
         [
-          226.8,
-          228.5,
+          278.874,
+          280.961,
           "Cooldowns de tank na forma de urso."
         ],
         [
-          228.8,
-          230.0,
+          281.824,
+          282.949,
           "E cure o Enxame."
         ]
       ]

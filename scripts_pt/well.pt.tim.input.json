@@ -1,1 +1,411 @@
-{"tim": [{"id": "intro", "t0": 0.0, "ph": [[0.87, 3.82, "O Poço da Amargura nunca se move. Um tank segura ele."], [4.02, 5.91, "Enrage em 5:00 — mate antes disso."], [6.43, 7.87, "A luta gira em torno de Poder Avassalador."], [8.33, 9.51, "Entrando por Hyjal, ele é o primeiro boss, logo na porta."]], "se": [[0.87, 5.91, "O Poço da Amargura nunca se move. Um tank segura ele."], [6.43, 9.51, "Enrage em 5:00 — mate antes disso."]], "w": [[0.87, 0.95, "The"], [1.03, 1.19, "Well"], [1.23, 1.27, "of"], [1.43, 1.75, "Sorrow"], [1.83, 1.91, "is"], [1.95, 1.99, "a"], [2.07, 2.63, "stationary"], [2.79, 2.95, "boss"], [3.03, 3.11, "with"], [3.27, 3.43, "one"], [3.51, 3.99, "tank,"], [4.11, 4.23, "and"], [4.31, 4.39, "it"], [4.51, 4.95, "enrages"], [5.03, 5.11, "at"], [5.19, 5.43, "5"], [5.51, 6.15, "minutes."], [6.39, 6.47, "The"], [6.55, 6.79, "fight"], [6.83, 6.87, "is"], [6.95, 7.19, "about"], [7.35, 7.51, "one"], [7.59, 8.31, "buff:"], [8.47, 8.63, "Power"], [8.79, 9.51, "Overwhelming."]]}, {"id": "pos", "t0": 10.55, "ph": [[11.64, 13.52, "Melee fica solto ao redor do poço."], [13.69, 16.76, "Ranged e healers ficam 20 a 35 jardas a oeste."], [17.3, 19.01, "Todos a 5 jardas ou mais de distância."], [19.63, 20.01, "Melee: não fique muito atrás dele ou dos pilares da poça, senão os healers perdem a linha de visão."], [20.22, 21.66, "don't drift behind the well,"], [21.83, 23.27, "or behind the pillars in the pool:"], [23.62, 25.15, "you'll be out of the healers' line of sight."]], "se": [[11.64, 16.76, "Melee fica solto ao redor do poço."], [17.3, 19.01, "Ranged e healers ficam 20 a 35 jardas a oeste."], [19.63, 23.27, "Todos a 5 jardas ou mais de distância."], [23.62, 25.15, "Melee: não fique muito atrás dele ou dos pilares da poça, senão os healers perdem a linha de visão."]]}, {"id": "power", "t0": 26.01, "ph": [[26.87, 27.9, "Aos 11 segundos, e depois a cada 30 segundos, Poder Avassalador cai em 3 jogadores."], [28.02, 29.08, "É como Burning Adrenaline na Vaelastrasz: magias grátis e cada vez mais rápido a cada acúmulo."], [29.34, 31.28, "Um acúmulo a cada 3 segundos: dano de Gelo em você e em quem estiver perto."], [31.86, 33.46, "Portadores, fiquem separados."], [33.59, 34.96, "and each stack gives you haste."], [35.42, 37.57, "But you gain a stack every 3 seconds,"], [37.84, 40.79, "and each one pulses Frost on you and anyone near you,"], [41.01, 42.44, "so carriers spread out."]], "se": [[26.87, 31.28, "Aos 11 segundos, e depois a cada 30 segundos, Poder Avassalador cai em 3 jogadores."], [31.86, 34.96, "É como Burning Adrenaline na Vaelastrasz: magias grátis e cada vez mais rápido a cada acúmulo."], [35.42, 37.57, "Um acúmulo a cada 3 segundos: dano de Gelo em você e em quem estiver perto."], [37.84, 42.44, "Portadores, fiquem separados."]]}, {"id": "hold", "t0": 43.25, "ph": [[44.05, 46.41, "É 49% de todo o dano da luta: carregue enquanto os healers conseguem dar conta."], [46.69, 48.8, "Limpe por volta de 18 acúmulos, ou antes se estiver difícil."], [49.1, 50.98, "Abaixo de 20%, warriors podem manter os acúmulos e encadear Execute."], [51.17, 52.28, "or sooner if they can't."], [52.93, 53.88, "Below 20%,"], [54.09, 54.95, "warriors keep it:"], [55.43, 56.71, "Execute costs nothing,"], [56.82, 58.5, "so they spam it at full rage."]], "se": [[44.05, 46.41, "É 49% de todo o dano da luta: carregue enquanto os healers conseguem dar conta."], [46.69, 48.8, "Limpe por volta de 18 acúmulos, ou antes se estiver difícil."], [49.1, 52.28, "Abaixo de 20%, warriors podem manter os acúmulos e encadear Execute."], [52.93, 58.5, "Below 20%, warriors keep it: Execute costs nothing, so they spam it at full rage."]]}, {"id": "tears", "t0": 59.39, "ph": [[60.28, 61.3, "Aos 30 segundos, e depois a cada 40 segundos, três Lágrimas Corrompidas surgem a oeste do poço."], [61.44, 62.45, "O tank pega as três."], [62.72, 65.99, "A raid mata elas."], [66.51, 67.92, "The tank picks up all three,"], [68.04, 68.99, "and the raid kills them."]], "se": [[60.28, 62.45, "Aos 30 segundos, e depois a cada 40 segundos, três Lágrimas Corrompidas surgem a oeste do poço."], [62.72, 65.99, "O tank pega as três."], [66.51, 68.99, "A raid mata elas."]]}, {"id": "puddles", "t0": 69.76, "ph": [[70.53, 73.19, "Onde cada Lágrima morre fica uma poça de Fel."], [73.63, 76.48, "Pise em uma: seus acúmulos de Poder somem."], [76.72, 78.46, "Um portador por poça — ela é consumida."], [79.07, 81.2, "Mate as Lágrimas separadas, porque poças que se encostam somem juntas."], [81.43, 82.78, "so kill the Tears apart."]], "se": [[70.53, 73.19, "Onde cada Lágrima morre fica uma poça de Fel."], [73.63, 76.48, "Pise em uma: seus acúmulos de Poder somem."], [76.72, 78.46, "Um portador por poça — ela é consumida."], [79.07, 82.78, "Mate as Lágrimas separadas, porque poças que se encostam somem juntas."]]}, {"id": "flood", "t0": 83.52, "ph": [[84.29, 85.52, "Aos 23 segundos, e depois a cada 28 segundos, ele conjura Enchente Impiedosa, um cast de 2 segundos."], [85.63, 86.99, "Causa cerca de 1.300 de dano de Gelo em todos."], [87.37, 88.34, "São 20% de todo o dano, então deixe todo mundo com vida cheia antes de bater."], [88.5, 89.53, "a 2-second cast,"], [89.87, 92.53, "hits the raid for about 1,300 Frost."], [93.07, 94.96, "Top everyone off before it lands."]], "se": [[84.29, 92.53, "Aos 23 segundos, e depois a cada 28 segundos, ele conjura Enchente Impiedosa, um cast de 2 segundos."], [93.07, 94.96, "Causa cerca de 1.300 de dano de Gelo em todos."]], "w": [[84.29, 84.37, "At"], [84.45, 84.85, "23"], [84.93, 85.65, "seconds,"], [85.73, 85.81, "then"], [85.93, 86.05, "about"], [86.13, 86.29, "every"], [86.37, 87.33, "28,"], [87.41, 87.89, "Merciless"], [87.97, 88.45, "Flood,"], [88.53, 88.61, "a"], [88.69, 89.09, "2-second"], [89.17, 89.81, "cast,"], [89.93, 90.05, "hits"], [90.09, 90.13, "the"], [90.25, 90.37, "raid"], [90.45, 90.53, "for"], [90.69, 90.85, "about"], [90.93, 91.41, "1,300"], [91.57, 93.01, "Frost."], [93.09, 93.25, "Top"], [93.49, 93.81, "everyone"], [93.93, 94.05, "off"], [94.21, 94.37, "before"], [94.41, 94.45, "it"], [94.53, 94.96, "lands."]]}, {"id": "press", "t0": 95.65, "ph": [[96.37, 97.9, "A cada 18 segundos ele usa Prensa Hidráulica no tank."], [98.15, 101.81, "Causa 2.652 de dano de Gelo."], [102.29, 103.44, "Mantenha o tank cheio e mantenha os pulsos do Poder longe do tank."], [103.61, 105.75, "and keep Power carriers away from the tank."]], "se": [[96.37, 101.81, "A cada 18 segundos ele usa Prensa Hidráulica no tank."], [102.29, 105.75, "Causa 2.652 de dano de Gelo."]]}, {"id": "recap", "t0": 106.0, "ph": [[108.84, 109.32, "Espalhem-se. Carregue o Poder enquanto os healers aguentam."], [109.87, 111.62, "Tanke as Lágrimas e mate-as separadas."], [112.19, 112.97, "Limpe seus acúmulos em uma poça. Mate antes de 5:00."], [113.1, 113.93, "and kill them apart."], [114.53, 115.84, "Clear your stacks in a puddle."], [116.36, 118.52, "Kill it before the 5-minute enrage."]], "se": [[108.84, 109.32, "Espalhem-se. Carregue o Poder enquanto os healers aguentam."], [109.87, 111.62, "Tanke as Lágrimas e mate-as separadas."], [112.19, 113.93, "Limpe seus acúmulos em uma poça. Mate antes de 5:00."], [114.53, 115.84, "Clear your stacks in a puddle."], [116.36, 118.52, "Kill it before the 5-minute enrage."]], "w": [[108.84, 109.08, "Spread"], [109.16, 109.4, "out."], [109.88, 110.12, "Carry"], [110.2, 110.52, "Power"], [110.6, 110.68, "while"], [110.76, 110.8, "the"], [110.84, 111.16, "healers"], [111.24, 111.4, "keep"], [111.48, 111.92, "up."], [112.2, 112.36, "Tank"], [112.44, 112.52, "the"], [112.56, 113.08, "Tears,"], [113.12, 113.16, "and"], [113.24, 113.4, "kill"], [113.44, 113.48, "them"], [113.56, 114.24, "apart."], [114.52, 114.76, "Clear"], [114.8, 114.84, "your"], [114.92, 115.28, "stacks"], [115.32, 115.4, "in"], [115.45, 115.5, "a"], [115.56, 115.88, "puddle."], [116.36, 116.52, "Kill"], [116.6, 116.68, "it"], [116.88, 117.08, "before"], [117.12, 117.16, "the"], [117.32, 117.72, "5-minute"], [117.8, 118.52, "enrage."]]}]}
+{
+  "tim": [
+    {
+      "id": "intro",
+      "t0": 0.0,
+      "ph": [
+        [
+          0.1,
+          1.663,
+          "O Poço da Amargura nunca se move. Um tank segura ele."
+        ],
+        [
+          1.675,
+          3.35,
+          "Enrage em 5 minutos — maté antes disso."
+        ],
+        [
+          3.362,
+          5.913,
+          "A luta gira em torno de Poder Avassalador."
+        ],
+        [
+          5.925,
+          8.188,
+          "Entrando por Hyjal, ele é o primeiro boss, logo na porta."
+        ]
+      ],
+      "se": [
+        [
+          0.1,
+          4.213,
+          "O Poço da Amargura nunca se move. Um tank segura ele."
+        ],
+        [
+          4.225,
+          8.188,
+          "Enrage em 5 minutos — maté antes disso."
+        ]
+      ]
+    },
+    {
+      "id": "pos",
+      "t0": 9.398,
+      "ph": [
+        [
+          9.498,
+          11.085,
+          "Melee fica solto ao redor do poço."
+        ],
+        [
+          11.098,
+          14.198,
+          "Ranged e healers ficam 20 a 35 jardas a oeste."
+        ],
+        [
+          14.21,
+          17.986,
+          "Todos a 5 jardas ou mais de distância."
+        ],
+        [
+          17.998,
+          23.261,
+          "Melee: não fique muito atrás dele ou dos pilares da poça, senão os healers perdem a linha de visão."
+        ],
+        [
+          23.273,
+          24.798,
+          "não vá para trás do poço,"
+        ],
+        [
+          24.81,
+          26.023,
+          "nem para trás dos pilares na poça:"
+        ]
+      ],
+      "se": [
+        [
+          9.498,
+          11.673,
+          "Melee fica solto ao redor do poço."
+        ],
+        [
+          12.535,
+          17.123,
+          "Ranged e healers ficam 20 a 35 jardas a oeste."
+        ],
+        [
+          17.136,
+          20.573,
+          "Todos a 5 jardas ou mais de distância."
+        ],
+        [
+          20.861,
+          26.023,
+          "Melee: não fique muito atrás dele ou dos pilares da poça, senão os healers perdem a linha de visão."
+        ]
+      ]
+    },
+    {
+      "id": "power",
+      "t0": 27.244,
+      "ph": [
+        [
+          27.344,
+          33.894,
+          "Aos 11 segundos, e depois a cada 30 segundos, Poder Avassalador cai em 3 jogadores."
+        ],
+        [
+          33.907,
+          38.469,
+          "É como Burning Adrenaline na Vaelastrasz: magias grátis e cada vez mais rápido a cada acúmulo."
+        ],
+        [
+          38.481,
+          43.382,
+          "Um acúmulo a cada 3 segundos: dano de Gelo em você e em quem estiver perto."
+        ],
+        [
+          43.394,
+          44.394,
+          "Portadores, fiquem separados."
+        ]
+      ],
+      "se": [
+        [
+          27.344,
+          34.181,
+          "Aos 11 segundos, e depois a cada 30 segundos, Poder Avassalador cai em 3 jogadores."
+        ],
+        [
+          34.194,
+          40.181,
+          "É como Burning Adrenaline na Vaelastrasz: magias grátis e cada vez mais rápido a cada acúmulo."
+        ],
+        [
+          40.194,
+          44.394,
+          "Um acúmulo a cada 3 segundos: dano de Gelo em você e em quem estiver perto."
+        ],
+        [
+          45.257,
+          47.257,
+          "Portadores, fiquem separados."
+        ]
+      ]
+    },
+    {
+      "id": "hold",
+      "t0": 48.474,
+      "ph": [
+        [
+          48.574,
+          52.274,
+          "É 49% de todo o dano da luta: carregue enquanto os healers conseguem dar conta."
+        ],
+        [
+          52.287,
+          55.899,
+          "Limpe por volta de 18 acúmulos, ou antes se estiver difícil."
+        ],
+        [
+          55.912,
+          60.199,
+          "Abaixo de 20%, warriors podem manter os acúmulos e encadear Execute."
+        ],
+        [
+          60.212,
+          61.937,
+          "ou antes, se não der."
+        ],
+        [
+          61.949,
+          62.349,
+          "Below 20%,"
+        ],
+        [
+          62.362,
+          62.987,
+          "warriors keep it:"
+        ],
+        [
+          62.999,
+          63.987,
+          "Execute costs nothing,"
+        ]
+      ],
+      "se": [
+        [
+          48.574,
+          53.962,
+          "É 49% de todo o dano da luta: carregue enquanto os healers conseguem dar conta."
+        ],
+        [
+          54.824,
+          58.674,
+          "Limpe por volta de 18 acúmulos, ou antes se estiver difícil."
+        ],
+        [
+          59.537,
+          63.987,
+          "Abaixo de 20%, warriors podem manter os acúmulos e encadear Execute."
+        ]
+      ]
+    },
+    {
+      "id": "tears",
+      "t0": 65.216,
+      "ph": [
+        [
+          65.316,
+          72.766,
+          "Aos 30 segundos, e depois a cada 40 segundos, três Lágrimas Corrompidas surgem a oeste do poço."
+        ],
+        [
+          72.779,
+          74.016,
+          "O tank pega as três."
+        ],
+        [
+          74.879,
+          76.116,
+          "A raid mata elas."
+        ]
+      ],
+      "se": [
+        [
+          65.316,
+          72.766,
+          "Aos 30 segundos, e depois a cada 40 segundos, três Lágrimas Corrompidas surgem a oeste do poço."
+        ],
+        [
+          72.779,
+          74.016,
+          "O tank pega as três."
+        ],
+        [
+          74.879,
+          76.116,
+          "A raid mata elas."
+        ]
+      ]
+    },
+    {
+      "id": "puddles",
+      "t0": 77.35,
+      "ph": [
+        [
+          77.45,
+          80.15,
+          "Onde cada Lágrima morre fica uma poça de Fel."
+        ],
+        [
+          81.013,
+          83.55,
+          "Pise em uma: seus acúmulos de Poder somem."
+        ],
+        [
+          84.413,
+          86.825,
+          "Um portador por poça — ela é consumida."
+        ],
+        [
+          87.688,
+          92.075,
+          "Maté as Lágrimas separadas, porque poças que se encostam somem juntas."
+        ]
+      ],
+      "se": [
+        [
+          77.45,
+          80.15,
+          "Onde cada Lágrima morre fica uma poça de Fel."
+        ],
+        [
+          81.013,
+          83.55,
+          "Pise em uma: seus acúmulos de Poder somem."
+        ],
+        [
+          84.413,
+          86.825,
+          "Um portador por poça — ela é consumida."
+        ],
+        [
+          87.688,
+          92.075,
+          "Maté as Lágrimas separadas, porque poças que se encostam somem juntas."
+        ]
+      ]
+    },
+    {
+      "id": "flood",
+      "t0": 93.3,
+      "ph": [
+        [
+          93.4,
+          97.6,
+          "Aos 23 segundos, e depois a cada 28 segundos, ele conjura Enchente Impiedosa, um cast de 2 segundos."
+        ],
+        [
+          97.613,
+          99.588,
+          "Causa cerca de 1 mil e 300 de dano de Gelo em todos."
+        ],
+        [
+          99.6,
+          103.913,
+          "São 20% de todo o dano, então deixe todo mundo com vida cheia antes de bater."
+        ],
+        [
+          103.925,
+          104.538,
+          "um lançamento de 2 segundos,"
+        ]
+      ],
+      "se": [
+        [
+          93.4,
+          100.538,
+          "Aos 23 segundos, e depois a cada 28 segundos, ele conjura Enchente Impiedosa, um cast de 2 segundos."
+        ],
+        [
+          101.4,
+          104.538,
+          "Causa cerca de 1 mil e 300 de dano de Gelo em todos."
+        ]
+      ]
+    },
+    {
+      "id": "press",
+      "t0": 105.77,
+      "ph": [
+        [
+          105.87,
+          107.695,
+          "A cada 18 segundos ele usa Prensa Hidráulica no tank."
+        ],
+        [
+          107.708,
+          108.67,
+          "Causa 2 mil e 652 de dano de Gelo."
+        ],
+        [
+          108.683,
+          113.07,
+          "Mantenha o tank cheio e mantenha os pulsos do Poder longe do tank."
+        ]
+      ],
+      "se": [
+        [
+          105.87,
+          109.095,
+          "A cada 18 segundos ele usa Prensa Hidráulica no tank."
+        ],
+        [
+          109.958,
+          113.07,
+          "Causa 2 mil e 652 de dano de Gelo."
+        ]
+      ]
+    },
+    {
+      "id": "recap",
+      "t0": 114.304,
+      "ph": [
+        [
+          114.404,
+          118.317,
+          "Espalhem-se. Carregue o Poder enquanto os healers aguentam."
+        ],
+        [
+          119.179,
+          121.492,
+          "Tanke as Lágrimas e mate-as separadas."
+        ],
+        [
+          122.354,
+          127.129,
+          "Limpe seus acúmulos em uma poça. Maté antes de 5 minutos."
+        ],
+        [
+          127.992,
+          129.841,
+          "Limpe suas pilhas em uma poça."
+        ]
+      ],
+      "se": [
+        [
+          114.404,
+          118.317,
+          "Espalhem-se. Carregue o Poder enquanto os healers aguentam."
+        ],
+        [
+          119.179,
+          121.492,
+          "Tanke as Lágrimas e mate-as separadas."
+        ],
+        [
+          122.354,
+          127.129,
+          "Limpe seus acúmulos em uma poça. Maté antes de 5 minutos."
+        ],
+        [
+          127.992,
+          129.841,
+          "Limpe suas pilhas em uma poça."
+        ]
+      ]
+    }
+  ]
+}

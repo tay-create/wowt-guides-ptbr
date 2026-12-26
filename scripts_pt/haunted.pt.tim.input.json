@@ -1,1 +1,674 @@
-{"tim": [{"id": "intro", "t0": 0.0, "ph": [[0.85, 2.42, "Kathris começa com 40% de vida."], [2.54, 4.55, "Aos 30%, 20% e 10% ela usa Vínculo da Alma."], [4.67, 5.74, "Um tank segura ela a luta inteira."], [5.86, 7.02, "and at 30,"], [7.14, 8.26, "20 and 10%,"], [8.38, 10.3, "she rips souls out of the raid."]], "se": [[0.85, 4.55, "Kathris começa com 40% de vida."], [4.67, 8.26, "Aos 30%, 20% e 10% ela usa Vínculo da Alma."], [8.38, 10.3, "Um tank segura ela a luta inteira."]], "w": [[0.0, 0.96, "The"], [0.96, 1.2, "haunted"], [1.2, 1.58, "is"], [1.58, 2.16, "Catherus,"], [2.4, 2.6, "the"], [2.6, 2.82, "ghost"], [2.82, 3.06, "that"], [3.06, 3.32, "fled"], [3.32, 3.8, "Garalis."], [4.66, 4.74, "She"], [4.74, 4.94, "starts"], [4.94, 5.14, "at"], [5.14, 5.44, "40"], [5.44, 5.86, "%"], [5.86, 6.32, "and"], [6.32, 6.4, "at"], [6.4, 6.66, "30,"], [7.04, 7.3, "20,"], [7.68, 7.68, "and"], [7.68, 7.98, "10"], [7.98, 8.38, "%"], [8.38, 8.84, "she"], [8.84, 9.22, "rips"], [9.22, 9.52, "souls"], [9.52, 9.82, "out"], [9.82, 9.92, "of"], [9.92, 10.0, "the"], [10.0, 10.2, "raid."]]}, {"id": "pos", "t0": 11.28, "ph": [[12.06, 13.21, "Um tank segura ela onde ela está: o meio da caverna."], [13.51, 14.59, "Ela fica lá a luta inteira."], [14.76, 16.02, "Melee nas costas dela, no alcance melee máximo."], [16.1, 17.72, "Ranged e healers juntos atrás dela, na direção do arco."], [18.36, 19.68, "Melee stand on her back,"], [19.85, 21.02, "at max melee range."], [21.54, 23.76, "Ranged and healers stand together behind her,"], [23.94, 24.81, "toward her arch."]], "se": [[12.06, 17.72, "Um tank segura ela onde ela está: o meio da caverna."], [18.36, 21.02, "Ela fica lá a luta inteira."], [21.54, 24.81, "Melee nas costas dela, no alcance melee máximo."]], "w": [[12.06, 12.26, "One"], [12.3, 12.56, "tank"], [12.62, 12.89, "holds"], [12.94, 13.18, "her,"], [13.5, 13.71, "right"], [13.74, 13.88, "where"], [13.9, 14.03, "she"], [14.06, 14.7, "stands,"], [14.74, 14.78, "in"], [14.86, 14.94, "the"], [15.02, 15.18, "middle"], [15.22, 15.26, "of"], [15.34, 15.38, "the"], [15.42, 16.06, "cave,"], [16.14, 16.22, "and"], [16.3, 16.54, "keeps"], [16.62, 16.7, "her"], [16.78, 16.86, "there"], [16.98, 17.1, "the"], [17.22, 17.34, "whole"], [17.42, 18.06, "fight."], [18.38, 18.7, "Melee"], [18.78, 19.02, "stand"], [19.06, 19.1, "on"], [19.18, 19.34, "her"], [19.5, 19.82, "back,"], [19.86, 19.9, "at"], [20.06, 20.3, "max"], [20.38, 20.62, "melee"], [20.7, 21.5, "range."], [21.58, 21.9, "Ranged"], [21.94, 21.98, "and"], [22.06, 22.46, "healers"], [22.58, 22.7, "stand"], [22.78, 23.1, "together"], [23.18, 23.5, "behind"], [23.58, 23.9, "her,"], [23.94, 24.22, "toward"], [24.3, 24.38, "her"], [24.46, 24.81, "arch."]]}, {"id": "shriek", "t0": 25.52, "ph": [[26.39, 27.4, "Grito ? um cast de 2 segundos: interrompa todos."], [27.52, 28.69, "Use duas equipes de kick, revezando."], [28.81, 29.89, "Se passar, causa cerca de 3.000 em todos e trava conjuração por 6 segundos."], [30.4, 31.45, "Kick every one,"], [31.62, 33.28, "with two kick teams taking turns."], [33.75, 34.42, "If it lands,"], [34.51, 36.62, "it hits everyone for about 3,000,"], [36.75, 39.03, "and locks out casting for 6 seconds."]], "se": [[26.39, 29.89, "Grito ? um cast de 2 segundos: interrompa todos."], [30.4, 33.28, "Use duas equipes de kick, revezando."], [33.75, 39.03, "Se passar, causa cerca de 3.000 em todos e trava conjuração por 6 segundos."]], "w": [[26.39, 26.47, "At"], [26.55, 26.79, "7"], [26.87, 27.51, "seconds,"], [27.59, 27.67, "then"], [27.79, 27.91, "about"], [27.99, 28.15, "every"], [28.23, 28.79, "20,"], [28.87, 28.95, "she"], [29.15, 29.35, "casts"], [29.51, 30.15, "Shriek."], [30.39, 30.63, "Kick"], [30.71, 31.03, "every"], [31.19, 31.59, "one,"], [31.67, 31.75, "with"], [31.83, 31.99, "two"], [32.07, 32.23, "kick"], [32.39, 32.55, "teams"], [32.71, 32.87, "taking"], [32.99, 33.67, "turns."], [33.75, 33.83, "If"], [33.87, 33.91, "it"], [33.99, 34.47, "lands,"], [34.51, 34.55, "it"], [34.71, 34.87, "hits"], [34.95, 35.35, "everyone"], [35.43, 35.51, "for"], [35.63, 35.75, "about"], [35.83, 36.71, "3,000,"], [36.75, 36.79, "and"], [36.87, 37.11, "locks"], [37.19, 37.27, "out"], [37.35, 37.75, "casting"], [37.87, 37.99, "for"], [38.11, 38.23, "6"], [38.47, 39.03, "seconds."]]}, {"id": "bolt", "t0": 39.5, "ph": [[40.26, 41.23, "Seta Envolvente acerta o tank por cerca de 6.500 e 2 jogadores perto."], [41.41, 43.41, "Por 15 segundos, a próxima nesse tank causa o dobro."], [43.74, 46.39, "Ela some antes da próxima Seta, então um tank leva todas."], [46.97, 48.1, "Melee atrás dela, longe do tank."], [48.27, 51.03, "the next one on that tank does double damage,"], [51.12, 52.84, "but it wears off before the next Bolt,"], [53.07, 54.61, "so one tank can take them all."], [55.21, 56.43, "Melee stay behind her,"], [56.63, 57.78, "away from the tank."]], "se": [[40.26, 46.39, "Seta Envolvente acerta o tank por cerca de 6.500 e 2 jogadores perto."], [46.97, 54.61, "Por 15 segundos, a próxima nesse tank causa o dobro."], [55.21, 57.78, "Ela some antes da próxima Seta, então um tank leva todas."]], "w": [[40.26, 40.34, "At"], [40.42, 40.66, "6"], [40.9, 41.38, "seconds,"], [41.46, 41.7, "then"], [41.78, 42.02, "every"], [42.18, 42.42, "23"], [42.58, 42.9, "seconds"], [42.98, 43.06, "or"], [43.22, 43.7, "more,"], [43.78, 44.1, "Shrouding"], [44.18, 44.42, "Bolt"], [44.54, 44.66, "hits"], [44.74, 44.82, "the"], [44.98, 45.14, "tank"], [45.26, 45.38, "and"], [45.46, 45.54, "2"], [45.62, 45.94, "players"], [46.02, 46.18, "near"], [46.3, 46.9, "them."], [47.02, 47.14, "For"], [47.18, 47.54, "15"], [47.62, 48.26, "seconds,"], [48.34, 48.42, "the"], [48.54, 48.66, "next"], [48.74, 48.82, "one"], [48.9, 48.98, "on"], [49.06, 49.14, "that"], [49.22, 49.46, "tank"], [49.62, 49.78, "does"], [49.9, 50.02, "double"], [50.1, 50.82, "damage,"], [50.94, 51.06, "but"], [51.14, 51.22, "it"], [51.3, 51.54, "wears"], [51.62, 51.78, "off"], [51.94, 52.1, "before"], [52.18, 52.22, "the"], [52.26, 52.5, "next"], [52.58, 53.06, "Bolt,"], [53.22, 53.38, "so"], [53.46, 53.62, "one"], [53.74, 53.86, "tank"], [53.94, 54.02, "can"], [54.1, 54.26, "take"], [54.34, 54.42, "them"], [54.5, 55.14, "all."], [55.22, 55.54, "Melee"], [55.62, 55.78, "stay"], [55.9, 56.18, "behind"], [56.26, 56.58, "her,"], [56.74, 56.9, "away"], [56.98, 57.06, "from"], [57.14, 57.22, "the"], [57.38, 57.78, "tank."]]}, {"id": "haunt", "t0": 58.29, "ph": [[59.07, 60.48, "Assombrar causa cerca de 600 em todos por segundo, por 5 segundos."], [60.6, 61.88, "Acontece cerca de uma vez por minuto. Healers, usem um cooldown para cada um."], [62.25, 65.56, "Haunt hits the whole raid for about 600 every second,"], [65.74, 66.67, "for 5 seconds."], [67.21, 67.63, "Healers,"], [67.85, 69.4, "save a cooldown for each one."]], "se": [[59.07, 66.67, "Assombrar causa cerca de 600 em todos por segundo, por 5 segundos."], [67.21, 69.4, "Acontece cerca de uma vez por minuto. Healers, usem um cooldown para cada um."]], "w": [[59.07, 59.11, "At"], [59.19, 59.43, "about"], [59.59, 59.83, "22"], [59.99, 60.63, "seconds,"], [60.71, 60.95, "then"], [61.11, 61.27, "about"], [61.35, 61.43, "once"], [61.51, 61.59, "a"], [61.67, 62.23, "minute,"], [62.31, 62.55, "Haunt"], [62.63, 62.79, "hits"], [62.91, 63.03, "the"], [63.15, 63.27, "whole"], [63.35, 63.67, "raid"], [63.71, 63.75, "for"], [63.83, 64.15, "about"], [64.27, 64.39, "600"], [64.43, 65.19, "every"], [65.27, 65.75, "second,"], [65.87, 65.99, "for"], [66.11, 66.23, "5"], [66.31, 67.19, "seconds."], [67.27, 67.91, "Healers,"], [67.99, 68.15, "save"], [68.19, 68.23, "a"], [68.43, 68.63, "cooldown"], [68.75, 68.87, "for"], [68.99, 69.11, "each"], [69.19, 69.4, "one."]]}, {"id": "mind", "t0": 70.11, "ph": [[70.95, 72.06, "Mente Torturada coloca maldição em 5 jogadores; machuca até remover."], [72.18, 73.42, "Se ficar 12 segundos, causa Causar Insanidade e controla a mente."], [73.85, 75.87, "Mages e druidas: decursem rápido."], [76.02, 77.5, "and it hurts until it's removed."], [78.08, 79.56, "Left on for 12 seconds,"], [79.62, 81.69, "it turns into Cause Insanity,"], [81.75, 83.02, "and that player is mind-controlled."], [83.52, 85.83, "Mages and druids decurse it fast."]], "se": [[70.95, 77.5, "Mente Torturada coloca maldição em 5 jogadores; machuca até remover."], [78.08, 83.02, "Se ficar 12 segundos, causa Causar Insanidade e controla a mente."], [83.52, 85.83, "Mages e druidas: decursem rápido."]], "w": [[70.95, 71.03, "At"], [71.11, 71.43, "16"], [71.59, 72.23, "seconds,"], [72.31, 72.55, "then"], [72.71, 72.87, "about"], [72.95, 73.03, "once"], [73.11, 73.19, "a"], [73.27, 73.87, "minute,"], [73.91, 74.31, "Tortured"], [74.47, 74.63, "Mind"], [74.79, 75.11, "curses"], [75.27, 75.43, "5"], [75.71, 76.03, "players,"], [76.07, 76.11, "and"], [76.15, 76.31, "it"], [76.39, 76.63, "hurts"], [76.71, 76.95, "until"], [76.99, 77.11, "it's"], [77.59, 78.11, "removed."], [78.15, 78.31, "Left"], [78.39, 78.47, "on"], [78.55, 78.63, "for"], [78.71, 78.95, "12"], [79.03, 79.51, "seconds,"], [79.59, 79.67, "it"], [79.79, 79.99, "turns"], [80.07, 80.15, "into"], [80.23, 80.47, "Cause"], [80.55, 81.49, "Insanity,"], [81.54, 81.59, "and"], [81.67, 81.75, "that"], [81.83, 82.07, "player"], [82.15, 82.39, "is"], [82.51, 83.55, "mind-controlled."], [83.59, 83.83, "Mages"], [83.91, 83.99, "and"], [84.07, 84.39, "druids"], [84.47, 84.79, "decurse"], [84.87, 85.11, "it"], [85.31, 85.83, "fast."]]}, {"id": "tether", "t0": 86.26, "ph": [[86.99, 87.92, "Um anel pequeno ao redor dela assusta quem estiver dentro."], [88.08, 89.31, "Melee sem Rasgo da Alma fica no alcance melee máximo, logo fora dele; continua batendo até as almas subirem, depois vai matar."], [89.81, 92.41, "Rasgo da Alma cai em 5: corra para três da raid, passando do anel de pedra. Perto uns dos outros, não em cima."], [93.01, 95.92, "Cada alma deixa uma poça void que fica: nunca passe por uma. Então cada onda vai para um ponto novo: direita, depois meio, depois esquerda."], [96.16, 97.28, "just outside it,"], [97.34, 99.15, "and keep hitting her until the souls rise."], [99.75, 101.59, "Soul Rip lands on 5 players:"], [102.09, 103.23, "run out behind the raid,"], [103.42, 104.45, "past the stone ring,"], [104.54, 105.97, "and stand near each other,"], [106.03, 108.04, "but not on top of each other."], [108.13, 108.47, "When it ends,"], [108.75, 111.96, "it bursts for 30% of your health on everyone close to you,"], [112.16, 113.52, "and a soul rises at your feet."], [114.07, 116.05, "Each soul leaves a void pool on the ground,"], [116.3, 117.06, "and it stays."], [117.52, 118.18, "Step out of it,"], [118.38, 119.81, "and never run through one."], [120.31, 122.76, "That's why every wave of souls goes to a new spot:"], [123.22, 123.55, "right,"], [123.89, 124.43, "then middle,"], [124.69, 125.55, "then left."]], "se": [[86.99, 89.31, "Um anel pequeno ao redor dela assusta quem estiver dentro."], [89.81, 92.41, "Melee sem Rasgo da Alma fica no alcance melee máximo, logo fora dele; continua batendo até as almas subirem, depois vai matar."], [93.01, 99.15, "Rasgo da Alma cai em 5: corra para três da raid, passando do anel de pedra. Perto uns dos outros, não em cima."], [99.75, 108.04, "Cada alma deixa uma poça void que fica: nunca passe por uma. Então cada onda vai para um ponto novo: direita, depois meio, depois esquerda."], [108.13, 113.52, "When it ends, it bursts for 30% of your health on everyone close to you, and a soul rises at your feet."], [114.07, 117.06, "Each soul leaves a void pool on the ground, and it stays."], [117.52, 119.81, "Step out of it, and never run through one."], [120.31, 125.55, "That's why every wave of souls goes to a new spot: right, then middle, then left."]], "w": [[86.99, 87.15, "At"], [87.23, 88.03, "30%,"], [88.11, 88.19, "she"], [88.27, 88.59, "channels"], [88.75, 88.91, "Soul"], [88.99, 89.79, "Tether."], [89.87, 89.95, "She"], [90.03, 90.35, "fears"], [90.51, 90.75, "anyone"], [90.83, 91.15, "inside"], [91.23, 91.31, "a"], [91.47, 91.63, "small"], [91.71, 91.87, "ring"], [91.95, 92.19, "around"], [92.27, 92.99, "her."], [93.07, 93.31, "Melee"], [93.51, 93.71, "without"], [93.79, 93.95, "Soul"], [94.03, 94.27, "Rip"], [94.43, 94.67, "stand"], [94.75, 94.83, "at"], [94.91, 95.15, "max"], [95.23, 95.55, "melee"], [95.71, 96.11, "range,"], [96.23, 96.35, "just"], [96.55, 96.75, "outside"], [96.83, 97.15, "it,"], [97.23, 97.31, "and"], [97.39, 97.55, "keep"], [97.63, 97.87, "hitting"], [97.95, 98.03, "her"], [98.15, 98.27, "until"], [98.31, 98.35, "the"], [98.43, 98.75, "souls"], [98.83, 99.71, "rise."], [99.79, 99.95, "Soul"], [100.03, 100.19, "Rip"], [100.27, 100.51, "lands"], [100.63, 100.75, "on"], [100.83, 101.07, "5"], [101.15, 102.03, "players:"], [102.11, 102.27, "run"], [102.35, 102.43, "out"], [102.51, 102.75, "behind"], [102.79, 102.83, "the"], [102.91, 103.39, "raid,"], [103.55, 103.71, "past"], [103.75, 103.79, "the"], [103.87, 104.11, "stone"], [104.19, 104.51, "ring,"], [104.55, 104.59, "and"], [104.67, 104.99, "stand"], [105.07, 105.23, "near"], [105.31, 105.39, "each"], [105.47, 105.87, "other,"], [105.99, 106.11, "but"], [106.23, 106.35, "not"], [106.43, 106.51, "on"], [106.59, 106.75, "top"], [106.83, 106.91, "of"], [106.99, 107.07, "each"], [107.19, 107.79, "other."], [107.87, 107.95, "When"], [108.03, 108.11, "it"], [108.19, 108.67, "ends,"], [108.75, 108.91, "it"], [108.99, 109.31, "bursts"], [109.43, 109.55, "for"], [109.63, 110.11, "30%"], [110.15, 110.19, "of"], [110.27, 110.35, "your"], [110.51, 110.67, "health"], [110.79, 110.91, "on"], [110.99, 111.39, "everyone"], [111.51, 111.63, "close"], [111.71, 111.79, "to"], [111.87, 112.11, "you,"], [112.15, 112.19, "and"], [112.27, 112.35, "a"], [112.39, 112.59, "soul"], [112.67, 112.99, "rises"], [113.03, 113.07, "at"], [113.15, 113.23, "your"], [113.31, 114.03, "feet."], [114.15, 114.27, "Each"], [114.35, 114.59, "soul"], [114.63, 114.83, "leaves"], [114.87, 114.91, "a"], [114.99, 115.23, "void"], [115.31, 115.47, "pool"], [115.51, 115.55, "on"], [115.63, 115.67, "the"], [115.71, 116.27, "ground,"], [116.31, 116.35, "and"], [116.39, 116.43, "it"], [116.59, 117.31, "stays."], [117.55, 117.79, "Step"], [117.87, 117.95, "out"], [117.99, 118.03, "of"], [118.11, 118.35, "it,"], [118.43, 118.51, "and"], [118.67, 118.99, "never"], [119.15, 119.31, "run"], [119.43, 119.55, "through"], [119.63, 120.27, "one."], [120.35, 120.51, "That's"], [120.59, 120.67, "why"], [120.83, 120.99, "every"], [121.07, 121.23, "wave"], [121.27, 121.31, "of"], [121.39, 121.71, "souls"], [121.79, 121.95, "goes"], [122.03, 122.07, "to"], [122.11, 122.19, "a"], [122.27, 122.35, "new"], [122.43, 123.23, "spot:"], [123.39, 123.87, "right,"], [123.95, 124.03, "then"], [124.11, 124.67, "middle,"], [124.75, 124.91, "then"], [125.11, 125.55, "left."]]}, {"id": "souls", "t0": 125.66, "ph": [[126.39, 128.14, "Cada alma flutua até ela, passando pela raid: a mais próxima primeiro."], [128.4, 129.24, "Mais stuns deixam a luta mais fácil; slows e roots não seguram."], [129.92, 130.9, "Atordoe a mais próxima, deixe o resto se juntar e depois use Holy Wrath no grupo."], [131.22, 132.2, "Se alcançar ela ou estiver viva quando o vínculo acabar (30 segundos), explode e aplica Doença de cerca de 550 por segundo."], [133.0, 134.2, "Assombrar vem logo após o vínculo: use cooldown de cura."], [134.51, 135.42, "the easier this is."], [136.0, 137.58, "Slows and roots don't hold them,"], [137.91, 138.66, "but stuns do."], [139.38, 141.12, "Stun the souls closest to her first,"], [141.37, 142.9, "so the rest bunch up behind them."], [143.53, 146.02, "Then Holy Wrath stuns the whole pack at once:"], [146.63, 147.46, "paladins take turns."], [148.32, 150.1, "A soul that reaches her erupts."], [150.52, 151.34, "And when the tether ends,"], [151.7, 152.38, "30 seconds in,"], [152.93, 154.88, "every soul still alive erupts,"], [155.03, 155.7, "wherever it is."], [156.34, 157.86, "Each one puts Malady on the raid,"], [158.22, 159.64, "about 550 a second,"], [160.11, 161.7, "and a few together wipe the raid."], [162.43, 163.16, "Right after the tether,"], [163.48, 164.32, "she casts Haunt:"], [164.85, 166.26, "save a healing cooldown for it."]], "se": [[126.39, 129.24, "Cada alma flutua até ela, passando pela raid: a mais próxima primeiro."], [129.92, 132.2, "Mais stuns deixam a luta mais fácil; slows e roots não seguram."], [133.0, 135.42, "Atordoe a mais próxima, deixe o resto se juntar e depois use Holy Wrath no grupo."], [136.0, 138.66, "Se alcançar ela ou estiver viva quando o vínculo acabar (30 segundos), explode e aplica Doença de cerca de 550 por segundo."], [139.38, 142.9, "Assombrar vem logo após o vínculo: use cooldown de cura."], [143.53, 147.46, "Then Holy Wrath stuns the whole pack at once: paladins take turns."], [148.32, 150.1, "A soul that reaches her erupts."], [150.52, 152.38, "And when the tether ends, 30 seconds in,"], [152.93, 155.7, "every soul still alive erupts, wherever it is."], [156.34, 157.86, "Each one puts Malady on the raid,"], [158.22, 161.7, "about 550 a second, and a few together wipe the raid."], [162.43, 166.26, "Right after the tether, she casts Haunt: save a healing cooldown for it."]], "w": [[126.39, 126.54, "Each"], [126.54, 126.84, "Fragmented"], [126.84, 127.36, "Soul"], [127.36, 127.68, "floats"], [127.68, 128.0, "to"], [128.0, 128.14, "her,"], [128.4, 128.58, "right"], [128.58, 128.86, "past"], [128.86, 129.08, "the"], [129.08, 129.24, "raid."], [129.92, 130.02, "Kill"], [130.02, 130.18, "them"], [130.18, 130.44, "front"], [130.44, 130.66, "to"], [130.66, 130.9, "back,"], [131.22, 131.27, "the"], [131.27, 131.52, "closest"], [131.52, 131.86, "to"], [131.86, 131.98, "her"], [131.98, 132.2, "first."], [133.0, 133.05, "The"], [133.05, 133.22, "more"], [133.22, 133.66, "stuns"], [133.66, 133.74, "your"], [133.74, 133.94, "raid"], [133.94, 134.2, "has,"], [134.51, 134.58, "the"], [134.58, 134.92, "easier"], [134.92, 135.16, "this"], [135.16, 135.42, "is."], [136.0, 136.38, "Slows"], [136.38, 136.5, "and"], [136.5, 136.68, "roots"], [136.68, 137.18, "don't"], [137.18, 137.4, "hold"], [137.4, 137.58, "them,"], [137.91, 137.96, "but"], [137.96, 138.48, "stuns"], [138.48, 138.66, "do."], [139.38, 139.58, "Stun"], [139.58, 139.74, "the"], [139.74, 139.92, "souls"], [139.92, 140.42, "closest"], [140.42, 140.62, "to"], [140.62, 140.74, "her"], [140.74, 141.12, "first,"], [141.37, 141.44, "so"], [141.44, 141.54, "the"], [141.54, 141.76, "rest"], [141.76, 142.14, "bunch"], [142.14, 142.36, "up"], [142.36, 142.7, "behind"], [142.7, 142.9, "them."], [143.53, 143.74, "Then"], [144.0, 144.2, "Holy"], [144.2, 144.52, "Wrath"], [144.52, 144.8, "stuns"], [144.8, 145.1, "the"], [145.1, 145.34, "whole"], [145.34, 145.6, "pack"], [145.6, 145.82, "at"], [145.82, 146.02, "once:"], [146.63, 147.04, "paladins"], [147.04, 147.22, "take"], [147.22, 147.46, "turns."], [148.32, 148.37, "A"], [148.37, 148.56, "soul"], [148.56, 148.78, "that"], [148.78, 148.96, "reaches"], [148.96, 149.26, "her"], [149.26, 150.1, "erupts."], [150.52, 150.57, "And"], [150.57, 150.66, "when"], [150.66, 150.78, "the"], [150.78, 150.96, "tether"], [150.96, 151.34, "ends,"], [151.7, 151.8, "30"], [151.8, 152.12, "seconds"], [152.12, 152.38, "in,"], [152.93, 153.08, "every"], [153.08, 153.42, "soul"], [153.42, 153.76, "still"], [153.76, 154.02, "alive"], [154.02, 154.88, "erupts,"], [155.03, 155.14, "wherever"], [155.14, 155.5, "it"], [155.5, 155.7, "is."], [156.34, 156.42, "Each"], [156.42, 156.68, "one"], [156.68, 156.98, "puts"], [156.98, 157.44, "Malady"], [157.44, 157.62, "on"], [157.62, 157.72, "the"], [157.72, 157.86, "raid,"], [158.22, 158.3, "about"], [158.3, 158.7, "550"], [158.7, 159.34, "a"], [159.34, 159.64, "second,"], [160.11, 160.16, "and"], [160.16, 160.22, "a"], [160.22, 160.4, "few"], [160.4, 160.78, "together"], [160.78, 161.26, "wipe"], [161.26, 161.5, "the"], [161.5, 161.7, "raid."], [162.43, 162.54, "Right"], [162.54, 162.82, "after"], [162.82, 162.96, "the"], [162.96, 163.16, "tether,"], [163.48, 163.58, "she"], [163.58, 163.82, "casts"], [163.82, 164.32, "Haunt:"], [164.85, 165.08, "save"], [165.08, 165.2, "a"], [165.2, 165.4, "healing"], [165.4, 165.7, "cooldown"], [165.7, 166.08, "for"], [166.08, 166.26, "it."]]}, {"id": "waves", "t0": 167.05, "ph": [[167.87, 168.74, "Aos 20%, 8 rasgados vão para o ponto do meio; a raid mata os 8."], [168.95, 170.54, "Aos 10%, 10 rasgados vão para o ponto da esquerda."], [170.99, 171.94, "Opção 1: matar os 10, com todo stun que tiver. Opção 2: fazer burn nela antes do vínculo acabar."], [172.1, 173.95, "Cada alma rasgada dá +2% de dano para ela; guarde cooldown de cura para a última onda."], [174.54, 175.37, "At 10%,"], [175.51, 176.22, "it hits 10,"], [176.4, 177.4, "and they go to the left spot."], [178.05, 179.03, "Now you have a choice."], [179.48, 180.96, "Kill all 10 souls,"], [181.13, 182.12, "with every stun you have."], [182.6, 183.05, "Or,"], [183.12, 184.29, "if your raid has the damage,"], [184.65, 185.5, "ignore them,"], [185.58, 187.39, "and burn her down before the tether ends,"], [187.48, 188.41, "when they all erupt."], [188.99, 192.4, "Every soul ripped adds 2% to her damage for the rest of the fight,"], [192.75, 195.21, "so save a healing cooldown for the last wave."]], "se": [[167.87, 173.95, "Aos 20%, 8 rasgados vão para o ponto do meio; a raid mata os 8."], [174.54, 177.4, "Aos 10%, 10 rasgados vão para o ponto da esquerda."], [178.05, 179.03, "Opção 1: matar os 10, com todo stun que tiver. Opção 2: fazer burn nela antes do vínculo acabar."], [179.48, 182.12, "Cada alma rasgada dá +2% de dano para ela; guarde cooldown de cura para a última onda."], [182.6, 188.41, "Or, if your raid has the damage, ignore them, and burn her down before the tether ends, when they all erupt."], [188.99, 195.21, "Every soul ripped adds 2% to her damage for the rest of the fight, so save a healing cooldown for the last wave."]], "w": [[167.87, 168.03, "At"], [168.11, 169.07, "20%,"], [169.15, 169.31, "Soul"], [169.39, 169.55, "Rip"], [169.71, 169.87, "hits"], [169.95, 170.03, "8"], [170.11, 170.99, "players:"], [171.07, 171.15, "they"], [171.19, 171.23, "go"], [171.31, 171.35, "to"], [171.39, 171.43, "the"], [171.47, 171.63, "middle"], [171.71, 172.11, "spot,"], [172.15, 172.19, "and"], [172.27, 172.31, "the"], [172.35, 172.59, "raid"], [172.67, 172.99, "kills"], [173.07, 173.23, "all"], [173.39, 173.55, "8"], [173.63, 174.31, "souls."], [174.59, 174.75, "At"], [174.83, 175.55, "10%,"], [175.59, 175.63, "it"], [175.71, 175.95, "hits"], [176.11, 176.43, "10,"], [176.47, 176.51, "and"], [176.59, 176.67, "they"], [176.71, 176.75, "go"], [176.83, 176.87, "to"], [176.91, 176.99, "the"], [177.07, 177.15, "left"], [177.23, 178.11, "spot."], [178.19, 178.35, "Now"], [178.39, 178.43, "you"], [178.51, 178.59, "have"], [178.63, 178.67, "a"], [178.87, 179.31, "choice."], [179.55, 179.79, "Kill"], [179.95, 180.11, "all"], [180.19, 180.35, "10"], [180.43, 180.91, "souls,"], [181.03, 181.15, "with"], [181.23, 181.47, "every"], [181.55, 181.79, "stun"], [181.87, 181.95, "you"], [182.03, 182.67, "have."], [182.79, 183.15, "Or,"], [183.23, 183.31, "if"], [183.35, 183.39, "your"], [183.47, 183.63, "raid"], [183.71, 183.79, "has"], [183.87, 183.95, "the"], [184.15, 184.67, "damage,"], [184.87, 185.07, "ignore"], [185.15, 185.39, "them,"], [185.51, 185.63, "and"], [185.75, 185.87, "burn"], [185.95, 186.03, "her"], [186.15, 186.27, "down"], [186.47, 186.67, "before"], [186.71, 186.75, "the"], [186.83, 187.07, "tether"], [187.15, 187.55, "ends,"], [187.59, 187.63, "when"], [187.75, 187.87, "they"], [187.95, 188.03, "all"], [188.11, 188.99, "erupt."], [189.07, 189.31, "Every"], [189.39, 189.63, "soul"], [189.71, 189.95, "ripped"], [190.03, 190.35, "adds"], [190.43, 190.51, "2%"], [190.59, 190.99, "to"], [191.07, 191.15, "her"], [191.31, 191.47, "damage"], [191.55, 191.63, "for"], [191.71, 191.79, "the"], [191.91, 192.03, "rest"], [192.07, 192.11, "of"], [192.19, 192.27, "the"], [192.39, 192.83, "fight,"], [192.95, 193.07, "so"], [193.23, 193.39, "save"], [193.43, 193.47, "a"], [193.51, 193.79, "healing"], [193.99, 194.19, "cooldown"], [194.23, 194.27, "for"], [194.35, 194.43, "the"], [194.51, 194.75, "last"], [194.83, 195.21, "wave."]]}, {"id": "recap", "t0": 195.86, "ph": [[196.78, 197.89, "Duas equipes de kick para o Grito."], [198.53, 199.35, "Tankeie no meio; melee no alcance melee máximo."], [199.66, 201.43, "Cooldowns para Assombrar e após cada vínculo; decurse rápido."], [201.9, 203.24, "Rasgados: um ponto novo a cada onda, perto uns dos outros, não em cima."], [203.3, 204.3, "Atordoe a mais próxima, Holy Wrath no grupo; aos 10%: mate-as ou faça burn nela."], [204.64, 205.89, "Decurse fast."], [206.44, 207.03, "When ripped,"], [207.17, 209.02, "go out to a new spot each wave,"], [209.31, 210.17, "near each other,"], [210.32, 211.38, "but not on top of each other."], [211.93, 213.21, "Stun the closest souls,"], [213.36, 214.74, "then Holy Wrath the pack,"], [214.8, 217.64, "and kill them all at 30 and 20%."], [217.71, 218.33, "At 10%,"], [218.51, 219.24, "kill them again,"], [219.39, 221.66, "or burn her before the tether ends."]], "se": [[196.78, 197.89, "Duas equipes de kick para o Grito."], [198.53, 201.43, "Tankeie no meio; melee no alcance melee máximo."], [201.9, 204.3, "Cooldowns para Assombrar e após cada vínculo; decurse rápido."], [204.64, 205.89, "Rasgados: um ponto novo a cada onda, perto uns dos outros, não em cima."], [206.44, 211.38, "Atordoe a mais próxima, Holy Wrath no grupo; aos 10%: mate-as ou faça burn nela."], [211.93, 217.64, "Stun the closest souls, then Holy Wrath the pack, and kill them all at 30 and 20%."], [217.71, 221.66, "At 10%, kill them again, or burn her before the tether ends."]], "w": [[196.78, 196.86, "Two"], [196.94, 197.1, "kick"], [197.18, 197.42, "teams"], [197.5, 197.58, "for"], [197.66, 198.54, "Shriek."], [198.62, 198.86, "Tank"], [198.9, 198.94, "her"], [198.98, 199.02, "in"], [199.06, 199.1, "the"], [199.18, 199.74, "middle:"], [199.82, 200.22, "melee"], [200.3, 200.38, "at"], [200.54, 200.78, "max"], [200.86, 201.1, "melee"], [201.18, 201.9, "range."], [201.98, 202.38, "Cooldowns"], [202.42, 202.46, "for"], [202.54, 203.02, "Haunt,"], [203.14, 203.26, "and"], [203.34, 203.58, "after"], [203.74, 203.98, "every"], [204.06, 204.78, "tether."], [204.9, 205.26, "Decurse"], [205.5, 206.26, "fast."], [206.54, 206.7, "When"], [206.78, 207.26, "ripped,"], [207.34, 207.42, "go"], [207.5, 207.58, "out"], [207.62, 207.66, "to"], [207.74, 207.82, "a"], [207.9, 208.06, "new"], [208.14, 208.38, "spot"], [208.54, 208.7, "each"], [208.78, 209.34, "wave,"], [209.42, 209.58, "near"], [209.66, 209.74, "each"], [209.82, 210.14, "other,"], [210.26, 210.38, "but"], [210.46, 210.54, "not"], [210.62, 210.7, "on"], [210.78, 210.94, "top"], [211.02, 211.06, "of"], [211.1, 211.18, "each"], [211.26, 211.78, "other."], [212.06, 212.3, "Stun"], [212.34, 212.38, "the"], [212.46, 212.86, "closest"], [212.9, 213.42, "souls,"], [213.5, 213.58, "then"], [213.66, 213.9, "Holy"], [213.98, 214.14, "Wrath"], [214.22, 214.3, "the"], [214.38, 214.7, "pack,"], [214.74, 214.78, "and"], [214.94, 215.02, "kill"], [215.1, 215.34, "them"], [215.42, 215.58, "all"], [215.66, 215.74, "at"], [215.9, 216.14, "30"], [216.3, 216.38, "and"], [216.46, 217.58, "20%."], [217.66, 217.74, "At"], [217.82, 218.54, "10%,"], [218.62, 218.7, "kill"], [218.78, 218.86, "them"], [219.06, 219.42, "again,"], [219.54, 219.66, "or"], [219.9, 220.06, "burn"], [220.14, 220.22, "her"], [220.38, 220.54, "before"], [220.62, 220.7, "the"], [220.74, 220.94, "tether"], [221.02, 221.66, "ends."]]}]}
+{
+  "tim": [
+    {
+      "id": "intro",
+      "t0": 0.0,
+      "ph": [
+        [
+          0.1,
+          2.325,
+          "Kathris começa com 40% de vida."
+        ],
+        [
+          2.337,
+          7.05,
+          "Aos 30%, 20% e 10% ela usa Vínculo da Alma."
+        ],
+        [
+          7.062,
+          9.387,
+          "Um tank segura ela a luta inteira."
+        ],
+        [
+          9.4,
+          10.188,
+          "and at 30,"
+        ],
+        [
+          10.2,
+          11.025,
+          "20 and 10%,"
+        ]
+      ],
+      "se": [
+        [
+          0.1,
+          2.663,
+          "Kathris começa com 40% de vida."
+        ],
+        [
+          3.525,
+          7.987,
+          "Aos 30%, 20% e 10% ela usa Vínculo da Alma."
+        ],
+        [
+          8.85,
+          11.025,
+          "Um tank segura ela a luta inteira."
+        ]
+      ]
+    },
+    {
+      "id": "pos",
+      "t0": 12.254,
+      "ph": [
+        [
+          12.354,
+          14.029,
+          "Um tank segura ela onde ela está: o meio da caverna."
+        ],
+        [
+          14.041,
+          15.104,
+          "Ela fica lá a luta inteira."
+        ],
+        [
+          15.116,
+          17.241,
+          "Melee nas costas dela, no alcance melee máximo."
+        ],
+        [
+          17.254,
+          19.654,
+          "Ranged e healers juntos atrás dela, na direção do arco."
+        ],
+        [
+          19.666,
+          20.291,
+          "at max melee range."
+        ],
+        [
+          20.304,
+          21.479,
+          "Ranged e healers ficam juntos atrás dela,"
+        ],
+        [
+          21.492,
+          22.329,
+          "toward her arch."
+        ]
+      ],
+      "se": [
+        [
+          12.354,
+          15.804,
+          "Um tank segura ela onde ela está: o meio da caverna."
+        ],
+        [
+          16.666,
+          18.341,
+          "Ela fica lá a luta inteira."
+        ],
+        [
+          19.204,
+          22.329,
+          "Melee nas costas dela, no alcance melee máximo."
+        ]
+      ]
+    },
+    {
+      "id": "shriek",
+      "t0": 23.548,
+      "ph": [
+        [
+          23.648,
+          25.536,
+          "Grito é um cast de 2 segundos: interrompa todos."
+        ],
+        [
+          25.798,
+          28.411,
+          "Usem duas equipés de kick, revezando."
+        ],
+        [
+          28.423,
+          32.961,
+          "Se passar, causa cerca de 3 mil em todos e trava conjuração por 6 segundos."
+        ],
+        [
+          32.973,
+          33.973,
+          "Kick every one,"
+        ],
+        [
+          33.986,
+          35.211,
+          "with two kick teams taking turns."
+        ],
+        [
+          35.223,
+          36.086,
+          "Se passar,"
+        ]
+      ],
+      "se": [
+        [
+          23.648,
+          26.898,
+          "Grito é um cast de 2 segundos: interrompa todos."
+        ],
+        [
+          27.761,
+          29.386,
+          "Usem duas equipés de kick, revezando."
+        ],
+        [
+          29.623,
+          36.086,
+          "Se passar, causa cerca de 3 mil em todos e trava conjuração por 6 segundos."
+        ]
+      ]
+    },
+    {
+      "id": "bolt",
+      "t0": 37.314,
+      "ph": [
+        [
+          37.414,
+          40.989,
+          "Seta Envolvente acerta o tank por cerca de 6 mil e 500 e 2 jogadores perto."
+        ],
+        [
+          41.002,
+          45.202,
+          "Por 15 segundos, a próxima nesse tank causa o dobro."
+        ],
+        [
+          45.214,
+          48.202,
+          "Ela some antes da próxima Seta, então um tank leva todas."
+        ],
+        [
+          48.214,
+          49.739,
+          "Melee atrás dela, longe do tank."
+        ],
+        [
+          49.752,
+          50.914,
+          "Melees fiquem atrás dela,"
+        ]
+      ],
+      "se": [
+        [
+          37.414,
+          43.276,
+          "Seta Envolvente acerta o tank por cerca de 6 mil e 500 e 2 jogadores perto."
+        ],
+        [
+          43.289,
+          47.401,
+          "Por 15 segundos, a próxima nesse tank causa o dobro."
+        ],
+        [
+          47.414,
+          50.914,
+          "Ela some antes da próxima Seta, então um tank leva todas."
+        ]
+      ]
+    },
+    {
+      "id": "haunt",
+      "t0": 52.136,
+      "ph": [
+        [
+          52.236,
+          56.836,
+          "Assombrar causa cerca de 600 em todos por segundo, por 5 segundos."
+        ],
+        [
+          57.698,
+          62.548,
+          "Acontece cerca de uma vez por minuto. Healers, usem um cooldown para cada um."
+        ],
+        [
+          62.561,
+          63.023,
+          "por 5 segundos."
+        ],
+        [
+          63.036,
+          63.261,
+          "Healers,"
+        ]
+      ],
+      "se": [
+        [
+          52.236,
+          58.398,
+          "Assombrar causa cerca de 600 em todos por segundo, por 5 segundos."
+        ],
+        [
+          58.411,
+          63.261,
+          "Acontece cerca de uma vez por minuto. Healers, usem um cooldown para cada um."
+        ]
+      ]
+    },
+    {
+      "id": "mind",
+      "t0": 64.486,
+      "ph": [
+        [
+          64.586,
+          67.611,
+          "Mente Torturada coloca maldição em 5 jogadores; machuca até remover."
+        ],
+        [
+          67.836,
+          72.473,
+          "Se ficar 12 segundos, causa Causar Insanidade e controla a mente."
+        ],
+        [
+          72.486,
+          73.686,
+          "Mages e druidas: decursem rápido."
+        ],
+        [
+          73.698,
+          75.411,
+          "it turns into Cause Insanity,"
+        ],
+        [
+          75.423,
+          77.361,
+          "Mages and druids decurse it fast."
+        ]
+      ],
+      "se": [
+        [
+          64.586,
+          69.123,
+          "Mente Torturada coloca maldição em 5 jogadores; machuca até remover."
+        ],
+        [
+          69.986,
+          74.148,
+          "Se ficar 12 segundos, causa Causar Insanidade e controla a mente."
+        ],
+        [
+          75.011,
+          77.361,
+          "Mages e druidas: decursem rápido."
+        ]
+      ]
+    },
+    {
+      "id": "tether",
+      "t0": 78.588,
+      "ph": [
+        [
+          78.688,
+          80.663,
+          "Um anel pequeno ao redor dela assusta quem estiver dentro."
+        ],
+        [
+          80.675,
+          86.95,
+          "Melee sem Rasgo da Alma fica no alcance melee máximo, logo fora dele; continua batendo até as almas subirem, depois vai matar."
+        ],
+        [
+          87.225,
+          93.788,
+          "Rasgo da Alma cai em 5: corra para três da raid, passando do anel de pedra. Perto uns dos outros, não em cima."
+        ],
+        [
+          93.8,
+          100.925,
+          "Cada alma deixa uma poça void que fica: nunca passe por uma. Então cada onda vai para um ponto novo: direita, depois meio, depois esquerda."
+        ],
+        [
+          100.938,
+          101.4,
+          "logo fora dele,"
+        ],
+        [
+          101.413,
+          102.788,
+          "Rasgo da Alma acerta 5 jogadores:"
+        ],
+        [
+          102.8,
+          104.888,
+          "passe do anel de pedra,"
+        ],
+        [
+          104.9,
+          105.15,
+          "quando termina,"
+        ],
+        [
+          105.163,
+          106.288,
+          "uma alma surge aos seus pés."
+        ],
+        [
+          106.3,
+          107.425,
+          "e ela fica."
+        ],
+        [
+          78.588,
+          78.588,
+          "direita,"
+        ],
+        [
+          107.638,
+          108.375,
+          "depois meio,"
+        ],
+        [
+          108.613,
+          109.65,
+          "e depois esquerda."
+        ]
+      ],
+      "se": [
+        [
+          78.688,
+          81.725,
+          "Um anel pequeno ao redor dela assusta quem estiver dentro."
+        ],
+        [
+          82.588,
+          90.488,
+          "Melee sem Rasgo da Alma fica no alcance melee máximo, logo fora dele; continua batendo até as almas subirem, depois vai matar."
+        ],
+        [
+          91.35,
+          99.163,
+          "Rasgo da Alma cai em 5: corra para três da raid, passando do anel de pedra. Perto uns dos outros, não em cima."
+        ],
+        [
+          100.025,
+          109.65,
+          "Cada alma deixa uma poça void que fica: nunca passe por uma. Então cada onda vai para um ponto novo: direita, depois meio, depois esquerda."
+        ]
+      ]
+    },
+    {
+      "id": "souls",
+      "t0": 110.882,
+      "ph": [
+        [
+          110.982,
+          113.407,
+          "Cada alma flutua até ela, passando pela raid: a mais próxima primeiro."
+        ],
+        [
+          113.419,
+          116.632,
+          "Mais stuns deixam a luta mais fácil; slows e roots não seguram."
+        ],
+        [
+          116.644,
+          119.869,
+          "Atordoe a mais próxima, deixe o restão se juntar e depois use Holy Wrath no grupo."
+        ],
+        [
+          120.732,
+          124.694,
+          "Se alcançar ela ou estiver viva quando o vínculo acabar (30 segundos), explode e aplica Doença de cerca de 550 por segundo."
+        ],
+        [
+          124.707,
+          127.269,
+          "Assombrar vem logo após o vínculo: use cooldown de cura."
+        ],
+        [
+          127.282,
+          127.769,
+          "mas stuns funcionam."
+        ],
+        [
+          127.782,
+          128.757,
+          "Dê stun primeiro nas almas mais perto dela,"
+        ],
+        [
+          128.769,
+          131.982,
+          "depois a Holy Wrath atordoa o grupo inteiro de uma vez:"
+        ],
+        [
+          131.994,
+          132.432,
+          "paladinos se revezam."
+        ],
+        [
+          132.445,
+          135.844,
+          "Uma alma que chega até ela explode."
+        ],
+        [
+          135.857,
+          136.382,
+          "Aos 30 segundos,"
+        ],
+        [
+          136.394,
+          137.269,
+          "toda alma ainda viva explode,"
+        ],
+        [
+          137.507,
+          138.282,
+          "onde quer que esteja."
+        ],
+        [
+          138.294,
+          139.882,
+          "cerca de 550 por segundo,"
+        ],
+        [
+          139.894,
+          140.332,
+          "ela conjura Assombrar:"
+        ],
+        [
+          140.344,
+          141.582,
+          "guarde um cooldown de cura para isso."
+        ]
+      ],
+      "se": [
+        [
+          110.982,
+          115.182,
+          "Cada alma flutua até ela, passando pela raid: a mais próxima primeiro."
+        ],
+        [
+          116.044,
+          119.869,
+          "Mais stuns deixam a luta mais fácil; slows e roots não seguram."
+        ],
+        [
+          120.732,
+          125.144,
+          "Atordoe a mais próxima, deixe o restão se juntar e depois use Holy Wrath no grupo."
+        ],
+        [
+          125.157,
+          134.382,
+          "Se alcançar ela ou estiver viva quando o vínculo acabar (30 segundos), explode e aplica Doença de cerca de 550 por segundo."
+        ],
+        [
+          135.244,
+          138.769,
+          "Assombrar vem logo após o vínculo: use cooldown de cura."
+        ],
+        [
+          139.632,
+          141.582,
+          "Uma alma que chega até ela explode."
+        ]
+      ]
+    },
+    {
+      "id": "waves",
+      "t0": 142.816,
+      "ph": [
+        [
+          142.916,
+          146.816,
+          "Aos 20%, 8 rasgados vão para o ponto do meio; a raid mata os 8."
+        ],
+        [
+          146.828,
+          150.953,
+          "Aos 10%, 10 rasgados vão para o ponto da esquerda."
+        ],
+        [
+          150.966,
+          156.429,
+          "Opção 1: matar os 10, com todo stun que tiver. Opção 2: focar nela antes do vínculo acabar."
+        ],
+        [
+          156.441,
+          162.816,
+          "Cada alma rasgada dá +2% de dano para ela; guarde cooldown de cura para a última onda."
+        ],
+        [
+          162.828,
+          163.353,
+          "Aos 10%,"
+        ],
+        [
+          163.366,
+          164.491,
+          "são 10,"
+        ],
+        [
+          164.504,
+          165.441,
+          "então você tem uma escolha."
+        ],
+        [
+          165.679,
+          166.616,
+          "Mate todas as 10 almas,"
+        ],
+        [
+          166.629,
+          166.941,
+          "ou,"
+        ],
+        [
+          166.953,
+          167.966,
+          "ignore-as e foque nela."
+        ]
+      ],
+      "se": [
+        [
+          142.916,
+          147.916,
+          "Aos 20%, 8 rasgados vão para o ponto do meio; a raid mata os 8."
+        ],
+        [
+          148.779,
+          152.391,
+          "Aos 10%, 10 rasgados vão para o ponto da esquerda."
+        ],
+        [
+          153.254,
+          161.404,
+          "Opção 1: matar os 10, com todo stun que tiver. Opção 2: focar nela antes do vínculo acabar."
+        ],
+        [
+          162.266,
+          167.966,
+          "Cada alma rasgada dá +2% de dano para ela; guarde cooldown de cura para a última onda."
+        ]
+      ]
+    },
+    {
+      "id": "recap",
+      "t0": 169.182,
+      "ph": [
+        [
+          169.282,
+          170.595,
+          "Duas equipés de kick para o Grito."
+        ],
+        [
+          170.607,
+          173.307,
+          "Cooldowns para Assombrar e após cada vínculo; decurse rápido."
+        ],
+        [
+          173.32,
+          177.82,
+          "Rasgados: um ponto novo a cada onda, perto uns dos outros, não em cima."
+        ],
+        [
+          177.832,
+          181.057,
+          "Atordoe a mais próxima, Holy Wrath no grupo; aos 10%: mate-as ou foque nela."
+        ],
+        [
+          181.07,
+          181.145,
+          "Decurse fast."
+        ],
+        [
+          181.157,
+          182.982,
+          "Quando for marcado,"
+        ],
+        [
+          169.182,
+          169.182,
+          "complementam"
+        ],
+        [
+          182.995,
+          183.782,
+          "Stun the closest souls,"
+        ],
+        [
+          184.007,
+          185.095,
+          "então, a Ira Sagrada do bando,"
+        ],
+        [
+          185.245,
+          185.42,
+          "At 10%,"
+        ],
+        [
+          185.432,
+          187.007,
+          "matá-los de novo,"
+        ],
+        [
+          187.02,
+          188.22,
+          "ou queimá-la antes que a corrente acabe."
+        ]
+      ],
+      "se": [
+        [
+          169.282,
+          171.195,
+          "Duas equipés de kick para o Grito."
+        ],
+        [
+          172.057,
+          175.77,
+          "Cooldowns para Assombrar e após cada vínculo; decurse rápido."
+        ],
+        [
+          176.632,
+          181.557,
+          "Rasgados: um ponto novo a cada onda, perto uns dos outros, não em cima."
+        ],
+        [
+          182.42,
+          188.22,
+          "Atordoe a mais próxima, Holy Wrath no grupo; aos 10%: mate-as ou foque nela."
+        ]
+      ]
+    }
+  ]
+}
