@@ -1,7 +1,9 @@
 import json, os, re, sys
+from pathlib import Path
 
-base = r"D:\wowfguides-ptbr\scripts_pt"
+ROOT = Path(__file__).resolve().parents[1]
 
+base = ROOT / "scripts_pt"
 # Map of broken patterns -> fixed. Uses \u escapes so this file stays ASCII-safe.
 R = [
     # common accented words

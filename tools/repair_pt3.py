@@ -1,6 +1,9 @@
 import os
+from pathlib import Path
 
-base = r"D:\wowfguides-ptbr\scripts_pt"
+ROOT = Path(__file__).resolve().parents[1]
+
+base = ROOT / "scripts_pt"
 targets = ["bandalar.pt.json","battalion.pt.json","dellynar.pt.json","gharalis.pt.json","haunted.pt.json","sylvestris.pt.json","umbrinoth.pt.json","wildking.pt.json"]
 
 fixes = [

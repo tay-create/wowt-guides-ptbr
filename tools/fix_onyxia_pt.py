@@ -1,10 +1,14 @@
+import os
 import json, os, copy
-SCRIPTS = r"C:\Users\taay1\wowfguides-ptbr\scripts"
-SITE = r"C:\Users\taay1\wowfguides-ptbr\site"
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+SCRIPTS = ROOT / "scripts"
+SITE = ROOT / "site"
 gid="onyxia"
-meta = json.load(open(os.path.join(SCRIPTS,f"{gid}.meta.json"),'r',encoding='utf-8'))
-tips = json.load(open(os.path.join(SCRIPTS,f"{gid}.tips.json"),'r',encoding='utf-8'))
-tim_en = json.load(open(os.path.join(SCRIPTS,f"{gid}.en.tim.json"),'r',encoding='utf-8'))['tim']
+meta = json.load(open(os.path.join(str(SCRIPTS),f"{gid}.meta.json"),'r',encoding='utf-8'))
+tips = json.load(open(os.path.join(str(SCRIPTS),f"{gid}.tips.json"),'r',encoding='utf-8'))
+tim_en = json.load(open(os.path.join(str(SCRIPTS),f"{gid}.en.tim.json"),'r',encoding='utf-8'))['tim']
 meta_pt = {"name":"Onyxia","tab":"","order":"Três fases","face":meta["face"],"subtitle":"Covil da Onyxia","gate_line":"As três fases, passo a passo","end_title":"Essa é a Onyxia","end_line":"Focinho na parede, raid no lado esquerdo dela, e todo medo no tank quebrado.","foot":"","biome":["Vulcânico","Subterrâneo"],"av":meta.get("av","")}
 steps_pt = [
   {"t":"Onyxia","sub":"Covil da Onyxia","short":"Três fases; fique no lado esquerdo dela","li":["No chão até 65%, no ar até 40%, depois no chão de novo","A <b>frente</b> e a <b>cauda</b> dela causam a maior parte do dano","A fase 3 adiciona um medo em toda a raid"]},
@@ -41,14 +45,14 @@ for step in tim_en:
         for i,ph in enumerate(ns.get('ph',[])):
             if i < len(se_pt[sid]): ph[2]=se_pt[sid][i]
     new_tim.append(ns)
-bundle_path = os.path.join(SITE,'onyxias-lair','i18n.js')
+bundle_path = os.path.join(str(SITE),'onyxias-lair','i18n.js')
 raw = open(bundle_path,'r',encoding='utf-8').read()
 prefix = 'window.__WF_I18N__ = Object.assign(window.__WF_I18N__||{}, '
 s = raw[len(prefix):].rstrip()
 if s.endswith(';'): s=s[:-1].rstrip()
 if s.endswith(')'): s=s[:-1].rstrip()
 bundle = json.loads(s)
-en_audio_tim = json.load(open(os.path.join(SITE,'onyxias-lair','audio','onyxia.en.tim.json'),'r',encoding='utf-8'))
+en_audio_tim = json.load(open(os.path.join(str(SITE),'onyxias-lair','audio','onyxia.en.tim.json'),'r',encoding='utf-8'))
 bundle[gid]['pt'] = {'meta':meta_pt,'steps':steps_pt,'tips':tips,'tim':new_tim,'dur':en_audio_tim['dur'],'audio':f'audio/{gid}.en.mp3','av':'pt1'}
 with open(bundle_path,'w',encoding='utf-8') as f:
     f.write(prefix); json.dump(bundle,f,ensure_ascii=False); f.write(');\n')

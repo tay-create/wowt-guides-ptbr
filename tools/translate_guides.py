@@ -1,10 +1,14 @@
+import os
 import json, os, re, time, glob, copy, sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
 from deep_translator import GoogleTranslator
 
-SCRIPTS = r"C:\Users\taay1\wowfguides-ptbr\scripts"
-OUT = r"C:\Users\taay1\wowfguides-ptbr\scripts_pt"
+SCRIPTS = ROOT / "scripts"
+OUT = ROOT / "scripts_pt"
 os.makedirs(OUT, exist_ok=True)
-CACHE_PATH = os.path.join(OUT, "_tr_cache.json")
+CACHE_PATH = os.path.join(str(OUT), "_tr_cache.json")
 cache = json.load(open(CACHE_PATH,'r',encoding='utf-8')) if os.path.exists(CACHE_PATH) else {}
 
 tr = GoogleTranslator(source='en', target='pt')
@@ -111,7 +115,7 @@ def save_cache():
     open(CACHE_PATH,'w',encoding='utf-8').write(json.dumps(cache, ensure_ascii=False))
 
 def translate_guide(gid, data):
-    out_path = os.path.join(OUT, f"{gid}.pt.json")
+    out_path = os.path.join(str(OUT), f"{gid}.pt.json")
     if os.path.exists(out_path):
         print("SKIP", gid)
         return json.load(open(out_path,'r',encoding='utf-8'))
@@ -154,7 +158,7 @@ def translate_guide(gid, data):
     return result
 
 def main():
-    files = sorted(glob.glob(os.path.join(SCRIPTS, "*.en.tim.json")))
+    files = sorted(glob.glob(os.path.join(str(SCRIPTS), "*.en.tim.json")))
     seen=set()
     for f in files:
         gid = os.path.basename(f).replace('.en.tim.json','')

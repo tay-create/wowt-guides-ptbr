@@ -1,7 +1,9 @@
 import json, os, re
+from pathlib import Path
 
-base = r"D:\wowfguides-ptbr\scripts_pt"
+ROOT = Path(__file__).resolve().parents[1]
 
+base = ROOT / "scripts_pt"
 # These replacements handle broken encoding (? or replacement chars)
 REPLACEMENTS = [
     # specific broken words/phrases
@@ -148,7 +150,7 @@ for fn in sorted(os.listdir(base)):
     print('repaired', fn)
 
 # also repair onyxia in i18n
-i18n = r"D:\wowfguides-ptbr\site\onyxias-lair\i18n.js"
+i18n = r"site\onyxias-lair\i18n.js"
 if os.path.exists(i18n):
     raw = open(i18n, 'r', encoding='utf-8').read()
     for a,b in REPLACEMENTS:

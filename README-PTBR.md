@@ -4,7 +4,7 @@ Projeto da guild (Tay, <Snakes Forever>) com guias de raid narrados em 3D (PT-BR
 
 ## Rodar local (recomendado, sem cache)
 ```bat
-cd /d D:\wowfguides-ptbr\dist
+cd dist
 serve.cmd
 ```
 Abra: http://127.0.0.1:8877/ (faça Ctrl+F5 na primeira vez)
@@ -18,7 +18,7 @@ Abra: http://127.0.0.1:8877/ (faça Ctrl+F5 na primeira vez)
 
 ## Rebuild / verificação
 ```bat
-cd /d D:\wowfguides-ptbr
+cd <pasta-do-projeto>
 py tools\build.py
 ```
 O build roda: `validate_content` + `validate_audio` + `verify_assets`, carimba hash no `i18n.js` e gera `dist/`.

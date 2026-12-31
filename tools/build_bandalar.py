@@ -1,6 +1,10 @@
+import os
 import json, os, copy
-S=r"D:\wowfguides-ptbr\scripts"
-OUT=r"D:\wowfguides-ptbr\scripts_pt"
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+S = ROOT / "scripts"
+OUT = ROOT / "scripts_pt"
 gid="bandalar"
 meta=json.load(open(os.path.join(S,f"{gid}.meta.json"),'r',encoding='utf-8'))
 tim=json.load(open(os.path.join(S,f"{gid}.en.tim.json"),'r',encoding='utf-8'))['tim']
@@ -40,6 +44,6 @@ for step in tim:
             if i < len(ph_pt[sid]): ph[2]=ph_pt[sid][i]
     new_tim.append(ns)
 out={'gid':gid,'meta':meta_pt,'steps':steps_pt,'tips':tips,'tim':new_tim}
-os.makedirs(OUT,exist_ok=True)
-open(os.path.join(OUT,f'{gid}.pt.json'),'w',encoding='utf-8').write(json.dumps(out,ensure_ascii=False,indent=2))
+Path(OUT).mkdir(parents=True, exist_ok=True)
+open(os.path.join(str(OUT),f'{gid}.pt.json'),'w',encoding='utf-8').write(json.dumps(out,ensure_ascii=False,indent=2))
 print('ok')

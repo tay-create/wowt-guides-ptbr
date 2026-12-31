@@ -1,10 +1,14 @@
-﻿# post-plug script for hyjal
+import os
+# post-plug script for hyjal
 import json, os, copy
-SITE=r"D:\wowfguides-ptbr\site"
-SCRIPTS_PT=r"D:\wowfguides-ptbr\scripts_pt"
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+SITE = ROOT / "site"
+SCRIPTS_PT = ROOT / "scripts_pt"
 raid="hyjal-summit"
 gids=["bandalar","ancientofdecay","gloomlurker","gharalis","haunted","battalion","sylvestris","anara","minderel","stillwind","council","nythus","wildking"]
-bundle_path=os.path.join(SITE,raid,'i18n.js')
+bundle_path=os.path.join(str(SITE),raid,'i18n.js')
 raw=open(bundle_path,'r',encoding='utf-8').read()
 prefix='window.__WF_I18N__ = Object.assign(window.__WF_I18N__||{}, '
 s=raw[len(prefix):].rstrip()
@@ -12,7 +16,7 @@ if s.endswith(';'): s=s[:-1].rstrip()
 if s.endswith(')'): s=s[:-1].rstrip()
 bundle=json.loads(s)
 for gid in gids:
-    tim_path=os.path.join(SCRIPTS_PT,f"{gid}.pt.tim.json")
+    tim_path=str(Path(SCRIPTS) /_PT,f"{gid}.pt.tim.json")
     if not os.path.exists(tim_path):
         print('NO TIM', gid); continue
     pt_tim=json.load(open(tim_path,'r',encoding='utf-8'))
