@@ -59,7 +59,7 @@
   function metaOf(r) {
     var iso = r.iso && dayOf(r.iso) ? r.iso : TODAY, dd = dayOf(iso);
     return { id: r.id, ord: Number(iso.replace(/-/g, '')) * 100000 + Math.floor((r.updated || 0) / 1000) % 100000, name: r.name || 'Raid sheet', date: dd.label,
-      wd: dd.wd, day: dd.day, mon: dd.mon, month: dd.month, iso: iso, tpl: r.tpl || null, from: r.from || 'WoWF Guides default', n: r.n || 0, read: '', up: iso >= TODAY, tonight: iso === TODAY };
+      wd: dd.wd, day: dd.day, mon: dd.mon, month: dd.month, iso: iso, tpl: r.tpl || null, from: r.from || 'WoW Tele Raids default', n: r.n || 0, read: '', up: iso >= TODAY, tonight: iso === TODAY };
   }
   function docOf(st, sh) {
     return { v: 2, name: sh.name, iso: sh.iso || TODAY, from: sh.from || '', tpl: sh.tpl || null,
@@ -260,9 +260,9 @@
       var s = this.save.state;
       v.saveLbl = s === 'saving' ? 'Saving\u2026' : s === 'pending' ? 'Unsaved changes' : s === 'error' ? 'Couldn\u2019t save, retrying' : s === 'login' ? 'Signed out: log in to save' : s === 'locked' ? 'Read only' : 'Saved';
 
-      var id = st.curSheet, live = this.isServer(id), link = 'wowfguides.com/sheets/' + (live ? id : '');
+      var id = st.curSheet, live = this.isServer(id), link = 'raids.tayflix.fun/sheets/' + (live ? id : '');
       v.shareLink = live ? link : 'Saving\u2026';
-      if (typeof v.disc === 'string') v.disc = v.disc.replace('wowfguides.com/sheets/Xk7Lp2Q', link).replace(/@/g, '@\u200b');
+      if (typeof v.disc === 'string') v.disc = v.disc.replace('raids.tayflix.fun/sheets/Xk7Lp2Q', link).replace(/@/g, '@\u200b');
       var wrapCopy = function (fn, text) { return function () { if (live) { copyText(text()); fn && fn(); } else self.setState({ toast: { t: 'One moment, the sheet is still saving.', kind: 'none' } }); }; };
       v.cpRaid = wrapCopy(v.cpRaid, function () { return 'https://' + link; });
       v.cpDisc = wrapCopy(v.cpDisc, function () { return v.disc; });
@@ -279,15 +279,15 @@
     var btn = { display: 'inline-flex', alignItems: 'center', justifyContent: 'center', minHeight: '46px', padding: '0 20px', borderRadius: '10px', background: '#e0c28a', color: '#1a1a1a', font: '700 16px/1 Inter, system-ui, sans-serif', textDecoration: 'none' };
     return h('div', { style: { minHeight: '100vh', background: '#0d0d0d', color: '#f2f2f2', fontFamily: 'Inter, system-ui, sans-serif' } },
       h('header', { style: { display: 'flex', alignItems: 'center', gap: '14px', height: '64px', padding: '0 28px', borderBottom: '1px solid rgba(255,255,255,.12)' } },
-        h('a', { href: '/', style: { display: 'flex', alignItems: 'center', gap: '10px', color: '#f2f2f2', textDecoration: 'none', font: '900 18px/1 Inter, system-ui, sans-serif' } }, h('img', { src: '/img/logo.png', alt: '', width: 24, height: 24 }), 'WoWF Guides'),
+        h('a', { href: '/', style: { display: 'flex', alignItems: 'center', gap: '10px', color: '#f2f2f2', textDecoration: 'none', font: '900 18px/1 Inter, system-ui, sans-serif' } }, h('img', { src: '/img/logo.png', alt: '', width: 24, height: 24 }), 'WoW Tele Raids'),
         h('span', { 'aria-hidden': 'true', style: { width: '1px', height: '20px', background: 'rgba(255,255,255,.22)' } }),
         h('span', { style: { color: '#b3b3b3', font: '600 15px/1 Inter, system-ui, sans-serif' } }, 'Raid sheets')),
       h('main', { style: { maxWidth: '560px', margin: '0 auto', padding: '72px 28px' } },
         h('h1', { style: { margin: '0 0 12px', font: '700 34px/1.15 Inter, system-ui, sans-serif', letterSpacing: '-0.02em' } }, 'Plan the raid on one sheet'),
         h('p', { style: { margin: '0 0 28px', color: '#b3b3b3', font: '500 17px/1.55 Inter, system-ui, sans-serif' } },
-          u ? 'You\u2019re signed in as ' + u.name + ', but this account can\u2019t make raid sheets yet. Raid sheets are for WoWF Guides patrons while we test them.'
+          u ? 'You\u2019re signed in as ' + u.name + ', but this account can\u2019t make raid sheets yet. Raid sheets are for WoW Tele Raids patrons while we test them.'
             : via() === 'discord' ? 'You\u2019re signed out. Log in with Discord to get back to your raid sheets.'
-            : 'Type in your raid and every boss\u2019s jobs fill in: tanks, healers, positions and calls. Share one link and each raider sees their own jobs. Making sheets is for WoWF Guides patrons while we test it.'),
+            : 'Type in your raid and every boss\u2019s jobs fill in: tanks, healers, positions and calls. Share one link and each raider sees their own jobs. Making sheets is for WoW Tele Raids patrons while we test it.'),
         u ? h('a', { href: '/sheets/auth/logout?r=%2Fsheets%2F', style: btn }, 'Use another account')
           : via() === 'discord' ? h('div', { style: { display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: '18px' } },
               h('a', { href: '/sheets/auth/discord/login?r=%2Fsheets%2F', style: Object.assign({}, btn, { background: '#5865f2', color: '#ffffff' }) }, 'Log in with Discord'),

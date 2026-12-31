@@ -3,57 +3,58 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Acessibilidade | WoWF Guides</title>
-<meta name="description" content="Como o WoWF Guides funciona com teclado, leitores de tela e legendas, e como reportar problemas.">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="icon" href="/favicon.ico" sizes="48x48">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="canonical" href="https://wowfguides.com/accessibility/">
-<meta property="og:type" content="website"><meta property="og:site_name" content="WoWF Guides">
-<meta property="og:title" content="Acessibilidade | WoWF Guides"><meta property="og:description" content="Como o WoWF Guides funciona com teclado, leitores de tela e legendas, e como reportar problemas.">
-<meta property="og:url" content="https://wowfguides.com/accessibility/"><meta property="og:image" content="https://wowfguides.com/og.jpg"><meta name="twitter:card" content="summary_large_image">
+<title>Acessibilidade | WoW Tele Raids</title>
+<meta name="description" content="Informações de acessibilidade do WoW Tele Raids.">
+<link rel="icon" href="/favicon.png" type="image/png">
+<link rel="canonical" href="https://raids.tayflix.fun/accessibility/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="WoW Tele Raids">
+<meta property="og:title" content="Acessibilidade | WoW Tele Raids"><meta property="og:description" content="Informações de acessibilidade do WoW Tele Raids.">
+<meta property="og:url" content="https://raids.tayflix.fun/accessibility/">
 <link rel="preload" href="/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/inter-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 @font-face{font-family:"Inter";font-style:normal;font-weight:400 700;font-display:swap;src:url(/fonts/inter-latin-wght-normal.woff2) format("woff2-variations");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 @font-face{font-family:"Inter";font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/inter-latin-500-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
-:root{color-scheme:dark;--bg:#131a12;--panel:#1a2218;--ink:#ede7d4;--muted:#bdb59d;--dim:#8d8775;--line:rgba(255,240,200,.13);--gold:#d4a43a;--gold-soft:#e8c86a;--r:8px}
-*,*::before,*::after{box-sizing:border-box}html,body{margin:0;min-height:100%}body{background:var(--bg);color:var(--ink);font:16px/1.7 "Inter",ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+:root{color-scheme:dark;--bg:#121612;--panel:#191f18;--ink:#ece7d8;--muted:#beb79f;--dim:#8f8a78;--line:rgba(255,240,200,.13);--gold:#d4a43a;--gold-soft:#e8c86a;--grove:#7ed9a8;--r:10px}
+*,*::before,*::after{box-sizing:border-box}html,body{margin:0;min-height:100%}
+body{background:radial-gradient(1200px 500px at 20% -10%, rgba(126,217,168,.10), transparent 60%), linear-gradient(180deg,#101410,#141a13 40%,#121612);color:var(--ink);font:16px/1.7 "Inter",ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
 a{color:var(--gold-soft);text-decoration:none}a:hover{text-decoration:underline}
-.wn{position:sticky;top:0;z-index:40;display:flex;align-items:center;gap:28px;padding:0 max(20px,calc(50% - 620px));min-height:56px;background:linear-gradient(180deg,#1f1710,#17120c);border-bottom:1px solid rgba(212,164,58,.22);box-shadow:0 10px 28px rgba(0,0,0,.35)}
-.wn-mark{display:inline-flex;align-items:center;gap:11px;color:#f2e7cf;font:700 17px/1 "Inter",ui-sans-serif,system-ui,sans-serif;letter-spacing:.01em;text-decoration:none;white-space:nowrap;flex-shrink:0;padding:10px 0}.wn-mark:hover{text-decoration:none;color:#fff6dc}.wn-mark img{width:26px;height:26px;display:block;flex-shrink:0;filter:drop-shadow(0 6px 10px rgba(0,0,0,.55))}
-.wn-tabs{display:flex;align-items:stretch;gap:2px;align-self:stretch;min-width:0}.wn-tabs a{display:inline-flex;align-items:center;padding:8px 13px;color:#cfc29f;font:600 13px/1.2 "Inter",ui-sans-serif,system-ui,sans-serif;text-decoration:none;white-space:nowrap;border-bottom:2px solid transparent;margin-bottom:-1px;transition:color .15s,background-color .15s}.wn-tabs a:hover{color:#f3e8cd;background:rgba(255,236,190,.05);text-decoration:none}
-.wn-r{display:flex;align-items:center;gap:14px;margin-left:auto;flex-shrink:0}
-.wrap{max-width:860px;margin:0 auto;padding:34px 20px 64px}
-h1{margin:0 0 14px;font:700 clamp(28px,4vw,40px)/1.15 "Inter",ui-sans-serif,system-ui,sans-serif;color:#f3e8cd}
-p,li{color:#ddd4bc} h2{margin:28px 0 10px;font:700 20px/1.2 "Inter",ui-sans-serif,system-ui,sans-serif;color:#f3e8cd}
-.card{background:rgba(255,244,214,.03);border:1px solid var(--line);border-radius:var(--r);padding:20px 22px}
-.ft{max-width:860px;margin:0 auto;padding:0 20px 40px;color:#a89f87;font:13px/1.7 "Inter",ui-sans-serif,system-ui,sans-serif}
-.ft a{color:#d8cda8}
-.ft .legal-links{display:flex;flex-wrap:wrap;gap:8px 14px;margin:0 0 10px}
-.ft .legal-links a{color:#d8cda8}
-.ft p{margin:6px 0}
-@media (max-width:700px){.wn{gap:14px;padding:0 14px}.wn-tabs{overflow:auto}}
+.wn{position:sticky;top:0;z-index:40;display:flex;align-items:center;gap:16px;min-height:56px;padding:0 max(16px,3vw);background:rgba(13,17,13,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.wn-mark{display:flex;align-items:center;gap:10px;color:var(--ink);font:700 15px/1 "Inter",system-ui,sans-serif;letter-spacing:.01em;white-space:nowrap}
+.wn-mark img{display:block;width:28px;height:28px}
+.wn-tabs{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.wn-tabs a{color:var(--muted);font:600 13px/1 "Inter",system-ui,sans-serif;padding:10px 10px;border-radius:8px}
+.wn-tabs a:hover{color:var(--ink);background:rgba(255,255,255,.04);text-decoration:none}
+main{max-width:860px;margin:0 auto;padding:40px max(16px,4vw) 56px}
+.ey{margin:0 0 10px;color:var(--grove);font:700 12px/1 "Inter",system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase}
+h1{margin:0 0 14px;font:700 clamp(30px,5vw,48px)/1.08 "Inter",system-ui,sans-serif;letter-spacing:-.02em}
+.lead{margin:0 0 28px;color:var(--muted);font-size:18px;max-width:700px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:22px 22px;margin:0 0 16px}
+.card h2{margin:0 0 8px;font:700 18px/1.25 "Inter",system-ui,sans-serif}
+.card p{margin:0;color:var(--muted)}
+.card p+p{margin-top:10px}
+.ft{max-width:860px;margin:0 auto;padding:20px max(16px,4vw) 40px;border-top:1px solid var(--line);color:var(--dim);font:13px/1.7 "Inter",system-ui,sans-serif}
+.links{display:flex;flex-wrap:wrap;gap:8px 16px;margin:0 0 14px}
+.links a{color:var(--muted)} .links a:hover{color:var(--ink)}
+.ft p{margin:0} .ft p+p{margin-top:6px}
+.mk{margin-top:10px !important;color:var(--muted)}
 </style>
 </head>
 <body>
-<header class="wn"><a class="wn-mark" href="/" aria-label="WoWF Guides home"><img src="/img/logo.svg" width="26" height="26" alt="">WoWF Guides</a><nav class="wn-tabs" aria-label="Raids"><a href="/">Hyjal Summit</a><a href="/#barrow-deeps">Barrow Deeps</a><a href="/#onyxias-lair">Covil da Onyxia</a></nav><div class="wn-r"></div></header>
-<main class="wrap">
+<header class="wn"><a class="wn-mark" href="/" aria-label="WoW Tele Raids - início"><img src="/img/logo.png" width="28" height="28" alt="">WoW Tele Raids</a><nav class="wn-tabs" aria-label="Raids"><a href="/">Hyjal Summit</a><a href="/#barrow-deeps">Barrow Deeps</a><a href="/#onyxias-lair">Covil da Onyxia</a></nav></header>
+<main>
+  <p class="ey">WoW Tele Raids</p>
   <h1>Acessibilidade</h1>
-  <div class="card">
-    <p>Queremos que os guias sejam utilizáveis por teclado, leitores de tela e diferentes tamanhos de tela.</p>
-    <h2>Recursos disponíveis</h2>
-    <ul>
-      <li>Legendas ativadas por padrão para a narração (botão CC para ligar/desligar).</li>
-      <li>Controles do player acessíveis por teclado (incluindo espaço para pausar/reproduzir).</li>
-      <li>Textos e rótulos em português na interface principal.</li>
-    </ul>
-    <h2>Limitações conhecidas</h2>
-    <p>Algumas visualizações 3D e anúncios de terceiros podem ter limitações de acessibilidade fora do nosso controle.</p>
-    <h2>Reporte um problema</h2>
-    <p>Se você encontrar uma barreira de acessibilidade, envie um relato com a página e o problema encontrado para que possamos corrigir.</p>
-  </div>
+  <p class="lead">Queremos que os guias sejam fáceis de usar no PC e no celular.</p>
+<div class="card"><h2>O que já fazemos</h2><p>Usamos estrutura de página com ttulos, links navegveis, texto legvel e controles de reprodução dos guias. As páginas de guia incluem narração em áudio e legendas/texto do passo.</p></div>
+<div class="card"><h2>Limitações conhecidas</h2><p>A visualização 3D dos chefes  um recurso visual/interativo e pode não ser totalmente acessvel para todos os tipos de tecnologia assistiva. O texto/áudio dos passos  a alternativa para acompanhar a mecânica.</p></div>
+<div class="card"><h2>Feedback</h2><p>Se você encontrar uma barreira de acessibilidade, avise pela página de <a href="/contact/">Contato</a> com o nome da página e o problema encontrado.</p></div>
 </main>
-<footer class="ft"><nav class="legal-links" aria-label="Site policies"><a href="/about/" aria-current="page">About</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/accessibility/">Accessibility</a><a href="mailto:howler@wowfguides.com">howler@wowfguides.com</a></nav><p>WoWF Guides is a fan site. It is not affiliated with or endorsed by Blizzard Entertainment. World of Warcraft is a trademark of Blizzard Entertainment, Inc.</p><p>&copy; 2026 WoWF Guides</p><p class="mk">Made by Howler &lt;who&gt;</p></footer>
+<footer class="ft">
+  <nav class="links" aria-label="Páginas do site"><a href="/about/">Sobre</a><a href="/contact/">Contato</a><a href="/privacy/">Privacidade</a><a href="/terms/">Termos</a><a href="/accessibility/">Acessibilidade</a></nav>
+  <p>World of Warcraft e Blizzard Entertainment so marcas registradas da Blizzard Entertainment, Inc. WoW Tele Raids  um site de fs, sem afiliação ou endosso da Blizzard.</p>
+  <p>&copy; 2026 WoW Tele Raids</p>
+  <p class="mk">Tay, &lt;Snakes Forever&gt;</p>
+</footer>
 </body>
 </html>

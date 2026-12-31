@@ -54,7 +54,7 @@ def copy_site():
     print('copied site -> dist')
 
 def manifest(dist_dir):
-    m = {"name":"WoWF Guides PT-BR","files":0,"bytes":0}
+    m = {"name":"WoW Tele Raids","files":0,"bytes":0}
     for root,dirs,files in os.walk(dist_dir):
         for fn in files:
             p=os.path.join(root,fn)

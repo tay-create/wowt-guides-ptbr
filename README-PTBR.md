@@ -1,26 +1,20 @@
-# WoWT Guides (PT-BR)
+# WoW Tele Raids
 
-C?pia local (uso privado/guild) dos guias de raid do WoW Forever, com PT-BR.
+Projeto da guild (Tay, <Snakes Forever>) com guias de raid narrados em 3D (PT-BR) para WoW Forever.
 
-## Rodar (recomendado, sem cache)
+## Rodar local (recomendado, sem cache)
 ```bat
 cd /d D:\wowfguides-ptbr\dist
 serve.cmd
 ```
-Abra: http://127.0.0.1:8877/  (fa?a Ctrl+F5 na primeira vez)
+Abra: http://127.0.0.1:8877/ (fa?a Ctrl+F5 na primeira vez)
 
-## O que est? pronto
-- 23/23 guias de raid com texto PT-BR + EN
-- ?udio PT (edge-tts pt-BR-AntonioNeural) + ?udio EN
-- Seletor de ?udio/legenda (PT/EN) ? padr?o PT
-- 3D/props verificados (verify-assets)
+## O que tem
+- 23/23 guias de raid com texto e narra??o em PT-BR
+- ?udio PT (edge-tts pt-BR-AntonioNeural)
+- Visualiza??o 3D + passos/legendas
 - Valida??o de conte?do/encoding e de ?udio/TIM
-- Sem arquivos .bak/temp duplicados no projeto
-
-## Notas de comportamento
-- Trocar idioma (?udio/legenda) recarrega a p?gina (comportamento determin?stico, evita dessincroniza??o).
-- O i18n ? carregado com hash de vers?o (evita cache velho).
-- O servidor `serve.cmd` envia `Cache-Control: no-store`.
+- Build reprodut?vel para `dist/`
 
 ## Rebuild / verifica??o
 ```bat
@@ -30,10 +24,13 @@ py tools\build.py
 O build roda: `validate_content` + `validate_audio` + `verify_assets`, carimba hash no `i18n.js` e gera `dist/`.
 
 ## Ferramentas
-- `tools/validate_content.py` ? valida UTF-8/mojibake/estrutura PT/EN
+- `tools/validate_content.py` ? valida UTF-8/mojibake/estrutura
 - `tools/validate_audio.py` ? valida mp3/TIM/contagem de passos e frases
 - `tools/verify_assets.py [--fix]` ? verifica (e opcionalmente baixa) refs 3D
 - `tools/build.py` ? build reprodut?vel para `dist/`
 
+## Backup / rollback
+- Tag de backup pr?-rebrand: `backup-pre-rebrand` (estado antes da mudan?a de nome/layout).
+
 ## Sa?da
-- `dist/` ? a sa?da para compartilhar com a guild.
+- `dist/` ? sa?da para publicar/compartilhar.
