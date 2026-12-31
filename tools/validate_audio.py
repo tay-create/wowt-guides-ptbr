@@ -1,8 +1,9 @@
 import json, os, sys
+from pathlib import Path
 
-ROOT = r"D:\wowfguides-ptbr"
-SITE = os.path.join(ROOT, "site")
-SCRIPTS_PT = os.path.join(ROOT, "scripts_pt")
+ROOT = Path(__file__).resolve().parents[1]
+SITE = ROOT / "site"
+SCRIPTS_PT = ROOT / "scripts_pt"
 
 RAIDS = {
     "hyjal-summit": ["bandalar","ancientofdecay","gloomlurker","gharalis","haunted","battalion","sylvestris","anara","minderel","stillwind","council","nythus","wildking"],
@@ -11,8 +12,8 @@ RAIDS = {
 }
 
 def load_i18n(raid):
-    p=os.path.join(SITE,raid,'i18n.js')
-    raw=open(p,'r',encoding='utf-8').read()
+    p = SITE / raid / 'i18n.js'
+    raw = p.read_text(encoding='utf-8')
     prefix='window.__WF_I18N__ = Object.assign(window.__WF_I18N__||{}, '
     s=raw[len(prefix):].rstrip()
     if s.endswith(';'): s=s[:-1].rstrip()
@@ -39,11 +40,11 @@ def main():
                 if not audio:
                     problems.append((gid,lang,'MISSING_AUDIO_FIELD'))
                 else:
-                    ap=os.path.join(SITE,raid,audio.replace('/','\\'))
-                    if not os.path.exists(ap):
+                    ap = SITE / raid / Path(audio)
+                    if not ap.exists():
                         problems.append((gid,lang,f'MISSING_AUDIO_FILE {audio}'))
                     else:
-                        sz=os.path.getsize(ap)
+                        sz = ap.stat().st_size
                         if sz < 10000: problems.append((gid,lang,f'AUDIO_TOO_SMALL {sz}'))
                 # duration
                 dur=d.get('dur')

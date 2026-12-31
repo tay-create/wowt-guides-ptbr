@@ -1,8 +1,9 @@
-import json, os, re, sys
+﻿import json, os, re, sys
+from pathlib import Path
 
-ROOT = r"D:\wowfguides-ptbr"
-SCRIPTS_PT = os.path.join(ROOT, "scripts_pt")
-SITE = os.path.join(ROOT, "site")
+ROOT = Path(__file__).resolve().parents[1]
+SCRIPTS_PT = ROOT / "scripts_pt"
+SITE = ROOT / "site"
 
 BAD_WORD_PATTERNS = [
     r'Ra\?zes', r'Posi\?\?es', r'canaliza\?\?o', r'Guardi\?o', r'Anci\?o',
@@ -46,10 +47,11 @@ def walk(obj, ctx, problems):
 def main():
     problems = []
     # scripts_pt
-    for fn in sorted(os.listdir(SCRIPTS_PT)):
+    scripts_pt = sorted(os.listdir(SCRIPTS_PT)) if SCRIPTS_PT.exists() else []
+    for fn in scripts_pt:
         if not fn.endswith('.pt.json'): continue
-        p = os.path.join(SCRIPTS_PT, fn)
-        raw = open(p,'rb').read()
+        p = SCRIPTS_PT / fn
+        raw = p.read_bytes()
         try:
             raw.decode('utf-8')
         except UnicodeDecodeError as e:
@@ -71,7 +73,7 @@ def main():
         if not os.path.exists(p):
             problems.append((raid, 'MISSING_I18N'))
             continue
-        raw = open(p,'rb').read()
+        raw = Path(p).read_bytes()
         try:
             txt = raw.decode('utf-8')
         except UnicodeDecodeError as e:
@@ -104,3 +106,4 @@ def main():
 
 if __name__ == '__main__':
     sys.exit(main())
+
